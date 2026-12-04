@@ -14,8 +14,6 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     env:
-      NUGET_PACKAGES: ${{ runner.temp }}/nuget-packages
-      NUGET_HTTP_CACHE_PATH: ${{ runner.temp }}/nuget-http
       DOTNET_CLI_TELEMETRY_OPTOUT: '1'
       DOTNET_NOLOGO: '1'
     steps:
@@ -25,6 +23,10 @@ jobs:
       - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
           dotnet-version: '10.0.404'
+      - name: Isolate NuGet caches
+        run: |
+          echo "NUGET_PACKAGES=$RUNNER_TEMP/nuget-packages" >> "$GITHUB_ENV"
+          echo "NUGET_HTTP_CACHE_PATH=$RUNNER_TEMP/nuget-http" >> "$GITHUB_ENV"
       - name: Restore pinned documentation tooling
         run: dotnet tool restore
       - name: Verify exact public distribution inputs

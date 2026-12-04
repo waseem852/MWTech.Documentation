@@ -4,3 +4,5 @@ artifacts/
 **/bin/
 **/obj/
 !samples/**/packages.lock.json
+**/__pycache__/
+*.pyc
