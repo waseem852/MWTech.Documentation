@@ -54,7 +54,8 @@
     },
     {
       "path": "samples/BlazorDownload/packages.lock.json",
-      "sha256": "bf65f90b34e6ffc62ec3586a08cfa013decb07d475122e9e6649ed513b355988"
+      "sha256": "cd01b65f8162cd1d3d0787a197b623583630cc541eeb7d8ca9433d161f96dab8",
+      "qualified_local_sha256": "bf65f90b34e6ffc62ec3586a08cfa013decb07d475122e9e6649ed513b355988"
     },
     {
       "path": "samples/BlazorDownload/wwwroot/download.js",
@@ -78,7 +79,8 @@
     },
     {
       "path": "samples/Integrations/packages.lock.json",
-      "sha256": "5d3125a53677070399a2511554c5b769487096cbfe0ae6e30c9d6bf50daabdb4"
+      "sha256": "d47faa8ec935d38c45de025d30f0d63c04bbf11b2652ff480dd1604f23a93709",
+      "qualified_local_sha256": "5d3125a53677070399a2511554c5b769487096cbfe0ae6e30c9d6bf50daabdb4"
     },
     {
       "path": "samples/Integrations/ProtectionAndMonitoring.cs",
@@ -90,7 +92,8 @@
     },
     {
       "path": "samples/Offline/packages.lock.json",
-      "sha256": "075d7f04b9a9a6466c44ebeed71ebfedf82fc35d2cdf1e4d3357706c5ec300ea"
+      "sha256": "8482f2fb19450960035884393d6b383dcd248cd9b5e788ebb130c0b143a7a532",
+      "qualified_local_sha256": "075d7f04b9a9a6466c44ebeed71ebfedf82fc35d2cdf1e4d3357706c5ec300ea"
     },
     {
       "path": "samples/Offline/Program.cs",
@@ -175,5 +178,16 @@
       "id": "MWTech.SecurityMonitoring",
       "version": "0.2.0"
     }
-  ]
+  ],
+  "hosted_verification": {
+    "source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+    "workflow_url": "https://github.com/waseem852/MWTech.Documentation/actions/runs/47444632813",
+    "runner": "Ubuntu24.04",
+    "sdk": "10.0.404",
+    "build": "success",
+    "compiled_projects": 3,
+    "offline_checks": 15,
+    "note": "Repeat execution of the same 15 synthetic checks, not 15 additional distinct cases; no provider operations."
+  },
+  "source_hash_scope": "sha256 identifies exact Git source bytes executed by the successful hosted run; qualified_local_sha256 retains any legitimate local EOL variant."
 }

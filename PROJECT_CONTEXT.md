@@ -9,3 +9,5 @@ Use the root README for build/preview commands. GitHub Actions validates source,
 Publication inventory and public qualification summaries are under catalogue/ and docs/assurance/MWD-D01/. Detailed operational evidence is excluded. Existing published README relative anchors remain broken; stable versioned documentation destinations provide a workaround. HQ retains residual-risk acceptance authority.
 
 Current implementation and deployment status is maintained in HANDOVER.md. Do not imply live provider certification or automatic schema ownership from example compilation.
+
+The portal is publicly deployed through GitHub Pages. The first successful hosted run compiled all three locked example projects and passed the same fifteen offline checks. All seventeen versioned package sections and twenty mapped document occurrences were verified anonymously. Git attributes preserve original licensing bytes; the public export manifest's exact hashes are enforced before deployment. Existing gallery anchors remain unchanged and issue acceptance remains with HQ.

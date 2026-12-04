@@ -18,7 +18,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/docs/migration-v2.html",
       "target_kind": "package-markdown",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.AzureStorage.Helpers",
@@ -34,7 +41,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/docs/migration-v2.html",
       "target_kind": "package-markdown",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.Blazor.Helpers",
@@ -50,7 +64,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/docs/migration.html",
       "target_kind": "package-markdown",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.Blazor.Helpers",
@@ -66,7 +87,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/docs/migration.html",
       "target_kind": "package-markdown",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.Common.Helpers",
@@ -82,7 +110,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/docs/MIGRATION-2.0.html",
       "target_kind": "package-markdown",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.Common.Helpers",
@@ -98,7 +133,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/docs/RELEASE-NOTES-2.0.html",
       "target_kind": "package-markdown",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.Common.Helpers",
@@ -114,7 +156,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/docs/MIGRATION-2.0.html",
       "target_kind": "package-markdown",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.Common.Helpers",
@@ -130,7 +179,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/license.html",
       "target_kind": "original-legal-wrapper",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.Common.Helpers",
@@ -146,7 +202,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/third-party-notices.html",
       "target_kind": "original-legal-wrapper",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.EmailSender.General",
@@ -162,7 +225,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.EmailSender.General/2.0.0/docs/migration.html",
       "target_kind": "package-markdown",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.EntityFramework.Helpers",
@@ -178,7 +248,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/docs/migration-v2.html",
       "target_kind": "package-markdown",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.EntityFramework.Helpers",
@@ -194,7 +271,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/docs/release-notes-v2.html",
       "target_kind": "package-markdown",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.EntityFramework.Helpers",
@@ -210,7 +294,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/license.html",
       "target_kind": "original-legal-wrapper",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.EntityFramework.Helpers",
@@ -226,7 +317,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/third-party-notices.html",
       "target_kind": "original-legal-wrapper",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
@@ -242,7 +340,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/docs/migration.html",
       "target_kind": "package-markdown",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.PushNotification.OneSignal",
@@ -258,7 +363,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/docs/migration.html",
       "target_kind": "package-markdown",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.WebApp.Helpers",
@@ -274,7 +386,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/docs/migration-v1.1.html",
       "target_kind": "package-markdown",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.WebApp.Helpers",
@@ -290,7 +409,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/docs/release-notes-v1.1.html",
       "target_kind": "package-markdown",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.WebApp.Helpers",
@@ -306,7 +432,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/license.html",
       "target_kind": "original-legal-wrapper",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     },
     {
       "package_id": "MWTech.Dotnet.WebApp.Helpers",
@@ -322,7 +455,14 @@
       "public_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/third-party-notices.html",
       "target_kind": "original-legal-wrapper",
       "original_gallery_href": "",
-      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target."
+      "gallery_status": "Existing published gallery anchor remains empty; this versioned documentation page supplies the intended target.",
+      "destination_validation": {
+        "status": "Anonymous public HTTPS destination verified",
+        "http_status": 200,
+        "verified_utc": "2026-12-04T23:14:37.055319+00:00",
+        "deployed_source_commit": "45bfe0726d00c1426cde3fd41b8a621a05742795",
+        "existing_gallery_anchor_repaired": false
+      }
     }
   ]
 }

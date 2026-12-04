@@ -1,0 +1,6 @@
+# Preserve copied document/licensing bytes and their publication provenance hashes.
+docs/packages/** -text
+catalogue/** -text
+legal/** -text
+LICENSE -text
+NOTICE -text

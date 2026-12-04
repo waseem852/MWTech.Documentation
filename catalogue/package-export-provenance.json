@@ -1553,13 +1553,13 @@
     },
     {
       "public_path": "catalogue/r02-g01-documentation-map.json",
-      "output_sha256": "3FA21A396612EA643040BFB21C6678D43595FA802CEDA87FB496C0F8AA00A59F",
+      "output_sha256": "07AF08ACC84939E81D6D5D8F5954A0DD4B36BB06E95FA6D5C6A66A559281ACCB",
       "package_id": null,
       "version": null,
       "path_in_package": "",
       "input_entry_sha256": "",
       "input_archive_sha256": null,
-      "transformation": "Exact source-label/href occurrence mapping; no private paths or evidence contents."
+      "transformation": "Exact source-label/href occurrence mapping; no private paths or evidence contents. Added independently observed public destination validation metadata; original labels, targets and package-entry hashes unchanged."
     },
     {
       "public_path": "docs/packages/index.md",

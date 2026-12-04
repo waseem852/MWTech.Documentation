@@ -26,7 +26,7 @@ ORIGIN = 'https://waseem852.github.io'
 SOURCE_ROOTS = {'docs', 'api', 'assets', 'catalogue', 'templates', 'tools', '.github', 'samples', 'legal'}
 ROOT_FILES = {'AGENTS.md', 'PROJECT_CONTEXT.md', 'HANDOVER.md', 'README.md', 'LICENSE',
               'NOTICE', 'NOTICE.md', 'THIRD-PARTY-NOTICES.md', 'index.md', 'toc.yml', 'docfx.json',
-              'global.json', 'dotnet-tools.json', 'NuGet.Config', '.gitignore'}
+              'global.json', 'dotnet-tools.json', 'NuGet.Config', '.gitignore', '.gitattributes'}
 SOURCE_EXTENSIONS = {'docs': {'.md', '.yml', '.json'}, 'api': {'.md', '.yml'},
                      'assets': {'.png'}, 'catalogue': {'.json'}, 'templates': {'.css', '.html', '.js', '.json'},
                      'tools': {'.py', '.cs', '.csproj', '.json', '.md', '.ps1'},
@@ -147,6 +147,63 @@ def png_info(data):
     return {'width': dimensions[0], 'height': dimensions[1], 'sha256': hashlib.sha256(data).hexdigest()}
 
 
+def inspect_exports(source, errors):
+    before = len(errors)
+    result = {'passed': False, 'filesChecked': 0}
+    manifest = source / 'catalogue/package-export-provenance.json'
+    try:
+        if not manifest.resolve().is_relative_to(source.resolve()):
+            raise ValueError('export manifest escapes publication root')
+        with manifest.open('rb') as stream:
+            data = stream.read(2 * 1024 * 1024 + 1)
+        if len(data) > 2 * 1024 * 1024:
+            raise ValueError('export manifest exceeds validation bound')
+        rows = json.loads(data)['files']
+        if not isinstance(rows, list) or len(rows) != 158:
+            raise ValueError('export manifest requires exactly 158 scoped entries')
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        errors.append({'check': 'export-manifest', 'error': str(exc)})
+        return result
+    targets, seen = [], set()
+    for row in rows:
+        raw = row.get('public_path') if isinstance(row, dict) else None
+        digest = row.get('output_sha256') if isinstance(row, dict) else None
+        if (not isinstance(raw, str) or not raw or len(raw) > 1024 or
+                ':' in raw or '\\' in raw or '\0' in raw or
+                any(part in {'', '.', '..'} for part in raw.split('/'))):
+            errors.append({'check': 'export-path-escape'})
+            continue
+        target = (source / raw).resolve()
+        if not target.is_relative_to(source.resolve()):
+            errors.append({'check': 'export-path-escape', 'file': raw})
+        elif raw in seen or not isinstance(digest, str) or not re.fullmatch(r'[0-9A-Fa-f]{64}', digest):
+            errors.append({'check': 'export-entry', 'file': raw})
+        else:
+            seen.add(raw)
+            targets.append((raw, target, digest.lower()))
+    # Preflight the entire manifest before reading any exported file contents.
+    if len(errors) != before:
+        return result
+    for raw, target, digest in targets:
+        try:
+            if not target.is_file():
+                errors.append({'check': 'export-missing-file', 'file': raw})
+                continue
+            with target.open('rb') as stream:
+                data = stream.read(20 * 1024 * 1024 + 1)
+            if len(data) > 20 * 1024 * 1024:
+                errors.append({'check': 'export-file-bound', 'file': raw})
+                continue
+            actual = hashlib.sha256(data).hexdigest()
+            result['filesChecked'] += 1
+            if actual != digest:
+                errors.append({'check': 'export-output-hash', 'file': raw, 'expected': digest, 'actual': actual})
+        except OSError as exc:
+            errors.append({'check': 'export-file-read', 'file': raw, 'error': str(exc)})
+    result['passed'] = len(errors) == before
+    return result
+
+
 def self_test():
     with tempfile.TemporaryDirectory(prefix='docsite-validator-') as temp:
         root = Path(temp)
@@ -179,7 +236,35 @@ def self_test():
         url = 'https://learn.microsoft.com/fixture'
         previous.write_text(json.dumps({'external': [{'url': url, 'ok': True, 'status': 200}]}), encoding='utf-8')
         assert qualify_documentation([url], previous, root)['status'] == 'passed', 'successful prior documentation result was not reused'
-    return ['broken-link', 'private-path', 'wrong-version', 'project-base-path', 'valid-fragment', 'prior-documentation-reuse']
+        publication = root / 'export-fixture'
+        (publication / 'catalogue').mkdir(parents=True)
+        exported = publication / 'published.txt'
+        exported.write_bytes(b'original\r\n')
+        row = {'public_path': 'published.txt', 'output_sha256': hashlib.sha256(exported.read_bytes()).hexdigest()}
+        fixture_rows = [row]
+        for number in range(157):
+            fixture_file = publication / f'unchanged-{number}.txt'
+            fixture_file.write_bytes(b'unchanged')
+            fixture_rows.append({'public_path': fixture_file.name, 'output_sha256': hashlib.sha256(b'unchanged').hexdigest()})
+        manifest = publication / 'catalogue/package-export-provenance.json'
+        manifest.write_text(json.dumps({'files': fixture_rows}), encoding='utf-8')
+        assert inspect_exports(publication, [])['passed'], 'unchanged export fixture rejected'
+        exported.write_bytes(b'original\n')
+        export_errors = []
+        inspect_exports(publication, export_errors)
+        assert any(item['check'] == 'export-output-hash' for item in export_errors), 'EOL-only export tamper accepted'
+        exported.unlink()
+        export_errors = []
+        inspect_exports(publication, export_errors)
+        assert any(item['check'] == 'export-missing-file' for item in export_errors), 'missing export accepted'
+        outside = root / 'outside-export.txt'
+        outside.write_bytes(b'outside fixture')
+        fixture_rows[0] = {'public_path': '../outside-export.txt', 'output_sha256': hashlib.sha256(outside.read_bytes()).hexdigest()}
+        manifest.write_text(json.dumps({'files': fixture_rows}), encoding='utf-8')
+        export_errors = []
+        assert inspect_exports(publication, export_errors)['filesChecked'] == 0
+        assert any(item['check'] == 'export-path-escape' for item in export_errors), 'matching outside-root export accepted'
+    return ['broken-link', 'private-path', 'wrong-version', 'project-base-path', 'valid-fragment', 'prior-documentation-reuse', 'export-eol-tamper', 'export-missing-file', 'export-path-escape']
 
 
 def anonymous_get(url):
@@ -404,6 +489,7 @@ def main():
         return 0
     source, site = args.source.resolve(), args.site.resolve()
     errors = []
+    export_result = inspect_exports(source, errors)
     files = inspect_source(source, errors)
     if not site.is_dir():
         errors.append({'check': 'missing-real-build'})
@@ -440,7 +526,7 @@ def main():
                 errors.append({'check': 'official-documentation-link', **item})
     report = {'capturedUtc': datetime.now(timezone.utc).isoformat(), 'command': sys.argv, 'pythonVersion': sys.version,
               'passed': not errors, 'negativeFixtures': tests, 'sourceFiles': len(files), **stats,
-              'catalogue': catalogue_result, 'external': external_results, 'officialDocumentation': documentation, 'providerOperationUrlsSyntaxOnly': sorted(provider_urls), 'errors': errors,
+              'catalogue': catalogue_result, 'exportBytes': export_result, 'external': external_results, 'officialDocumentation': documentation, 'providerOperationUrlsSyntaxOnly': sorted(provider_urls), 'errors': errors,
               'sourceSha256': {path.relative_to(source).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest() for path in files},
               'artifactSha256': {path.relative_to(site).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest() for path in sorted(site.rglob('*')) if path.is_file()}}
     args.report_dir.mkdir(parents=True, exist_ok=True)
@@ -451,10 +537,10 @@ def main():
                 'passed': not errors, 'negativeFixtures': tests, 'sourceFiles': len(files), **stats,
                 'anonymousExternalLinksChecked': len(external_results),
                 'approvedBrandingImagesDecoded': sum('png' in item for item in external_results),
-                'providerOperationUrlsSyntaxOnly': len(provider_urls), 'failureCount': len(errors)}
+                'providerOperationUrlsSyntaxOnly': len(provider_urls), 'exportBytes': export_result, 'failureCount': len(errors)}
         (args.public_report_dir / '06-link-check-results.json').write_text(json.dumps(safe, indent=2) + '\n', encoding='utf-8')
         (args.public_report_dir / '03-package-catalogue-validation.json').write_text(json.dumps(catalogue_result, indent=2) + '\n', encoding='utf-8')
-    print(json.dumps({'passed': not errors, 'failureCount': len(errors), **stats, 'catalogue': catalogue_result}))
+    print(json.dumps({'passed': not errors, 'failureCount': len(errors), **stats, 'catalogue': catalogue_result, 'exportBytes': export_result}))
     return 0 if not errors else 1
 
 
