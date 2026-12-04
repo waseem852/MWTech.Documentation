@@ -1,0 +1,159 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.ManagedGenerationState
+  commentId: T:MWTech.SecurityMonitoring.ManagedGenerationState
+  id: ManagedGenerationState
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.ManagedGenerationState.Active
+  - MWTech.SecurityMonitoring.ManagedGenerationState.CleanupFailed
+  - MWTech.SecurityMonitoring.ManagedGenerationState.Closing
+  - MWTech.SecurityMonitoring.ManagedGenerationState.Disposed
+  - MWTech.SecurityMonitoring.ManagedGenerationState.Preparing
+  langs:
+  - csharp
+  - vb
+  name: ManagedGenerationState
+  nameWithType: ManagedGenerationState
+  fullName: MWTech.SecurityMonitoring.ManagedGenerationState
+  type: Enum
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Lifecycle of a destination generation, independent of delivery health.
+  example: []
+  syntax:
+    content: public enum ManagedGenerationState
+    content.vb: Public Enum ManagedGenerationState
+- uid: MWTech.SecurityMonitoring.ManagedGenerationState.Preparing
+  commentId: F:MWTech.SecurityMonitoring.ManagedGenerationState.Preparing
+  id: Preparing
+  parent: MWTech.SecurityMonitoring.ManagedGenerationState
+  langs:
+  - csharp
+  - vb
+  name: Preparing
+  nameWithType: ManagedGenerationState.Preparing
+  fullName: MWTech.SecurityMonitoring.ManagedGenerationState.Preparing
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Resources are reserved while transport or credential preparation is in progress.
+  example: []
+  syntax:
+    content: Preparing = 0
+    return:
+      type: MWTech.SecurityMonitoring.ManagedGenerationState
+- uid: MWTech.SecurityMonitoring.ManagedGenerationState.Active
+  commentId: F:MWTech.SecurityMonitoring.ManagedGenerationState.Active
+  id: Active
+  parent: MWTech.SecurityMonitoring.ManagedGenerationState
+  langs:
+  - csharp
+  - vb
+  name: Active
+  nameWithType: ManagedGenerationState.Active
+  fullName: MWTech.SecurityMonitoring.ManagedGenerationState.Active
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Active generation in the current registry.
+  example: []
+  syntax:
+    content: Active = 1
+    return:
+      type: MWTech.SecurityMonitoring.ManagedGenerationState
+- uid: MWTech.SecurityMonitoring.ManagedGenerationState.Closing
+  commentId: F:MWTech.SecurityMonitoring.ManagedGenerationState.Closing
+  id: Closing
+  parent: MWTech.SecurityMonitoring.ManagedGenerationState
+  langs:
+  - csharp
+  - vb
+  name: Closing
+  nameWithType: ManagedGenerationState.Closing
+  fullName: MWTech.SecurityMonitoring.ManagedGenerationState.Closing
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Admission has closed and the host is joining or disposing resources.
+  example: []
+  syntax:
+    content: Closing = 2
+    return:
+      type: MWTech.SecurityMonitoring.ManagedGenerationState
+- uid: MWTech.SecurityMonitoring.ManagedGenerationState.CleanupFailed
+  commentId: F:MWTech.SecurityMonitoring.ManagedGenerationState.CleanupFailed
+  id: CleanupFailed
+  parent: MWTech.SecurityMonitoring.ManagedGenerationState
+  langs:
+  - csharp
+  - vb
+  name: CleanupFailed
+  nameWithType: ManagedGenerationState.CleanupFailed
+  fullName: MWTech.SecurityMonitoring.ManagedGenerationState.CleanupFailed
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Cleanup could not confirm resource release.
+  example: []
+  syntax:
+    content: CleanupFailed = 3
+    return:
+      type: MWTech.SecurityMonitoring.ManagedGenerationState
+- uid: MWTech.SecurityMonitoring.ManagedGenerationState.Disposed
+  commentId: F:MWTech.SecurityMonitoring.ManagedGenerationState.Disposed
+  id: Disposed
+  parent: MWTech.SecurityMonitoring.ManagedGenerationState
+  langs:
+  - csharp
+  - vb
+  name: Disposed
+  nameWithType: ManagedGenerationState.Disposed
+  fullName: MWTech.SecurityMonitoring.ManagedGenerationState.Disposed
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Resources were released. Only bounded historical status remains.
+  example: []
+  syntax:
+    content: Disposed = 4
+    return:
+      type: MWTech.SecurityMonitoring.ManagedGenerationState
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: MWTech.SecurityMonitoring.ManagedGenerationState
+  commentId: T:MWTech.SecurityMonitoring.ManagedGenerationState
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedGenerationState.html
+  name: ManagedGenerationState
+  nameWithType: ManagedGenerationState
+  fullName: MWTech.SecurityMonitoring.ManagedGenerationState
+shouldSkipMarkup: true

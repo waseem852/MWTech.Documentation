@@ -1,0 +1,89 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Extensions
+  id: Extensions
+  parent: MWTech.Dotnet.Dataverse.Helpers
+  children:
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.JsonExtensions
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+references:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html
+  name: EntityExtensions
+  nameWithType: EntityExtensions
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html
+  name: IOrganizationServiceExtensions
+  nameWithType: IOrganizationServiceExtensions
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.JsonExtensions
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Extensions.JsonExtensions
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.JsonExtensions.html
+  name: JsonExtensions
+  nameWithType: JsonExtensions
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.JsonExtensions
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+shouldSkipMarkup: true

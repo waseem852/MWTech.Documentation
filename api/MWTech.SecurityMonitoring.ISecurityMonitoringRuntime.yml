@@ -1,0 +1,599 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime
+  commentId: T:MWTech.SecurityMonitoring.ISecurityMonitoringRuntime
+  id: ISecurityMonitoringRuntime
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ApplyAsync(System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition},MWTech.SecurityMonitoring.RuntimeRevision,System.Guid,System.Threading.CancellationToken)
+  - MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.EmergencyDisable(System.Guid)
+  - MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.GetStatus
+  - MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ProbeAsync(MWTech.SecurityMonitoring.ManagedDestinationDefinition,System.Boolean,System.Guid,System.Threading.CancellationToken)
+  - MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.RecoverAsync(System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition},MWTech.SecurityMonitoring.RuntimeRevision,System.Guid,System.Threading.CancellationToken)
+  - MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.Validate(System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition})
+  langs:
+  - csharp
+  - vb
+  name: ISecurityMonitoringRuntime
+  nameWithType: ISecurityMonitoringRuntime
+  fullName: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime
+  type: Interface
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Explicit process-local runtime management. The caller controls authorization and durable reconciliation.
+  example: []
+  syntax:
+    content: public interface ISecurityMonitoringRuntime
+    content.vb: Public Interface ISecurityMonitoringRuntime
+- uid: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.GetStatus
+  commentId: M:MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.GetStatus
+  id: GetStatus
+  parent: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime
+  langs:
+  - csharp
+  - vb
+  name: GetStatus()
+  nameWithType: ISecurityMonitoringRuntime.GetStatus()
+  fullName: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.GetStatus()
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Read a bounded snapshot of current routing, resources and recent outcomes.
+  example: []
+  syntax:
+    content: ManagedRuntimeStatus GetStatus()
+    return:
+      type: MWTech.SecurityMonitoring.ManagedRuntimeStatus
+    content.vb: Function GetStatus() As ManagedRuntimeStatus
+  overload: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.GetStatus*
+- uid: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.Validate(System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition})
+  commentId: M:MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.Validate(System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition})
+  id: Validate(System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition})
+  parent: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime
+  langs:
+  - csharp
+  - vb
+  name: Validate(IReadOnlyList<ManagedDestinationDefinition>)
+  nameWithType: ISecurityMonitoringRuntime.Validate(IReadOnlyList<ManagedDestinationDefinition>)
+  fullName: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.Validate(System.Collections.Generic.IReadOnlyList<MWTech.SecurityMonitoring.ManagedDestinationDefinition>)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Validate a complete candidate without performing transport or credential I/O.
+  example: []
+  syntax:
+    content: RuntimeOperationResult Validate(IReadOnlyList<ManagedDestinationDefinition> destinations)
+    parameters:
+    - id: destinations
+      type: System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition}
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationResult
+    content.vb: Function Validate(destinations As IReadOnlyList(Of ManagedDestinationDefinition)) As RuntimeOperationResult
+  overload: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.Validate*
+  nameWithType.vb: ISecurityMonitoringRuntime.Validate(IReadOnlyList(Of ManagedDestinationDefinition))
+  fullName.vb: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.Validate(System.Collections.Generic.IReadOnlyList(Of MWTech.SecurityMonitoring.ManagedDestinationDefinition))
+  name.vb: Validate(IReadOnlyList(Of ManagedDestinationDefinition))
+- uid: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ApplyAsync(System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition},MWTech.SecurityMonitoring.RuntimeRevision,System.Guid,System.Threading.CancellationToken)
+  commentId: M:MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ApplyAsync(System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition},MWTech.SecurityMonitoring.RuntimeRevision,System.Guid,System.Threading.CancellationToken)
+  id: ApplyAsync(System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition},MWTech.SecurityMonitoring.RuntimeRevision,System.Guid,System.Threading.CancellationToken)
+  parent: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime
+  langs:
+  - csharp
+  - vb
+  name: ApplyAsync(IReadOnlyList<ManagedDestinationDefinition>, RuntimeRevision, Guid, CancellationToken)
+  nameWithType: ISecurityMonitoringRuntime.ApplyAsync(IReadOnlyList<ManagedDestinationDefinition>, RuntimeRevision, Guid, CancellationToken)
+  fullName: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ApplyAsync(System.Collections.Generic.IReadOnlyList<MWTech.SecurityMonitoring.ManagedDestinationDefinition>, MWTech.SecurityMonitoring.RuntimeRevision, System.Guid, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Apply a complete active set. Omit a destination to disable it.
+  example: []
+  syntax:
+    content: ValueTask<RuntimeOperationResult> ApplyAsync(IReadOnlyList<ManagedDestinationDefinition> destinations, RuntimeRevision expectedRevision, Guid operationId, CancellationToken cancellationToken = default)
+    parameters:
+    - id: destinations
+      type: System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition}
+    - id: expectedRevision
+      type: MWTech.SecurityMonitoring.RuntimeRevision
+    - id: operationId
+      type: System.Guid
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.ValueTask{MWTech.SecurityMonitoring.RuntimeOperationResult}
+    content.vb: Function ApplyAsync(destinations As IReadOnlyList(Of ManagedDestinationDefinition), expectedRevision As RuntimeRevision, operationId As Guid, cancellationToken As CancellationToken = Nothing) As ValueTask(Of RuntimeOperationResult)
+  overload: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ApplyAsync*
+  nameWithType.vb: ISecurityMonitoringRuntime.ApplyAsync(IReadOnlyList(Of ManagedDestinationDefinition), RuntimeRevision, Guid, CancellationToken)
+  fullName.vb: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ApplyAsync(System.Collections.Generic.IReadOnlyList(Of MWTech.SecurityMonitoring.ManagedDestinationDefinition), MWTech.SecurityMonitoring.RuntimeRevision, System.Guid, System.Threading.CancellationToken)
+  name.vb: ApplyAsync(IReadOnlyList(Of ManagedDestinationDefinition), RuntimeRevision, Guid, CancellationToken)
+- uid: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ProbeAsync(MWTech.SecurityMonitoring.ManagedDestinationDefinition,System.Boolean,System.Guid,System.Threading.CancellationToken)
+  commentId: M:MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ProbeAsync(MWTech.SecurityMonitoring.ManagedDestinationDefinition,System.Boolean,System.Guid,System.Threading.CancellationToken)
+  id: ProbeAsync(MWTech.SecurityMonitoring.ManagedDestinationDefinition,System.Boolean,System.Guid,System.Threading.CancellationToken)
+  parent: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime
+  langs:
+  - csharp
+  - vb
+  name: ProbeAsync(ManagedDestinationDefinition, bool, Guid, CancellationToken)
+  nameWithType: ISecurityMonitoringRuntime.ProbeAsync(ManagedDestinationDefinition, bool, Guid, CancellationToken)
+  fullName: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ProbeAsync(MWTech.SecurityMonitoring.ManagedDestinationDefinition, bool, System.Guid, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Test an isolated candidate without activation. A synthetic submission requires deployment permission.
+  example: []
+  syntax:
+    content: ValueTask<RuntimeProbeResult> ProbeAsync(ManagedDestinationDefinition destination, bool submitSyntheticEvent, Guid operationId, CancellationToken cancellationToken = default)
+    parameters:
+    - id: destination
+      type: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+    - id: submitSyntheticEvent
+      type: System.Boolean
+    - id: operationId
+      type: System.Guid
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.ValueTask{MWTech.SecurityMonitoring.RuntimeProbeResult}
+    content.vb: Function ProbeAsync(destination As ManagedDestinationDefinition, submitSyntheticEvent As Boolean, operationId As Guid, cancellationToken As CancellationToken = Nothing) As ValueTask(Of RuntimeProbeResult)
+  overload: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ProbeAsync*
+  nameWithType.vb: ISecurityMonitoringRuntime.ProbeAsync(ManagedDestinationDefinition, Boolean, Guid, CancellationToken)
+  fullName.vb: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ProbeAsync(MWTech.SecurityMonitoring.ManagedDestinationDefinition, Boolean, System.Guid, System.Threading.CancellationToken)
+  name.vb: ProbeAsync(ManagedDestinationDefinition, Boolean, Guid, CancellationToken)
+- uid: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.EmergencyDisable(System.Guid)
+  commentId: M:MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.EmergencyDisable(System.Guid)
+  id: EmergencyDisable(System.Guid)
+  parent: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime
+  langs:
+  - csharp
+  - vb
+  name: EmergencyDisable(Guid)
+  nameWithType: ISecurityMonitoringRuntime.EmergencyDisable(Guid)
+  fullName: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.EmergencyDisable(System.Guid)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Latch emergency closure for this host and begin tracked cancellation and cleanup.
+  example: []
+  syntax:
+    content: RuntimeOperationResult EmergencyDisable(Guid operationId)
+    parameters:
+    - id: operationId
+      type: System.Guid
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationResult
+    content.vb: Function EmergencyDisable(operationId As Guid) As RuntimeOperationResult
+  overload: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.EmergencyDisable*
+- uid: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.RecoverAsync(System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition},MWTech.SecurityMonitoring.RuntimeRevision,System.Guid,System.Threading.CancellationToken)
+  commentId: M:MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.RecoverAsync(System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition},MWTech.SecurityMonitoring.RuntimeRevision,System.Guid,System.Threading.CancellationToken)
+  id: RecoverAsync(System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition},MWTech.SecurityMonitoring.RuntimeRevision,System.Guid,System.Threading.CancellationToken)
+  parent: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime
+  langs:
+  - csharp
+  - vb
+  name: RecoverAsync(IReadOnlyList<ManagedDestinationDefinition>, RuntimeRevision, Guid, CancellationToken)
+  nameWithType: ISecurityMonitoringRuntime.RecoverAsync(IReadOnlyList<ManagedDestinationDefinition>, RuntimeRevision, Guid, CancellationToken)
+  fullName: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.RecoverAsync(System.Collections.Generic.IReadOnlyList<MWTech.SecurityMonitoring.ManagedDestinationDefinition>, MWTech.SecurityMonitoring.RuntimeRevision, System.Guid, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Explicitly revalidate and recover from the emergency latch at the expected revision.
+  example: []
+  syntax:
+    content: ValueTask<RuntimeOperationResult> RecoverAsync(IReadOnlyList<ManagedDestinationDefinition> destinations, RuntimeRevision expectedRevision, Guid operationId, CancellationToken cancellationToken = default)
+    parameters:
+    - id: destinations
+      type: System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition}
+    - id: expectedRevision
+      type: MWTech.SecurityMonitoring.RuntimeRevision
+    - id: operationId
+      type: System.Guid
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.ValueTask{MWTech.SecurityMonitoring.RuntimeOperationResult}
+    content.vb: Function RecoverAsync(destinations As IReadOnlyList(Of ManagedDestinationDefinition), expectedRevision As RuntimeRevision, operationId As Guid, cancellationToken As CancellationToken = Nothing) As ValueTask(Of RuntimeOperationResult)
+  overload: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.RecoverAsync*
+  nameWithType.vb: ISecurityMonitoringRuntime.RecoverAsync(IReadOnlyList(Of ManagedDestinationDefinition), RuntimeRevision, Guid, CancellationToken)
+  fullName.vb: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.RecoverAsync(System.Collections.Generic.IReadOnlyList(Of MWTech.SecurityMonitoring.ManagedDestinationDefinition), MWTech.SecurityMonitoring.RuntimeRevision, System.Guid, System.Threading.CancellationToken)
+  name.vb: RecoverAsync(IReadOnlyList(Of ManagedDestinationDefinition), RuntimeRevision, Guid, CancellationToken)
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.GetStatus*
+  commentId: Overload:MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.GetStatus
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.html#MWTech_SecurityMonitoring_ISecurityMonitoringRuntime_GetStatus
+  name: GetStatus
+  nameWithType: ISecurityMonitoringRuntime.GetStatus
+  fullName: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.GetStatus
+- uid: MWTech.SecurityMonitoring.ManagedRuntimeStatus
+  commentId: T:MWTech.SecurityMonitoring.ManagedRuntimeStatus
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedRuntimeStatus.html
+  name: ManagedRuntimeStatus
+  nameWithType: ManagedRuntimeStatus
+  fullName: MWTech.SecurityMonitoring.ManagedRuntimeStatus
+- uid: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.Validate*
+  commentId: Overload:MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.Validate
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.html#MWTech_SecurityMonitoring_ISecurityMonitoringRuntime_Validate_System_Collections_Generic_IReadOnlyList_MWTech_SecurityMonitoring_ManagedDestinationDefinition__
+  name: Validate
+  nameWithType: ISecurityMonitoringRuntime.Validate
+  fullName: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.Validate
+- uid: System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition}
+  commentId: T:System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationDefinition}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<ManagedDestinationDefinition>
+  nameWithType: IReadOnlyList<ManagedDestinationDefinition>
+  fullName: System.Collections.Generic.IReadOnlyList<MWTech.SecurityMonitoring.ManagedDestinationDefinition>
+  nameWithType.vb: IReadOnlyList(Of ManagedDestinationDefinition)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  name.vb: IReadOnlyList(Of ManagedDestinationDefinition)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+    name: ManagedDestinationDefinition
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+    name: ManagedDestinationDefinition
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html
+  - name: )
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult
+  commentId: T:MWTech.SecurityMonitoring.RuntimeOperationResult
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationResult.html
+  name: RuntimeOperationResult
+  nameWithType: RuntimeOperationResult
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ApplyAsync*
+  commentId: Overload:MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ApplyAsync
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.html#MWTech_SecurityMonitoring_ISecurityMonitoringRuntime_ApplyAsync_System_Collections_Generic_IReadOnlyList_MWTech_SecurityMonitoring_ManagedDestinationDefinition__MWTech_SecurityMonitoring_RuntimeRevision_System_Guid_System_Threading_CancellationToken_
+  name: ApplyAsync
+  nameWithType: ISecurityMonitoringRuntime.ApplyAsync
+  fullName: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ApplyAsync
+- uid: MWTech.SecurityMonitoring.RuntimeRevision
+  commentId: T:MWTech.SecurityMonitoring.RuntimeRevision
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeRevision.html
+  name: RuntimeRevision
+  nameWithType: RuntimeRevision
+  fullName: MWTech.SecurityMonitoring.RuntimeRevision
+- uid: System.Guid
+  commentId: T:System.Guid
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.guid
+  name: Guid
+  nameWithType: Guid
+  fullName: System.Guid
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading.Tasks.ValueTask{MWTech.SecurityMonitoring.RuntimeOperationResult}
+  commentId: T:System.Threading.Tasks.ValueTask{MWTech.SecurityMonitoring.RuntimeOperationResult}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.ValueTask`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  name: ValueTask<RuntimeOperationResult>
+  nameWithType: ValueTask<RuntimeOperationResult>
+  fullName: System.Threading.Tasks.ValueTask<MWTech.SecurityMonitoring.RuntimeOperationResult>
+  nameWithType.vb: ValueTask(Of RuntimeOperationResult)
+  fullName.vb: System.Threading.Tasks.ValueTask(Of MWTech.SecurityMonitoring.RuntimeOperationResult)
+  name.vb: ValueTask(Of RuntimeOperationResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: <
+  - uid: MWTech.SecurityMonitoring.RuntimeOperationResult
+    name: RuntimeOperationResult
+    isExternal: true
+    href: MWTech.SecurityMonitoring.RuntimeOperationResult.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.RuntimeOperationResult
+    name: RuntimeOperationResult
+    isExternal: true
+    href: MWTech.SecurityMonitoring.RuntimeOperationResult.html
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks.ValueTask`1
+  commentId: T:System.Threading.Tasks.ValueTask`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  name: ValueTask<TResult>
+  nameWithType: ValueTask<TResult>
+  fullName: System.Threading.Tasks.ValueTask<TResult>
+  nameWithType.vb: ValueTask(Of TResult)
+  fullName.vb: System.Threading.Tasks.ValueTask(Of TResult)
+  name.vb: ValueTask(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ProbeAsync*
+  commentId: Overload:MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ProbeAsync
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.html#MWTech_SecurityMonitoring_ISecurityMonitoringRuntime_ProbeAsync_MWTech_SecurityMonitoring_ManagedDestinationDefinition_System_Boolean_System_Guid_System_Threading_CancellationToken_
+  name: ProbeAsync
+  nameWithType: ISecurityMonitoringRuntime.ProbeAsync
+  fullName: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.ProbeAsync
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  commentId: T:MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html
+  name: ManagedDestinationDefinition
+  nameWithType: ManagedDestinationDefinition
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.Threading.Tasks.ValueTask{MWTech.SecurityMonitoring.RuntimeProbeResult}
+  commentId: T:System.Threading.Tasks.ValueTask{MWTech.SecurityMonitoring.RuntimeProbeResult}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.ValueTask`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  name: ValueTask<RuntimeProbeResult>
+  nameWithType: ValueTask<RuntimeProbeResult>
+  fullName: System.Threading.Tasks.ValueTask<MWTech.SecurityMonitoring.RuntimeProbeResult>
+  nameWithType.vb: ValueTask(Of RuntimeProbeResult)
+  fullName.vb: System.Threading.Tasks.ValueTask(Of MWTech.SecurityMonitoring.RuntimeProbeResult)
+  name.vb: ValueTask(Of RuntimeProbeResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: <
+  - uid: MWTech.SecurityMonitoring.RuntimeProbeResult
+    name: RuntimeProbeResult
+    isExternal: true
+    href: MWTech.SecurityMonitoring.RuntimeProbeResult.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.RuntimeProbeResult
+    name: RuntimeProbeResult
+    isExternal: true
+    href: MWTech.SecurityMonitoring.RuntimeProbeResult.html
+  - name: )
+- uid: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.EmergencyDisable*
+  commentId: Overload:MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.EmergencyDisable
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.html#MWTech_SecurityMonitoring_ISecurityMonitoringRuntime_EmergencyDisable_System_Guid_
+  name: EmergencyDisable
+  nameWithType: ISecurityMonitoringRuntime.EmergencyDisable
+  fullName: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.EmergencyDisable
+- uid: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.RecoverAsync*
+  commentId: Overload:MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.RecoverAsync
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.html#MWTech_SecurityMonitoring_ISecurityMonitoringRuntime_RecoverAsync_System_Collections_Generic_IReadOnlyList_MWTech_SecurityMonitoring_ManagedDestinationDefinition__MWTech_SecurityMonitoring_RuntimeRevision_System_Guid_System_Threading_CancellationToken_
+  name: RecoverAsync
+  nameWithType: ISecurityMonitoringRuntime.RecoverAsync
+  fullName: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime.RecoverAsync
+shouldSkipMarkup: true

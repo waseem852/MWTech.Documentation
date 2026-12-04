@@ -1,0 +1,6 @@
+THIRD-PARTY NOTICES - MWTech.Dotnet.FileStorage
+MWD-A09 exact restored production graphs. MIT is approved for MWTech-owned active source. It never relicenses dependencies, artwork or trademarks; original upstream terms remain applicable.
+Dependency DLLs are referenced, not embedded by this package unless package-content evidence states otherwise. Distributors must comply with each original license and preserve original notices. Shared .NET frameworks are separately supplied; self-contained distributions need their exact runtime notices.
+
+TARGET: net10.0
+No external NuGet dependencies in this target.

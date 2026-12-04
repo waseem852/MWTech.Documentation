@@ -1,0 +1,512 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper
+  id: CacheHelper
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  children:
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.#ctor
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Clear
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Count
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Get(System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Remove(System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Set(System.String,System.Object,System.Int32)
+  langs:
+  - csharp
+  - vb
+  name: CacheHelper
+  nameWithType: CacheHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Caller-scoped bounded cache. Use one instance per organization/security/locale scope; metadata caching is opt-in.
+  example: []
+  syntax:
+    content: public sealed class CacheHelper
+    content.vb: Public NotInheritable Class CacheHelper
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Set(System.String,System.Object,System.Int32)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Set(System.String,System.Object,System.Int32)
+  id: Set(System.String,System.Object,System.Int32)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper
+  langs:
+  - csharp
+  - vb
+  name: Set(string, object, int)
+  nameWithType: CacheHelper.Set(string, object, int)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Set(string, object, int)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Stores a value, rejecting new entries at the fixed 1024-entry limit.
+  example: []
+  syntax:
+    content: public void Set(string key, object value, int expirationMinutes = 60)
+    parameters:
+    - id: key
+      type: System.String
+    - id: value
+      type: System.Object
+    - id: expirationMinutes
+      type: System.Int32
+    content.vb: Public Sub [Set](key As String, value As Object, expirationMinutes As Integer = 60)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Set*
+  nameWithType.vb: CacheHelper.Set(String, Object, Integer)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Set(String, Object, Integer)
+  name.vb: Set(String, Object, Integer)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Get(System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Get(System.String)
+  id: Get(System.String)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper
+  langs:
+  - csharp
+  - vb
+  name: Get(string)
+  nameWithType: CacheHelper.Get(string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Get(string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Returns a live cached value or null, removing an expired entry under the instance lock.
+  example: []
+  syntax:
+    content: public object? Get(string key)
+    parameters:
+    - id: key
+      type: System.String
+    return:
+      type: System.Object
+    content.vb: Public Function [Get](key As String) As Object
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Get*
+  nameWithType.vb: CacheHelper.Get(String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Get(String)
+  name.vb: Get(String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Remove(System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Remove(System.String)
+  id: Remove(System.String)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper
+  langs:
+  - csharp
+  - vb
+  name: Remove(string)
+  nameWithType: CacheHelper.Remove(string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Remove(string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Removes the supplied key from this caller-scoped cache under its instance lock.
+  example: []
+  syntax:
+    content: public void Remove(string key)
+    parameters:
+    - id: key
+      type: System.String
+    content.vb: Public Sub Remove(key As String)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Remove*
+  nameWithType.vb: CacheHelper.Remove(String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Remove(String)
+  name.vb: Remove(String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Clear
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Clear
+  id: Clear
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper
+  langs:
+  - csharp
+  - vb
+  name: Clear()
+  nameWithType: CacheHelper.Clear()
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Clear()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Removes all entries from this instance without affecting any other organization or caller cache.
+  example: []
+  syntax:
+    content: public void Clear()
+    content.vb: Public Sub Clear()
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Clear*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Count
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Count
+  id: Count
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper
+  langs:
+  - csharp
+  - vb
+  name: Count()
+  nameWithType: CacheHelper.Count()
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Count()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Removes expired entries and returns the number of remaining entries under the instance lock.
+  example: []
+  syntax:
+    content: public int Count()
+    return:
+      type: System.Int32
+    content.vb: Public Function Count() As Integer
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Count*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.#ctor
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.#ctor
+  id: '#ctor'
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper
+  langs:
+  - csharp
+  - vb
+  name: CacheHelper()
+  nameWithType: CacheHelper.CacheHelper()
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.CacheHelper()
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  syntax:
+    content: public CacheHelper()
+    content.vb: Public Sub New()
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.#ctor*
+  nameWithType.vb: CacheHelper.New()
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.New()
+  name.vb: New()
+references:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Helpers
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Set*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Set
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_CacheHelper_Set_System_String_System_Object_System_Int32_
+  name: Set
+  nameWithType: CacheHelper.Set
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Set
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Get*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Get
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_CacheHelper_Get_System_String_
+  name: Get
+  nameWithType: CacheHelper.Get
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Get
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Remove*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Remove
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_CacheHelper_Remove_System_String_
+  name: Remove
+  nameWithType: CacheHelper.Remove
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Remove
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Clear*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Clear
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_CacheHelper_Clear
+  name: Clear
+  nameWithType: CacheHelper.Clear
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Clear
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Count*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Count
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_CacheHelper_Count
+  name: Count
+  nameWithType: CacheHelper.Count
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.Count
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.#ctor*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_CacheHelper__ctor
+  name: CacheHelper
+  nameWithType: CacheHelper.CacheHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.CacheHelper
+  nameWithType.vb: CacheHelper.New
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.New
+  name.vb: New
+shouldSkipMarkup: true

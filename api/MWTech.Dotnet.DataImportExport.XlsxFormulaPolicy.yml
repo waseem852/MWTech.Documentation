@@ -1,0 +1,104 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+  id: XlsxFormulaPolicy
+  parent: MWTech.Dotnet.DataImportExport
+  children:
+  - MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy.RejectRows
+  - MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy.RejectWorkbook
+  langs:
+  - csharp
+  - vb
+  name: XlsxFormulaPolicy
+  nameWithType: XlsxFormulaPolicy
+  fullName: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+  type: Enum
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Formula cells are never evaluated and their cached results are never imported.
+  example: []
+  syntax:
+    content: public enum XlsxFormulaPolicy
+    content.vb: Public Enum XlsxFormulaPolicy
+- uid: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy.RejectWorkbook
+  commentId: F:MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy.RejectWorkbook
+  id: RejectWorkbook
+  parent: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+  langs:
+  - csharp
+  - vb
+  name: RejectWorkbook
+  nameWithType: XlsxFormulaPolicy.RejectWorkbook
+  fullName: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy.RejectWorkbook
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Any formula in any worksheet rejects the workbook before it is opened.
+  example: []
+  syntax:
+    content: RejectWorkbook = 0
+    return:
+      type: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+- uid: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy.RejectRows
+  commentId: F:MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy.RejectRows
+  id: RejectRows
+  parent: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+  langs:
+  - csharp
+  - vb
+  name: RejectRows
+  nameWithType: XlsxFormulaPolicy.RejectRows
+  fullName: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy.RejectRows
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Rows containing formula cells return validation errors without executing the mapper.
+  example: []
+  syntax:
+    content: RejectRows = 1
+    return:
+      type: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+references:
+- uid: MWTech.Dotnet.DataImportExport
+  commentId: N:MWTech.Dotnet.DataImportExport
+  isExternal: true
+  name: MWTech.Dotnet.DataImportExport
+  nameWithType: MWTech.Dotnet.DataImportExport
+  fullName: MWTech.Dotnet.DataImportExport
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+- uid: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy.html
+  name: XlsxFormulaPolicy
+  nameWithType: XlsxFormulaPolicy
+  fullName: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+shouldSkipMarkup: true

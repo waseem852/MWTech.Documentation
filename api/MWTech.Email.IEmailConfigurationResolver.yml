@@ -1,0 +1,235 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.IEmailConfigurationResolver
+  commentId: T:MWTech.Email.IEmailConfigurationResolver
+  id: IEmailConfigurationResolver
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.IEmailConfigurationResolver.ResolveAsync(System.String,System.Threading.CancellationToken)
+  langs:
+  - csharp
+  - vb
+  name: IEmailConfigurationResolver
+  nameWithType: IEmailConfigurationResolver
+  fullName: MWTech.Email.IEmailConfigurationResolver
+  type: Interface
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  summary: A singleton-safe resolver that captures one complete authorized configuration per operation.
+  example: []
+  syntax:
+    content: public interface IEmailConfigurationResolver
+    content.vb: Public Interface IEmailConfigurationResolver
+- uid: MWTech.Email.IEmailConfigurationResolver.ResolveAsync(System.String,System.Threading.CancellationToken)
+  commentId: M:MWTech.Email.IEmailConfigurationResolver.ResolveAsync(System.String,System.Threading.CancellationToken)
+  id: ResolveAsync(System.String,System.Threading.CancellationToken)
+  parent: MWTech.Email.IEmailConfigurationResolver
+  langs:
+  - csharp
+  - vb
+  name: ResolveAsync(string?, CancellationToken)
+  nameWithType: IEmailConfigurationResolver.ResolveAsync(string?, CancellationToken)
+  fullName: MWTech.Email.IEmailConfigurationResolver.ResolveAsync(string?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: ValueTask<EmailConfigurationSnapshot?> ResolveAsync(string? configurationName, CancellationToken cancellationToken)
+    parameters:
+    - id: configurationName
+      type: System.String
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.ValueTask{MWTech.Email.EmailConfigurationSnapshot}
+    content.vb: Function ResolveAsync(configurationName As String, cancellationToken As CancellationToken) As ValueTask(Of EmailConfigurationSnapshot)
+  overload: MWTech.Email.IEmailConfigurationResolver.ResolveAsync*
+  nameWithType.vb: IEmailConfigurationResolver.ResolveAsync(String, CancellationToken)
+  fullName.vb: MWTech.Email.IEmailConfigurationResolver.ResolveAsync(String, System.Threading.CancellationToken)
+  name.vb: ResolveAsync(String, CancellationToken)
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: MWTech.Email.IEmailConfigurationResolver.ResolveAsync*
+  commentId: Overload:MWTech.Email.IEmailConfigurationResolver.ResolveAsync
+  isExternal: true
+  href: MWTech.Email.IEmailConfigurationResolver.html#MWTech_Email_IEmailConfigurationResolver_ResolveAsync_System_String_System_Threading_CancellationToken_
+  name: ResolveAsync
+  nameWithType: IEmailConfigurationResolver.ResolveAsync
+  fullName: MWTech.Email.IEmailConfigurationResolver.ResolveAsync
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading.Tasks.ValueTask{MWTech.Email.EmailConfigurationSnapshot}
+  commentId: T:System.Threading.Tasks.ValueTask{MWTech.Email.EmailConfigurationSnapshot}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.ValueTask`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  name: ValueTask<EmailConfigurationSnapshot>
+  nameWithType: ValueTask<EmailConfigurationSnapshot>
+  fullName: System.Threading.Tasks.ValueTask<MWTech.Email.EmailConfigurationSnapshot>
+  nameWithType.vb: ValueTask(Of EmailConfigurationSnapshot)
+  fullName.vb: System.Threading.Tasks.ValueTask(Of MWTech.Email.EmailConfigurationSnapshot)
+  name.vb: ValueTask(Of EmailConfigurationSnapshot)
+  spec.csharp:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: <
+  - uid: MWTech.Email.EmailConfigurationSnapshot
+    name: EmailConfigurationSnapshot
+    isExternal: true
+    href: MWTech.Email.EmailConfigurationSnapshot.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Email.EmailConfigurationSnapshot
+    name: EmailConfigurationSnapshot
+    isExternal: true
+    href: MWTech.Email.EmailConfigurationSnapshot.html
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks.ValueTask`1
+  commentId: T:System.Threading.Tasks.ValueTask`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  name: ValueTask<TResult>
+  nameWithType: ValueTask<TResult>
+  fullName: System.Threading.Tasks.ValueTask<TResult>
+  nameWithType.vb: ValueTask(Of TResult)
+  fullName.vb: System.Threading.Tasks.ValueTask(Of TResult)
+  name.vb: ValueTask(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+shouldSkipMarkup: true

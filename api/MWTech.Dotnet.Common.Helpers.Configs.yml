@@ -1,0 +1,73 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Common.Helpers.Configs
+  commentId: N:MWTech.Dotnet.Common.Helpers.Configs
+  id: Configs
+  parent: MWTech.Dotnet.Common.Helpers
+  children:
+  - MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Common.Helpers.Configs
+  nameWithType: MWTech.Dotnet.Common.Helpers.Configs
+  fullName: MWTech.Dotnet.Common.Helpers.Configs
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+references:
+- uid: MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration
+  commentId: T:MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration
+  parent: MWTech.Dotnet.Common.Helpers.Configs
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration.html
+  name: SecurityConfiguration
+  nameWithType: SecurityConfiguration
+  fullName: MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration
+- uid: MWTech.Dotnet.Common.Helpers.Configs
+  commentId: N:MWTech.Dotnet.Common.Helpers.Configs
+  isExternal: true
+  name: MWTech.Dotnet.Common.Helpers.Configs
+  nameWithType: MWTech.Dotnet.Common.Helpers.Configs
+  fullName: MWTech.Dotnet.Common.Helpers.Configs
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Configs
+    name: Configs
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Configs
+    name: Configs
+    isExternal: true
+shouldSkipMarkup: true

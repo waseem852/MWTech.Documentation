@@ -1,0 +1,621 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions
+  id: ApiKeyAuthenticationOptions
+  parent: MWTech.Dotnet.WebApp.Helpers.Authentication
+  children:
+  - MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.#ctor
+  - MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.ApiKey
+  - MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.DefaultScheme
+  - MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.HeaderName
+  langs:
+  - csharp
+  - vb
+  name: ApiKeyAuthenticationOptions
+  nameWithType: ApiKeyAuthenticationOptions
+  fullName: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Authentication
+  summary: Named native API-key scheme settings validated at startup and options creation.
+  example: []
+  syntax:
+    content: 'public sealed class ApiKeyAuthenticationOptions : AuthenticationSchemeOptions'
+    content.vb: Public NotInheritable Class ApiKeyAuthenticationOptions Inherits AuthenticationSchemeOptions
+  inheritance:
+  - System.Object
+  - Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  inheritedMembers:
+  - Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Validate
+  - Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Validate(System.String)
+  - Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ClaimsIssuer
+  - Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Events
+  - Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.EventsType
+  - Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardDefault
+  - Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardAuthenticate
+  - Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardChallenge
+  - Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardForbid
+  - Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardSignIn
+  - Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardSignOut
+  - Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardDefaultSelector
+  - Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.TimeProvider
+  - System.Object.GetType
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.DefaultScheme
+  commentId: F:MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.DefaultScheme
+  id: DefaultScheme
+  parent: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions
+  langs:
+  - csharp
+  - vb
+  name: DefaultScheme
+  nameWithType: ApiKeyAuthenticationOptions.DefaultScheme
+  fullName: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.DefaultScheme
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Authentication
+  summary: Default scheme name; does not change the host's chosen default scheme automatically.
+  example: []
+  syntax:
+    content: public const string DefaultScheme = "ApiKey"
+    return:
+      type: System.String
+    content.vb: Public Const DefaultScheme As String = "ApiKey"
+- uid: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.#ctor
+  commentId: M:MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.#ctor
+  id: '#ctor'
+  parent: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions
+  langs:
+  - csharp
+  - vb
+  name: ApiKeyAuthenticationOptions()
+  nameWithType: ApiKeyAuthenticationOptions.ApiKeyAuthenticationOptions()
+  fullName: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.ApiKeyAuthenticationOptions()
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Authentication
+  syntax:
+    content: public ApiKeyAuthenticationOptions()
+    content.vb: Public Sub New()
+  overload: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.#ctor*
+  nameWithType.vb: ApiKeyAuthenticationOptions.New()
+  fullName.vb: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.New()
+  name.vb: New()
+- uid: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.HeaderName
+  commentId: P:MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.HeaderName
+  id: HeaderName
+  parent: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions
+  langs:
+  - csharp
+  - vb
+  name: HeaderName
+  nameWithType: ApiKeyAuthenticationOptions.HeaderName
+  fullName: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.HeaderName
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Authentication
+  summary: HTTP token header name, limited to 128 characters.
+  example: []
+  syntax:
+    content: public string HeaderName { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property HeaderName As String
+  overload: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.HeaderName*
+- uid: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.ApiKey
+  commentId: P:MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.ApiKey
+  id: ApiKey
+  parent: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions
+  langs:
+  - csharp
+  - vb
+  name: ApiKey
+  nameWithType: ApiKeyAuthenticationOptions.ApiKey
+  fullName: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.ApiKey
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Authentication
+  summary: Secret credential, required and bounded to 1024 UTF-8 bytes without commas or controls.
+  example: []
+  syntax:
+    content: public string? ApiKey { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property ApiKey As String
+  overload: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.ApiKey*
+references:
+- uid: MWTech.Dotnet.WebApp.Helpers.Authentication
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Authentication
+  isExternal: true
+  name: MWTech.Dotnet.WebApp.Helpers.Authentication
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Authentication
+  fullName: MWTech.Dotnet.WebApp.Helpers.Authentication
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Authentication
+    name: Authentication
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Authentication
+    name: Authentication
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  commentId: T:Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  parent: Microsoft.AspNetCore.Authentication
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions
+  name: AuthenticationSchemeOptions
+  nameWithType: AuthenticationSchemeOptions
+  fullName: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+- uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Validate
+  commentId: M:Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Validate
+  parent: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.validate#microsoft-aspnetcore-authentication-authenticationschemeoptions-validate
+  name: Validate()
+  nameWithType: AuthenticationSchemeOptions.Validate()
+  fullName: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Validate()
+  spec.csharp:
+  - uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Validate
+    name: Validate
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.validate#microsoft-aspnetcore-authentication-authenticationschemeoptions-validate
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Validate
+    name: Validate
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.validate#microsoft-aspnetcore-authentication-authenticationschemeoptions-validate
+  - name: (
+  - name: )
+- uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Validate(System.String)
+  commentId: M:Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Validate(System.String)
+  parent: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.validate#microsoft-aspnetcore-authentication-authenticationschemeoptions-validate(system-string)
+  name: Validate(string)
+  nameWithType: AuthenticationSchemeOptions.Validate(string)
+  fullName: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Validate(string)
+  nameWithType.vb: AuthenticationSchemeOptions.Validate(String)
+  fullName.vb: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Validate(String)
+  name.vb: Validate(String)
+  spec.csharp:
+  - uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Validate(System.String)
+    name: Validate
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.validate#microsoft-aspnetcore-authentication-authenticationschemeoptions-validate(system-string)
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  spec.vb:
+  - uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Validate(System.String)
+    name: Validate
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.validate#microsoft-aspnetcore-authentication-authenticationschemeoptions-validate(system-string)
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ClaimsIssuer
+  commentId: P:Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ClaimsIssuer
+  parent: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.claimsissuer
+  name: ClaimsIssuer
+  nameWithType: AuthenticationSchemeOptions.ClaimsIssuer
+  fullName: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ClaimsIssuer
+- uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Events
+  commentId: P:Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Events
+  parent: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.events
+  name: Events
+  nameWithType: AuthenticationSchemeOptions.Events
+  fullName: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.Events
+- uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.EventsType
+  commentId: P:Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.EventsType
+  parent: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.eventstype
+  name: EventsType
+  nameWithType: AuthenticationSchemeOptions.EventsType
+  fullName: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.EventsType
+- uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardDefault
+  commentId: P:Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardDefault
+  parent: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.forwarddefault
+  name: ForwardDefault
+  nameWithType: AuthenticationSchemeOptions.ForwardDefault
+  fullName: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardDefault
+- uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardAuthenticate
+  commentId: P:Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardAuthenticate
+  parent: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.forwardauthenticate
+  name: ForwardAuthenticate
+  nameWithType: AuthenticationSchemeOptions.ForwardAuthenticate
+  fullName: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardAuthenticate
+- uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardChallenge
+  commentId: P:Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardChallenge
+  parent: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.forwardchallenge
+  name: ForwardChallenge
+  nameWithType: AuthenticationSchemeOptions.ForwardChallenge
+  fullName: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardChallenge
+- uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardForbid
+  commentId: P:Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardForbid
+  parent: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.forwardforbid
+  name: ForwardForbid
+  nameWithType: AuthenticationSchemeOptions.ForwardForbid
+  fullName: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardForbid
+- uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardSignIn
+  commentId: P:Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardSignIn
+  parent: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.forwardsignin
+  name: ForwardSignIn
+  nameWithType: AuthenticationSchemeOptions.ForwardSignIn
+  fullName: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardSignIn
+- uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardSignOut
+  commentId: P:Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardSignOut
+  parent: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.forwardsignout
+  name: ForwardSignOut
+  nameWithType: AuthenticationSchemeOptions.ForwardSignOut
+  fullName: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardSignOut
+- uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardDefaultSelector
+  commentId: P:Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardDefaultSelector
+  parent: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.forwarddefaultselector
+  name: ForwardDefaultSelector
+  nameWithType: AuthenticationSchemeOptions.ForwardDefaultSelector
+  fullName: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.ForwardDefaultSelector
+- uid: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.TimeProvider
+  commentId: P:Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.TimeProvider
+  parent: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication.authenticationschemeoptions.timeprovider
+  name: TimeProvider
+  nameWithType: AuthenticationSchemeOptions.TimeProvider
+  fullName: Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions.TimeProvider
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Microsoft.AspNetCore.Authentication
+  commentId: N:Microsoft.AspNetCore.Authentication
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.AspNetCore.Authentication
+  nameWithType: Microsoft.AspNetCore.Authentication
+  fullName: Microsoft.AspNetCore.Authentication
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.AspNetCore
+    name: AspNetCore
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore
+  - name: .
+  - uid: Microsoft.AspNetCore.Authentication
+    name: Authentication
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.AspNetCore
+    name: AspNetCore
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore
+  - name: .
+  - uid: Microsoft.AspNetCore.Authentication
+    name: Authentication
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.authentication
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.#ctor*
+  commentId: Overload:MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.html#MWTech_Dotnet_WebApp_Helpers_Authentication_ApiKeyAuthenticationOptions__ctor
+  name: ApiKeyAuthenticationOptions
+  nameWithType: ApiKeyAuthenticationOptions.ApiKeyAuthenticationOptions
+  fullName: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.ApiKeyAuthenticationOptions
+  nameWithType.vb: ApiKeyAuthenticationOptions.New
+  fullName.vb: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.New
+  name.vb: New
+- uid: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.HeaderName*
+  commentId: Overload:MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.HeaderName
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.html#MWTech_Dotnet_WebApp_Helpers_Authentication_ApiKeyAuthenticationOptions_HeaderName
+  name: HeaderName
+  nameWithType: ApiKeyAuthenticationOptions.HeaderName
+  fullName: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.HeaderName
+- uid: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.ApiKey*
+  commentId: Overload:MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.ApiKey
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.html#MWTech_Dotnet_WebApp_Helpers_Authentication_ApiKeyAuthenticationOptions_ApiKey
+  name: ApiKey
+  nameWithType: ApiKeyAuthenticationOptions.ApiKey
+  fullName: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.ApiKey
+shouldSkipMarkup: true

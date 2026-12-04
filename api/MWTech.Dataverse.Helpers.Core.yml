@@ -1,0 +1,26 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dataverse.Helpers.Core
+  commentId: N:MWTech.Dataverse.Helpers.Core
+  id: Dataverse.Helpers.Core
+  parent: MWTech
+  children:
+  - MWTech.Dataverse.Helpers.Core.CrmServiceFactory
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dataverse.Helpers.Core
+  nameWithType: MWTech.Dataverse.Helpers.Core
+  fullName: MWTech.Dataverse.Helpers.Core
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+references:
+- uid: MWTech.Dataverse.Helpers.Core.CrmServiceFactory
+  commentId: T:MWTech.Dataverse.Helpers.Core.CrmServiceFactory
+  isExternal: true
+  href: MWTech.Dataverse.Helpers.Core.CrmServiceFactory.html
+  name: CrmServiceFactory
+  nameWithType: CrmServiceFactory
+  fullName: MWTech.Dataverse.Helpers.Core.CrmServiceFactory
+shouldSkipMarkup: true

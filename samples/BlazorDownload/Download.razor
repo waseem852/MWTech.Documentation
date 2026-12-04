@@ -1,0 +1,31 @@
+@using System.Data
+@using Microsoft.JSInterop
+@using MWTech.Dotnet.DataImportExport
+@inject IJSRuntime JS
+
+<button type="button" disabled="@busy" @onclick="DownloadAsync">Download synthetic workbook</button>
+<p role="status">@status</p>
+
+@code {
+    private bool busy;
+    private string status = "Ready";
+    private async Task DownloadAsync()
+    {
+        busy = true;
+        status = "Preparing download";
+        try
+        {
+            using var table = new DataTable();
+            table.Columns.Add("Name", typeof(string));
+            table.Rows.Add("Synthetic");
+            using var stream = await XlsxData.CreateFromDataTableAsync(table, "Items",
+                new XlsxLimits { MaxRows = 100, MaxColumns = 8, MaxCells = 800,
+                    MaxCompressedBytes = 1024 * 1024, MaxUncompressedBytes = 4 * 1024 * 1024 });
+            using var reference = new DotNetStreamReference(stream, leaveOpen: true);
+            await JS.InvokeVoidAsync("downloadFileFromStream", "items.xlsx", reference);
+            status = "Download requested";
+        }
+        catch (JSException) { status = "Browser download failed. Try again."; }
+        finally { busy = false; }
+    }
+}

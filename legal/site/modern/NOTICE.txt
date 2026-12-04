@@ -1,0 +1,313 @@
+DocFX 2.82.0 modern template runtime attribution
+
+The site applies default, modern and the original MWTech template in that order.
+The modern overlay supplies the current Bootstrap5 browser runtime, icons, search,
+syntax highlighting, diagram and mathematical rendering bundles. The original
+DocFX tool license remains MIT; bundled components keep their own terms.
+
+The inventory below was derived from all deployed modern .map files and the exact
+upstream template lockfile at 313077c44426d596596696a799f0d672bf347920.
+Original upstream legal bytes, copyright statements and notices accompany each
+component. Browser bundle license comments and source maps must remain intact.
+
+EPL-2.0 elkjs and MPL-1.1 lunr-languages remain under those licenses. No changes
+are made to their covered source. Their corresponding original source is available
+through the exact public upstream archive URLs below and through the supplied
+bundle source maps where included. Covered-source redistribution/modification
+obligations remain applicable; source maps and original notices must not be removed.
+The MPL notice includes the additional original Snowball/stopwords licenses.
+DOMPurify's explicit Apache-2.0 option is used; its original combined license is
+retained. This does not convert any covered component to the site MIT license.
+
+The older default-template license resources remain separately retained for
+inherited/tool-package assets; they do not describe the modern Bootstrap runtime.
+
+@braintree/sanitize-url 7.1.2 — MIT
+  Original license/notice: legal/site/modern/@braintree--sanitize-url-7.1.2/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/@braintree/sanitize-url/-/sanitize-url-7.1.2.tgz
+  Source archive SHA256: FD9A220C24C5CDD406433CCE1C3DB7F09222D8F7977F0FE087AEC914E1A63DC0
+
+@chevrotain/gast 13.2.0 — Apache-2.0
+  Original license/notice: legal/site/modern/@chevrotain--gast-13.2.0/LICENSE.txt
+  Corresponding upstream source: https://registry.npmjs.org/@chevrotain/gast/-/gast-13.2.0.tgz
+  Source archive SHA256: 9E30E0BC48EF56A23B8C2138587B39A0805AE9A4679E56F9D8855D95875805EB
+
+@chevrotain/regexp-to-ast 13.2.0 — Apache-2.0
+  Original license/notice: legal/site/modern/@chevrotain--regexp-to-ast-13.2.0/LICENSE.txt
+  Corresponding upstream source: https://registry.npmjs.org/@chevrotain/regexp-to-ast/-/regexp-to-ast-13.2.0.tgz
+  Source archive SHA256: 7AD58991F3BB9DA70513559746FAF373103BAE4857C4E77FBF4EFA1D3BD9EF0B
+
+@chevrotain/utils 13.2.0 — Apache-2.0
+  Original license/notice: legal/site/modern/@chevrotain--utils-13.2.0/LICENSE.txt
+  Corresponding upstream source: https://registry.npmjs.org/@chevrotain/utils/-/utils-13.2.0.tgz
+  Source archive SHA256: F80040E4E1E6880A9C404E2EE33CFF3329AE455EFB3505BD9693CFE5BB5C93B9
+
+@iconify/utils 3.1.0 — MIT
+  Original license/notice: legal/site/modern/@iconify--utils-3.1.0/license.txt
+  Corresponding upstream source: https://registry.npmjs.org/@iconify/utils/-/utils-3.1.0.tgz
+  Source archive SHA256: 396FD1FCE751178C316B878CD50943427F0AAD8D9E70E2E60560C19573F00548
+
+@mermaid-js/parser 2.0.1 — MIT
+  Original license/notice: legal/site/modern/@mermaid-js--parser-2.0.1/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/@mermaid-js/parser/-/parser-2.0.1.tgz
+  Source archive SHA256: 52A8DD04E0AAE47DD2F17989F14CD60301ABE81F5D7096305C6FD05FC7D83CC5
+
+@popperjs/core 2.11.8 — MIT
+  Original license/notice: legal/site/modern/@popperjs--core-2.11.8/LICENSE.md
+  Corresponding upstream source: https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz
+  Source archive SHA256: 8E09BDFA912035668E62CEA61321BCE27CBD011B85672055DB25D271BD63AF49
+
+@upsetjs/venn.js 2.0.0 — MIT
+  Original license/notice: legal/site/modern/@upsetjs--venn.js-2.0.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/@upsetjs/venn.js/-/venn.js-2.0.0.tgz
+  Source archive SHA256: 23C5DA5DE5C23351C6C6ED891D6416284C05C618E2774BD55484A4C4BEF321E4
+
+anchor-js 5.0.0 — MIT
+  Original license/notice: legal/site/modern/anchor-js-5.0.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/anchor-js/-/anchor-js-5.0.0.tgz
+  Source archive SHA256: BE7CF1BCAFF22CC295048D1B346AB2A0734E3028131A0CC7C588488A9A24F348
+
+bootstrap 5.3.8 — MIT
+  Original license/notice: legal/site/modern/bootstrap-5.3.8/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.8.tgz
+  Source archive SHA256: 8B02D4A7482E0F0A2B1DA58F1C9C86830E96CC2F77F094F89E4681B19886BC38
+
+bootstrap-icons 1.13.1 — MIT
+  Original license/notice: legal/site/modern/bootstrap-icons-1.13.1/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/bootstrap-icons/-/bootstrap-icons-1.13.1.tgz
+  Source archive SHA256: 5EC2A52A7DE279AC2F26D193DD5748343EC00BA613413BD5AB9202B36D06A8E2
+
+chevrotain 13.2.0 — Apache-2.0
+  Original license/notice: legal/site/modern/chevrotain-13.2.0/LICENSE.txt
+  Corresponding upstream source: https://registry.npmjs.org/chevrotain/-/chevrotain-13.2.0.tgz
+  Source archive SHA256: CE84DF5E0B1E990A5F5F5B2E1B719AC63391489AD28EF6B9AE2703DDE1C42233
+
+cose-base 1.0.3 — MIT
+  Original license/notice: legal/site/modern/cose-base-1.0.3/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/cose-base/-/cose-base-1.0.3.tgz
+  Source archive SHA256: A20640FB8C1A2CF226EB9195785E9F714BA1CCE1E80CB8F48D131D1BC0909D18
+
+cytoscape 3.34.0 — MIT
+  Original license/notice: legal/site/modern/cytoscape-3.34.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/cytoscape/-/cytoscape-3.34.0.tgz
+  Source archive SHA256: 4155F863F4408D18BB637AFB5808DFF7840CA7361437067FAF45BBE8C970E768
+
+cytoscape-cose-bilkent 4.1.0 — MIT
+  Original license/notice: legal/site/modern/cytoscape-cose-bilkent-4.1.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/cytoscape-cose-bilkent/-/cytoscape-cose-bilkent-4.1.0.tgz
+  Source archive SHA256: 9DF46B10952452B1D2A5D4CD942F70709A037BC6B7EF25CF1D9FB70BE73BB950
+
+cytoscape-fcose 2.2.0 — MIT
+  Original license/notice: legal/site/modern/cytoscape-fcose-2.2.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/cytoscape-fcose/-/cytoscape-fcose-2.2.0.tgz
+  Source archive SHA256: 4E1F30E1821FDD4B66F21043C8EA40A8E2AD0BA75E4CCDD2C24D289CF5595432
+
+d3-array 3.2.4 — ISC
+  Original license/notice: legal/site/modern/d3-array-3.2.4/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-array/-/d3-array-3.2.4.tgz
+  Source archive SHA256: 6DBF3F2BE39E48F86775BE6E166A5D3E5A585CA7144453CD6AD1912F5AE4417F
+
+d3-axis 3.0.0 — ISC
+  Original license/notice: legal/site/modern/d3-axis-3.0.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-axis/-/d3-axis-3.0.0.tgz
+  Source archive SHA256: B5CA6E00B9A2503D6B473485684670564A370733CDC8565A45B63F9FB4D944F6
+
+d3-brush 3.0.0 — ISC
+  Original license/notice: legal/site/modern/d3-brush-3.0.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-brush/-/d3-brush-3.0.0.tgz
+  Source archive SHA256: FDE88A49B16F92D067401DF00ABF88BF07EEC3E091343EB902CAF9CAB02BDF2A
+
+d3-color 3.1.0 — ISC
+  Original license/notice: legal/site/modern/d3-color-3.1.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-color/-/d3-color-3.1.0.tgz
+  Source archive SHA256: D41BBCD99DD4F00E696546BFFC73FED9B8FB6C3354905B6EA1721BFF25F33B42
+
+d3-dispatch 3.0.1 — ISC
+  Original license/notice: legal/site/modern/d3-dispatch-3.0.1/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-dispatch/-/d3-dispatch-3.0.1.tgz
+  Source archive SHA256: 3D1A0B5C003E0E9608AD57F6CA21A0C8368031FCBE5F5317FE4E50B3F797EA23
+
+d3-ease 3.0.1 — BSD-3-Clause
+  Original license/notice: legal/site/modern/d3-ease-3.0.1/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-ease/-/d3-ease-3.0.1.tgz
+  Source archive SHA256: B249AFE4AA8B741BEEAF2D14F625CCF49270ADB645E3F1C755D11476C1FDBE2A
+
+d3-format 3.1.2 — ISC
+  Original license/notice: legal/site/modern/d3-format-3.1.2/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-format/-/d3-format-3.1.2.tgz
+  Source archive SHA256: 5BC80E685F5707846D9405E8FD7AEC4425960D83CC98200BB94D64D6E6F63C10
+
+d3-hierarchy 3.1.2 — ISC
+  Original license/notice: legal/site/modern/d3-hierarchy-3.1.2/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-hierarchy/-/d3-hierarchy-3.1.2.tgz
+  Source archive SHA256: 7681875F06440C088AFDA1FD834D853DD560166C945E731382EE0C636332360B
+
+d3-interpolate 3.0.1 — ISC
+  Original license/notice: legal/site/modern/d3-interpolate-3.0.1/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-interpolate/-/d3-interpolate-3.0.1.tgz
+  Source archive SHA256: 7E8DF78D233CD102A0BB518658DC0B7D5C38442B6F2DBC8B95FFC14BA87C7C33
+
+d3-path 3.1.0 — ISC
+  Original license/notice: legal/site/modern/d3-path-3.1.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-path/-/d3-path-3.1.0.tgz
+  Source archive SHA256: 94E9B69F82F113ED4ADA36703C05F6B7406723C55AFFE2A443D69729D6D5DA14
+
+d3-sankey 0.12.3 — BSD-3-Clause
+  Original license/notice: legal/site/modern/d3-sankey-0.12.3/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-sankey/-/d3-sankey-0.12.3.tgz
+  Source archive SHA256: 6BD8CDB143D4088FF38179DEF70954419868D4B95F136C168FFEF2DAD004FF22
+
+d3-scale 4.0.2 — ISC
+  Original license/notice: legal/site/modern/d3-scale-4.0.2/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-scale/-/d3-scale-4.0.2.tgz
+  Source archive SHA256: BF50A1F34BA0E6FA25CB7AE902ABE0B9E2F85CED39FDCA7B18FBE863FBAA39A7
+
+d3-scale-chromatic 3.1.0 — ISC
+  Original license/notice: legal/site/modern/d3-scale-chromatic-3.1.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-scale-chromatic/-/d3-scale-chromatic-3.1.0.tgz
+  Source archive SHA256: 2573F980E0ACBBECC919F5C5FDF7CD3A8110EDA2497DA7B94AE303FAB9C32AA4
+
+d3-selection 3.0.0 — ISC
+  Original license/notice: legal/site/modern/d3-selection-3.0.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-selection/-/d3-selection-3.0.0.tgz
+  Source archive SHA256: A1F872F30DCA23B76DE89CAE9E882F56C325433E7F3AEE87B95FA830D12789F3
+
+d3-shape 3.2.0 — ISC
+  Original license/notice: legal/site/modern/d3-shape-3.2.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-shape/-/d3-shape-3.2.0.tgz
+  Source archive SHA256: 8B4B2BC9DAA99A957ABE17656C5944FD3F28EFB88F788E6B4FDBA346CB80E602
+
+d3-time 3.1.0 — ISC
+  Original license/notice: legal/site/modern/d3-time-3.1.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-time/-/d3-time-3.1.0.tgz
+  Source archive SHA256: A9F2C8E177B76E7068E7C9C77722C4924C71C9E54F9B1E245D27EF11B28DBC08
+
+d3-time-format 4.1.0 — ISC
+  Original license/notice: legal/site/modern/d3-time-format-4.1.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-time-format/-/d3-time-format-4.1.0.tgz
+  Source archive SHA256: 46F1492EF6BE8AFE04A844876A644A4A964DA7F87937E90E93F9585ACFF9D30E
+
+d3-timer 3.0.1 — ISC
+  Original license/notice: legal/site/modern/d3-timer-3.0.1/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-timer/-/d3-timer-3.0.1.tgz
+  Source archive SHA256: 05CDF901E1876A7F24F4C365A879252752E22E3CC52B131CA616639F07E8ED05
+
+d3-transition 3.0.1 — ISC
+  Original license/notice: legal/site/modern/d3-transition-3.0.1/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-transition/-/d3-transition-3.0.1.tgz
+  Source archive SHA256: 260EB8EAED565581AFC00634EC83C83FD3B7E830E2A6B73B49F3F744DCE0254C
+
+d3-zoom 3.0.0 — ISC
+  Original license/notice: legal/site/modern/d3-zoom-3.0.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/d3-zoom/-/d3-zoom-3.0.0.tgz
+  Source archive SHA256: 846D28725C4889D6A2069C6CF084CA7E7730EE917A9B87960ECC53247F840F85
+
+dagre-d3-es 7.0.14 — MIT
+  Original license/notice: legal/site/modern/dagre-d3-es-7.0.14/LICENSE.md
+  Corresponding upstream source: https://registry.npmjs.org/dagre-d3-es/-/dagre-d3-es-7.0.14.tgz
+  Source archive SHA256: 488D146FC076978029DA937A54628F840DBBCB48E6F95EA79E6C58CC384FE157
+
+dayjs 1.11.21 — MIT
+  Original license/notice: legal/site/modern/dayjs-1.11.21/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/dayjs/-/dayjs-1.11.21.tgz
+  Source archive SHA256: 290EC8BF81878AE4927581D9BE74125F07722EA8BBEA2FF77A2226DCE12DF876
+
+dompurify 3.4.17 — Apache-2.0
+  Original license/notice: legal/site/modern/dompurify-3.4.17/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/dompurify/-/dompurify-3.4.17.tgz
+  Source archive SHA256: 056CBDAE276897208B88C21D1D779ADFA09AD7BE488A2F510A28E900D3BBFFE7
+
+elkjs 0.9.3 — EPL-2.0
+  Original license/notice: legal/site/modern/elkjs-0.9.3/LICENSE.md
+  Corresponding upstream source: https://registry.npmjs.org/elkjs/-/elkjs-0.9.3.tgz
+  Source archive SHA256: B95B224BD1AB71FD40F6D9A6365C28D989745DFF6B0D514407BC1EB68F2F561E
+
+es-toolkit 1.47.0 — MIT
+  Original license/notice: legal/site/modern/es-toolkit-1.47.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/es-toolkit/-/es-toolkit-1.47.0.tgz
+  Source archive SHA256: C3FE43C59DF2BC2136841D95FFD64D7DF12F7FEC8FAABB3652AE20AC80879ABF
+
+highlight.js 11.11.1 — BSD-3-Clause
+  Original license/notice: legal/site/modern/highlight.js-11.11.1/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/highlight.js/-/highlight.js-11.11.1.tgz
+  Source archive SHA256: FBC9443263E976583BD5640E550B77F84D8D7E19FC8408DFE53776A5BAE7ED39
+
+idb-keyval 6.2.2 — Apache-2.0
+  Original license/notice: legal/site/modern/idb-keyval-6.2.2/LICENCE
+  Corresponding upstream source: https://registry.npmjs.org/idb-keyval/-/idb-keyval-6.2.2.tgz
+  Source archive SHA256: 72CF7BC3C06A0ED615394DEE4757620B742EEE7019A6781ED54E7167D2294385
+
+internmap 2.0.3 — ISC
+  Original license/notice: legal/site/modern/internmap-2.0.3/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/internmap/-/internmap-2.0.3.tgz
+  Source archive SHA256: 39D1936831A4D3F2BD6E088DB28A10DE4458D823F652C36B2C808BF5B978C48D
+
+katex 0.18.10 — MIT
+  Original license/notice: legal/site/modern/katex-0.18.10/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/katex/-/katex-0.18.10.tgz
+  Source archive SHA256: AB056AAE3031254CDFFC64E7B886CDC43C91114B219BD7B1B68E097B8B3DA6C2
+
+khroma 2.1.0 — MIT (see original license text)
+  Original license/notice: legal/site/modern/khroma-2.1.0/license
+  Corresponding upstream source: https://registry.npmjs.org/khroma/-/khroma-2.1.0.tgz
+  Source archive SHA256: 8963D209F3A682374D7F7E45E5FA361A58FC060C8528DF6656FAE0FC7C508110
+
+layout-base 1.0.2 — MIT
+  Original license/notice: legal/site/modern/layout-base-1.0.2/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/layout-base/-/layout-base-1.0.2.tgz
+  Source archive SHA256: EFEA1306903D9D043C42C1E7931B2D97B4F519CFF04B1347FA308032A52EEBAB
+
+lit-html 3.3.2 — BSD-3-Clause
+  Original license/notice: legal/site/modern/lit-html-3.3.2/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/lit-html/-/lit-html-3.3.2.tgz
+  Source archive SHA256: 82B5E0FEACC17112DC35C73CC9EA0BCE438201344B3A5B4E016E4D039FB339BA
+
+lodash-es 4.18.1 — MIT
+  Original license/notice: legal/site/modern/lodash-es-4.18.1/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/lodash-es/-/lodash-es-4.18.1.tgz
+  Source archive SHA256: B0C810E5CD4CD580ED7B18FC71384B9A80C151DC5C85B1729BD656A49E3F16F8
+
+lunr 2.3.9 — MIT
+  Original license/notice: legal/site/modern/lunr-2.3.9/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/lunr/-/lunr-2.3.9.tgz
+  Source archive SHA256: D886E7DC4339A7EDE2E5E7FE0E07E6A6FEEB1B3BCCA0ADEA836CF53C62699030
+
+lunr-languages 1.14.0 — MPL-1.1
+  Original license/notice: legal/site/modern/lunr-languages-1.14.0/build/snowball-js/LICENSE, legal/site/modern/lunr-languages-1.14.0/LICENSE, legal/site/modern/lunr-languages-1.14.0/build/stopwords-filter/LICENSE.txt
+  Corresponding upstream source: https://registry.npmjs.org/lunr-languages/-/lunr-languages-1.14.0.tgz
+  Source archive SHA256: 73A8E812B88C8842C091FDD62488E798AE1594E8D770FD415CC643D2F67D05BF
+
+marked 16.4.2 — MIT
+  Original license/notice: legal/site/modern/marked-16.4.2/LICENSE.md
+  Corresponding upstream source: https://registry.npmjs.org/marked/-/marked-16.4.2.tgz
+  Source archive SHA256: F8F87A61F0F9668A675309224C55A9BB96C04592BBF757DE5DE40AF7D2DEC872
+
+mathjax 3.2.2 — Apache-2.0
+  Original license/notice: legal/site/modern/mathjax-3.2.2/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/mathjax/-/mathjax-3.2.2.tgz
+  Source archive SHA256: 1B9C0A1C44DF864E915690558E72ADB9CC5203360DAEFD385084CED3B6C64C09
+
+mermaid 12.2.0 — MIT
+  Original license/notice: legal/site/modern/mermaid-12.2.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/mermaid/-/mermaid-12.2.0.tgz
+  Source archive SHA256: 071914164D0F6D53E5C26A10A220230D4AE8D37ED0F2263FBF072266F0AF3A0A
+
+roughjs 4.6.6 — MIT
+  Original license/notice: legal/site/modern/roughjs-4.6.6/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/roughjs/-/roughjs-4.6.6.tgz
+  Source archive SHA256: 373873B2C3F1B7DDBA878525C774816057C5818029780C7FBA081F06018BA78C
+
+stylis 4.3.6 — MIT
+  Original license/notice: legal/site/modern/stylis-4.3.6/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/stylis/-/stylis-4.3.6.tgz
+  Source archive SHA256: 57BD37727276E7E30D2F15472A43C5D5B8AE6CD9CEBD36DBB84880C500DE568E
+
+ts-dedent 2.2.0 — MIT
+  Original license/notice: legal/site/modern/ts-dedent-2.2.0/LICENSE
+  Corresponding upstream source: https://registry.npmjs.org/ts-dedent/-/ts-dedent-2.2.0.tgz
+  Source archive SHA256: F04CDDC15CE3AAD91287AEBDCB0D6B6997B85222769C35C910038F59BFD2234D
+
+uuid 11.1.1 — MIT
+  Original license/notice: legal/site/modern/uuid-11.1.1/LICENSE.md
+  Corresponding upstream source: https://registry.npmjs.org/uuid/-/uuid-11.1.1.tgz
+  Source archive SHA256: 82739FC18CF288807D2314F6F52FE8887C6359751569A8252572F16ABB151141

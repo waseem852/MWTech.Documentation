@@ -1,0 +1,628 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.GraphConfiguration
+  commentId: T:MWTech.Email.GraphConfiguration
+  id: GraphConfiguration
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.GraphConfiguration.#ctor(System.String,System.Int64,MWTech.Email.EmailAddress,System.Guid,System.Guid,System.String,MWTech.Email.EmailCredentialReference,System.Boolean,System.Boolean,MWTech.Email.EmailOperationLimits)
+  - MWTech.Email.GraphConfiguration.ClientId
+  - MWTech.Email.GraphConfiguration.Credential
+  - MWTech.Email.GraphConfiguration.Mailbox
+  - MWTech.Email.GraphConfiguration.Provider
+  - MWTech.Email.GraphConfiguration.TenantId
+  - MWTech.Email.GraphConfiguration.UseCertificate
+  langs:
+  - csharp
+  - vb
+  name: GraphConfiguration
+  nameWithType: GraphConfiguration
+  fullName: MWTech.Email.GraphConfiguration
+  type: Class
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: 'public sealed class GraphConfiguration : EmailConfigurationSnapshot'
+    content.vb: Public NotInheritable Class GraphConfiguration Inherits EmailConfigurationSnapshot
+  inheritance:
+  - System.Object
+  - MWTech.Email.EmailConfigurationSnapshot
+  inheritedMembers:
+  - MWTech.Email.EmailConfigurationSnapshot.ToString
+  - MWTech.Email.EmailConfigurationSnapshot.ConfigurationId
+  - MWTech.Email.EmailConfigurationSnapshot.Version
+  - MWTech.Email.EmailConfigurationSnapshot.Sender
+  - MWTech.Email.EmailConfigurationSnapshot.Enabled
+  - MWTech.Email.EmailConfigurationSnapshot.Limits
+  - System.Object.GetType
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Email.GraphConfiguration.#ctor(System.String,System.Int64,MWTech.Email.EmailAddress,System.Guid,System.Guid,System.String,MWTech.Email.EmailCredentialReference,System.Boolean,System.Boolean,MWTech.Email.EmailOperationLimits)
+  commentId: M:MWTech.Email.GraphConfiguration.#ctor(System.String,System.Int64,MWTech.Email.EmailAddress,System.Guid,System.Guid,System.String,MWTech.Email.EmailCredentialReference,System.Boolean,System.Boolean,MWTech.Email.EmailOperationLimits)
+  id: '#ctor(System.String,System.Int64,MWTech.Email.EmailAddress,System.Guid,System.Guid,System.String,MWTech.Email.EmailCredentialReference,System.Boolean,System.Boolean,MWTech.Email.EmailOperationLimits)'
+  parent: MWTech.Email.GraphConfiguration
+  langs:
+  - csharp
+  - vb
+  name: GraphConfiguration(string, long, EmailAddress, Guid, Guid, string, EmailCredentialReference, bool, bool, EmailOperationLimits?)
+  nameWithType: GraphConfiguration.GraphConfiguration(string, long, EmailAddress, Guid, Guid, string, EmailCredentialReference, bool, bool, EmailOperationLimits?)
+  fullName: MWTech.Email.GraphConfiguration.GraphConfiguration(string, long, MWTech.Email.EmailAddress, System.Guid, System.Guid, string, MWTech.Email.EmailCredentialReference, bool, bool, MWTech.Email.EmailOperationLimits?)
+  type: Constructor
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public GraphConfiguration(string configurationId, long version, EmailAddress sender, Guid tenantId, Guid clientId, string mailbox, EmailCredentialReference credential, bool useCertificate = false, bool enabled = false, EmailOperationLimits? limits = null)
+    parameters:
+    - id: configurationId
+      type: System.String
+    - id: version
+      type: System.Int64
+    - id: sender
+      type: MWTech.Email.EmailAddress
+    - id: tenantId
+      type: System.Guid
+    - id: clientId
+      type: System.Guid
+    - id: mailbox
+      type: System.String
+    - id: credential
+      type: MWTech.Email.EmailCredentialReference
+    - id: useCertificate
+      type: System.Boolean
+    - id: enabled
+      type: System.Boolean
+    - id: limits
+      type: MWTech.Email.EmailOperationLimits
+    content.vb: Public Sub New(configurationId As String, version As Long, sender As EmailAddress, tenantId As Guid, clientId As Guid, mailbox As String, credential As EmailCredentialReference, useCertificate As Boolean = False, enabled As Boolean = False, limits As EmailOperationLimits = Nothing)
+  overload: MWTech.Email.GraphConfiguration.#ctor*
+  nameWithType.vb: GraphConfiguration.New(String, Long, EmailAddress, Guid, Guid, String, EmailCredentialReference, Boolean, Boolean, EmailOperationLimits)
+  fullName.vb: MWTech.Email.GraphConfiguration.New(String, Long, MWTech.Email.EmailAddress, System.Guid, System.Guid, String, MWTech.Email.EmailCredentialReference, Boolean, Boolean, MWTech.Email.EmailOperationLimits)
+  name.vb: New(String, Long, EmailAddress, Guid, Guid, String, EmailCredentialReference, Boolean, Boolean, EmailOperationLimits)
+- uid: MWTech.Email.GraphConfiguration.Provider
+  commentId: P:MWTech.Email.GraphConfiguration.Provider
+  id: Provider
+  parent: MWTech.Email.GraphConfiguration
+  langs:
+  - csharp
+  - vb
+  name: Provider
+  nameWithType: GraphConfiguration.Provider
+  fullName: MWTech.Email.GraphConfiguration.Provider
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  example: []
+  syntax:
+    content: public override EmailProvider Provider { get; }
+    parameters: []
+    return:
+      type: MWTech.Email.EmailProvider
+    content.vb: Public Overrides ReadOnly Property Provider As EmailProvider
+  overridden: MWTech.Email.EmailConfigurationSnapshot.Provider
+  overload: MWTech.Email.GraphConfiguration.Provider*
+- uid: MWTech.Email.GraphConfiguration.TenantId
+  commentId: P:MWTech.Email.GraphConfiguration.TenantId
+  id: TenantId
+  parent: MWTech.Email.GraphConfiguration
+  langs:
+  - csharp
+  - vb
+  name: TenantId
+  nameWithType: GraphConfiguration.TenantId
+  fullName: MWTech.Email.GraphConfiguration.TenantId
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public Guid TenantId { get; }
+    parameters: []
+    return:
+      type: System.Guid
+    content.vb: Public ReadOnly Property TenantId As Guid
+  overload: MWTech.Email.GraphConfiguration.TenantId*
+- uid: MWTech.Email.GraphConfiguration.ClientId
+  commentId: P:MWTech.Email.GraphConfiguration.ClientId
+  id: ClientId
+  parent: MWTech.Email.GraphConfiguration
+  langs:
+  - csharp
+  - vb
+  name: ClientId
+  nameWithType: GraphConfiguration.ClientId
+  fullName: MWTech.Email.GraphConfiguration.ClientId
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public Guid ClientId { get; }
+    parameters: []
+    return:
+      type: System.Guid
+    content.vb: Public ReadOnly Property ClientId As Guid
+  overload: MWTech.Email.GraphConfiguration.ClientId*
+- uid: MWTech.Email.GraphConfiguration.Mailbox
+  commentId: P:MWTech.Email.GraphConfiguration.Mailbox
+  id: Mailbox
+  parent: MWTech.Email.GraphConfiguration
+  langs:
+  - csharp
+  - vb
+  name: Mailbox
+  nameWithType: GraphConfiguration.Mailbox
+  fullName: MWTech.Email.GraphConfiguration.Mailbox
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public string Mailbox { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property Mailbox As String
+  overload: MWTech.Email.GraphConfiguration.Mailbox*
+- uid: MWTech.Email.GraphConfiguration.Credential
+  commentId: P:MWTech.Email.GraphConfiguration.Credential
+  id: Credential
+  parent: MWTech.Email.GraphConfiguration
+  langs:
+  - csharp
+  - vb
+  name: Credential
+  nameWithType: GraphConfiguration.Credential
+  fullName: MWTech.Email.GraphConfiguration.Credential
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public EmailCredentialReference Credential { get; }
+    parameters: []
+    return:
+      type: MWTech.Email.EmailCredentialReference
+    content.vb: Public ReadOnly Property Credential As EmailCredentialReference
+  overload: MWTech.Email.GraphConfiguration.Credential*
+- uid: MWTech.Email.GraphConfiguration.UseCertificate
+  commentId: P:MWTech.Email.GraphConfiguration.UseCertificate
+  id: UseCertificate
+  parent: MWTech.Email.GraphConfiguration
+  langs:
+  - csharp
+  - vb
+  name: UseCertificate
+  nameWithType: GraphConfiguration.UseCertificate
+  fullName: MWTech.Email.GraphConfiguration.UseCertificate
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public bool UseCertificate { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property UseCertificate As Boolean
+  overload: MWTech.Email.GraphConfiguration.UseCertificate*
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: MWTech.Email.EmailConfigurationSnapshot
+  commentId: T:MWTech.Email.EmailConfigurationSnapshot
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html
+  name: EmailConfigurationSnapshot
+  nameWithType: EmailConfigurationSnapshot
+  fullName: MWTech.Email.EmailConfigurationSnapshot
+- uid: MWTech.Email.EmailConfigurationSnapshot.ToString
+  commentId: M:MWTech.Email.EmailConfigurationSnapshot.ToString
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_ToString
+  name: ToString()
+  nameWithType: EmailConfigurationSnapshot.ToString()
+  fullName: MWTech.Email.EmailConfigurationSnapshot.ToString()
+  spec.csharp:
+  - uid: MWTech.Email.EmailConfigurationSnapshot.ToString
+    name: ToString
+    isExternal: true
+    href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_ToString
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: MWTech.Email.EmailConfigurationSnapshot.ToString
+    name: ToString
+    isExternal: true
+    href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_ToString
+  - name: (
+  - name: )
+- uid: MWTech.Email.EmailConfigurationSnapshot.ConfigurationId
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.ConfigurationId
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_ConfigurationId
+  name: ConfigurationId
+  nameWithType: EmailConfigurationSnapshot.ConfigurationId
+  fullName: MWTech.Email.EmailConfigurationSnapshot.ConfigurationId
+- uid: MWTech.Email.EmailConfigurationSnapshot.Version
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Version
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Version
+  name: Version
+  nameWithType: EmailConfigurationSnapshot.Version
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Version
+- uid: MWTech.Email.EmailConfigurationSnapshot.Sender
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Sender
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Sender
+  name: Sender
+  nameWithType: EmailConfigurationSnapshot.Sender
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Sender
+- uid: MWTech.Email.EmailConfigurationSnapshot.Enabled
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Enabled
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Enabled
+  name: Enabled
+  nameWithType: EmailConfigurationSnapshot.Enabled
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Enabled
+- uid: MWTech.Email.EmailConfigurationSnapshot.Limits
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Limits
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Limits
+  name: Limits
+  nameWithType: EmailConfigurationSnapshot.Limits
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Limits
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Email.GraphConfiguration.#ctor*
+  commentId: Overload:MWTech.Email.GraphConfiguration.#ctor
+  isExternal: true
+  href: MWTech.Email.GraphConfiguration.html#MWTech_Email_GraphConfiguration__ctor_System_String_System_Int64_MWTech_Email_EmailAddress_System_Guid_System_Guid_System_String_MWTech_Email_EmailCredentialReference_System_Boolean_System_Boolean_MWTech_Email_EmailOperationLimits_
+  name: GraphConfiguration
+  nameWithType: GraphConfiguration.GraphConfiguration
+  fullName: MWTech.Email.GraphConfiguration.GraphConfiguration
+  nameWithType.vb: GraphConfiguration.New
+  fullName.vb: MWTech.Email.GraphConfiguration.New
+  name.vb: New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Int64
+  commentId: T:System.Int64
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int64
+  name: long
+  nameWithType: long
+  fullName: long
+  nameWithType.vb: Long
+  fullName.vb: Long
+  name.vb: Long
+- uid: MWTech.Email.EmailAddress
+  commentId: T:MWTech.Email.EmailAddress
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailAddress.html
+  name: EmailAddress
+  nameWithType: EmailAddress
+  fullName: MWTech.Email.EmailAddress
+- uid: System.Guid
+  commentId: T:System.Guid
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.guid
+  name: Guid
+  nameWithType: Guid
+  fullName: System.Guid
+- uid: MWTech.Email.EmailCredentialReference
+  commentId: T:MWTech.Email.EmailCredentialReference
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailCredentialReference.html
+  name: EmailCredentialReference
+  nameWithType: EmailCredentialReference
+  fullName: MWTech.Email.EmailCredentialReference
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Email.EmailOperationLimits
+  commentId: T:MWTech.Email.EmailOperationLimits
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailOperationLimits.html
+  name: EmailOperationLimits
+  nameWithType: EmailOperationLimits
+  fullName: MWTech.Email.EmailOperationLimits
+- uid: MWTech.Email.EmailConfigurationSnapshot.Provider
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Provider
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Provider
+  name: Provider
+  nameWithType: EmailConfigurationSnapshot.Provider
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Provider
+- uid: MWTech.Email.GraphConfiguration.Provider*
+  commentId: Overload:MWTech.Email.GraphConfiguration.Provider
+  isExternal: true
+  href: MWTech.Email.GraphConfiguration.html#MWTech_Email_GraphConfiguration_Provider
+  name: Provider
+  nameWithType: GraphConfiguration.Provider
+  fullName: MWTech.Email.GraphConfiguration.Provider
+- uid: MWTech.Email.EmailProvider
+  commentId: T:MWTech.Email.EmailProvider
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailProvider.html
+  name: EmailProvider
+  nameWithType: EmailProvider
+  fullName: MWTech.Email.EmailProvider
+- uid: MWTech.Email.GraphConfiguration.TenantId*
+  commentId: Overload:MWTech.Email.GraphConfiguration.TenantId
+  isExternal: true
+  href: MWTech.Email.GraphConfiguration.html#MWTech_Email_GraphConfiguration_TenantId
+  name: TenantId
+  nameWithType: GraphConfiguration.TenantId
+  fullName: MWTech.Email.GraphConfiguration.TenantId
+- uid: MWTech.Email.GraphConfiguration.ClientId*
+  commentId: Overload:MWTech.Email.GraphConfiguration.ClientId
+  isExternal: true
+  href: MWTech.Email.GraphConfiguration.html#MWTech_Email_GraphConfiguration_ClientId
+  name: ClientId
+  nameWithType: GraphConfiguration.ClientId
+  fullName: MWTech.Email.GraphConfiguration.ClientId
+- uid: MWTech.Email.GraphConfiguration.Mailbox*
+  commentId: Overload:MWTech.Email.GraphConfiguration.Mailbox
+  isExternal: true
+  href: MWTech.Email.GraphConfiguration.html#MWTech_Email_GraphConfiguration_Mailbox
+  name: Mailbox
+  nameWithType: GraphConfiguration.Mailbox
+  fullName: MWTech.Email.GraphConfiguration.Mailbox
+- uid: MWTech.Email.GraphConfiguration.Credential*
+  commentId: Overload:MWTech.Email.GraphConfiguration.Credential
+  isExternal: true
+  href: MWTech.Email.GraphConfiguration.html#MWTech_Email_GraphConfiguration_Credential
+  name: Credential
+  nameWithType: GraphConfiguration.Credential
+  fullName: MWTech.Email.GraphConfiguration.Credential
+- uid: MWTech.Email.GraphConfiguration.UseCertificate*
+  commentId: Overload:MWTech.Email.GraphConfiguration.UseCertificate
+  isExternal: true
+  href: MWTech.Email.GraphConfiguration.html#MWTech_Email_GraphConfiguration_UseCertificate
+  name: UseCertificate
+  nameWithType: GraphConfiguration.UseCertificate
+  fullName: MWTech.Email.GraphConfiguration.UseCertificate
+shouldSkipMarkup: true

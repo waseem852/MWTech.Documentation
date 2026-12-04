@@ -1,0 +1,804 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo
+  commentId: T:MWTech.Dotnet.FileStorage.StoredFileInfo
+  id: StoredFileInfo
+  parent: MWTech.Dotnet.FileStorage
+  children:
+  - MWTech.Dotnet.FileStorage.StoredFileInfo.#ctor(System.Int64,System.DateTimeOffset)
+  - MWTech.Dotnet.FileStorage.StoredFileInfo.Deconstruct(System.Int64@,System.DateTimeOffset@)
+  - MWTech.Dotnet.FileStorage.StoredFileInfo.Equals(MWTech.Dotnet.FileStorage.StoredFileInfo)
+  - MWTech.Dotnet.FileStorage.StoredFileInfo.Equals(System.Object)
+  - MWTech.Dotnet.FileStorage.StoredFileInfo.GetHashCode
+  - MWTech.Dotnet.FileStorage.StoredFileInfo.LastModifiedUtc
+  - MWTech.Dotnet.FileStorage.StoredFileInfo.Length
+  - MWTech.Dotnet.FileStorage.StoredFileInfo.op_Equality(MWTech.Dotnet.FileStorage.StoredFileInfo,MWTech.Dotnet.FileStorage.StoredFileInfo)
+  - MWTech.Dotnet.FileStorage.StoredFileInfo.op_Inequality(MWTech.Dotnet.FileStorage.StoredFileInfo,MWTech.Dotnet.FileStorage.StoredFileInfo)
+  - MWTech.Dotnet.FileStorage.StoredFileInfo.ToString
+  langs:
+  - csharp
+  - vb
+  name: StoredFileInfo
+  nameWithType: StoredFileInfo
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  summary: Content metadata without provider-specific ACL, URL or concurrency-token semantics.
+  example: []
+  syntax:
+    content: 'public sealed record StoredFileInfo : IEquatable<StoredFileInfo>'
+    content.vb: Public NotInheritable Class StoredFileInfo Implements IEquatable(Of StoredFileInfo)
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{MWTech.Dotnet.FileStorage.StoredFileInfo}
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.#ctor(System.Int64,System.DateTimeOffset)
+  commentId: M:MWTech.Dotnet.FileStorage.StoredFileInfo.#ctor(System.Int64,System.DateTimeOffset)
+  id: '#ctor(System.Int64,System.DateTimeOffset)'
+  parent: MWTech.Dotnet.FileStorage.StoredFileInfo
+  langs:
+  - csharp
+  - vb
+  name: StoredFileInfo(long, DateTimeOffset)
+  nameWithType: StoredFileInfo.StoredFileInfo(long, DateTimeOffset)
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.StoredFileInfo(long, System.DateTimeOffset)
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  summary: Content metadata without provider-specific ACL, URL or concurrency-token semantics.
+  example: []
+  syntax:
+    content: public StoredFileInfo(long Length, DateTimeOffset LastModifiedUtc)
+    parameters:
+    - id: Length
+      type: System.Int64
+    - id: LastModifiedUtc
+      type: System.DateTimeOffset
+    content.vb: Public Sub New(Length As Long, LastModifiedUtc As DateTimeOffset)
+  overload: MWTech.Dotnet.FileStorage.StoredFileInfo.#ctor*
+  nameWithType.vb: StoredFileInfo.New(Long, DateTimeOffset)
+  fullName.vb: MWTech.Dotnet.FileStorage.StoredFileInfo.New(Long, System.DateTimeOffset)
+  name.vb: New(Long, DateTimeOffset)
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.ToString
+  commentId: M:MWTech.Dotnet.FileStorage.StoredFileInfo.ToString
+  id: ToString
+  parent: MWTech.Dotnet.FileStorage.StoredFileInfo
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: StoredFileInfo.ToString()
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.ToString()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.Dotnet.FileStorage.StoredFileInfo.ToString*
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.op_Inequality(MWTech.Dotnet.FileStorage.StoredFileInfo,MWTech.Dotnet.FileStorage.StoredFileInfo)
+  commentId: M:MWTech.Dotnet.FileStorage.StoredFileInfo.op_Inequality(MWTech.Dotnet.FileStorage.StoredFileInfo,MWTech.Dotnet.FileStorage.StoredFileInfo)
+  id: op_Inequality(MWTech.Dotnet.FileStorage.StoredFileInfo,MWTech.Dotnet.FileStorage.StoredFileInfo)
+  parent: MWTech.Dotnet.FileStorage.StoredFileInfo
+  langs:
+  - csharp
+  - vb
+  name: operator !=(StoredFileInfo?, StoredFileInfo?)
+  nameWithType: StoredFileInfo.operator !=(StoredFileInfo?, StoredFileInfo?)
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.operator !=(MWTech.Dotnet.FileStorage.StoredFileInfo?, MWTech.Dotnet.FileStorage.StoredFileInfo?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  syntax:
+    content: public static bool operator !=(StoredFileInfo? left, StoredFileInfo? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.FileStorage.StoredFileInfo
+    - id: right
+      type: MWTech.Dotnet.FileStorage.StoredFileInfo
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <>(left As StoredFileInfo, right As StoredFileInfo) As Boolean
+  overload: MWTech.Dotnet.FileStorage.StoredFileInfo.op_Inequality*
+  nameWithType.vb: StoredFileInfo.<>(StoredFileInfo, StoredFileInfo)
+  fullName.vb: MWTech.Dotnet.FileStorage.StoredFileInfo.<>(MWTech.Dotnet.FileStorage.StoredFileInfo, MWTech.Dotnet.FileStorage.StoredFileInfo)
+  name.vb: <>(StoredFileInfo, StoredFileInfo)
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.op_Equality(MWTech.Dotnet.FileStorage.StoredFileInfo,MWTech.Dotnet.FileStorage.StoredFileInfo)
+  commentId: M:MWTech.Dotnet.FileStorage.StoredFileInfo.op_Equality(MWTech.Dotnet.FileStorage.StoredFileInfo,MWTech.Dotnet.FileStorage.StoredFileInfo)
+  id: op_Equality(MWTech.Dotnet.FileStorage.StoredFileInfo,MWTech.Dotnet.FileStorage.StoredFileInfo)
+  parent: MWTech.Dotnet.FileStorage.StoredFileInfo
+  langs:
+  - csharp
+  - vb
+  name: operator ==(StoredFileInfo?, StoredFileInfo?)
+  nameWithType: StoredFileInfo.operator ==(StoredFileInfo?, StoredFileInfo?)
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.operator ==(MWTech.Dotnet.FileStorage.StoredFileInfo?, MWTech.Dotnet.FileStorage.StoredFileInfo?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  syntax:
+    content: public static bool operator ==(StoredFileInfo? left, StoredFileInfo? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.FileStorage.StoredFileInfo
+    - id: right
+      type: MWTech.Dotnet.FileStorage.StoredFileInfo
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator =(left As StoredFileInfo, right As StoredFileInfo) As Boolean
+  overload: MWTech.Dotnet.FileStorage.StoredFileInfo.op_Equality*
+  nameWithType.vb: StoredFileInfo.=(StoredFileInfo, StoredFileInfo)
+  fullName.vb: MWTech.Dotnet.FileStorage.StoredFileInfo.=(MWTech.Dotnet.FileStorage.StoredFileInfo, MWTech.Dotnet.FileStorage.StoredFileInfo)
+  name.vb: =(StoredFileInfo, StoredFileInfo)
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.GetHashCode
+  commentId: M:MWTech.Dotnet.FileStorage.StoredFileInfo.GetHashCode
+  id: GetHashCode
+  parent: MWTech.Dotnet.FileStorage.StoredFileInfo
+  langs:
+  - csharp
+  - vb
+  name: GetHashCode()
+  nameWithType: StoredFileInfo.GetHashCode()
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.GetHashCode()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  example: []
+  syntax:
+    content: public override int GetHashCode()
+    return:
+      type: System.Int32
+    content.vb: Public Overrides Function GetHashCode() As Integer
+  overridden: System.Object.GetHashCode
+  overload: MWTech.Dotnet.FileStorage.StoredFileInfo.GetHashCode*
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.Equals(System.Object)
+  commentId: M:MWTech.Dotnet.FileStorage.StoredFileInfo.Equals(System.Object)
+  id: Equals(System.Object)
+  parent: MWTech.Dotnet.FileStorage.StoredFileInfo
+  langs:
+  - csharp
+  - vb
+  name: Equals(object?)
+  nameWithType: StoredFileInfo.Equals(object?)
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.Equals(object?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  example: []
+  syntax:
+    content: public override bool Equals(object? obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Equals(obj As Object) As Boolean
+  overridden: System.Object.Equals(System.Object)
+  overload: MWTech.Dotnet.FileStorage.StoredFileInfo.Equals*
+  nameWithType.vb: StoredFileInfo.Equals(Object)
+  fullName.vb: MWTech.Dotnet.FileStorage.StoredFileInfo.Equals(Object)
+  name.vb: Equals(Object)
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.Equals(MWTech.Dotnet.FileStorage.StoredFileInfo)
+  commentId: M:MWTech.Dotnet.FileStorage.StoredFileInfo.Equals(MWTech.Dotnet.FileStorage.StoredFileInfo)
+  id: Equals(MWTech.Dotnet.FileStorage.StoredFileInfo)
+  parent: MWTech.Dotnet.FileStorage.StoredFileInfo
+  langs:
+  - csharp
+  - vb
+  name: Equals(StoredFileInfo?)
+  nameWithType: StoredFileInfo.Equals(StoredFileInfo?)
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.Equals(MWTech.Dotnet.FileStorage.StoredFileInfo?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  example: []
+  syntax:
+    content: public bool Equals(StoredFileInfo? other)
+    parameters:
+    - id: other
+      type: MWTech.Dotnet.FileStorage.StoredFileInfo
+    return:
+      type: System.Boolean
+    content.vb: Public Function Equals(other As StoredFileInfo) As Boolean
+  overload: MWTech.Dotnet.FileStorage.StoredFileInfo.Equals*
+  implements:
+  - System.IEquatable{MWTech.Dotnet.FileStorage.StoredFileInfo}.Equals(MWTech.Dotnet.FileStorage.StoredFileInfo)
+  nameWithType.vb: StoredFileInfo.Equals(StoredFileInfo)
+  fullName.vb: MWTech.Dotnet.FileStorage.StoredFileInfo.Equals(MWTech.Dotnet.FileStorage.StoredFileInfo)
+  name.vb: Equals(StoredFileInfo)
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.Deconstruct(System.Int64@,System.DateTimeOffset@)
+  commentId: M:MWTech.Dotnet.FileStorage.StoredFileInfo.Deconstruct(System.Int64@,System.DateTimeOffset@)
+  id: Deconstruct(System.Int64@,System.DateTimeOffset@)
+  parent: MWTech.Dotnet.FileStorage.StoredFileInfo
+  langs:
+  - csharp
+  - vb
+  name: Deconstruct(out long, out DateTimeOffset)
+  nameWithType: StoredFileInfo.Deconstruct(out long, out DateTimeOffset)
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.Deconstruct(out long, out System.DateTimeOffset)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  syntax:
+    content: public void Deconstruct(out long Length, out DateTimeOffset LastModifiedUtc)
+    parameters:
+    - id: Length
+      type: System.Int64
+    - id: LastModifiedUtc
+      type: System.DateTimeOffset
+    content.vb: Public Sub Deconstruct(Length As Long, LastModifiedUtc As DateTimeOffset)
+  overload: MWTech.Dotnet.FileStorage.StoredFileInfo.Deconstruct*
+  nameWithType.vb: StoredFileInfo.Deconstruct(Long, DateTimeOffset)
+  fullName.vb: MWTech.Dotnet.FileStorage.StoredFileInfo.Deconstruct(Long, System.DateTimeOffset)
+  name.vb: Deconstruct(Long, DateTimeOffset)
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.Length
+  commentId: P:MWTech.Dotnet.FileStorage.StoredFileInfo.Length
+  id: Length
+  parent: MWTech.Dotnet.FileStorage.StoredFileInfo
+  langs:
+  - csharp
+  - vb
+  name: Length
+  nameWithType: StoredFileInfo.Length
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.Length
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  syntax:
+    content: public long Length { get; init; }
+    parameters: []
+    return:
+      type: System.Int64
+    content.vb: Public Property Length As Long
+  overload: MWTech.Dotnet.FileStorage.StoredFileInfo.Length*
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.LastModifiedUtc
+  commentId: P:MWTech.Dotnet.FileStorage.StoredFileInfo.LastModifiedUtc
+  id: LastModifiedUtc
+  parent: MWTech.Dotnet.FileStorage.StoredFileInfo
+  langs:
+  - csharp
+  - vb
+  name: LastModifiedUtc
+  nameWithType: StoredFileInfo.LastModifiedUtc
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.LastModifiedUtc
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  syntax:
+    content: public DateTimeOffset LastModifiedUtc { get; init; }
+    parameters: []
+    return:
+      type: System.DateTimeOffset
+    content.vb: Public Property LastModifiedUtc As DateTimeOffset
+  overload: MWTech.Dotnet.FileStorage.StoredFileInfo.LastModifiedUtc*
+references:
+- uid: MWTech.Dotnet.FileStorage
+  commentId: N:MWTech.Dotnet.FileStorage
+  isExternal: true
+  name: MWTech.Dotnet.FileStorage
+  nameWithType: MWTech.Dotnet.FileStorage
+  fullName: MWTech.Dotnet.FileStorage
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{MWTech.Dotnet.FileStorage.StoredFileInfo}
+  commentId: T:System.IEquatable{MWTech.Dotnet.FileStorage.StoredFileInfo}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<StoredFileInfo>
+  nameWithType: IEquatable<StoredFileInfo>
+  fullName: System.IEquatable<MWTech.Dotnet.FileStorage.StoredFileInfo>
+  nameWithType.vb: IEquatable(Of StoredFileInfo)
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.FileStorage.StoredFileInfo)
+  name.vb: IEquatable(Of StoredFileInfo)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: MWTech.Dotnet.FileStorage.StoredFileInfo
+    name: StoredFileInfo
+    isExternal: true
+    href: MWTech.Dotnet.FileStorage.StoredFileInfo.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Dotnet.FileStorage.StoredFileInfo
+    name: StoredFileInfo
+    isExternal: true
+    href: MWTech.Dotnet.FileStorage.StoredFileInfo.html
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.#ctor*
+  commentId: Overload:MWTech.Dotnet.FileStorage.StoredFileInfo.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.StoredFileInfo.html#MWTech_Dotnet_FileStorage_StoredFileInfo__ctor_System_Int64_System_DateTimeOffset_
+  name: StoredFileInfo
+  nameWithType: StoredFileInfo.StoredFileInfo
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.StoredFileInfo
+  nameWithType.vb: StoredFileInfo.New
+  fullName.vb: MWTech.Dotnet.FileStorage.StoredFileInfo.New
+  name.vb: New
+- uid: System.Int64
+  commentId: T:System.Int64
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int64
+  name: long
+  nameWithType: long
+  fullName: long
+  nameWithType.vb: Long
+  fullName.vb: Long
+  name.vb: Long
+- uid: System.DateTimeOffset
+  commentId: T:System.DateTimeOffset
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.datetimeoffset
+  name: DateTimeOffset
+  nameWithType: DateTimeOffset
+  fullName: System.DateTimeOffset
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.ToString*
+  commentId: Overload:MWTech.Dotnet.FileStorage.StoredFileInfo.ToString
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.StoredFileInfo.html#MWTech_Dotnet_FileStorage_StoredFileInfo_ToString
+  name: ToString
+  nameWithType: StoredFileInfo.ToString
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.ToString
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.op_Inequality*
+  commentId: Overload:MWTech.Dotnet.FileStorage.StoredFileInfo.op_Inequality
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.StoredFileInfo.html#MWTech_Dotnet_FileStorage_StoredFileInfo_op_Inequality_MWTech_Dotnet_FileStorage_StoredFileInfo_MWTech_Dotnet_FileStorage_StoredFileInfo_
+  name: operator !=
+  nameWithType: StoredFileInfo.operator !=
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.operator !=
+  nameWithType.vb: StoredFileInfo.<>
+  fullName.vb: MWTech.Dotnet.FileStorage.StoredFileInfo.<>
+  name.vb: <>
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.FileStorage.StoredFileInfo.op_Inequality*
+    name: '!='
+    isExternal: true
+    href: MWTech.Dotnet.FileStorage.StoredFileInfo.html#MWTech_Dotnet_FileStorage_StoredFileInfo_op_Inequality_MWTech_Dotnet_FileStorage_StoredFileInfo_MWTech_Dotnet_FileStorage_StoredFileInfo_
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo
+  commentId: T:MWTech.Dotnet.FileStorage.StoredFileInfo
+  parent: MWTech.Dotnet.FileStorage
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.StoredFileInfo.html
+  name: StoredFileInfo
+  nameWithType: StoredFileInfo
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.op_Equality*
+  commentId: Overload:MWTech.Dotnet.FileStorage.StoredFileInfo.op_Equality
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.StoredFileInfo.html#MWTech_Dotnet_FileStorage_StoredFileInfo_op_Equality_MWTech_Dotnet_FileStorage_StoredFileInfo_MWTech_Dotnet_FileStorage_StoredFileInfo_
+  name: operator ==
+  nameWithType: StoredFileInfo.operator ==
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.operator ==
+  nameWithType.vb: StoredFileInfo.=
+  fullName.vb: MWTech.Dotnet.FileStorage.StoredFileInfo.=
+  name.vb: =
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.FileStorage.StoredFileInfo.op_Equality*
+    name: ==
+    isExternal: true
+    href: MWTech.Dotnet.FileStorage.StoredFileInfo.html#MWTech_Dotnet_FileStorage_StoredFileInfo_op_Equality_MWTech_Dotnet_FileStorage_StoredFileInfo_MWTech_Dotnet_FileStorage_StoredFileInfo_
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.GetHashCode*
+  commentId: Overload:MWTech.Dotnet.FileStorage.StoredFileInfo.GetHashCode
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.StoredFileInfo.html#MWTech_Dotnet_FileStorage_StoredFileInfo_GetHashCode
+  name: GetHashCode
+  nameWithType: StoredFileInfo.GetHashCode
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.GetHashCode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.Equals*
+  commentId: Overload:MWTech.Dotnet.FileStorage.StoredFileInfo.Equals
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.StoredFileInfo.html#MWTech_Dotnet_FileStorage_StoredFileInfo_Equals_System_Object_
+  name: Equals
+  nameWithType: StoredFileInfo.Equals
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.Equals
+- uid: System.IEquatable{MWTech.Dotnet.FileStorage.StoredFileInfo}.Equals(MWTech.Dotnet.FileStorage.StoredFileInfo)
+  commentId: M:System.IEquatable{MWTech.Dotnet.FileStorage.StoredFileInfo}.Equals(MWTech.Dotnet.FileStorage.StoredFileInfo)
+  parent: System.IEquatable{MWTech.Dotnet.FileStorage.StoredFileInfo}
+  definition: System.IEquatable`1.Equals(`0)
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(StoredFileInfo)
+  nameWithType: IEquatable<StoredFileInfo>.Equals(StoredFileInfo)
+  fullName: System.IEquatable<MWTech.Dotnet.FileStorage.StoredFileInfo>.Equals(MWTech.Dotnet.FileStorage.StoredFileInfo)
+  nameWithType.vb: IEquatable(Of StoredFileInfo).Equals(StoredFileInfo)
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.FileStorage.StoredFileInfo).Equals(MWTech.Dotnet.FileStorage.StoredFileInfo)
+  spec.csharp:
+  - uid: System.IEquatable{MWTech.Dotnet.FileStorage.StoredFileInfo}.Equals(MWTech.Dotnet.FileStorage.StoredFileInfo)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.FileStorage.StoredFileInfo
+    name: StoredFileInfo
+    isExternal: true
+    href: MWTech.Dotnet.FileStorage.StoredFileInfo.html
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable{MWTech.Dotnet.FileStorage.StoredFileInfo}.Equals(MWTech.Dotnet.FileStorage.StoredFileInfo)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.FileStorage.StoredFileInfo
+    name: StoredFileInfo
+    isExternal: true
+    href: MWTech.Dotnet.FileStorage.StoredFileInfo.html
+  - name: )
+- uid: System.IEquatable`1.Equals(`0)
+  commentId: M:System.IEquatable`1.Equals(`0)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(T)
+  nameWithType: IEquatable<T>.Equals(T)
+  fullName: System.IEquatable<T>.Equals(T)
+  nameWithType.vb: IEquatable(Of T).Equals(T)
+  fullName.vb: System.IEquatable(Of T).Equals(T)
+  spec.csharp:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.Deconstruct*
+  commentId: Overload:MWTech.Dotnet.FileStorage.StoredFileInfo.Deconstruct
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.StoredFileInfo.html#MWTech_Dotnet_FileStorage_StoredFileInfo_Deconstruct_System_Int64__System_DateTimeOffset__
+  name: Deconstruct
+  nameWithType: StoredFileInfo.Deconstruct
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.Deconstruct
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.Length*
+  commentId: Overload:MWTech.Dotnet.FileStorage.StoredFileInfo.Length
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.StoredFileInfo.html#MWTech_Dotnet_FileStorage_StoredFileInfo_Length
+  name: Length
+  nameWithType: StoredFileInfo.Length
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.Length
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo.LastModifiedUtc*
+  commentId: Overload:MWTech.Dotnet.FileStorage.StoredFileInfo.LastModifiedUtc
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.StoredFileInfo.html#MWTech_Dotnet_FileStorage_StoredFileInfo_LastModifiedUtc
+  name: LastModifiedUtc
+  nameWithType: StoredFileInfo.LastModifiedUtc
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo.LastModifiedUtc
+shouldSkipMarkup: true

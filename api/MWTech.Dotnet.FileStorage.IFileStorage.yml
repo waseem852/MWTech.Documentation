@@ -1,0 +1,493 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.FileStorage.IFileStorage
+  commentId: T:MWTech.Dotnet.FileStorage.IFileStorage
+  id: IFileStorage
+  parent: MWTech.Dotnet.FileStorage
+  children:
+  - MWTech.Dotnet.FileStorage.IFileStorage.DeleteAsync(System.String,System.Threading.CancellationToken)
+  - MWTech.Dotnet.FileStorage.IFileStorage.GetInfoAsync(System.String,System.Threading.CancellationToken)
+  - MWTech.Dotnet.FileStorage.IFileStorage.OpenReadAsync(System.String,System.Threading.CancellationToken)
+  - MWTech.Dotnet.FileStorage.IFileStorage.PutAsync(System.String,System.IO.Stream,System.Boolean,System.Threading.CancellationToken)
+  langs:
+  - csharp
+  - vb
+  name: IFileStorage
+  nameWithType: IFileStorage
+  fullName: MWTech.Dotnet.FileStorage.IFileStorage
+  type: Interface
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  summary: >-
+    A small streaming contract. Keys are provider-relative, overwrite is explicit, callers own
+
+    input and returned streams, and no multi-object transaction or conditional update is promised.
+  example: []
+  syntax:
+    content: public interface IFileStorage
+    content.vb: Public Interface IFileStorage
+  derivedClasses:
+  - MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorage
+  - MWTech.Dotnet.FileStorage.LocalFileStorage
+- uid: MWTech.Dotnet.FileStorage.IFileStorage.PutAsync(System.String,System.IO.Stream,System.Boolean,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.FileStorage.IFileStorage.PutAsync(System.String,System.IO.Stream,System.Boolean,System.Threading.CancellationToken)
+  id: PutAsync(System.String,System.IO.Stream,System.Boolean,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.FileStorage.IFileStorage
+  langs:
+  - csharp
+  - vb
+  name: PutAsync(string, Stream, bool, CancellationToken)
+  nameWithType: IFileStorage.PutAsync(string, Stream, bool, CancellationToken)
+  fullName: MWTech.Dotnet.FileStorage.IFileStorage.PutAsync(string, System.IO.Stream, bool, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  summary: Publishes complete content. Default create fails if the key already exists.
+  example: []
+  syntax:
+    content: Task PutAsync(string key, Stream content, bool overwrite = false, CancellationToken cancellationToken = default)
+    parameters:
+    - id: key
+      type: System.String
+    - id: content
+      type: System.IO.Stream
+    - id: overwrite
+      type: System.Boolean
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Function PutAsync(key As String, content As Stream, overwrite As Boolean = False, cancellationToken As CancellationToken = Nothing) As Task
+  overload: MWTech.Dotnet.FileStorage.IFileStorage.PutAsync*
+  nameWithType.vb: IFileStorage.PutAsync(String, Stream, Boolean, CancellationToken)
+  fullName.vb: MWTech.Dotnet.FileStorage.IFileStorage.PutAsync(String, System.IO.Stream, Boolean, System.Threading.CancellationToken)
+  name.vb: PutAsync(String, Stream, Boolean, CancellationToken)
+- uid: MWTech.Dotnet.FileStorage.IFileStorage.OpenReadAsync(System.String,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.FileStorage.IFileStorage.OpenReadAsync(System.String,System.Threading.CancellationToken)
+  id: OpenReadAsync(System.String,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.FileStorage.IFileStorage
+  langs:
+  - csharp
+  - vb
+  name: OpenReadAsync(string, CancellationToken)
+  nameWithType: IFileStorage.OpenReadAsync(string, CancellationToken)
+  fullName: MWTech.Dotnet.FileStorage.IFileStorage.OpenReadAsync(string, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  summary: Opens an existing object. The caller must dispose the returned stream.
+  example: []
+  syntax:
+    content: Task<Stream> OpenReadAsync(string key, CancellationToken cancellationToken = default)
+    parameters:
+    - id: key
+      type: System.String
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.IO.Stream}
+    content.vb: Function OpenReadAsync(key As String, cancellationToken As CancellationToken = Nothing) As Task(Of Stream)
+  overload: MWTech.Dotnet.FileStorage.IFileStorage.OpenReadAsync*
+  nameWithType.vb: IFileStorage.OpenReadAsync(String, CancellationToken)
+  fullName.vb: MWTech.Dotnet.FileStorage.IFileStorage.OpenReadAsync(String, System.Threading.CancellationToken)
+  name.vb: OpenReadAsync(String, CancellationToken)
+- uid: MWTech.Dotnet.FileStorage.IFileStorage.GetInfoAsync(System.String,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.FileStorage.IFileStorage.GetInfoAsync(System.String,System.Threading.CancellationToken)
+  id: GetInfoAsync(System.String,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.FileStorage.IFileStorage
+  langs:
+  - csharp
+  - vb
+  name: GetInfoAsync(string, CancellationToken)
+  nameWithType: IFileStorage.GetInfoAsync(string, CancellationToken)
+  fullName: MWTech.Dotnet.FileStorage.IFileStorage.GetInfoAsync(string, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  summary: Returns metadata, or null if the object is absent.
+  example: []
+  syntax:
+    content: Task<StoredFileInfo?> GetInfoAsync(string key, CancellationToken cancellationToken = default)
+    parameters:
+    - id: key
+      type: System.String
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{MWTech.Dotnet.FileStorage.StoredFileInfo}
+    content.vb: Function GetInfoAsync(key As String, cancellationToken As CancellationToken = Nothing) As Task(Of StoredFileInfo)
+  overload: MWTech.Dotnet.FileStorage.IFileStorage.GetInfoAsync*
+  nameWithType.vb: IFileStorage.GetInfoAsync(String, CancellationToken)
+  fullName.vb: MWTech.Dotnet.FileStorage.IFileStorage.GetInfoAsync(String, System.Threading.CancellationToken)
+  name.vb: GetInfoAsync(String, CancellationToken)
+- uid: MWTech.Dotnet.FileStorage.IFileStorage.DeleteAsync(System.String,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.FileStorage.IFileStorage.DeleteAsync(System.String,System.Threading.CancellationToken)
+  id: DeleteAsync(System.String,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.FileStorage.IFileStorage
+  langs:
+  - csharp
+  - vb
+  name: DeleteAsync(string, CancellationToken)
+  nameWithType: IFileStorage.DeleteAsync(string, CancellationToken)
+  fullName: MWTech.Dotnet.FileStorage.IFileStorage.DeleteAsync(string, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+  namespace: MWTech.Dotnet.FileStorage
+  summary: Deletes content; returns false if it was already absent.
+  example: []
+  syntax:
+    content: Task<bool> DeleteAsync(string key, CancellationToken cancellationToken = default)
+    parameters:
+    - id: key
+      type: System.String
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.Boolean}
+    content.vb: Function DeleteAsync(key As String, cancellationToken As CancellationToken = Nothing) As Task(Of Boolean)
+  overload: MWTech.Dotnet.FileStorage.IFileStorage.DeleteAsync*
+  nameWithType.vb: IFileStorage.DeleteAsync(String, CancellationToken)
+  fullName.vb: MWTech.Dotnet.FileStorage.IFileStorage.DeleteAsync(String, System.Threading.CancellationToken)
+  name.vb: DeleteAsync(String, CancellationToken)
+references:
+- uid: MWTech.Dotnet.FileStorage
+  commentId: N:MWTech.Dotnet.FileStorage
+  isExternal: true
+  name: MWTech.Dotnet.FileStorage
+  nameWithType: MWTech.Dotnet.FileStorage
+  fullName: MWTech.Dotnet.FileStorage
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+- uid: MWTech.Dotnet.FileStorage.IFileStorage.PutAsync*
+  commentId: Overload:MWTech.Dotnet.FileStorage.IFileStorage.PutAsync
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.IFileStorage.html#MWTech_Dotnet_FileStorage_IFileStorage_PutAsync_System_String_System_IO_Stream_System_Boolean_System_Threading_CancellationToken_
+  name: PutAsync
+  nameWithType: IFileStorage.PutAsync
+  fullName: MWTech.Dotnet.FileStorage.IFileStorage.PutAsync
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.IO.Stream
+  commentId: T:System.IO.Stream
+  parent: System.IO
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.io.stream
+  name: Stream
+  nameWithType: Stream
+  fullName: System.IO.Stream
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading.Tasks.Task
+  commentId: T:System.Threading.Tasks.Task
+  parent: System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task
+  name: Task
+  nameWithType: Task
+  fullName: System.Threading.Tasks.Task
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IO
+  commentId: N:System.IO
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.IO
+  nameWithType: System.IO
+  fullName: System.IO
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.IO
+    name: IO
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.io
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.IO
+    name: IO
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.io
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: MWTech.Dotnet.FileStorage.IFileStorage.OpenReadAsync*
+  commentId: Overload:MWTech.Dotnet.FileStorage.IFileStorage.OpenReadAsync
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.IFileStorage.html#MWTech_Dotnet_FileStorage_IFileStorage_OpenReadAsync_System_String_System_Threading_CancellationToken_
+  name: OpenReadAsync
+  nameWithType: IFileStorage.OpenReadAsync
+  fullName: MWTech.Dotnet.FileStorage.IFileStorage.OpenReadAsync
+- uid: System.Threading.Tasks.Task{System.IO.Stream}
+  commentId: T:System.Threading.Tasks.Task{System.IO.Stream}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<Stream>
+  nameWithType: Task<Stream>
+  fullName: System.Threading.Tasks.Task<System.IO.Stream>
+  nameWithType.vb: Task(Of Stream)
+  fullName.vb: System.Threading.Tasks.Task(Of System.IO.Stream)
+  name.vb: Task(Of Stream)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.IO.Stream
+    name: Stream
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.io.stream
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.IO.Stream
+    name: Stream
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.io.stream
+  - name: )
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: MWTech.Dotnet.FileStorage.IFileStorage.GetInfoAsync*
+  commentId: Overload:MWTech.Dotnet.FileStorage.IFileStorage.GetInfoAsync
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.IFileStorage.html#MWTech_Dotnet_FileStorage_IFileStorage_GetInfoAsync_System_String_System_Threading_CancellationToken_
+  name: GetInfoAsync
+  nameWithType: IFileStorage.GetInfoAsync
+  fullName: MWTech.Dotnet.FileStorage.IFileStorage.GetInfoAsync
+- uid: System.Threading.Tasks.Task{MWTech.Dotnet.FileStorage.StoredFileInfo}
+  commentId: T:System.Threading.Tasks.Task{MWTech.Dotnet.FileStorage.StoredFileInfo}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<StoredFileInfo>
+  nameWithType: Task<StoredFileInfo>
+  fullName: System.Threading.Tasks.Task<MWTech.Dotnet.FileStorage.StoredFileInfo>
+  nameWithType.vb: Task(Of StoredFileInfo)
+  fullName.vb: System.Threading.Tasks.Task(Of MWTech.Dotnet.FileStorage.StoredFileInfo)
+  name.vb: Task(Of StoredFileInfo)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: MWTech.Dotnet.FileStorage.StoredFileInfo
+    name: StoredFileInfo
+    isExternal: true
+    href: MWTech.Dotnet.FileStorage.StoredFileInfo.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Dotnet.FileStorage.StoredFileInfo
+    name: StoredFileInfo
+    isExternal: true
+    href: MWTech.Dotnet.FileStorage.StoredFileInfo.html
+  - name: )
+- uid: MWTech.Dotnet.FileStorage.IFileStorage.DeleteAsync*
+  commentId: Overload:MWTech.Dotnet.FileStorage.IFileStorage.DeleteAsync
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.IFileStorage.html#MWTech_Dotnet_FileStorage_IFileStorage_DeleteAsync_System_String_System_Threading_CancellationToken_
+  name: DeleteAsync
+  nameWithType: IFileStorage.DeleteAsync
+  fullName: MWTech.Dotnet.FileStorage.IFileStorage.DeleteAsync
+- uid: System.Threading.Tasks.Task{System.Boolean}
+  commentId: T:System.Threading.Tasks.Task{System.Boolean}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<bool>
+  nameWithType: Task<bool>
+  fullName: System.Threading.Tasks.Task<bool>
+  nameWithType.vb: Task(Of Boolean)
+  fullName.vb: System.Threading.Tasks.Task(Of Boolean)
+  name.vb: Task(Of Boolean)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+shouldSkipMarkup: true

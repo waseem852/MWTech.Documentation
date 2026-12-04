@@ -1,0 +1,1015 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  commentId: T:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  id: QueryPage`1
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  children:
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.#ctor(System.Collections.Generic.IReadOnlyList{`0},System.Nullable{System.Int32})
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Deconstruct(System.Collections.Generic.IReadOnlyList{`0}@,System.Nullable{System.Int32}@)
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Equals(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Equals(System.Object)
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.GetHashCode
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Items
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.op_Equality(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0},MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.op_Inequality(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0},MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.ToString
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.TotalCount
+  langs:
+  - csharp
+  - vb
+  name: QueryPage<TResult>
+  nameWithType: QueryPage<TResult>
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  summary: Materialized page results; a count is available only when explicitly requested.
+  example: []
+  syntax:
+    content: 'public sealed record QueryPage<TResult> : IEquatable<QueryPage<TResult>>'
+    typeParameters:
+    - id: TResult
+    content.vb: Public NotInheritable Class QueryPage(Of TResult) Implements IEquatable(Of QueryPage(Of TResult))
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1}
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  nameWithType.vb: QueryPage(Of TResult)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult)
+  name.vb: QueryPage(Of TResult)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.#ctor(System.Collections.Generic.IReadOnlyList{`0},System.Nullable{System.Int32})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.#ctor(System.Collections.Generic.IReadOnlyList{`0},System.Nullable{System.Int32})
+  id: '#ctor(System.Collections.Generic.IReadOnlyList{`0},System.Nullable{System.Int32})'
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  langs:
+  - csharp
+  - vb
+  name: QueryPage(IReadOnlyList<TResult>, int?)
+  nameWithType: QueryPage<TResult>.QueryPage(IReadOnlyList<TResult>, int?)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.QueryPage(System.Collections.Generic.IReadOnlyList<TResult>, int?)
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  summary: Materialized page results; a count is available only when explicitly requested.
+  example: []
+  syntax:
+    content: public QueryPage(IReadOnlyList<TResult> Items, int? TotalCount)
+    parameters:
+    - id: Items
+      type: System.Collections.Generic.IReadOnlyList{{TResult}}
+      description: Read-only materialized items, independent of the originating context lifetime.
+    - id: TotalCount
+      type: System.Nullable{System.Int32}
+      description: Optional native Int32 count, or null for the default count-free query.
+    content.vb: Public Sub New(Items As IReadOnlyList(Of TResult), TotalCount As Integer?)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.#ctor*
+  nameWithType.vb: QueryPage(Of TResult).New(IReadOnlyList(Of TResult), Integer?)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).New(System.Collections.Generic.IReadOnlyList(Of TResult), Integer?)
+  name.vb: New(IReadOnlyList(Of TResult), Integer?)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.ToString
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.ToString
+  id: ToString
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: QueryPage<TResult>.ToString()
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.ToString()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.ToString*
+  nameWithType.vb: QueryPage(Of TResult).ToString()
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).ToString()
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.op_Inequality(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0},MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.op_Inequality(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0},MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+  id: op_Inequality(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0},MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  langs:
+  - csharp
+  - vb
+  name: operator !=(QueryPage<TResult>?, QueryPage<TResult>?)
+  nameWithType: QueryPage<TResult>.operator !=(QueryPage<TResult>?, QueryPage<TResult>?)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.operator !=(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>?, MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  syntax:
+    content: public static bool operator !=(QueryPage<TResult>? left, QueryPage<TResult>? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+    - id: right
+      type: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <>(left As QueryPage(Of TResult), right As QueryPage(Of TResult)) As Boolean
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.op_Inequality*
+  nameWithType.vb: QueryPage(Of TResult).<>(QueryPage(Of TResult), QueryPage(Of TResult))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).<>(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult), MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult))
+  name.vb: <>(QueryPage(Of TResult), QueryPage(Of TResult))
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.op_Equality(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0},MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.op_Equality(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0},MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+  id: op_Equality(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0},MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  langs:
+  - csharp
+  - vb
+  name: operator ==(QueryPage<TResult>?, QueryPage<TResult>?)
+  nameWithType: QueryPage<TResult>.operator ==(QueryPage<TResult>?, QueryPage<TResult>?)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.operator ==(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>?, MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  syntax:
+    content: public static bool operator ==(QueryPage<TResult>? left, QueryPage<TResult>? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+    - id: right
+      type: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator =(left As QueryPage(Of TResult), right As QueryPage(Of TResult)) As Boolean
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.op_Equality*
+  nameWithType.vb: QueryPage(Of TResult).=(QueryPage(Of TResult), QueryPage(Of TResult))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).=(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult), MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult))
+  name.vb: =(QueryPage(Of TResult), QueryPage(Of TResult))
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.GetHashCode
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.GetHashCode
+  id: GetHashCode
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  langs:
+  - csharp
+  - vb
+  name: GetHashCode()
+  nameWithType: QueryPage<TResult>.GetHashCode()
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.GetHashCode()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  example: []
+  syntax:
+    content: public override int GetHashCode()
+    return:
+      type: System.Int32
+    content.vb: Public Overrides Function GetHashCode() As Integer
+  overridden: System.Object.GetHashCode
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.GetHashCode*
+  nameWithType.vb: QueryPage(Of TResult).GetHashCode()
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).GetHashCode()
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Equals(System.Object)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Equals(System.Object)
+  id: Equals(System.Object)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  langs:
+  - csharp
+  - vb
+  name: Equals(object?)
+  nameWithType: QueryPage<TResult>.Equals(object?)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.Equals(object?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  example: []
+  syntax:
+    content: public override bool Equals(object? obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Equals(obj As Object) As Boolean
+  overridden: System.Object.Equals(System.Object)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Equals*
+  nameWithType.vb: QueryPage(Of TResult).Equals(Object)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).Equals(Object)
+  name.vb: Equals(Object)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Equals(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Equals(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+  id: Equals(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  langs:
+  - csharp
+  - vb
+  name: Equals(QueryPage<TResult>?)
+  nameWithType: QueryPage<TResult>.Equals(QueryPage<TResult>?)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.Equals(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  example: []
+  syntax:
+    content: public bool Equals(QueryPage<TResult>? other)
+    parameters:
+    - id: other
+      type: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+    return:
+      type: System.Boolean
+    content.vb: Public Function Equals(other As QueryPage(Of TResult)) As Boolean
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Equals*
+  implements:
+  - System.IEquatable{MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1}.Equals(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{{TResult}})
+  nameWithType.vb: QueryPage(Of TResult).Equals(QueryPage(Of TResult))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).Equals(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult))
+  name.vb: Equals(QueryPage(Of TResult))
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Deconstruct(System.Collections.Generic.IReadOnlyList{`0}@,System.Nullable{System.Int32}@)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Deconstruct(System.Collections.Generic.IReadOnlyList{`0}@,System.Nullable{System.Int32}@)
+  id: Deconstruct(System.Collections.Generic.IReadOnlyList{`0}@,System.Nullable{System.Int32}@)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  langs:
+  - csharp
+  - vb
+  name: Deconstruct(out IReadOnlyList<TResult>, out int?)
+  nameWithType: QueryPage<TResult>.Deconstruct(out IReadOnlyList<TResult>, out int?)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.Deconstruct(out System.Collections.Generic.IReadOnlyList<TResult>, out int?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  syntax:
+    content: public void Deconstruct(out IReadOnlyList<TResult> Items, out int? TotalCount)
+    parameters:
+    - id: Items
+      type: System.Collections.Generic.IReadOnlyList{{TResult}}
+    - id: TotalCount
+      type: System.Nullable{System.Int32}
+    content.vb: Public Sub Deconstruct(Items As IReadOnlyList(Of TResult), TotalCount As Integer?)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Deconstruct*
+  nameWithType.vb: QueryPage(Of TResult).Deconstruct(IReadOnlyList(Of TResult), Integer?)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).Deconstruct(System.Collections.Generic.IReadOnlyList(Of TResult), Integer?)
+  name.vb: Deconstruct(IReadOnlyList(Of TResult), Integer?)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Items
+  commentId: P:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Items
+  id: Items
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  langs:
+  - csharp
+  - vb
+  name: Items
+  nameWithType: QueryPage<TResult>.Items
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.Items
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  summary: Read-only materialized items, independent of the originating context lifetime.
+  example: []
+  syntax:
+    content: public IReadOnlyList<TResult> Items { get; init; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{{TResult}}
+    content.vb: Public Property Items As IReadOnlyList(Of TResult)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Items*
+  nameWithType.vb: QueryPage(Of TResult).Items
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).Items
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.TotalCount
+  commentId: P:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.TotalCount
+  id: TotalCount
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  langs:
+  - csharp
+  - vb
+  name: TotalCount
+  nameWithType: QueryPage<TResult>.TotalCount
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.TotalCount
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  summary: Optional native Int32 count, or null for the default count-free query.
+  example: []
+  syntax:
+    content: public int? TotalCount { get; init; }
+    parameters: []
+    return:
+      type: System.Nullable{System.Int32}
+    content.vb: Public Property TotalCount As Integer?
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.TotalCount*
+  nameWithType.vb: QueryPage(Of TResult).TotalCount
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).TotalCount
+references:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1}
+  commentId: T:System.IEquatable{MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<QueryPage<TResult>>
+  nameWithType: IEquatable<QueryPage<TResult>>
+  fullName: System.IEquatable<MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>>
+  nameWithType.vb: IEquatable(Of QueryPage(Of TResult))
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult))
+  name.vb: IEquatable(Of QueryPage(Of TResult))
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+    name: QueryPage
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html
+  - name: <
+  - name: TResult
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+    name: QueryPage
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.#ctor*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage_1__ctor_System_Collections_Generic_IReadOnlyList__0__System_Nullable_System_Int32__
+  name: QueryPage
+  nameWithType: QueryPage<TResult>.QueryPage
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.QueryPage
+  nameWithType.vb: QueryPage(Of TResult).New
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).New
+  name.vb: New
+- uid: System.Collections.Generic.IReadOnlyList{{TResult}}
+  commentId: T:System.Collections.Generic.IReadOnlyList{`0}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<TResult>
+  nameWithType: IReadOnlyList<TResult>
+  fullName: System.Collections.Generic.IReadOnlyList<TResult>
+  nameWithType.vb: IReadOnlyList(Of TResult)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of TResult)
+  name.vb: IReadOnlyList(Of TResult)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Nullable{System.Int32}
+  commentId: T:System.Nullable{System.Int32}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int?
+  nameWithType: int?
+  fullName: int?
+  nameWithType.vb: Integer?
+  fullName.vb: Integer?
+  name.vb: Integer?
+  spec.csharp:
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '?'
+  spec.vb:
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '?'
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.ToString*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.ToString
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage_1_ToString
+  name: ToString
+  nameWithType: QueryPage<TResult>.ToString
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.ToString
+  nameWithType.vb: QueryPage(Of TResult).ToString
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).ToString
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.op_Inequality*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.op_Inequality
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage_1_op_Inequality_MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage__0__MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage__0__
+  name: operator !=
+  nameWithType: QueryPage<TResult>.operator !=
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.operator !=
+  nameWithType.vb: QueryPage(Of TResult).<>
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).<>
+  name.vb: <>
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.op_Inequality*
+    name: '!='
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage_1_op_Inequality_MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage__0__MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage__0__
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  commentId: T:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html
+  name: QueryPage<TResult>
+  nameWithType: QueryPage<TResult>
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>
+  nameWithType.vb: QueryPage(Of TResult)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult)
+  name.vb: QueryPage(Of TResult)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+    name: QueryPage
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+    name: QueryPage
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.op_Equality*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.op_Equality
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage_1_op_Equality_MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage__0__MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage__0__
+  name: operator ==
+  nameWithType: QueryPage<TResult>.operator ==
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.operator ==
+  nameWithType.vb: QueryPage(Of TResult).=
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).=
+  name.vb: =
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.op_Equality*
+    name: ==
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage_1_op_Equality_MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage__0__MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage__0__
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.GetHashCode*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.GetHashCode
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage_1_GetHashCode
+  name: GetHashCode
+  nameWithType: QueryPage<TResult>.GetHashCode
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.GetHashCode
+  nameWithType.vb: QueryPage(Of TResult).GetHashCode
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).GetHashCode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Equals*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Equals
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage_1_Equals_System_Object_
+  name: Equals
+  nameWithType: QueryPage<TResult>.Equals
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.Equals
+  nameWithType.vb: QueryPage(Of TResult).Equals
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).Equals
+- uid: System.IEquatable{MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1}.Equals(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{{TResult}})
+  commentId: M:System.IEquatable{MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1}.Equals(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+  parent: System.IEquatable{MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1}
+  definition: System.IEquatable`1.Equals(`0)
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(QueryPage<TResult>)
+  nameWithType: IEquatable<QueryPage<TResult>>.Equals(QueryPage<TResult>)
+  fullName: System.IEquatable<MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>>.Equals(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>)
+  nameWithType.vb: IEquatable(Of QueryPage(Of TResult)).Equals(QueryPage(Of TResult))
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult)).Equals(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult))
+  name.vb: Equals(QueryPage(Of TResult))
+  spec.csharp:
+  - uid: System.IEquatable{MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1}.Equals(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+    name: QueryPage
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html
+  - name: <
+  - name: TResult
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable{MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1}.Equals(MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage{`0})
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+    name: QueryPage
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+  - name: )
+- uid: System.IEquatable`1.Equals(`0)
+  commentId: M:System.IEquatable`1.Equals(`0)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(T)
+  nameWithType: IEquatable<T>.Equals(T)
+  fullName: System.IEquatable<T>.Equals(T)
+  nameWithType.vb: IEquatable(Of T).Equals(T)
+  fullName.vb: System.IEquatable(Of T).Equals(T)
+  spec.csharp:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Deconstruct*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Deconstruct
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage_1_Deconstruct_System_Collections_Generic_IReadOnlyList__0___System_Nullable_System_Int32___
+  name: Deconstruct
+  nameWithType: QueryPage<TResult>.Deconstruct
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.Deconstruct
+  nameWithType.vb: QueryPage(Of TResult).Deconstruct
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).Deconstruct
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Items*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.Items
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage_1_Items
+  name: Items
+  nameWithType: QueryPage<TResult>.Items
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.Items
+  nameWithType.vb: QueryPage(Of TResult).Items
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).Items
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.TotalCount*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1.TotalCount
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_QueryPage_1_TotalCount
+  name: TotalCount
+  nameWithType: QueryPage<TResult>.TotalCount
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>.TotalCount
+  nameWithType.vb: QueryPage(Of TResult).TotalCount
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult).TotalCount
+shouldSkipMarkup: true

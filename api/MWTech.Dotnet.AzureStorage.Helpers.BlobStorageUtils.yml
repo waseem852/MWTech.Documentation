@@ -1,0 +1,1966 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  commentId: T:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  id: BlobStorageUtils
+  parent: MWTech.Dotnet.AzureStorage.Helpers
+  children:
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync(System.String,Azure.Storage.Blobs.BlobContainerClient,System.Nullable{Azure.ETag},System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadBytesAsync(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadStreamAsync(System.String,Azure.Storage.Blobs.BlobContainerClient,System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadToAsync(System.String,Azure.Storage.Blobs.BlobContainerClient,System.IO.Stream,System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.EnsureContainerAsync(Azure.Storage.Blobs.BlobContainerClient,Azure.Storage.Blobs.Models.PublicAccessType,System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ExistsAsync(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateRandomName(System.String)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl(System.String,Azure.Storage.Blobs.BlobContainerClient,System.Int32)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.Int32)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListBlobsAsync(Azure.Storage.Blobs.BlobContainerClient,System.String,System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListFilesAsync(MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async(System.String,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async(System.String,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync(System.Byte[],System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync(System.Byte[],System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream,System.String,Azure.Storage.Blobs.BlobContainerClient,System.String,System.Boolean,System.Boolean,System.String,System.Collections.Generic.IDictionary{System.String,System.String},System.Nullable{Azure.ETag},System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  langs:
+  - csharp
+  - vb
+  name: BlobStorageUtils
+  nameWithType: BlobStorageUtils
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Blob conveniences with explicit provisioning, client ownership and conditional writes.
+  example: []
+  syntax:
+    content: public static class BlobStorageUtils
+    content.vb: Public Module BlobStorageUtils
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateRandomName(System.String)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateRandomName(System.String)
+  id: GenerateRandomName(System.String)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: GenerateRandomName(string)
+  nameWithType: BlobStorageUtils.GenerateRandomName(string)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateRandomName(string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Creates a random leaf name. Supply a simple extension beginning with a dot.
+  example: []
+  syntax:
+    content: public static string GenerateRandomName(string extension)
+    parameters:
+    - id: extension
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function GenerateRandomName(extension As String) As String
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateRandomName*
+  nameWithType.vb: BlobStorageUtils.GenerateRandomName(String)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateRandomName(String)
+  name.vb: GenerateRandomName(String)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.EnsureContainerAsync(Azure.Storage.Blobs.BlobContainerClient,Azure.Storage.Blobs.Models.PublicAccessType,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.EnsureContainerAsync(Azure.Storage.Blobs.BlobContainerClient,Azure.Storage.Blobs.Models.PublicAccessType,System.Threading.CancellationToken)
+  id: EnsureContainerAsync(Azure.Storage.Blobs.BlobContainerClient,Azure.Storage.Blobs.Models.PublicAccessType,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: EnsureContainerAsync(BlobContainerClient, PublicAccessType, CancellationToken)
+  nameWithType: BlobStorageUtils.EnsureContainerAsync(BlobContainerClient, PublicAccessType, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.EnsureContainerAsync(Azure.Storage.Blobs.BlobContainerClient, Azure.Storage.Blobs.Models.PublicAccessType, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Explicit container provisioning; private by default. Existing ACLs are not changed.
+  example: []
+  syntax:
+    content: public static Task<Response<BlobContainerInfo>?> EnsureContainerAsync(BlobContainerClient container, PublicAccessType publicAccess = PublicAccessType.None, CancellationToken cancellationToken = default)
+    parameters:
+    - id: container
+      type: Azure.Storage.Blobs.BlobContainerClient
+    - id: publicAccess
+      type: Azure.Storage.Blobs.Models.PublicAccessType
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{Azure.Response{Azure.Storage.Blobs.Models.BlobContainerInfo}}
+    content.vb: Public Shared Function EnsureContainerAsync(container As BlobContainerClient, publicAccess As PublicAccessType = PublicAccessType.None, cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of BlobContainerInfo))
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.EnsureContainerAsync*
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream,System.String,Azure.Storage.Blobs.BlobContainerClient,System.String,System.Boolean,System.Boolean,System.String,System.Collections.Generic.IDictionary{System.String,System.String},System.Nullable{Azure.ETag},System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream,System.String,Azure.Storage.Blobs.BlobContainerClient,System.String,System.Boolean,System.Boolean,System.String,System.Collections.Generic.IDictionary{System.String,System.String},System.Nullable{Azure.ETag},System.Threading.CancellationToken)
+  id: UploadStreamAsync(System.IO.Stream,System.String,Azure.Storage.Blobs.BlobContainerClient,System.String,System.Boolean,System.Boolean,System.String,System.Collections.Generic.IDictionary{System.String,System.String},System.Nullable{Azure.ETag},System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: UploadStreamAsync(Stream, string, BlobContainerClient, string?, bool, bool, string?, IDictionary<string, string>?, ETag?, CancellationToken)
+  nameWithType: BlobStorageUtils.UploadStreamAsync(Stream, string, BlobContainerClient, string?, bool, bool, string?, IDictionary<string, string>?, ETag?, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream, string, Azure.Storage.Blobs.BlobContainerClient, string?, bool, bool, string?, System.Collections.Generic.IDictionary<string, string>?, Azure.ETag?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Uploads without disposing the caller's stream. No-overwrite is atomic; ETag conflicts propagate.
+  remarks: Transfers use one worker and 4 MiB blocks. Provider retries are owned by the injected SDK client.
+  example: []
+  syntax:
+    content: public static Task<string> UploadStreamAsync(Stream stream, string fileName, BlobContainerClient container, string? folder = null, bool overwrite = false, bool returnExistingIfExists = false, string? contentType = null, IDictionary<string, string>? metadata = null, ETag? expectedETag = null, CancellationToken cancellationToken = default)
+    parameters:
+    - id: stream
+      type: System.IO.Stream
+    - id: fileName
+      type: System.String
+    - id: container
+      type: Azure.Storage.Blobs.BlobContainerClient
+    - id: folder
+      type: System.String
+    - id: overwrite
+      type: System.Boolean
+    - id: returnExistingIfExists
+      type: System.Boolean
+    - id: contentType
+      type: System.String
+    - id: metadata
+      type: System.Collections.Generic.IDictionary{System.String,System.String}
+    - id: expectedETag
+      type: System.Nullable{Azure.ETag}
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.String}
+    content.vb: Public Shared Function UploadStreamAsync(stream As Stream, fileName As String, container As BlobContainerClient, folder As String = Nothing, overwrite As Boolean = False, returnExistingIfExists As Boolean = False, contentType As String = Nothing, metadata As IDictionary(Of String, String) = Nothing, expectedETag As ETag? = Nothing, cancellationToken As CancellationToken = Nothing) As Task(Of String)
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync*
+  nameWithType.vb: BlobStorageUtils.UploadStreamAsync(Stream, String, BlobContainerClient, String, Boolean, Boolean, String, IDictionary(Of String, String), ETag?, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream, String, Azure.Storage.Blobs.BlobContainerClient, String, Boolean, Boolean, String, System.Collections.Generic.IDictionary(Of String, String), Azure.ETag?, System.Threading.CancellationToken)
+  name.vb: UploadStreamAsync(Stream, String, BlobContainerClient, String, Boolean, Boolean, String, IDictionary(Of String, String), ETag?, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  id: UploadStreamAsync(System.IO.Stream,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: UploadStreamAsync(Stream, string, AzureStorageConfiguration, string?, bool, bool, ILogger?, CancellationToken)
+  nameWithType: BlobStorageUtils.UploadStreamAsync(Stream, string, AzureStorageConfiguration, string?, bool, bool, ILogger?, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream, string, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, string?, bool, bool, Microsoft.Extensions.Logging.ILogger?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Legacy configuration adapter. Prefer a reusable injected BlobContainerClient.
+  example: []
+  syntax:
+    content: public static Task<string> UploadStreamAsync(Stream stream, string fileName, AzureStorageConfiguration config, string? folder = null, bool overwrite = false, bool returnExistingIfExists = false, ILogger? logger = null, CancellationToken cancellationToken = default)
+    parameters:
+    - id: stream
+      type: System.IO.Stream
+    - id: fileName
+      type: System.String
+    - id: config
+      type: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+    - id: folder
+      type: System.String
+    - id: overwrite
+      type: System.Boolean
+    - id: returnExistingIfExists
+      type: System.Boolean
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.String}
+    content.vb: Public Shared Function UploadStreamAsync(stream As Stream, fileName As String, config As AzureStorageConfiguration, folder As String = Nothing, overwrite As Boolean = False, returnExistingIfExists As Boolean = False, logger As ILogger = Nothing, cancellationToken As CancellationToken = Nothing) As Task(Of String)
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync*
+  nameWithType.vb: BlobStorageUtils.UploadStreamAsync(Stream, String, AzureStorageConfiguration, String, Boolean, Boolean, ILogger, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream, String, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, String, Boolean, Boolean, Microsoft.Extensions.Logging.ILogger, System.Threading.CancellationToken)
+  name.vb: UploadStreamAsync(Stream, String, AzureStorageConfiguration, String, Boolean, Boolean, ILogger, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  id: UploadStreamAsync(System.IO.Stream,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: UploadStreamAsync(Stream, string, AzureStorageConfiguration, string?, bool, ILogger?, CancellationToken)
+  nameWithType: BlobStorageUtils.UploadStreamAsync(Stream, string, AzureStorageConfiguration, string?, bool, ILogger?, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream, string, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, string?, bool, Microsoft.Extensions.Logging.ILogger?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Restores the historical seven-position call shape.
+  example: []
+  syntax:
+    content: public static Task<string> UploadStreamAsync(Stream stream, string fileName, AzureStorageConfiguration config, string? folder, bool overwrite, ILogger? logger, CancellationToken cancellationToken = default)
+    parameters:
+    - id: stream
+      type: System.IO.Stream
+    - id: fileName
+      type: System.String
+    - id: config
+      type: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+    - id: folder
+      type: System.String
+    - id: overwrite
+      type: System.Boolean
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.String}
+    content.vb: Public Shared Function UploadStreamAsync(stream As Stream, fileName As String, config As AzureStorageConfiguration, folder As String, overwrite As Boolean, logger As ILogger, cancellationToken As CancellationToken = Nothing) As Task(Of String)
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync*
+  nameWithType.vb: BlobStorageUtils.UploadStreamAsync(Stream, String, AzureStorageConfiguration, String, Boolean, ILogger, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync(System.IO.Stream, String, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, String, Boolean, Microsoft.Extensions.Logging.ILogger, System.Threading.CancellationToken)
+  name.vb: UploadStreamAsync(Stream, String, AzureStorageConfiguration, String, Boolean, ILogger, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync(System.Byte[],System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync(System.Byte[],System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  id: UploadBytesAsync(System.Byte[],System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: UploadBytesAsync(byte[], string, AzureStorageConfiguration, string?, bool, bool, ILogger?, CancellationToken)
+  nameWithType: BlobStorageUtils.UploadBytesAsync(byte[], string, AzureStorageConfiguration, string?, bool, bool, ILogger?, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync(byte[], string, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, string?, bool, bool, Microsoft.Extensions.Logging.ILogger?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Uploads bounded in-memory content. Larger data should use streaming.
+  example: []
+  syntax:
+    content: public static Task<string> UploadBytesAsync(byte[] data, string fileName, AzureStorageConfiguration config, string? folder = null, bool overwrite = false, bool returnExistingIfExists = false, ILogger? logger = null, CancellationToken cancellationToken = default)
+    parameters:
+    - id: data
+      type: System.Byte[]
+    - id: fileName
+      type: System.String
+    - id: config
+      type: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+    - id: folder
+      type: System.String
+    - id: overwrite
+      type: System.Boolean
+    - id: returnExistingIfExists
+      type: System.Boolean
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.String}
+    content.vb: Public Shared Function UploadBytesAsync(data As Byte(), fileName As String, config As AzureStorageConfiguration, folder As String = Nothing, overwrite As Boolean = False, returnExistingIfExists As Boolean = False, logger As ILogger = Nothing, cancellationToken As CancellationToken = Nothing) As Task(Of String)
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync*
+  nameWithType.vb: BlobStorageUtils.UploadBytesAsync(Byte(), String, AzureStorageConfiguration, String, Boolean, Boolean, ILogger, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync(Byte(), String, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, String, Boolean, Boolean, Microsoft.Extensions.Logging.ILogger, System.Threading.CancellationToken)
+  name.vb: UploadBytesAsync(Byte(), String, AzureStorageConfiguration, String, Boolean, Boolean, ILogger, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync(System.Byte[],System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync(System.Byte[],System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  id: UploadBytesAsync(System.Byte[],System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: UploadBytesAsync(byte[], string, AzureStorageConfiguration, string?, bool, ILogger?, CancellationToken)
+  nameWithType: BlobStorageUtils.UploadBytesAsync(byte[], string, AzureStorageConfiguration, string?, bool, ILogger?, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync(byte[], string, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, string?, bool, Microsoft.Extensions.Logging.ILogger?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Restores the historical seven-position call shape.
+  example: []
+  syntax:
+    content: public static Task<string> UploadBytesAsync(byte[] data, string fileName, AzureStorageConfiguration config, string? folder, bool overwrite, ILogger? logger, CancellationToken cancellationToken = default)
+    parameters:
+    - id: data
+      type: System.Byte[]
+    - id: fileName
+      type: System.String
+    - id: config
+      type: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+    - id: folder
+      type: System.String
+    - id: overwrite
+      type: System.Boolean
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.String}
+    content.vb: Public Shared Function UploadBytesAsync(data As Byte(), fileName As String, config As AzureStorageConfiguration, folder As String, overwrite As Boolean, logger As ILogger, cancellationToken As CancellationToken = Nothing) As Task(Of String)
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync*
+  nameWithType.vb: BlobStorageUtils.UploadBytesAsync(Byte(), String, AzureStorageConfiguration, String, Boolean, ILogger, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync(Byte(), String, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, String, Boolean, Microsoft.Extensions.Logging.ILogger, System.Threading.CancellationToken)
+  name.vb: UploadBytesAsync(Byte(), String, AzureStorageConfiguration, String, Boolean, ILogger, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async(System.String,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async(System.String,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  id: UploadBase64Async(System.String,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: UploadBase64Async(string, string, AzureStorageConfiguration, string?, bool, bool, ILogger?, CancellationToken)
+  nameWithType: BlobStorageUtils.UploadBase64Async(string, string, AzureStorageConfiguration, string?, bool, bool, ILogger?, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async(string, string, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, string?, bool, bool, Microsoft.Extensions.Logging.ILogger?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Uploads bounded Base64 or a Base64 data URI. Prefer streams for large payloads.
+  example: []
+  syntax:
+    content: public static Task<string> UploadBase64Async(string base64, string fileName, AzureStorageConfiguration config, string? folder = null, bool overwrite = false, bool returnExistingIfExists = false, ILogger? logger = null, CancellationToken cancellationToken = default)
+    parameters:
+    - id: base64
+      type: System.String
+    - id: fileName
+      type: System.String
+    - id: config
+      type: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+    - id: folder
+      type: System.String
+    - id: overwrite
+      type: System.Boolean
+    - id: returnExistingIfExists
+      type: System.Boolean
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.String}
+    content.vb: Public Shared Function UploadBase64Async(base64 As String, fileName As String, config As AzureStorageConfiguration, folder As String = Nothing, overwrite As Boolean = False, returnExistingIfExists As Boolean = False, logger As ILogger = Nothing, cancellationToken As CancellationToken = Nothing) As Task(Of String)
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async*
+  nameWithType.vb: BlobStorageUtils.UploadBase64Async(String, String, AzureStorageConfiguration, String, Boolean, Boolean, ILogger, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async(String, String, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, String, Boolean, Boolean, Microsoft.Extensions.Logging.ILogger, System.Threading.CancellationToken)
+  name.vb: UploadBase64Async(String, String, AzureStorageConfiguration, String, Boolean, Boolean, ILogger, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async(System.String,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async(System.String,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  id: UploadBase64Async(System.String,System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Boolean,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: UploadBase64Async(string, string, AzureStorageConfiguration, string?, bool, ILogger?, CancellationToken)
+  nameWithType: BlobStorageUtils.UploadBase64Async(string, string, AzureStorageConfiguration, string?, bool, ILogger?, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async(string, string, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, string?, bool, Microsoft.Extensions.Logging.ILogger?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Restores the historical seven-position call shape.
+  example: []
+  syntax:
+    content: public static Task<string> UploadBase64Async(string base64, string fileName, AzureStorageConfiguration config, string? folder, bool overwrite, ILogger? logger, CancellationToken cancellationToken = default)
+    parameters:
+    - id: base64
+      type: System.String
+    - id: fileName
+      type: System.String
+    - id: config
+      type: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+    - id: folder
+      type: System.String
+    - id: overwrite
+      type: System.Boolean
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.String}
+    content.vb: Public Shared Function UploadBase64Async(base64 As String, fileName As String, config As AzureStorageConfiguration, folder As String, overwrite As Boolean, logger As ILogger, cancellationToken As CancellationToken = Nothing) As Task(Of String)
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async*
+  nameWithType.vb: BlobStorageUtils.UploadBase64Async(String, String, AzureStorageConfiguration, String, Boolean, ILogger, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async(String, String, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, String, Boolean, Microsoft.Extensions.Logging.ILogger, System.Threading.CancellationToken)
+  name.vb: UploadBase64Async(String, String, AzureStorageConfiguration, String, Boolean, ILogger, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadStreamAsync(System.String,Azure.Storage.Blobs.BlobContainerClient,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadStreamAsync(System.String,Azure.Storage.Blobs.BlobContainerClient,System.Threading.CancellationToken)
+  id: DownloadStreamAsync(System.String,Azure.Storage.Blobs.BlobContainerClient,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: DownloadStreamAsync(string, BlobContainerClient, CancellationToken)
+  nameWithType: BlobStorageUtils.DownloadStreamAsync(string, BlobContainerClient, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadStreamAsync(string, Azure.Storage.Blobs.BlobContainerClient, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Returns a live download result with content type, metadata and ETag. Caller disposes Content.
+  example: []
+  syntax:
+    content: public static Task<BlobDownloadStreamingResult> DownloadStreamAsync(string filePath, BlobContainerClient container, CancellationToken cancellationToken = default)
+    parameters:
+    - id: filePath
+      type: System.String
+    - id: container
+      type: Azure.Storage.Blobs.BlobContainerClient
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{Azure.Storage.Blobs.Models.BlobDownloadStreamingResult}
+    content.vb: Public Shared Function DownloadStreamAsync(filePath As String, container As BlobContainerClient, cancellationToken As CancellationToken = Nothing) As Task(Of BlobDownloadStreamingResult)
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadStreamAsync*
+  nameWithType.vb: BlobStorageUtils.DownloadStreamAsync(String, BlobContainerClient, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadStreamAsync(String, Azure.Storage.Blobs.BlobContainerClient, System.Threading.CancellationToken)
+  name.vb: DownloadStreamAsync(String, BlobContainerClient, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadToAsync(System.String,Azure.Storage.Blobs.BlobContainerClient,System.IO.Stream,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadToAsync(System.String,Azure.Storage.Blobs.BlobContainerClient,System.IO.Stream,System.Threading.CancellationToken)
+  id: DownloadToAsync(System.String,Azure.Storage.Blobs.BlobContainerClient,System.IO.Stream,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: DownloadToAsync(string, BlobContainerClient, Stream, CancellationToken)
+  nameWithType: BlobStorageUtils.DownloadToAsync(string, BlobContainerClient, Stream, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadToAsync(string, Azure.Storage.Blobs.BlobContainerClient, System.IO.Stream, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Downloads to a caller-owned writable stream with bounded transfer buffering.
+  example: []
+  syntax:
+    content: public static Task DownloadToAsync(string filePath, BlobContainerClient container, Stream destination, CancellationToken cancellationToken = default)
+    parameters:
+    - id: filePath
+      type: System.String
+    - id: container
+      type: Azure.Storage.Blobs.BlobContainerClient
+    - id: destination
+      type: System.IO.Stream
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Shared Function DownloadToAsync(filePath As String, container As BlobContainerClient, destination As Stream, cancellationToken As CancellationToken = Nothing) As Task
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadToAsync*
+  nameWithType.vb: BlobStorageUtils.DownloadToAsync(String, BlobContainerClient, Stream, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadToAsync(String, Azure.Storage.Blobs.BlobContainerClient, System.IO.Stream, System.Threading.CancellationToken)
+  name.vb: DownloadToAsync(String, BlobContainerClient, Stream, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadBytesAsync(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadBytesAsync(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  id: DownloadBytesAsync(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: DownloadBytesAsync(string, AzureStorageConfiguration, ILogger?, CancellationToken)
+  nameWithType: BlobStorageUtils.DownloadBytesAsync(string, AzureStorageConfiguration, ILogger?, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadBytesAsync(string, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, Microsoft.Extensions.Logging.ILogger?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Downloads at most 64 MiB. Streaming avoids full materialization.
+  example: []
+  syntax:
+    content: public static Task<byte[]> DownloadBytesAsync(string filePath, AzureStorageConfiguration config, ILogger? logger = null, CancellationToken cancellationToken = default)
+    parameters:
+    - id: filePath
+      type: System.String
+    - id: config
+      type: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.Byte[]}
+    content.vb: Public Shared Function DownloadBytesAsync(filePath As String, config As AzureStorageConfiguration, logger As ILogger = Nothing, cancellationToken As CancellationToken = Nothing) As Task(Of Byte())
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadBytesAsync*
+  nameWithType.vb: BlobStorageUtils.DownloadBytesAsync(String, AzureStorageConfiguration, ILogger, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadBytesAsync(String, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, Microsoft.Extensions.Logging.ILogger, System.Threading.CancellationToken)
+  name.vb: DownloadBytesAsync(String, AzureStorageConfiguration, ILogger, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync(System.String,Azure.Storage.Blobs.BlobContainerClient,System.Nullable{Azure.ETag},System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync(System.String,Azure.Storage.Blobs.BlobContainerClient,System.Nullable{Azure.ETag},System.Threading.CancellationToken)
+  id: DeleteAsync(System.String,Azure.Storage.Blobs.BlobContainerClient,System.Nullable{Azure.ETag},System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: DeleteAsync(string, BlobContainerClient, ETag?, CancellationToken)
+  nameWithType: BlobStorageUtils.DeleteAsync(string, BlobContainerClient, ETag?, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync(string, Azure.Storage.Blobs.BlobContainerClient, Azure.ETag?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Deletes only the named blob; an optional ETag prevents deleting a concurrent replacement.
+  example: []
+  syntax:
+    content: public static Task<bool> DeleteAsync(string filePath, BlobContainerClient container, ETag? expectedETag = null, CancellationToken cancellationToken = default)
+    parameters:
+    - id: filePath
+      type: System.String
+    - id: container
+      type: Azure.Storage.Blobs.BlobContainerClient
+    - id: expectedETag
+      type: System.Nullable{Azure.ETag}
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.Boolean}
+    content.vb: Public Shared Function DeleteAsync(filePath As String, container As BlobContainerClient, expectedETag As ETag? = Nothing, cancellationToken As CancellationToken = Nothing) As Task(Of Boolean)
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync*
+  nameWithType.vb: BlobStorageUtils.DeleteAsync(String, BlobContainerClient, ETag?, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync(String, Azure.Storage.Blobs.BlobContainerClient, Azure.ETag?, System.Threading.CancellationToken)
+  name.vb: DeleteAsync(String, BlobContainerClient, ETag?, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  id: DeleteAsync(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: DeleteAsync(string, AzureStorageConfiguration, ILogger?, CancellationToken)
+  nameWithType: BlobStorageUtils.DeleteAsync(string, AzureStorageConfiguration, ILogger?, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync(string, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, Microsoft.Extensions.Logging.ILogger?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Legacy configuration delete adapter.
+  example: []
+  syntax:
+    content: public static Task<bool> DeleteAsync(string filePath, AzureStorageConfiguration config, ILogger? logger = null, CancellationToken cancellationToken = default)
+    parameters:
+    - id: filePath
+      type: System.String
+    - id: config
+      type: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.Boolean}
+    content.vb: Public Shared Function DeleteAsync(filePath As String, config As AzureStorageConfiguration, logger As ILogger = Nothing, cancellationToken As CancellationToken = Nothing) As Task(Of Boolean)
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync*
+  nameWithType.vb: BlobStorageUtils.DeleteAsync(String, AzureStorageConfiguration, ILogger, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync(String, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, Microsoft.Extensions.Logging.ILogger, System.Threading.CancellationToken)
+  name.vb: DeleteAsync(String, AzureStorageConfiguration, ILogger, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ExistsAsync(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ExistsAsync(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.Threading.CancellationToken)
+  id: ExistsAsync(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: ExistsAsync(string, AzureStorageConfiguration, CancellationToken)
+  nameWithType: BlobStorageUtils.ExistsAsync(string, AzureStorageConfiguration, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ExistsAsync(string, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Checks existence without creating or changing a container.
+  example: []
+  syntax:
+    content: public static Task<bool> ExistsAsync(string filePath, AzureStorageConfiguration config, CancellationToken cancellationToken = default)
+    parameters:
+    - id: filePath
+      type: System.String
+    - id: config
+      type: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.Boolean}
+    content.vb: Public Shared Function ExistsAsync(filePath As String, config As AzureStorageConfiguration, cancellationToken As CancellationToken = Nothing) As Task(Of Boolean)
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ExistsAsync*
+  nameWithType.vb: BlobStorageUtils.ExistsAsync(String, AzureStorageConfiguration, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ExistsAsync(String, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, System.Threading.CancellationToken)
+  name.vb: ExistsAsync(String, AzureStorageConfiguration, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListBlobsAsync(Azure.Storage.Blobs.BlobContainerClient,System.String,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListBlobsAsync(Azure.Storage.Blobs.BlobContainerClient,System.String,System.Threading.CancellationToken)
+  id: ListBlobsAsync(Azure.Storage.Blobs.BlobContainerClient,System.String,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: ListBlobsAsync(BlobContainerClient, string?, CancellationToken)
+  nameWithType: BlobStorageUtils.ListBlobsAsync(BlobContainerClient, string?, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListBlobsAsync(Azure.Storage.Blobs.BlobContainerClient, string?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Streams listing across native pages. Empty/slash-only folders select the container root.
+  example: []
+  syntax:
+    content: public static IAsyncEnumerable<BlobItem> ListBlobsAsync(BlobContainerClient container, string? folder = null, CancellationToken cancellationToken = default)
+    parameters:
+    - id: container
+      type: Azure.Storage.Blobs.BlobContainerClient
+    - id: folder
+      type: System.String
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Collections.Generic.IAsyncEnumerable{Azure.Storage.Blobs.Models.BlobItem}
+    content.vb: Public Shared Function ListBlobsAsync(container As BlobContainerClient, folder As String = Nothing, cancellationToken As CancellationToken = Nothing) As IAsyncEnumerable(Of BlobItem)
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListBlobsAsync*
+  nameWithType.vb: BlobStorageUtils.ListBlobsAsync(BlobContainerClient, String, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListBlobsAsync(Azure.Storage.Blobs.BlobContainerClient, String, System.Threading.CancellationToken)
+  name.vb: ListBlobsAsync(BlobContainerClient, String, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListFilesAsync(MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListFilesAsync(MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Threading.CancellationToken)
+  id: ListFilesAsync(MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.String,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: ListFilesAsync(AzureStorageConfiguration, string?, CancellationToken)
+  nameWithType: BlobStorageUtils.ListFilesAsync(AzureStorageConfiguration, string?, CancellationToken)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListFilesAsync(MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, string?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Materializes at most 10,000 names. Prefer ListBlobsAsync for large listings.
+  example: []
+  syntax:
+    content: public static Task<List<string>> ListFilesAsync(AzureStorageConfiguration config, string? folder = null, CancellationToken cancellationToken = default)
+    parameters:
+    - id: config
+      type: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+    - id: folder
+      type: System.String
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.List{System.String}}
+    content.vb: Public Shared Function ListFilesAsync(config As AzureStorageConfiguration, folder As String = Nothing, cancellationToken As CancellationToken = Nothing) As Task(Of List(Of String))
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListFilesAsync*
+  nameWithType.vb: BlobStorageUtils.ListFilesAsync(AzureStorageConfiguration, String, CancellationToken)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListFilesAsync(MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, String, System.Threading.CancellationToken)
+  name.vb: ListFilesAsync(AzureStorageConfiguration, String, CancellationToken)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl(System.String,Azure.Storage.Blobs.BlobContainerClient,System.Int32)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl(System.String,Azure.Storage.Blobs.BlobContainerClient,System.Int32)
+  id: GenerateSasUrl(System.String,Azure.Storage.Blobs.BlobContainerClient,System.Int32)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: GenerateSasUrl(string, BlobContainerClient, int)
+  nameWithType: BlobStorageUtils.GenerateSasUrl(string, BlobContainerClient, int)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl(string, Azure.Storage.Blobs.BlobContainerClient, int)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Creates a blob-scoped HTTPS read SAS valid for 1 to 60 minutes; no account request occurs.
+  example: []
+  syntax:
+    content: public static string GenerateSasUrl(string filePath, BlobContainerClient container, int minutesValid = 30)
+    parameters:
+    - id: filePath
+      type: System.String
+    - id: container
+      type: Azure.Storage.Blobs.BlobContainerClient
+    - id: minutesValid
+      type: System.Int32
+    return:
+      type: System.String
+    content.vb: Public Shared Function GenerateSasUrl(filePath As String, container As BlobContainerClient, minutesValid As Integer = 30) As String
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl*
+  nameWithType.vb: BlobStorageUtils.GenerateSasUrl(String, BlobContainerClient, Integer)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl(String, Azure.Storage.Blobs.BlobContainerClient, Integer)
+  name.vb: GenerateSasUrl(String, BlobContainerClient, Integer)
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.Int32)
+  commentId: M:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.Int32)
+  id: GenerateSasUrl(System.String,MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration,System.Int32)
+  parent: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  langs:
+  - csharp
+  - vb
+  name: GenerateSasUrl(string, AzureStorageConfiguration, int)
+  nameWithType: BlobStorageUtils.GenerateSasUrl(string, AzureStorageConfiguration, int)
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl(string, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, int)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+  namespace: MWTech.Dotnet.AzureStorage.Helpers
+  summary: Legacy configuration SAS adapter; never provisions a container.
+  example: []
+  syntax:
+    content: public static string GenerateSasUrl(string filePath, AzureStorageConfiguration config, int minutesValid = 30)
+    parameters:
+    - id: filePath
+      type: System.String
+    - id: config
+      type: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+    - id: minutesValid
+      type: System.Int32
+    return:
+      type: System.String
+    content.vb: Public Shared Function GenerateSasUrl(filePath As String, config As AzureStorageConfiguration, minutesValid As Integer = 30) As String
+  overload: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl*
+  nameWithType.vb: BlobStorageUtils.GenerateSasUrl(String, AzureStorageConfiguration, Integer)
+  fullName.vb: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl(String, MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration, Integer)
+  name.vb: GenerateSasUrl(String, AzureStorageConfiguration, Integer)
+references:
+- uid: MWTech.Dotnet.AzureStorage.Helpers
+  commentId: N:MWTech.Dotnet.AzureStorage.Helpers
+  isExternal: true
+  name: MWTech.Dotnet.AzureStorage.Helpers
+  nameWithType: MWTech.Dotnet.AzureStorage.Helpers
+  fullName: MWTech.Dotnet.AzureStorage.Helpers
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage
+    name: AzureStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers
+    name: Helpers
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage
+    name: AzureStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers
+    name: Helpers
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateRandomName*
+  commentId: Overload:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateRandomName
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.html#MWTech_Dotnet_AzureStorage_Helpers_BlobStorageUtils_GenerateRandomName_System_String_
+  name: GenerateRandomName
+  nameWithType: BlobStorageUtils.GenerateRandomName
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateRandomName
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.EnsureContainerAsync*
+  commentId: Overload:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.EnsureContainerAsync
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.html#MWTech_Dotnet_AzureStorage_Helpers_BlobStorageUtils_EnsureContainerAsync_Azure_Storage_Blobs_BlobContainerClient_Azure_Storage_Blobs_Models_PublicAccessType_System_Threading_CancellationToken_
+  name: EnsureContainerAsync
+  nameWithType: BlobStorageUtils.EnsureContainerAsync
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.EnsureContainerAsync
+- uid: Azure.Storage.Blobs.BlobContainerClient
+  commentId: T:Azure.Storage.Blobs.BlobContainerClient
+  parent: Azure.Storage.Blobs
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs.blobcontainerclient
+  name: BlobContainerClient
+  nameWithType: BlobContainerClient
+  fullName: Azure.Storage.Blobs.BlobContainerClient
+- uid: Azure.Storage.Blobs.Models.PublicAccessType
+  commentId: T:Azure.Storage.Blobs.Models.PublicAccessType
+  parent: Azure.Storage.Blobs.Models
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs.models.publicaccesstype
+  name: PublicAccessType
+  nameWithType: PublicAccessType
+  fullName: Azure.Storage.Blobs.Models.PublicAccessType
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading.Tasks.Task{Azure.Response{Azure.Storage.Blobs.Models.BlobContainerInfo}}
+  commentId: T:System.Threading.Tasks.Task{Azure.Response{Azure.Storage.Blobs.Models.BlobContainerInfo}}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<Response<BlobContainerInfo>>
+  nameWithType: Task<Response<BlobContainerInfo>>
+  fullName: System.Threading.Tasks.Task<Azure.Response<Azure.Storage.Blobs.Models.BlobContainerInfo>>
+  nameWithType.vb: Task(Of Response(Of BlobContainerInfo))
+  fullName.vb: System.Threading.Tasks.Task(Of Azure.Response(Of Azure.Storage.Blobs.Models.BlobContainerInfo))
+  name.vb: Task(Of Response(Of BlobContainerInfo))
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: Azure.Response`1
+    name: Response
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.response-1
+  - name: <
+  - uid: Azure.Storage.Blobs.Models.BlobContainerInfo
+    name: BlobContainerInfo
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs.models.blobcontainerinfo
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Azure.Response`1
+    name: Response
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.response-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Azure.Storage.Blobs.Models.BlobContainerInfo
+    name: BlobContainerInfo
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs.models.blobcontainerinfo
+  - name: )
+  - name: )
+- uid: Azure.Storage.Blobs
+  commentId: N:Azure.Storage.Blobs
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/azure
+  name: Azure.Storage.Blobs
+  nameWithType: Azure.Storage.Blobs
+  fullName: Azure.Storage.Blobs
+  spec.csharp:
+  - uid: Azure
+    name: Azure
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure
+  - name: .
+  - uid: Azure.Storage
+    name: Storage
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage
+  - name: .
+  - uid: Azure.Storage.Blobs
+    name: Blobs
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs
+  spec.vb:
+  - uid: Azure
+    name: Azure
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure
+  - name: .
+  - uid: Azure.Storage
+    name: Storage
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage
+  - name: .
+  - uid: Azure.Storage.Blobs
+    name: Blobs
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs
+- uid: Azure.Storage.Blobs.Models
+  commentId: N:Azure.Storage.Blobs.Models
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/azure
+  name: Azure.Storage.Blobs.Models
+  nameWithType: Azure.Storage.Blobs.Models
+  fullName: Azure.Storage.Blobs.Models
+  spec.csharp:
+  - uid: Azure
+    name: Azure
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure
+  - name: .
+  - uid: Azure.Storage
+    name: Storage
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage
+  - name: .
+  - uid: Azure.Storage.Blobs
+    name: Blobs
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs
+  - name: .
+  - uid: Azure.Storage.Blobs.Models
+    name: Models
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs.models
+  spec.vb:
+  - uid: Azure
+    name: Azure
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure
+  - name: .
+  - uid: Azure.Storage
+    name: Storage
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage
+  - name: .
+  - uid: Azure.Storage.Blobs
+    name: Blobs
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs
+  - name: .
+  - uid: Azure.Storage.Blobs.Models
+    name: Models
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs.models
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync*
+  commentId: Overload:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.html#MWTech_Dotnet_AzureStorage_Helpers_BlobStorageUtils_UploadStreamAsync_System_IO_Stream_System_String_Azure_Storage_Blobs_BlobContainerClient_System_String_System_Boolean_System_Boolean_System_String_System_Collections_Generic_IDictionary_System_String_System_String__System_Nullable_Azure_ETag__System_Threading_CancellationToken_
+  name: UploadStreamAsync
+  nameWithType: BlobStorageUtils.UploadStreamAsync
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadStreamAsync
+- uid: System.IO.Stream
+  commentId: T:System.IO.Stream
+  parent: System.IO
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.io.stream
+  name: Stream
+  nameWithType: Stream
+  fullName: System.IO.Stream
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.Collections.Generic.IDictionary{System.String,System.String}
+  commentId: T:System.Collections.Generic.IDictionary{System.String,System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IDictionary`2
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2
+  name: IDictionary<string, string>
+  nameWithType: IDictionary<string, string>
+  fullName: System.Collections.Generic.IDictionary<string, string>
+  nameWithType.vb: IDictionary(Of String, String)
+  fullName.vb: System.Collections.Generic.IDictionary(Of String, String)
+  name.vb: IDictionary(Of String, String)
+  spec.csharp:
+  - uid: System.Collections.Generic.IDictionary`2
+    name: IDictionary
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IDictionary`2
+    name: IDictionary
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Nullable{Azure.ETag}
+  commentId: T:System.Nullable{Azure.ETag}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/azure.etag
+  name: ETag?
+  nameWithType: ETag?
+  fullName: Azure.ETag?
+  spec.csharp:
+  - uid: Azure.ETag
+    name: ETag
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.etag
+  - name: '?'
+  spec.vb:
+  - uid: Azure.ETag
+    name: ETag
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.etag
+  - name: '?'
+- uid: System.Threading.Tasks.Task{System.String}
+  commentId: T:System.Threading.Tasks.Task{System.String}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<string>
+  nameWithType: Task<string>
+  fullName: System.Threading.Tasks.Task<string>
+  nameWithType.vb: Task(Of String)
+  fullName.vb: System.Threading.Tasks.Task(Of String)
+  name.vb: Task(Of String)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.IO
+  commentId: N:System.IO
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.IO
+  nameWithType: System.IO
+  fullName: System.IO
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.IO
+    name: IO
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.io
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.IO
+    name: IO
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.io
+- uid: System.Collections.Generic.IDictionary`2
+  commentId: T:System.Collections.Generic.IDictionary`2
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2
+  name: IDictionary<TKey, TValue>
+  nameWithType: IDictionary<TKey, TValue>
+  fullName: System.Collections.Generic.IDictionary<TKey, TValue>
+  nameWithType.vb: IDictionary(Of TKey, TValue)
+  fullName.vb: System.Collections.Generic.IDictionary(Of TKey, TValue)
+  name.vb: IDictionary(Of TKey, TValue)
+  spec.csharp:
+  - uid: System.Collections.Generic.IDictionary`2
+    name: IDictionary
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2
+  - name: <
+  - name: TKey
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IDictionary`2
+    name: IDictionary
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TKey
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+  commentId: T:MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+  parent: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration.html
+  name: AzureStorageConfiguration
+  nameWithType: AzureStorageConfiguration
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+- uid: Microsoft.Extensions.Logging.ILogger
+  commentId: T:Microsoft.Extensions.Logging.ILogger
+  parent: Microsoft.Extensions.Logging
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging.ilogger
+  name: ILogger
+  nameWithType: ILogger
+  fullName: Microsoft.Extensions.Logging.ILogger
+- uid: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  commentId: N:MWTech.Dotnet.AzureStorage.Helpers.Configs
+  isExternal: true
+  name: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  nameWithType: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage
+    name: AzureStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers.Configs
+    name: Configs
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage
+    name: AzureStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers.Configs
+    name: Configs
+    isExternal: true
+- uid: Microsoft.Extensions.Logging
+  commentId: N:Microsoft.Extensions.Logging
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Extensions.Logging
+  nameWithType: Microsoft.Extensions.Logging
+  fullName: Microsoft.Extensions.Logging
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.Logging
+    name: Logging
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.Logging
+    name: Logging
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync*
+  commentId: Overload:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.html#MWTech_Dotnet_AzureStorage_Helpers_BlobStorageUtils_UploadBytesAsync_System_Byte___System_String_MWTech_Dotnet_AzureStorage_Helpers_Configs_AzureStorageConfiguration_System_String_System_Boolean_System_Boolean_Microsoft_Extensions_Logging_ILogger_System_Threading_CancellationToken_
+  name: UploadBytesAsync
+  nameWithType: BlobStorageUtils.UploadBytesAsync
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBytesAsync
+- uid: System.Byte[]
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.byte
+  name: byte[]
+  nameWithType: byte[]
+  fullName: byte[]
+  nameWithType.vb: Byte()
+  fullName.vb: Byte()
+  name.vb: Byte()
+  spec.csharp:
+  - uid: System.Byte
+    name: byte
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.Byte
+    name: Byte
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async*
+  commentId: Overload:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.html#MWTech_Dotnet_AzureStorage_Helpers_BlobStorageUtils_UploadBase64Async_System_String_System_String_MWTech_Dotnet_AzureStorage_Helpers_Configs_AzureStorageConfiguration_System_String_System_Boolean_System_Boolean_Microsoft_Extensions_Logging_ILogger_System_Threading_CancellationToken_
+  name: UploadBase64Async
+  nameWithType: BlobStorageUtils.UploadBase64Async
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.UploadBase64Async
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadStreamAsync*
+  commentId: Overload:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadStreamAsync
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.html#MWTech_Dotnet_AzureStorage_Helpers_BlobStorageUtils_DownloadStreamAsync_System_String_Azure_Storage_Blobs_BlobContainerClient_System_Threading_CancellationToken_
+  name: DownloadStreamAsync
+  nameWithType: BlobStorageUtils.DownloadStreamAsync
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadStreamAsync
+- uid: System.Threading.Tasks.Task{Azure.Storage.Blobs.Models.BlobDownloadStreamingResult}
+  commentId: T:System.Threading.Tasks.Task{Azure.Storage.Blobs.Models.BlobDownloadStreamingResult}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<BlobDownloadStreamingResult>
+  nameWithType: Task<BlobDownloadStreamingResult>
+  fullName: System.Threading.Tasks.Task<Azure.Storage.Blobs.Models.BlobDownloadStreamingResult>
+  nameWithType.vb: Task(Of BlobDownloadStreamingResult)
+  fullName.vb: System.Threading.Tasks.Task(Of Azure.Storage.Blobs.Models.BlobDownloadStreamingResult)
+  name.vb: Task(Of BlobDownloadStreamingResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: Azure.Storage.Blobs.Models.BlobDownloadStreamingResult
+    name: BlobDownloadStreamingResult
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs.models.blobdownloadstreamingresult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Azure.Storage.Blobs.Models.BlobDownloadStreamingResult
+    name: BlobDownloadStreamingResult
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs.models.blobdownloadstreamingresult
+  - name: )
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadToAsync*
+  commentId: Overload:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadToAsync
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.html#MWTech_Dotnet_AzureStorage_Helpers_BlobStorageUtils_DownloadToAsync_System_String_Azure_Storage_Blobs_BlobContainerClient_System_IO_Stream_System_Threading_CancellationToken_
+  name: DownloadToAsync
+  nameWithType: BlobStorageUtils.DownloadToAsync
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadToAsync
+- uid: System.Threading.Tasks.Task
+  commentId: T:System.Threading.Tasks.Task
+  parent: System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task
+  name: Task
+  nameWithType: Task
+  fullName: System.Threading.Tasks.Task
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadBytesAsync*
+  commentId: Overload:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadBytesAsync
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.html#MWTech_Dotnet_AzureStorage_Helpers_BlobStorageUtils_DownloadBytesAsync_System_String_MWTech_Dotnet_AzureStorage_Helpers_Configs_AzureStorageConfiguration_Microsoft_Extensions_Logging_ILogger_System_Threading_CancellationToken_
+  name: DownloadBytesAsync
+  nameWithType: BlobStorageUtils.DownloadBytesAsync
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DownloadBytesAsync
+- uid: System.Threading.Tasks.Task{System.Byte[]}
+  commentId: T:System.Threading.Tasks.Task{System.Byte[]}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<byte[]>
+  nameWithType: Task<byte[]>
+  fullName: System.Threading.Tasks.Task<byte[]>
+  nameWithType.vb: Task(Of Byte())
+  fullName.vb: System.Threading.Tasks.Task(Of Byte())
+  name.vb: Task(Of Byte())
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Byte
+    name: byte
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: '['
+  - name: ']'
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Byte
+    name: Byte
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: (
+  - name: )
+  - name: )
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync*
+  commentId: Overload:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.html#MWTech_Dotnet_AzureStorage_Helpers_BlobStorageUtils_DeleteAsync_System_String_Azure_Storage_Blobs_BlobContainerClient_System_Nullable_Azure_ETag__System_Threading_CancellationToken_
+  name: DeleteAsync
+  nameWithType: BlobStorageUtils.DeleteAsync
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.DeleteAsync
+- uid: System.Threading.Tasks.Task{System.Boolean}
+  commentId: T:System.Threading.Tasks.Task{System.Boolean}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<bool>
+  nameWithType: Task<bool>
+  fullName: System.Threading.Tasks.Task<bool>
+  nameWithType.vb: Task(Of Boolean)
+  fullName.vb: System.Threading.Tasks.Task(Of Boolean)
+  name.vb: Task(Of Boolean)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ExistsAsync*
+  commentId: Overload:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ExistsAsync
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.html#MWTech_Dotnet_AzureStorage_Helpers_BlobStorageUtils_ExistsAsync_System_String_MWTech_Dotnet_AzureStorage_Helpers_Configs_AzureStorageConfiguration_System_Threading_CancellationToken_
+  name: ExistsAsync
+  nameWithType: BlobStorageUtils.ExistsAsync
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ExistsAsync
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListBlobsAsync*
+  commentId: Overload:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListBlobsAsync
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.html#MWTech_Dotnet_AzureStorage_Helpers_BlobStorageUtils_ListBlobsAsync_Azure_Storage_Blobs_BlobContainerClient_System_String_System_Threading_CancellationToken_
+  name: ListBlobsAsync
+  nameWithType: BlobStorageUtils.ListBlobsAsync
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListBlobsAsync
+- uid: System.Collections.Generic.IAsyncEnumerable{Azure.Storage.Blobs.Models.BlobItem}
+  commentId: T:System.Collections.Generic.IAsyncEnumerable{Azure.Storage.Blobs.Models.BlobItem}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IAsyncEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1
+  name: IAsyncEnumerable<BlobItem>
+  nameWithType: IAsyncEnumerable<BlobItem>
+  fullName: System.Collections.Generic.IAsyncEnumerable<Azure.Storage.Blobs.Models.BlobItem>
+  nameWithType.vb: IAsyncEnumerable(Of BlobItem)
+  fullName.vb: System.Collections.Generic.IAsyncEnumerable(Of Azure.Storage.Blobs.Models.BlobItem)
+  name.vb: IAsyncEnumerable(Of BlobItem)
+  spec.csharp:
+  - uid: System.Collections.Generic.IAsyncEnumerable`1
+    name: IAsyncEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1
+  - name: <
+  - uid: Azure.Storage.Blobs.Models.BlobItem
+    name: BlobItem
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs.models.blobitem
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IAsyncEnumerable`1
+    name: IAsyncEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Azure.Storage.Blobs.Models.BlobItem
+    name: BlobItem
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs.models.blobitem
+  - name: )
+- uid: System.Collections.Generic.IAsyncEnumerable`1
+  commentId: T:System.Collections.Generic.IAsyncEnumerable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1
+  name: IAsyncEnumerable<T>
+  nameWithType: IAsyncEnumerable<T>
+  fullName: System.Collections.Generic.IAsyncEnumerable<T>
+  nameWithType.vb: IAsyncEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IAsyncEnumerable(Of T)
+  name.vb: IAsyncEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IAsyncEnumerable`1
+    name: IAsyncEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IAsyncEnumerable`1
+    name: IAsyncEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListFilesAsync*
+  commentId: Overload:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListFilesAsync
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.html#MWTech_Dotnet_AzureStorage_Helpers_BlobStorageUtils_ListFilesAsync_MWTech_Dotnet_AzureStorage_Helpers_Configs_AzureStorageConfiguration_System_String_System_Threading_CancellationToken_
+  name: ListFilesAsync
+  nameWithType: BlobStorageUtils.ListFilesAsync
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.ListFilesAsync
+- uid: System.Threading.Tasks.Task{System.Collections.Generic.List{System.String}}
+  commentId: T:System.Threading.Tasks.Task{System.Collections.Generic.List{System.String}}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<List<string>>
+  nameWithType: Task<List<string>>
+  fullName: System.Threading.Tasks.Task<System.Collections.Generic.List<string>>
+  nameWithType.vb: Task(Of List(Of String))
+  fullName.vb: System.Threading.Tasks.Task(Of System.Collections.Generic.List(Of String))
+  name.vb: Task(Of List(Of String))
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  - name: )
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl*
+  commentId: Overload:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.html#MWTech_Dotnet_AzureStorage_Helpers_BlobStorageUtils_GenerateSasUrl_System_String_Azure_Storage_Blobs_BlobContainerClient_System_Int32_
+  name: GenerateSasUrl
+  nameWithType: BlobStorageUtils.GenerateSasUrl
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.GenerateSasUrl
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+shouldSkipMarkup: true

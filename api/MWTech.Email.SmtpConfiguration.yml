@@ -1,0 +1,732 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.SmtpConfiguration
+  commentId: T:MWTech.Email.SmtpConfiguration
+  id: SmtpConfiguration
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.SmtpConfiguration.#ctor(System.String,System.Int64,MWTech.Email.EmailAddress,System.String,System.Int32,MWTech.Email.SmtpTlsMode,System.String,MWTech.Email.EmailCredentialReference,System.Boolean,System.Boolean,System.Boolean,System.Boolean,MWTech.Email.EmailOperationLimits)
+  - MWTech.Email.SmtpConfiguration.AllowPartialRecipients
+  - MWTech.Email.SmtpConfiguration.Credential
+  - MWTech.Email.SmtpConfiguration.EncryptedUnauthenticatedRelay
+  - MWTech.Email.SmtpConfiguration.Hostname
+  - MWTech.Email.SmtpConfiguration.Port
+  - MWTech.Email.SmtpConfiguration.Provider
+  - MWTech.Email.SmtpConfiguration.TlsMode
+  - MWTech.Email.SmtpConfiguration.UseOAuth
+  - MWTech.Email.SmtpConfiguration.Username
+  langs:
+  - csharp
+  - vb
+  name: SmtpConfiguration
+  nameWithType: SmtpConfiguration
+  fullName: MWTech.Email.SmtpConfiguration
+  type: Class
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: 'public sealed class SmtpConfiguration : EmailConfigurationSnapshot'
+    content.vb: Public NotInheritable Class SmtpConfiguration Inherits EmailConfigurationSnapshot
+  inheritance:
+  - System.Object
+  - MWTech.Email.EmailConfigurationSnapshot
+  inheritedMembers:
+  - MWTech.Email.EmailConfigurationSnapshot.ToString
+  - MWTech.Email.EmailConfigurationSnapshot.ConfigurationId
+  - MWTech.Email.EmailConfigurationSnapshot.Version
+  - MWTech.Email.EmailConfigurationSnapshot.Sender
+  - MWTech.Email.EmailConfigurationSnapshot.Enabled
+  - MWTech.Email.EmailConfigurationSnapshot.Limits
+  - System.Object.GetType
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Email.SmtpConfiguration.#ctor(System.String,System.Int64,MWTech.Email.EmailAddress,System.String,System.Int32,MWTech.Email.SmtpTlsMode,System.String,MWTech.Email.EmailCredentialReference,System.Boolean,System.Boolean,System.Boolean,System.Boolean,MWTech.Email.EmailOperationLimits)
+  commentId: M:MWTech.Email.SmtpConfiguration.#ctor(System.String,System.Int64,MWTech.Email.EmailAddress,System.String,System.Int32,MWTech.Email.SmtpTlsMode,System.String,MWTech.Email.EmailCredentialReference,System.Boolean,System.Boolean,System.Boolean,System.Boolean,MWTech.Email.EmailOperationLimits)
+  id: '#ctor(System.String,System.Int64,MWTech.Email.EmailAddress,System.String,System.Int32,MWTech.Email.SmtpTlsMode,System.String,MWTech.Email.EmailCredentialReference,System.Boolean,System.Boolean,System.Boolean,System.Boolean,MWTech.Email.EmailOperationLimits)'
+  parent: MWTech.Email.SmtpConfiguration
+  langs:
+  - csharp
+  - vb
+  name: SmtpConfiguration(string, long, EmailAddress, string, int, SmtpTlsMode, string?, EmailCredentialReference?, bool, bool, bool, bool, EmailOperationLimits?)
+  nameWithType: SmtpConfiguration.SmtpConfiguration(string, long, EmailAddress, string, int, SmtpTlsMode, string?, EmailCredentialReference?, bool, bool, bool, bool, EmailOperationLimits?)
+  fullName: MWTech.Email.SmtpConfiguration.SmtpConfiguration(string, long, MWTech.Email.EmailAddress, string, int, MWTech.Email.SmtpTlsMode, string?, MWTech.Email.EmailCredentialReference?, bool, bool, bool, bool, MWTech.Email.EmailOperationLimits?)
+  type: Constructor
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public SmtpConfiguration(string configurationId, long version, EmailAddress sender, string hostname, int port, SmtpTlsMode tlsMode, string? username = null, EmailCredentialReference? credential = null, bool useOAuth = false, bool encryptedUnauthenticatedRelay = false, bool allowPartialRecipients = false, bool enabled = false, EmailOperationLimits? limits = null)
+    parameters:
+    - id: configurationId
+      type: System.String
+    - id: version
+      type: System.Int64
+    - id: sender
+      type: MWTech.Email.EmailAddress
+    - id: hostname
+      type: System.String
+    - id: port
+      type: System.Int32
+    - id: tlsMode
+      type: MWTech.Email.SmtpTlsMode
+    - id: username
+      type: System.String
+    - id: credential
+      type: MWTech.Email.EmailCredentialReference
+    - id: useOAuth
+      type: System.Boolean
+    - id: encryptedUnauthenticatedRelay
+      type: System.Boolean
+    - id: allowPartialRecipients
+      type: System.Boolean
+    - id: enabled
+      type: System.Boolean
+    - id: limits
+      type: MWTech.Email.EmailOperationLimits
+    content.vb: Public Sub New(configurationId As String, version As Long, sender As EmailAddress, hostname As String, port As Integer, tlsMode As SmtpTlsMode, username As String = Nothing, credential As EmailCredentialReference = Nothing, useOAuth As Boolean = False, encryptedUnauthenticatedRelay As Boolean = False, allowPartialRecipients As Boolean = False, enabled As Boolean = False, limits As EmailOperationLimits = Nothing)
+  overload: MWTech.Email.SmtpConfiguration.#ctor*
+  nameWithType.vb: SmtpConfiguration.New(String, Long, EmailAddress, String, Integer, SmtpTlsMode, String, EmailCredentialReference, Boolean, Boolean, Boolean, Boolean, EmailOperationLimits)
+  fullName.vb: MWTech.Email.SmtpConfiguration.New(String, Long, MWTech.Email.EmailAddress, String, Integer, MWTech.Email.SmtpTlsMode, String, MWTech.Email.EmailCredentialReference, Boolean, Boolean, Boolean, Boolean, MWTech.Email.EmailOperationLimits)
+  name.vb: New(String, Long, EmailAddress, String, Integer, SmtpTlsMode, String, EmailCredentialReference, Boolean, Boolean, Boolean, Boolean, EmailOperationLimits)
+- uid: MWTech.Email.SmtpConfiguration.Provider
+  commentId: P:MWTech.Email.SmtpConfiguration.Provider
+  id: Provider
+  parent: MWTech.Email.SmtpConfiguration
+  langs:
+  - csharp
+  - vb
+  name: Provider
+  nameWithType: SmtpConfiguration.Provider
+  fullName: MWTech.Email.SmtpConfiguration.Provider
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  example: []
+  syntax:
+    content: public override EmailProvider Provider { get; }
+    parameters: []
+    return:
+      type: MWTech.Email.EmailProvider
+    content.vb: Public Overrides ReadOnly Property Provider As EmailProvider
+  overridden: MWTech.Email.EmailConfigurationSnapshot.Provider
+  overload: MWTech.Email.SmtpConfiguration.Provider*
+- uid: MWTech.Email.SmtpConfiguration.Hostname
+  commentId: P:MWTech.Email.SmtpConfiguration.Hostname
+  id: Hostname
+  parent: MWTech.Email.SmtpConfiguration
+  langs:
+  - csharp
+  - vb
+  name: Hostname
+  nameWithType: SmtpConfiguration.Hostname
+  fullName: MWTech.Email.SmtpConfiguration.Hostname
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public string Hostname { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property Hostname As String
+  overload: MWTech.Email.SmtpConfiguration.Hostname*
+- uid: MWTech.Email.SmtpConfiguration.Port
+  commentId: P:MWTech.Email.SmtpConfiguration.Port
+  id: Port
+  parent: MWTech.Email.SmtpConfiguration
+  langs:
+  - csharp
+  - vb
+  name: Port
+  nameWithType: SmtpConfiguration.Port
+  fullName: MWTech.Email.SmtpConfiguration.Port
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public int Port { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property Port As Integer
+  overload: MWTech.Email.SmtpConfiguration.Port*
+- uid: MWTech.Email.SmtpConfiguration.TlsMode
+  commentId: P:MWTech.Email.SmtpConfiguration.TlsMode
+  id: TlsMode
+  parent: MWTech.Email.SmtpConfiguration
+  langs:
+  - csharp
+  - vb
+  name: TlsMode
+  nameWithType: SmtpConfiguration.TlsMode
+  fullName: MWTech.Email.SmtpConfiguration.TlsMode
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public SmtpTlsMode TlsMode { get; }
+    parameters: []
+    return:
+      type: MWTech.Email.SmtpTlsMode
+    content.vb: Public ReadOnly Property TlsMode As SmtpTlsMode
+  overload: MWTech.Email.SmtpConfiguration.TlsMode*
+- uid: MWTech.Email.SmtpConfiguration.Username
+  commentId: P:MWTech.Email.SmtpConfiguration.Username
+  id: Username
+  parent: MWTech.Email.SmtpConfiguration
+  langs:
+  - csharp
+  - vb
+  name: Username
+  nameWithType: SmtpConfiguration.Username
+  fullName: MWTech.Email.SmtpConfiguration.Username
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public string? Username { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property Username As String
+  overload: MWTech.Email.SmtpConfiguration.Username*
+- uid: MWTech.Email.SmtpConfiguration.Credential
+  commentId: P:MWTech.Email.SmtpConfiguration.Credential
+  id: Credential
+  parent: MWTech.Email.SmtpConfiguration
+  langs:
+  - csharp
+  - vb
+  name: Credential
+  nameWithType: SmtpConfiguration.Credential
+  fullName: MWTech.Email.SmtpConfiguration.Credential
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public EmailCredentialReference? Credential { get; }
+    parameters: []
+    return:
+      type: MWTech.Email.EmailCredentialReference
+    content.vb: Public ReadOnly Property Credential As EmailCredentialReference
+  overload: MWTech.Email.SmtpConfiguration.Credential*
+- uid: MWTech.Email.SmtpConfiguration.UseOAuth
+  commentId: P:MWTech.Email.SmtpConfiguration.UseOAuth
+  id: UseOAuth
+  parent: MWTech.Email.SmtpConfiguration
+  langs:
+  - csharp
+  - vb
+  name: UseOAuth
+  nameWithType: SmtpConfiguration.UseOAuth
+  fullName: MWTech.Email.SmtpConfiguration.UseOAuth
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public bool UseOAuth { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property UseOAuth As Boolean
+  overload: MWTech.Email.SmtpConfiguration.UseOAuth*
+- uid: MWTech.Email.SmtpConfiguration.EncryptedUnauthenticatedRelay
+  commentId: P:MWTech.Email.SmtpConfiguration.EncryptedUnauthenticatedRelay
+  id: EncryptedUnauthenticatedRelay
+  parent: MWTech.Email.SmtpConfiguration
+  langs:
+  - csharp
+  - vb
+  name: EncryptedUnauthenticatedRelay
+  nameWithType: SmtpConfiguration.EncryptedUnauthenticatedRelay
+  fullName: MWTech.Email.SmtpConfiguration.EncryptedUnauthenticatedRelay
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public bool EncryptedUnauthenticatedRelay { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property EncryptedUnauthenticatedRelay As Boolean
+  overload: MWTech.Email.SmtpConfiguration.EncryptedUnauthenticatedRelay*
+- uid: MWTech.Email.SmtpConfiguration.AllowPartialRecipients
+  commentId: P:MWTech.Email.SmtpConfiguration.AllowPartialRecipients
+  id: AllowPartialRecipients
+  parent: MWTech.Email.SmtpConfiguration
+  langs:
+  - csharp
+  - vb
+  name: AllowPartialRecipients
+  nameWithType: SmtpConfiguration.AllowPartialRecipients
+  fullName: MWTech.Email.SmtpConfiguration.AllowPartialRecipients
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public bool AllowPartialRecipients { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property AllowPartialRecipients As Boolean
+  overload: MWTech.Email.SmtpConfiguration.AllowPartialRecipients*
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: MWTech.Email.EmailConfigurationSnapshot
+  commentId: T:MWTech.Email.EmailConfigurationSnapshot
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html
+  name: EmailConfigurationSnapshot
+  nameWithType: EmailConfigurationSnapshot
+  fullName: MWTech.Email.EmailConfigurationSnapshot
+- uid: MWTech.Email.EmailConfigurationSnapshot.ToString
+  commentId: M:MWTech.Email.EmailConfigurationSnapshot.ToString
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_ToString
+  name: ToString()
+  nameWithType: EmailConfigurationSnapshot.ToString()
+  fullName: MWTech.Email.EmailConfigurationSnapshot.ToString()
+  spec.csharp:
+  - uid: MWTech.Email.EmailConfigurationSnapshot.ToString
+    name: ToString
+    isExternal: true
+    href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_ToString
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: MWTech.Email.EmailConfigurationSnapshot.ToString
+    name: ToString
+    isExternal: true
+    href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_ToString
+  - name: (
+  - name: )
+- uid: MWTech.Email.EmailConfigurationSnapshot.ConfigurationId
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.ConfigurationId
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_ConfigurationId
+  name: ConfigurationId
+  nameWithType: EmailConfigurationSnapshot.ConfigurationId
+  fullName: MWTech.Email.EmailConfigurationSnapshot.ConfigurationId
+- uid: MWTech.Email.EmailConfigurationSnapshot.Version
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Version
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Version
+  name: Version
+  nameWithType: EmailConfigurationSnapshot.Version
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Version
+- uid: MWTech.Email.EmailConfigurationSnapshot.Sender
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Sender
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Sender
+  name: Sender
+  nameWithType: EmailConfigurationSnapshot.Sender
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Sender
+- uid: MWTech.Email.EmailConfigurationSnapshot.Enabled
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Enabled
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Enabled
+  name: Enabled
+  nameWithType: EmailConfigurationSnapshot.Enabled
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Enabled
+- uid: MWTech.Email.EmailConfigurationSnapshot.Limits
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Limits
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Limits
+  name: Limits
+  nameWithType: EmailConfigurationSnapshot.Limits
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Limits
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Email.SmtpConfiguration.#ctor*
+  commentId: Overload:MWTech.Email.SmtpConfiguration.#ctor
+  isExternal: true
+  href: MWTech.Email.SmtpConfiguration.html#MWTech_Email_SmtpConfiguration__ctor_System_String_System_Int64_MWTech_Email_EmailAddress_System_String_System_Int32_MWTech_Email_SmtpTlsMode_System_String_MWTech_Email_EmailCredentialReference_System_Boolean_System_Boolean_System_Boolean_System_Boolean_MWTech_Email_EmailOperationLimits_
+  name: SmtpConfiguration
+  nameWithType: SmtpConfiguration.SmtpConfiguration
+  fullName: MWTech.Email.SmtpConfiguration.SmtpConfiguration
+  nameWithType.vb: SmtpConfiguration.New
+  fullName.vb: MWTech.Email.SmtpConfiguration.New
+  name.vb: New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Int64
+  commentId: T:System.Int64
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int64
+  name: long
+  nameWithType: long
+  fullName: long
+  nameWithType.vb: Long
+  fullName.vb: Long
+  name.vb: Long
+- uid: MWTech.Email.EmailAddress
+  commentId: T:MWTech.Email.EmailAddress
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailAddress.html
+  name: EmailAddress
+  nameWithType: EmailAddress
+  fullName: MWTech.Email.EmailAddress
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: MWTech.Email.SmtpTlsMode
+  commentId: T:MWTech.Email.SmtpTlsMode
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.SmtpTlsMode.html
+  name: SmtpTlsMode
+  nameWithType: SmtpTlsMode
+  fullName: MWTech.Email.SmtpTlsMode
+- uid: MWTech.Email.EmailCredentialReference
+  commentId: T:MWTech.Email.EmailCredentialReference
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailCredentialReference.html
+  name: EmailCredentialReference
+  nameWithType: EmailCredentialReference
+  fullName: MWTech.Email.EmailCredentialReference
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Email.EmailOperationLimits
+  commentId: T:MWTech.Email.EmailOperationLimits
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailOperationLimits.html
+  name: EmailOperationLimits
+  nameWithType: EmailOperationLimits
+  fullName: MWTech.Email.EmailOperationLimits
+- uid: MWTech.Email.EmailConfigurationSnapshot.Provider
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Provider
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Provider
+  name: Provider
+  nameWithType: EmailConfigurationSnapshot.Provider
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Provider
+- uid: MWTech.Email.SmtpConfiguration.Provider*
+  commentId: Overload:MWTech.Email.SmtpConfiguration.Provider
+  isExternal: true
+  href: MWTech.Email.SmtpConfiguration.html#MWTech_Email_SmtpConfiguration_Provider
+  name: Provider
+  nameWithType: SmtpConfiguration.Provider
+  fullName: MWTech.Email.SmtpConfiguration.Provider
+- uid: MWTech.Email.EmailProvider
+  commentId: T:MWTech.Email.EmailProvider
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailProvider.html
+  name: EmailProvider
+  nameWithType: EmailProvider
+  fullName: MWTech.Email.EmailProvider
+- uid: MWTech.Email.SmtpConfiguration.Hostname*
+  commentId: Overload:MWTech.Email.SmtpConfiguration.Hostname
+  isExternal: true
+  href: MWTech.Email.SmtpConfiguration.html#MWTech_Email_SmtpConfiguration_Hostname
+  name: Hostname
+  nameWithType: SmtpConfiguration.Hostname
+  fullName: MWTech.Email.SmtpConfiguration.Hostname
+- uid: MWTech.Email.SmtpConfiguration.Port*
+  commentId: Overload:MWTech.Email.SmtpConfiguration.Port
+  isExternal: true
+  href: MWTech.Email.SmtpConfiguration.html#MWTech_Email_SmtpConfiguration_Port
+  name: Port
+  nameWithType: SmtpConfiguration.Port
+  fullName: MWTech.Email.SmtpConfiguration.Port
+- uid: MWTech.Email.SmtpConfiguration.TlsMode*
+  commentId: Overload:MWTech.Email.SmtpConfiguration.TlsMode
+  isExternal: true
+  href: MWTech.Email.SmtpConfiguration.html#MWTech_Email_SmtpConfiguration_TlsMode
+  name: TlsMode
+  nameWithType: SmtpConfiguration.TlsMode
+  fullName: MWTech.Email.SmtpConfiguration.TlsMode
+- uid: MWTech.Email.SmtpConfiguration.Username*
+  commentId: Overload:MWTech.Email.SmtpConfiguration.Username
+  isExternal: true
+  href: MWTech.Email.SmtpConfiguration.html#MWTech_Email_SmtpConfiguration_Username
+  name: Username
+  nameWithType: SmtpConfiguration.Username
+  fullName: MWTech.Email.SmtpConfiguration.Username
+- uid: MWTech.Email.SmtpConfiguration.Credential*
+  commentId: Overload:MWTech.Email.SmtpConfiguration.Credential
+  isExternal: true
+  href: MWTech.Email.SmtpConfiguration.html#MWTech_Email_SmtpConfiguration_Credential
+  name: Credential
+  nameWithType: SmtpConfiguration.Credential
+  fullName: MWTech.Email.SmtpConfiguration.Credential
+- uid: MWTech.Email.SmtpConfiguration.UseOAuth*
+  commentId: Overload:MWTech.Email.SmtpConfiguration.UseOAuth
+  isExternal: true
+  href: MWTech.Email.SmtpConfiguration.html#MWTech_Email_SmtpConfiguration_UseOAuth
+  name: UseOAuth
+  nameWithType: SmtpConfiguration.UseOAuth
+  fullName: MWTech.Email.SmtpConfiguration.UseOAuth
+- uid: MWTech.Email.SmtpConfiguration.EncryptedUnauthenticatedRelay*
+  commentId: Overload:MWTech.Email.SmtpConfiguration.EncryptedUnauthenticatedRelay
+  isExternal: true
+  href: MWTech.Email.SmtpConfiguration.html#MWTech_Email_SmtpConfiguration_EncryptedUnauthenticatedRelay
+  name: EncryptedUnauthenticatedRelay
+  nameWithType: SmtpConfiguration.EncryptedUnauthenticatedRelay
+  fullName: MWTech.Email.SmtpConfiguration.EncryptedUnauthenticatedRelay
+- uid: MWTech.Email.SmtpConfiguration.AllowPartialRecipients*
+  commentId: Overload:MWTech.Email.SmtpConfiguration.AllowPartialRecipients
+  isExternal: true
+  href: MWTech.Email.SmtpConfiguration.html#MWTech_Email_SmtpConfiguration_AllowPartialRecipients
+  name: AllowPartialRecipients
+  nameWithType: SmtpConfiguration.AllowPartialRecipients
+  fullName: MWTech.Email.SmtpConfiguration.AllowPartialRecipients
+shouldSkipMarkup: true

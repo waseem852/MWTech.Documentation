@@ -1,0 +1,506 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions
+  commentId: T:MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions
+  id: SecurityMonitoringServiceCollectionExtensions
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddManagedSecurityMonitoring(Microsoft.Extensions.DependencyInjection.IServiceCollection,MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  - MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddSecurityMonitoring(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)
+  langs:
+  - csharp
+  - vb
+  name: SecurityMonitoringServiceCollectionExtensions
+  nameWithType: SecurityMonitoringServiceCollectionExtensions
+  fullName: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions
+  type: Class
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Registers built-in destinations, runtime secret resolution and the shared hosted publisher.
+  example: []
+  syntax:
+    content: public static class SecurityMonitoringServiceCollectionExtensions
+    content.vb: Public Module SecurityMonitoringServiceCollectionExtensions
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddSecurityMonitoring(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)
+  commentId: M:MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddSecurityMonitoring(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)
+  id: AddSecurityMonitoring(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)
+  isExtensionMethod: true
+  parent: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions
+  langs:
+  - csharp
+  - vb
+  name: AddSecurityMonitoring(IServiceCollection, IConfiguration)
+  nameWithType: SecurityMonitoringServiceCollectionExtensions.AddSecurityMonitoring(IServiceCollection, IConfiguration)
+  fullName: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddSecurityMonitoring(Microsoft.Extensions.DependencyInjection.IServiceCollection, Microsoft.Extensions.Configuration.IConfiguration)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Registers monitoring once per service collection, with configuration validated at host startup.
+  remarks: The host owns draining and disposal. Custom singleton providers/resolvers must bound I/O and honor cancellation. Enabled publication before host startup is rejected.
+  example: []
+  syntax:
+    content: public static IServiceCollection AddSecurityMonitoring(this IServiceCollection services, IConfiguration configuration)
+    parameters:
+    - id: services
+      type: Microsoft.Extensions.DependencyInjection.IServiceCollection
+      description: Service collection; register trusted custom destinations or a replacement secret resolver before this call.
+    - id: configuration
+      type: Microsoft.Extensions.Configuration.IConfiguration
+      description: Monitoring configuration section. Unknown keys fail binding; forwarding defaults to disabled.
+    return:
+      type: Microsoft.Extensions.DependencyInjection.IServiceCollection
+      description: The service collection for further registrations.
+    content.vb: Public Shared Function AddSecurityMonitoring(services As IServiceCollection, configuration As IConfiguration) As IServiceCollection
+  overload: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddSecurityMonitoring*
+  exceptions:
+  - type: System.ArgumentNullException
+    commentId: T:System.ArgumentNullException
+    description: Either argument is null.
+  - type: System.InvalidOperationException
+    commentId: T:System.InvalidOperationException
+    description: Monitoring is already registered in this service collection.
+  - type: Microsoft.Extensions.Options.OptionsValidationException
+    commentId: T:Microsoft.Extensions.Options.OptionsValidationException
+    description: Configuration binding or startup validation fails when options are evaluated.
+- uid: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddManagedSecurityMonitoring(Microsoft.Extensions.DependencyInjection.IServiceCollection,MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  commentId: M:MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddManagedSecurityMonitoring(Microsoft.Extensions.DependencyInjection.IServiceCollection,MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  id: AddManagedSecurityMonitoring(Microsoft.Extensions.DependencyInjection.IServiceCollection,MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  isExtensionMethod: true
+  parent: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions
+  langs:
+  - csharp
+  - vb
+  name: AddManagedSecurityMonitoring(IServiceCollection, ManagedSecurityMonitoringPolicy)
+  nameWithType: SecurityMonitoringServiceCollectionExtensions.AddManagedSecurityMonitoring(IServiceCollection, ManagedSecurityMonitoringPolicy)
+  fullName: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddManagedSecurityMonitoring(Microsoft.Extensions.DependencyInjection.IServiceCollection, MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Registers an inactive managed runtime with fixed deployment policy and no static options binding.
+  remarks: Register an optional trusted singleton <xref href="MWTech.SecurityMonitoring.IManagedSecurityCredentialResolver" data-throw-if-not-resolved="false"></xref> for authenticated HTTPS profiles.
+  example: []
+  syntax:
+    content: public static IServiceCollection AddManagedSecurityMonitoring(this IServiceCollection services, ManagedSecurityMonitoringPolicy policy)
+    parameters:
+    - id: services
+      type: Microsoft.Extensions.DependencyInjection.IServiceCollection
+    - id: policy
+      type: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+    return:
+      type: Microsoft.Extensions.DependencyInjection.IServiceCollection
+    content.vb: Public Shared Function AddManagedSecurityMonitoring(services As IServiceCollection, policy As ManagedSecurityMonitoringPolicy) As IServiceCollection
+  overload: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddManagedSecurityMonitoring*
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.ArgumentNullException
+  commentId: T:System.ArgumentNullException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.argumentnullexception
+  name: ArgumentNullException
+  nameWithType: ArgumentNullException
+  fullName: System.ArgumentNullException
+- uid: System.InvalidOperationException
+  commentId: T:System.InvalidOperationException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.invalidoperationexception
+  name: InvalidOperationException
+  nameWithType: InvalidOperationException
+  fullName: System.InvalidOperationException
+- uid: Microsoft.Extensions.Options.OptionsValidationException
+  commentId: T:Microsoft.Extensions.Options.OptionsValidationException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.options.optionsvalidationexception
+  name: OptionsValidationException
+  nameWithType: OptionsValidationException
+  fullName: Microsoft.Extensions.Options.OptionsValidationException
+- uid: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddSecurityMonitoring*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddSecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.html#MWTech_SecurityMonitoring_SecurityMonitoringServiceCollectionExtensions_AddSecurityMonitoring_Microsoft_Extensions_DependencyInjection_IServiceCollection_Microsoft_Extensions_Configuration_IConfiguration_
+  name: AddSecurityMonitoring
+  nameWithType: SecurityMonitoringServiceCollectionExtensions.AddSecurityMonitoring
+  fullName: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddSecurityMonitoring
+- uid: Microsoft.Extensions.DependencyInjection.IServiceCollection
+  commentId: T:Microsoft.Extensions.DependencyInjection.IServiceCollection
+  parent: Microsoft.Extensions.DependencyInjection
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.dependencyinjection.iservicecollection
+  name: IServiceCollection
+  nameWithType: IServiceCollection
+  fullName: Microsoft.Extensions.DependencyInjection.IServiceCollection
+- uid: Microsoft.Extensions.Configuration.IConfiguration
+  commentId: T:Microsoft.Extensions.Configuration.IConfiguration
+  parent: Microsoft.Extensions.Configuration
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.configuration.iconfiguration
+  name: IConfiguration
+  nameWithType: IConfiguration
+  fullName: Microsoft.Extensions.Configuration.IConfiguration
+- uid: Microsoft.Extensions.DependencyInjection
+  commentId: N:Microsoft.Extensions.DependencyInjection
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Extensions.DependencyInjection
+  nameWithType: Microsoft.Extensions.DependencyInjection
+  fullName: Microsoft.Extensions.DependencyInjection
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.DependencyInjection
+    name: DependencyInjection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.dependencyinjection
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.DependencyInjection
+    name: DependencyInjection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.dependencyinjection
+- uid: Microsoft.Extensions.Configuration
+  commentId: N:Microsoft.Extensions.Configuration
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Extensions.Configuration
+  nameWithType: Microsoft.Extensions.Configuration
+  fullName: Microsoft.Extensions.Configuration
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.Configuration
+    name: Configuration
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.configuration
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.Configuration
+    name: Configuration
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.configuration
+- uid: MWTech.SecurityMonitoring.IManagedSecurityCredentialResolver
+  commentId: T:MWTech.SecurityMonitoring.IManagedSecurityCredentialResolver
+  isExternal: true
+  href: MWTech.SecurityMonitoring.IManagedSecurityCredentialResolver.html
+  name: IManagedSecurityCredentialResolver
+  nameWithType: IManagedSecurityCredentialResolver
+  fullName: MWTech.SecurityMonitoring.IManagedSecurityCredentialResolver
+- uid: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddManagedSecurityMonitoring*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddManagedSecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.html#MWTech_SecurityMonitoring_SecurityMonitoringServiceCollectionExtensions_AddManagedSecurityMonitoring_Microsoft_Extensions_DependencyInjection_IServiceCollection_MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_
+  name: AddManagedSecurityMonitoring
+  nameWithType: SecurityMonitoringServiceCollectionExtensions.AddManagedSecurityMonitoring
+  fullName: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions.AddManagedSecurityMonitoring
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  commentId: T:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html
+  name: ManagedSecurityMonitoringPolicy
+  nameWithType: ManagedSecurityMonitoringPolicy
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+shouldSkipMarkup: true

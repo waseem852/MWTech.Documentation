@@ -1,0 +1,204 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.EmailOutcome
+  commentId: T:MWTech.Email.EmailOutcome
+  id: EmailOutcome
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.EmailOutcome.AcceptanceUnknown
+  - MWTech.Email.EmailOutcome.Accepted
+  - MWTech.Email.EmailOutcome.CancelledBeforeDispatch
+  - MWTech.Email.EmailOutcome.FailedBeforeAcceptance
+  - MWTech.Email.EmailOutcome.NotAttempted
+  - MWTech.Email.EmailOutcome.PartiallyAccepted
+  - MWTech.Email.EmailOutcome.Rejected
+  - MWTech.Email.EmailOutcome.ValidationRejected
+  langs:
+  - csharp
+  - vb
+  name: EmailOutcome
+  nameWithType: EmailOutcome
+  fullName: MWTech.Email.EmailOutcome
+  type: Enum
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public enum EmailOutcome
+    content.vb: Public Enum EmailOutcome
+- uid: MWTech.Email.EmailOutcome.ValidationRejected
+  commentId: F:MWTech.Email.EmailOutcome.ValidationRejected
+  id: ValidationRejected
+  parent: MWTech.Email.EmailOutcome
+  langs:
+  - csharp
+  - vb
+  name: ValidationRejected
+  nameWithType: EmailOutcome.ValidationRejected
+  fullName: MWTech.Email.EmailOutcome.ValidationRejected
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: ValidationRejected = 0
+    return:
+      type: MWTech.Email.EmailOutcome
+- uid: MWTech.Email.EmailOutcome.NotAttempted
+  commentId: F:MWTech.Email.EmailOutcome.NotAttempted
+  id: NotAttempted
+  parent: MWTech.Email.EmailOutcome
+  langs:
+  - csharp
+  - vb
+  name: NotAttempted
+  nameWithType: EmailOutcome.NotAttempted
+  fullName: MWTech.Email.EmailOutcome.NotAttempted
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: NotAttempted = 1
+    return:
+      type: MWTech.Email.EmailOutcome
+- uid: MWTech.Email.EmailOutcome.FailedBeforeAcceptance
+  commentId: F:MWTech.Email.EmailOutcome.FailedBeforeAcceptance
+  id: FailedBeforeAcceptance
+  parent: MWTech.Email.EmailOutcome
+  langs:
+  - csharp
+  - vb
+  name: FailedBeforeAcceptance
+  nameWithType: EmailOutcome.FailedBeforeAcceptance
+  fullName: MWTech.Email.EmailOutcome.FailedBeforeAcceptance
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: FailedBeforeAcceptance = 2
+    return:
+      type: MWTech.Email.EmailOutcome
+- uid: MWTech.Email.EmailOutcome.Rejected
+  commentId: F:MWTech.Email.EmailOutcome.Rejected
+  id: Rejected
+  parent: MWTech.Email.EmailOutcome
+  langs:
+  - csharp
+  - vb
+  name: Rejected
+  nameWithType: EmailOutcome.Rejected
+  fullName: MWTech.Email.EmailOutcome.Rejected
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Rejected = 3
+    return:
+      type: MWTech.Email.EmailOutcome
+- uid: MWTech.Email.EmailOutcome.Accepted
+  commentId: F:MWTech.Email.EmailOutcome.Accepted
+  id: Accepted
+  parent: MWTech.Email.EmailOutcome
+  langs:
+  - csharp
+  - vb
+  name: Accepted
+  nameWithType: EmailOutcome.Accepted
+  fullName: MWTech.Email.EmailOutcome.Accepted
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Accepted = 4
+    return:
+      type: MWTech.Email.EmailOutcome
+- uid: MWTech.Email.EmailOutcome.PartiallyAccepted
+  commentId: F:MWTech.Email.EmailOutcome.PartiallyAccepted
+  id: PartiallyAccepted
+  parent: MWTech.Email.EmailOutcome
+  langs:
+  - csharp
+  - vb
+  name: PartiallyAccepted
+  nameWithType: EmailOutcome.PartiallyAccepted
+  fullName: MWTech.Email.EmailOutcome.PartiallyAccepted
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: PartiallyAccepted = 5
+    return:
+      type: MWTech.Email.EmailOutcome
+- uid: MWTech.Email.EmailOutcome.AcceptanceUnknown
+  commentId: F:MWTech.Email.EmailOutcome.AcceptanceUnknown
+  id: AcceptanceUnknown
+  parent: MWTech.Email.EmailOutcome
+  langs:
+  - csharp
+  - vb
+  name: AcceptanceUnknown
+  nameWithType: EmailOutcome.AcceptanceUnknown
+  fullName: MWTech.Email.EmailOutcome.AcceptanceUnknown
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: AcceptanceUnknown = 6
+    return:
+      type: MWTech.Email.EmailOutcome
+- uid: MWTech.Email.EmailOutcome.CancelledBeforeDispatch
+  commentId: F:MWTech.Email.EmailOutcome.CancelledBeforeDispatch
+  id: CancelledBeforeDispatch
+  parent: MWTech.Email.EmailOutcome
+  langs:
+  - csharp
+  - vb
+  name: CancelledBeforeDispatch
+  nameWithType: EmailOutcome.CancelledBeforeDispatch
+  fullName: MWTech.Email.EmailOutcome.CancelledBeforeDispatch
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: CancelledBeforeDispatch = 7
+    return:
+      type: MWTech.Email.EmailOutcome
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: MWTech.Email.EmailOutcome
+  commentId: T:MWTech.Email.EmailOutcome
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailOutcome.html
+  name: EmailOutcome
+  nameWithType: EmailOutcome
+  fullName: MWTech.Email.EmailOutcome
+shouldSkipMarkup: true

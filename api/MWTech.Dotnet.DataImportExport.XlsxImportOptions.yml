@@ -1,0 +1,958 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  id: XlsxImportOptions
+  parent: MWTech.Dotnet.DataImportExport
+  children:
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.#ctor
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.AllowExtraColumns
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals(MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals(System.Object)
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.FormulaPolicy
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.GetHashCode
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderComparison
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderRow
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.Limits
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.op_Equality(MWTech.Dotnet.DataImportExport.XlsxImportOptions,MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.op_Inequality(MWTech.Dotnet.DataImportExport.XlsxImportOptions,MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.ToString
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.TrimHeaders
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetIndex
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetName
+  langs:
+  - csharp
+  - vb
+  name: XlsxImportOptions
+  nameWithType: XlsxImportOptions
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Selection and header policy. Worksheet indexes are one-based.
+  example: []
+  syntax:
+    content: 'public sealed record XlsxImportOptions : IEquatable<XlsxImportOptions>'
+    content.vb: Public NotInheritable Class XlsxImportOptions Implements IEquatable(Of XlsxImportOptions)
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxImportOptions}
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.ToString
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxImportOptions.ToString
+  id: ToString
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: XlsxImportOptions.ToString()
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.ToString()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.ToString*
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.op_Inequality(MWTech.Dotnet.DataImportExport.XlsxImportOptions,MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxImportOptions.op_Inequality(MWTech.Dotnet.DataImportExport.XlsxImportOptions,MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  id: op_Inequality(MWTech.Dotnet.DataImportExport.XlsxImportOptions,MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: operator !=(XlsxImportOptions?, XlsxImportOptions?)
+  nameWithType: XlsxImportOptions.operator !=(XlsxImportOptions?, XlsxImportOptions?)
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.operator !=(MWTech.Dotnet.DataImportExport.XlsxImportOptions?, MWTech.Dotnet.DataImportExport.XlsxImportOptions?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public static bool operator !=(XlsxImportOptions? left, XlsxImportOptions? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+    - id: right
+      type: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <>(left As XlsxImportOptions, right As XlsxImportOptions) As Boolean
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.op_Inequality*
+  nameWithType.vb: XlsxImportOptions.<>(XlsxImportOptions, XlsxImportOptions)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxImportOptions.<>(MWTech.Dotnet.DataImportExport.XlsxImportOptions, MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  name.vb: <>(XlsxImportOptions, XlsxImportOptions)
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.op_Equality(MWTech.Dotnet.DataImportExport.XlsxImportOptions,MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxImportOptions.op_Equality(MWTech.Dotnet.DataImportExport.XlsxImportOptions,MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  id: op_Equality(MWTech.Dotnet.DataImportExport.XlsxImportOptions,MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: operator ==(XlsxImportOptions?, XlsxImportOptions?)
+  nameWithType: XlsxImportOptions.operator ==(XlsxImportOptions?, XlsxImportOptions?)
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.operator ==(MWTech.Dotnet.DataImportExport.XlsxImportOptions?, MWTech.Dotnet.DataImportExport.XlsxImportOptions?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public static bool operator ==(XlsxImportOptions? left, XlsxImportOptions? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+    - id: right
+      type: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator =(left As XlsxImportOptions, right As XlsxImportOptions) As Boolean
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.op_Equality*
+  nameWithType.vb: XlsxImportOptions.=(XlsxImportOptions, XlsxImportOptions)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxImportOptions.=(MWTech.Dotnet.DataImportExport.XlsxImportOptions, MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  name.vb: =(XlsxImportOptions, XlsxImportOptions)
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.GetHashCode
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxImportOptions.GetHashCode
+  id: GetHashCode
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: GetHashCode()
+  nameWithType: XlsxImportOptions.GetHashCode()
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.GetHashCode()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public override int GetHashCode()
+    return:
+      type: System.Int32
+    content.vb: Public Overrides Function GetHashCode() As Integer
+  overridden: System.Object.GetHashCode
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.GetHashCode*
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals(System.Object)
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals(System.Object)
+  id: Equals(System.Object)
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: Equals(object?)
+  nameWithType: XlsxImportOptions.Equals(object?)
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals(object?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public override bool Equals(object? obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Equals(obj As Object) As Boolean
+  overridden: System.Object.Equals(System.Object)
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals*
+  nameWithType.vb: XlsxImportOptions.Equals(Object)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals(Object)
+  name.vb: Equals(Object)
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals(MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals(MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  id: Equals(MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: Equals(XlsxImportOptions?)
+  nameWithType: XlsxImportOptions.Equals(XlsxImportOptions?)
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals(MWTech.Dotnet.DataImportExport.XlsxImportOptions?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public bool Equals(XlsxImportOptions? other)
+    parameters:
+    - id: other
+      type: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+    return:
+      type: System.Boolean
+    content.vb: Public Function Equals(other As XlsxImportOptions) As Boolean
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals*
+  implements:
+  - System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxImportOptions}.Equals(MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  nameWithType.vb: XlsxImportOptions.Equals(XlsxImportOptions)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals(MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  name.vb: Equals(XlsxImportOptions)
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.#ctor
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxImportOptions.#ctor
+  id: '#ctor'
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: XlsxImportOptions()
+  nameWithType: XlsxImportOptions.XlsxImportOptions()
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.XlsxImportOptions()
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public XlsxImportOptions()
+    content.vb: Public Sub New()
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.#ctor*
+  nameWithType.vb: XlsxImportOptions.New()
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxImportOptions.New()
+  name.vb: New()
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetName
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetName
+  id: WorksheetName
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: WorksheetName
+  nameWithType: XlsxImportOptions.WorksheetName
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetName
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Exact worksheet name; when supplied, takes precedence over the index.
+  example: []
+  syntax:
+    content: public string? WorksheetName { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property WorksheetName As String
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetName*
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetIndex
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetIndex
+  id: WorksheetIndex
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: WorksheetIndex
+  nameWithType: XlsxImportOptions.WorksheetIndex
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetIndex
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: One-based worksheet position when no name is supplied.
+  example: []
+  syntax:
+    content: public int WorksheetIndex { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property WorksheetIndex As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetIndex*
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderRow
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderRow
+  id: HeaderRow
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: HeaderRow
+  nameWithType: XlsxImportOptions.HeaderRow
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderRow
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: One-based physical header row.
+  example: []
+  syntax:
+    content: public int HeaderRow { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property HeaderRow As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderRow*
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderComparison
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderComparison
+  id: HeaderComparison
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: HeaderComparison
+  nameWithType: XlsxImportOptions.HeaderComparison
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderComparison
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Ordinal comparison by default; ordinal-ignore-case is the only alternative.
+  example: []
+  syntax:
+    content: public StringComparison HeaderComparison { get; init; }
+    parameters: []
+    return:
+      type: System.StringComparison
+    content.vb: Public Property HeaderComparison As StringComparison
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderComparison*
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.TrimHeaders
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxImportOptions.TrimHeaders
+  id: TrimHeaders
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: TrimHeaders
+  nameWithType: XlsxImportOptions.TrimHeaders
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.TrimHeaders
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Explicit opt-in to trimming leading and trailing header whitespace.
+  example: []
+  syntax:
+    content: public bool TrimHeaders { get; init; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Property TrimHeaders As Boolean
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.TrimHeaders*
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.AllowExtraColumns
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxImportOptions.AllowExtraColumns
+  id: AllowExtraColumns
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: AllowExtraColumns
+  nameWithType: XlsxImportOptions.AllowExtraColumns
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.AllowExtraColumns
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Explicit opt-in to ignoring additional named columns.
+  example: []
+  syntax:
+    content: public bool AllowExtraColumns { get; init; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Property AllowExtraColumns As Boolean
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.AllowExtraColumns*
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.FormulaPolicy
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxImportOptions.FormulaPolicy
+  id: FormulaPolicy
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: FormulaPolicy
+  nameWithType: XlsxImportOptions.FormulaPolicy
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.FormulaPolicy
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Formula rejection policy; cached formula results are not supported.
+  example: []
+  syntax:
+    content: public XlsxFormulaPolicy FormulaPolicy { get; init; }
+    parameters: []
+    return:
+      type: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+    content.vb: Public Property FormulaPolicy As XlsxFormulaPolicy
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.FormulaPolicy*
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Limits
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxImportOptions.Limits
+  id: Limits
+  parent: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  langs:
+  - csharp
+  - vb
+  name: Limits
+  nameWithType: XlsxImportOptions.Limits
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Limits
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Archive, worksheet and cell resource limits.
+  example: []
+  syntax:
+    content: public XlsxLimits Limits { get; init; }
+    parameters: []
+    return:
+      type: MWTech.Dotnet.DataImportExport.XlsxLimits
+    content.vb: Public Property Limits As XlsxLimits
+  overload: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Limits*
+references:
+- uid: MWTech.Dotnet.DataImportExport
+  commentId: N:MWTech.Dotnet.DataImportExport
+  isExternal: true
+  name: MWTech.Dotnet.DataImportExport
+  nameWithType: MWTech.Dotnet.DataImportExport
+  fullName: MWTech.Dotnet.DataImportExport
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxImportOptions}
+  commentId: T:System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxImportOptions}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<XlsxImportOptions>
+  nameWithType: IEquatable<XlsxImportOptions>
+  fullName: System.IEquatable<MWTech.Dotnet.DataImportExport.XlsxImportOptions>
+  nameWithType.vb: IEquatable(Of XlsxImportOptions)
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  name.vb: IEquatable(Of XlsxImportOptions)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+    name: XlsxImportOptions
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+    name: XlsxImportOptions
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.ToString*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxImportOptions.ToString
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_ToString
+  name: ToString
+  nameWithType: XlsxImportOptions.ToString
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.ToString
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.op_Inequality*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxImportOptions.op_Inequality
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_op_Inequality_MWTech_Dotnet_DataImportExport_XlsxImportOptions_MWTech_Dotnet_DataImportExport_XlsxImportOptions_
+  name: operator !=
+  nameWithType: XlsxImportOptions.operator !=
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.operator !=
+  nameWithType.vb: XlsxImportOptions.<>
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxImportOptions.<>
+  name.vb: <>
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.op_Inequality*
+    name: '!='
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_op_Inequality_MWTech_Dotnet_DataImportExport_XlsxImportOptions_MWTech_Dotnet_DataImportExport_XlsxImportOptions_
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html
+  name: XlsxImportOptions
+  nameWithType: XlsxImportOptions
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.op_Equality*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxImportOptions.op_Equality
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_op_Equality_MWTech_Dotnet_DataImportExport_XlsxImportOptions_MWTech_Dotnet_DataImportExport_XlsxImportOptions_
+  name: operator ==
+  nameWithType: XlsxImportOptions.operator ==
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.operator ==
+  nameWithType.vb: XlsxImportOptions.=
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxImportOptions.=
+  name.vb: =
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.op_Equality*
+    name: ==
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_op_Equality_MWTech_Dotnet_DataImportExport_XlsxImportOptions_MWTech_Dotnet_DataImportExport_XlsxImportOptions_
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.GetHashCode*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxImportOptions.GetHashCode
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_GetHashCode
+  name: GetHashCode
+  nameWithType: XlsxImportOptions.GetHashCode
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.GetHashCode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_Equals_System_Object_
+  name: Equals
+  nameWithType: XlsxImportOptions.Equals
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Equals
+- uid: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxImportOptions}.Equals(MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  commentId: M:System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxImportOptions}.Equals(MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  parent: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxImportOptions}
+  definition: System.IEquatable`1.Equals(`0)
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(XlsxImportOptions)
+  nameWithType: IEquatable<XlsxImportOptions>.Equals(XlsxImportOptions)
+  fullName: System.IEquatable<MWTech.Dotnet.DataImportExport.XlsxImportOptions>.Equals(MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  nameWithType.vb: IEquatable(Of XlsxImportOptions).Equals(XlsxImportOptions)
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.DataImportExport.XlsxImportOptions).Equals(MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+  spec.csharp:
+  - uid: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxImportOptions}.Equals(MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+    name: XlsxImportOptions
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxImportOptions}.Equals(MWTech.Dotnet.DataImportExport.XlsxImportOptions)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+    name: XlsxImportOptions
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html
+  - name: )
+- uid: System.IEquatable`1.Equals(`0)
+  commentId: M:System.IEquatable`1.Equals(`0)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(T)
+  nameWithType: IEquatable<T>.Equals(T)
+  fullName: System.IEquatable<T>.Equals(T)
+  nameWithType.vb: IEquatable(Of T).Equals(T)
+  fullName.vb: System.IEquatable(Of T).Equals(T)
+  spec.csharp:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.#ctor*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxImportOptions.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions__ctor
+  name: XlsxImportOptions
+  nameWithType: XlsxImportOptions.XlsxImportOptions
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.XlsxImportOptions
+  nameWithType.vb: XlsxImportOptions.New
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxImportOptions.New
+  name.vb: New
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetName*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetName
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_WorksheetName
+  name: WorksheetName
+  nameWithType: XlsxImportOptions.WorksheetName
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetName
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetIndex*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetIndex
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_WorksheetIndex
+  name: WorksheetIndex
+  nameWithType: XlsxImportOptions.WorksheetIndex
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.WorksheetIndex
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderRow*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderRow
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_HeaderRow
+  name: HeaderRow
+  nameWithType: XlsxImportOptions.HeaderRow
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderRow
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderComparison*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderComparison
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_HeaderComparison
+  name: HeaderComparison
+  nameWithType: XlsxImportOptions.HeaderComparison
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.HeaderComparison
+- uid: System.StringComparison
+  commentId: T:System.StringComparison
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.stringcomparison
+  name: StringComparison
+  nameWithType: StringComparison
+  fullName: System.StringComparison
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.TrimHeaders*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxImportOptions.TrimHeaders
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_TrimHeaders
+  name: TrimHeaders
+  nameWithType: XlsxImportOptions.TrimHeaders
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.TrimHeaders
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.AllowExtraColumns*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxImportOptions.AllowExtraColumns
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_AllowExtraColumns
+  name: AllowExtraColumns
+  nameWithType: XlsxImportOptions.AllowExtraColumns
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.AllowExtraColumns
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.FormulaPolicy*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxImportOptions.FormulaPolicy
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_FormulaPolicy
+  name: FormulaPolicy
+  nameWithType: XlsxImportOptions.FormulaPolicy
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.FormulaPolicy
+- uid: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy.html
+  name: XlsxFormulaPolicy
+  nameWithType: XlsxFormulaPolicy
+  fullName: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Limits*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxImportOptions.Limits
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html#MWTech_Dotnet_DataImportExport_XlsxImportOptions_Limits
+  name: Limits
+  nameWithType: XlsxImportOptions.Limits
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions.Limits
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxLimits
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html
+  name: XlsxLimits
+  nameWithType: XlsxLimits
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits
+shouldSkipMarkup: true

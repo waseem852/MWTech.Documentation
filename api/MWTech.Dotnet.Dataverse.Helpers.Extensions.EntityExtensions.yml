@@ -1,0 +1,1442 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  id: EntityExtensions
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  children:
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Get``1(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAliased``1(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAttributeValueOrDefault``1(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetBool(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTime(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTimeUtc(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDecimal(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetGuid(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetInt(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupId(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupLogicalName(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupName(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOption(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSet(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetLabel(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetValue(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetString(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Has(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged(Microsoft.Xrm.Sdk.Entity,Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.IsDateTimeInRange(Microsoft.Xrm.Sdk.Entity,System.String,System.DateTime,System.DateTime)
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.SetAttributeValue``1(Microsoft.Xrm.Sdk.Entity,System.String,``0)
+  langs:
+  - csharp
+  - vb
+  name: EntityExtensions
+  nameWithType: EntityExtensions
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Typed attribute access over SDK entities. Missing or incompatible values return documented defaults; helpers do not fetch absent columns.
+  example: []
+  syntax:
+    content: public static class EntityExtensions
+    content.vb: Public Module EntityExtensions
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetString(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetString(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetString(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetString(Entity, string)
+  nameWithType: EntityExtensions.GetString(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetString(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Returns a string attribute, or null when absent or not a string.
+  example: []
+  syntax:
+    content: public static string? GetString(this Entity e, string attr)
+    parameters:
+    - id: e
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attr
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function GetString(e As Entity, attr As String) As String
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetString*
+  nameWithType.vb: EntityExtensions.GetString(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetString(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetString(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetGuid(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetGuid(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetGuid(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetGuid(Entity, string)
+  nameWithType: EntityExtensions.GetGuid(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetGuid(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Returns a Guid attribute, or null when absent or not a Guid.
+  example: []
+  syntax:
+    content: public static Guid? GetGuid(this Entity e, string attr)
+    parameters:
+    - id: e
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attr
+      type: System.String
+    return:
+      type: System.Nullable{System.Guid}
+    content.vb: Public Shared Function GetGuid(e As Entity, attr As String) As Guid?
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetGuid*
+  nameWithType.vb: EntityExtensions.GetGuid(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetGuid(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetGuid(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOption(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOption(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetOption(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetOption(Entity, string)
+  nameWithType: EntityExtensions.GetOption(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOption(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Returns a choice numeric value, or null when no OptionSetValue is present.
+  example: []
+  syntax:
+    content: public static int? GetOption(this Entity e, string attr)
+    parameters:
+    - id: e
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attr
+      type: System.String
+    return:
+      type: System.Nullable{System.Int32}
+    content.vb: Public Shared Function GetOption(e As Entity, attr As String) As Integer?
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOption*
+  nameWithType.vb: EntityExtensions.GetOption(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOption(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetOption(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSet(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSet(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetOptionSet(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetOptionSet(Entity, string)
+  nameWithType: EntityExtensions.GetOptionSet(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSet(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: >-
+    Returns the underlying <xref href="Microsoft.Xrm.Sdk.OptionSetValue" data-throw-if-not-resolved="false"></xref> instance (or null) for
+
+    the requested attribute.  Use this when you need the raw object rather than
+
+    just its numeric value.
+  example: []
+  syntax:
+    content: public static OptionSetValue? GetOptionSet(this Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: Microsoft.Xrm.Sdk.OptionSetValue
+    content.vb: Public Shared Function GetOptionSet(entity As Entity, attributeName As String) As OptionSetValue
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSet*
+  nameWithType.vb: EntityExtensions.GetOptionSet(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSet(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetOptionSet(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Has(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Has(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: Has(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: Has(Entity, string)
+  nameWithType: EntityExtensions.Has(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Has(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Returns whether the attribute is present, including an explicitly null attribute.
+  example: []
+  syntax:
+    content: public static bool Has(this Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function Has(entity As Entity, attributeName As String) As Boolean
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Has*
+  nameWithType.vb: EntityExtensions.Has(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Has(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: Has(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Get``1(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Get``1(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: Get``1(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: Get<T>(Entity, string)
+  nameWithType: EntityExtensions.Get<T>(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Get<T>(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Returns a present value assignable to the requested type, otherwise the default of that type.
+  example: []
+  syntax:
+    content: public static T? Get<T>(this Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    typeParameters:
+    - id: T
+    return:
+      type: '{T}'
+    content.vb: Public Shared Function [Get](Of T)(entity As Entity, attributeName As String) As T
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Get*
+  nameWithType.vb: EntityExtensions.Get(Of T)(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Get(Of T)(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: Get(Of T)(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: HasChanged(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: HasChanged(Entity, string)
+  nameWithType: EntityExtensions.HasChanged(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Tests attribute presence, or compares a supplied pre-image when provided; no server record is retrieved.
+  example: []
+  syntax:
+    content: public static bool HasChanged(this Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function HasChanged(entity As Entity, attributeName As String) As Boolean
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged*
+  nameWithType.vb: EntityExtensions.HasChanged(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: HasChanged(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged(Microsoft.Xrm.Sdk.Entity,Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged(Microsoft.Xrm.Sdk.Entity,Microsoft.Xrm.Sdk.Entity,System.String)
+  id: HasChanged(Microsoft.Xrm.Sdk.Entity,Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: HasChanged(Entity, Entity?, string)
+  nameWithType: EntityExtensions.HasChanged(Entity, Entity?, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged(Microsoft.Xrm.Sdk.Entity, Microsoft.Xrm.Sdk.Entity?, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Tests attribute presence, or compares a supplied pre-image when provided; no server record is retrieved.
+  example: []
+  syntax:
+    content: public static bool HasChanged(this Entity entity, Entity? preImage, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: preImage
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function HasChanged(entity As Entity, preImage As Entity, attributeName As String) As Boolean
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged*
+  nameWithType.vb: EntityExtensions.HasChanged(Entity, Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged(Microsoft.Xrm.Sdk.Entity, Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: HasChanged(Entity, Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAliased``1(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAliased``1(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetAliased``1(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetAliased<T>(Entity, string)
+  nameWithType: EntityExtensions.GetAliased<T>(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAliased<T>(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Unwraps a present AliasedValue only when its value matches the requested type; otherwise returns the type default.
+  example: []
+  syntax:
+    content: public static T? GetAliased<T>(this Entity entity, string aliasAttributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: aliasAttributeName
+      type: System.String
+    typeParameters:
+    - id: T
+    return:
+      type: '{T}'
+    content.vb: Public Shared Function GetAliased(Of T)(entity As Entity, aliasAttributeName As String) As T
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAliased*
+  nameWithType.vb: EntityExtensions.GetAliased(Of T)(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAliased(Of T)(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetAliased(Of T)(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetValue(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetValue(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetOptionSetValue(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetOptionSetValue(Entity, string)
+  nameWithType: EntityExtensions.GetOptionSetValue(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetValue(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Returns a present OptionSetValue numeric value, throwing a plugin exception when absent or incompatible.
+  example: []
+  syntax:
+    content: public static int GetOptionSetValue(this Entity entity, string logicalName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: logicalName
+      type: System.String
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function GetOptionSetValue(entity As Entity, logicalName As String) As Integer
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetValue*
+  nameWithType.vb: EntityExtensions.GetOptionSetValue(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetValue(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetOptionSetValue(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetLabel(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetLabel(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetOptionSetLabel(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetOptionSetLabel(Entity, string)
+  nameWithType: EntityExtensions.GetOptionSetLabel(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetLabel(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Returns the formatted choice label or the numeric value in the current culture; returns null when no choice is present.
+  example: []
+  syntax:
+    content: public static string? GetOptionSetLabel(this Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function GetOptionSetLabel(entity As Entity, attributeName As String) As String
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetLabel*
+  nameWithType.vb: EntityExtensions.GetOptionSetLabel(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetLabel(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetOptionSetLabel(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupId(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupId(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetLookupId(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetLookupId(Entity, string)
+  nameWithType: EntityExtensions.GetLookupId(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupId(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Returns the referenced record Id, or Guid.Empty when no EntityReference is present.
+  example: []
+  syntax:
+    content: public static Guid GetLookupId(this Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: System.Guid
+    content.vb: Public Shared Function GetLookupId(entity As Entity, attributeName As String) As Guid
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupId*
+  nameWithType.vb: EntityExtensions.GetLookupId(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupId(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetLookupId(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupLogicalName(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupLogicalName(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetLookupLogicalName(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetLookupLogicalName(Entity, string)
+  nameWithType: EntityExtensions.GetLookupLogicalName(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupLogicalName(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Returns the referenced table logical name, or null when no EntityReference is present.
+  example: []
+  syntax:
+    content: public static string? GetLookupLogicalName(this Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function GetLookupLogicalName(entity As Entity, attributeName As String) As String
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupLogicalName*
+  nameWithType.vb: EntityExtensions.GetLookupLogicalName(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupLogicalName(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetLookupLogicalName(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupName(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupName(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetLookupName(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetLookupName(Entity, string)
+  nameWithType: EntityExtensions.GetLookupName(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupName(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Returns the referenced display name, or null when no EntityReference name is present.
+  example: []
+  syntax:
+    content: public static string? GetLookupName(this Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function GetLookupName(entity As Entity, attributeName As String) As String
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupName*
+  nameWithType.vb: EntityExtensions.GetLookupName(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupName(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetLookupName(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTime(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTime(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetDateTime(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetDateTime(Entity, string)
+  nameWithType: EntityExtensions.GetDateTime(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTime(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Returns an attribute stored as DateTime, or null when absent or incompatible; its existing Kind is retained.
+  example: []
+  syntax:
+    content: public static DateTime? GetDateTime(this Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: System.Nullable{System.DateTime}
+    content.vb: Public Shared Function GetDateTime(entity As Entity, attributeName As String) As Date?
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTime*
+  nameWithType.vb: EntityExtensions.GetDateTime(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTime(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetDateTime(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTimeUtc(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTimeUtc(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetDateTimeUtc(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetDateTimeUtc(Entity, string)
+  nameWithType: EntityExtensions.GetDateTimeUtc(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTimeUtc(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Converts a present DateTime using DateTime.ToUniversalTime; unspecified values follow the runtime local time-zone rules.
+  example: []
+  syntax:
+    content: public static DateTime? GetDateTimeUtc(this Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: System.Nullable{System.DateTime}
+    content.vb: Public Shared Function GetDateTimeUtc(entity As Entity, attributeName As String) As Date?
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTimeUtc*
+  nameWithType.vb: EntityExtensions.GetDateTimeUtc(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTimeUtc(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetDateTimeUtc(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.IsDateTimeInRange(Microsoft.Xrm.Sdk.Entity,System.String,System.DateTime,System.DateTime)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.IsDateTimeInRange(Microsoft.Xrm.Sdk.Entity,System.String,System.DateTime,System.DateTime)
+  id: IsDateTimeInRange(Microsoft.Xrm.Sdk.Entity,System.String,System.DateTime,System.DateTime)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: IsDateTimeInRange(Entity, string, DateTime, DateTime)
+  nameWithType: EntityExtensions.IsDateTimeInRange(Entity, string, DateTime, DateTime)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.IsDateTimeInRange(Microsoft.Xrm.Sdk.Entity, string, System.DateTime, System.DateTime)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Tests whether a present DateTime falls within the inclusive bounds without altering time-zone semantics.
+  example: []
+  syntax:
+    content: public static bool IsDateTimeInRange(this Entity entity, string attributeName, DateTime start, DateTime end)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    - id: start
+      type: System.DateTime
+    - id: end
+      type: System.DateTime
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function IsDateTimeInRange(entity As Entity, attributeName As String, start As Date, [end] As Date) As Boolean
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.IsDateTimeInRange*
+  nameWithType.vb: EntityExtensions.IsDateTimeInRange(Entity, String, Date, Date)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.IsDateTimeInRange(Microsoft.Xrm.Sdk.Entity, String, Date, Date)
+  name.vb: IsDateTimeInRange(Entity, String, Date, Date)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetInt(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetInt(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetInt(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetInt(Entity, string)
+  nameWithType: EntityExtensions.GetInt(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetInt(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Returns an Int32 attribute, or null when absent or incompatible.
+  example: []
+  syntax:
+    content: public static int? GetInt(this Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: System.Nullable{System.Int32}
+    content.vb: Public Shared Function GetInt(entity As Entity, attributeName As String) As Integer?
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetInt*
+  nameWithType.vb: EntityExtensions.GetInt(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetInt(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetInt(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDecimal(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDecimal(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetDecimal(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetDecimal(Entity, string)
+  nameWithType: EntityExtensions.GetDecimal(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDecimal(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Returns a Decimal attribute, or null when absent or incompatible; Money is not coerced by this accessor.
+  example: []
+  syntax:
+    content: public static decimal? GetDecimal(this Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: System.Nullable{System.Decimal}
+    content.vb: Public Shared Function GetDecimal(entity As Entity, attributeName As String) As Decimal?
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDecimal*
+  nameWithType.vb: EntityExtensions.GetDecimal(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDecimal(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetDecimal(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetBool(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetBool(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetBool(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetBool(Entity, string)
+  nameWithType: EntityExtensions.GetBool(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetBool(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Returns a Boolean attribute, or null when absent or incompatible.
+  example: []
+  syntax:
+    content: public static bool? GetBool(this Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: System.Nullable{System.Boolean}
+    content.vb: Public Shared Function GetBool(entity As Entity, attributeName As String) As Boolean?
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetBool*
+  nameWithType.vb: EntityExtensions.GetBool(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetBool(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetBool(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAttributeValueOrDefault``1(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAttributeValueOrDefault``1(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetAttributeValueOrDefault``1(Microsoft.Xrm.Sdk.Entity,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetAttributeValueOrDefault<T>(Entity, string)
+  nameWithType: EntityExtensions.GetAttributeValueOrDefault<T>(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAttributeValueOrDefault<T>(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Uses the SDK typed accessor for a present attribute, or returns the type default when absent.
+  example: []
+  syntax:
+    content: public static T? GetAttributeValueOrDefault<T>(this Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    typeParameters:
+    - id: T
+    return:
+      type: '{T}'
+    content.vb: Public Shared Function GetAttributeValueOrDefault(Of T)(entity As Entity, attributeName As String) As T
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAttributeValueOrDefault*
+  nameWithType.vb: EntityExtensions.GetAttributeValueOrDefault(Of T)(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAttributeValueOrDefault(Of T)(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetAttributeValueOrDefault(Of T)(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.SetAttributeValue``1(Microsoft.Xrm.Sdk.Entity,System.String,``0)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.SetAttributeValue``1(Microsoft.Xrm.Sdk.Entity,System.String,``0)
+  id: SetAttributeValue``1(Microsoft.Xrm.Sdk.Entity,System.String,``0)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+  langs:
+  - csharp
+  - vb
+  name: SetAttributeValue<T>(Entity, string, T)
+  nameWithType: EntityExtensions.SetAttributeValue<T>(Entity, string, T)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.SetAttributeValue<T>(Microsoft.Xrm.Sdk.Entity, string, T)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  summary: Sets the supplied SDK attribute value; a null value remains an explicit null for field-clearing semantics.
+  example: []
+  syntax:
+    content: public static void SetAttributeValue<T>(this Entity entity, string attributeName, T value)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    - id: value
+      type: '{T}'
+    typeParameters:
+    - id: T
+    content.vb: Public Shared Sub SetAttributeValue(Of T)(entity As Entity, attributeName As String, value As T)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.SetAttributeValue*
+  nameWithType.vb: EntityExtensions.SetAttributeValue(Of T)(Entity, String, T)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.SetAttributeValue(Of T)(Microsoft.Xrm.Sdk.Entity, String, T)
+  name.vb: SetAttributeValue(Of T)(Entity, String, T)
+references:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetString*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetString
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetString_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetString
+  nameWithType: EntityExtensions.GetString
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetString
+- uid: Microsoft.Xrm.Sdk.Entity
+  commentId: T:Microsoft.Xrm.Sdk.Entity
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  name: Entity
+  nameWithType: Entity
+  fullName: Microsoft.Xrm.Sdk.Entity
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Microsoft.Xrm.Sdk
+  commentId: N:Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Xrm.Sdk
+  nameWithType: Microsoft.Xrm.Sdk
+  fullName: Microsoft.Xrm.Sdk
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetGuid*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetGuid
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetGuid_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetGuid
+  nameWithType: EntityExtensions.GetGuid
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetGuid
+- uid: System.Nullable{System.Guid}
+  commentId: T:System.Nullable{System.Guid}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.guid
+  name: Guid?
+  nameWithType: Guid?
+  fullName: System.Guid?
+  spec.csharp:
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: '?'
+  spec.vb:
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOption*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOption
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetOption_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetOption
+  nameWithType: EntityExtensions.GetOption
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOption
+- uid: System.Nullable{System.Int32}
+  commentId: T:System.Nullable{System.Int32}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int?
+  nameWithType: int?
+  fullName: int?
+  nameWithType.vb: Integer?
+  fullName.vb: Integer?
+  name.vb: Integer?
+  spec.csharp:
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '?'
+  spec.vb:
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '?'
+- uid: Microsoft.Xrm.Sdk.OptionSetValue
+  commentId: T:Microsoft.Xrm.Sdk.OptionSetValue
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.optionsetvalue
+  name: OptionSetValue
+  nameWithType: OptionSetValue
+  fullName: Microsoft.Xrm.Sdk.OptionSetValue
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSet*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSet
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetOptionSet_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetOptionSet
+  nameWithType: EntityExtensions.GetOptionSet
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSet
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Has*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Has
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_Has_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: Has
+  nameWithType: EntityExtensions.Has
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Has
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Get*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Get
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_Get__1_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: Get
+  nameWithType: EntityExtensions.Get
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.Get
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_HasChanged_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: HasChanged
+  nameWithType: EntityExtensions.HasChanged
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.HasChanged
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAliased*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAliased
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetAliased__1_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetAliased
+  nameWithType: EntityExtensions.GetAliased
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAliased
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetValue*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetValue
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetOptionSetValue_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetOptionSetValue
+  nameWithType: EntityExtensions.GetOptionSetValue
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetValue
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetLabel*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetLabel
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetOptionSetLabel_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetOptionSetLabel
+  nameWithType: EntityExtensions.GetOptionSetLabel
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetOptionSetLabel
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupId*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupId
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetLookupId_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetLookupId
+  nameWithType: EntityExtensions.GetLookupId
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupId
+- uid: System.Guid
+  commentId: T:System.Guid
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.guid
+  name: Guid
+  nameWithType: Guid
+  fullName: System.Guid
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupLogicalName*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupLogicalName
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetLookupLogicalName_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetLookupLogicalName
+  nameWithType: EntityExtensions.GetLookupLogicalName
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupLogicalName
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupName*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupName
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetLookupName_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetLookupName
+  nameWithType: EntityExtensions.GetLookupName
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetLookupName
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTime*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTime
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetDateTime_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetDateTime
+  nameWithType: EntityExtensions.GetDateTime
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTime
+- uid: System.Nullable{System.DateTime}
+  commentId: T:System.Nullable{System.DateTime}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.datetime
+  name: DateTime?
+  nameWithType: DateTime?
+  fullName: System.DateTime?
+  nameWithType.vb: Date?
+  fullName.vb: Date?
+  name.vb: Date?
+  spec.csharp:
+  - uid: System.DateTime
+    name: DateTime
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.datetime
+  - name: '?'
+  spec.vb:
+  - uid: System.DateTime
+    name: Date
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.datetime
+  - name: '?'
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTimeUtc*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTimeUtc
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetDateTimeUtc_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetDateTimeUtc
+  nameWithType: EntityExtensions.GetDateTimeUtc
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDateTimeUtc
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.IsDateTimeInRange*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.IsDateTimeInRange
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_IsDateTimeInRange_Microsoft_Xrm_Sdk_Entity_System_String_System_DateTime_System_DateTime_
+  name: IsDateTimeInRange
+  nameWithType: EntityExtensions.IsDateTimeInRange
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.IsDateTimeInRange
+- uid: System.DateTime
+  commentId: T:System.DateTime
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.datetime
+  name: DateTime
+  nameWithType: DateTime
+  fullName: System.DateTime
+  nameWithType.vb: Date
+  fullName.vb: Date
+  name.vb: Date
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetInt*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetInt
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetInt_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetInt
+  nameWithType: EntityExtensions.GetInt
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetInt
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDecimal*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDecimal
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetDecimal_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetDecimal
+  nameWithType: EntityExtensions.GetDecimal
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetDecimal
+- uid: System.Nullable{System.Decimal}
+  commentId: T:System.Nullable{System.Decimal}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.decimal
+  name: decimal?
+  nameWithType: decimal?
+  fullName: decimal?
+  nameWithType.vb: Decimal?
+  fullName.vb: Decimal?
+  name.vb: Decimal?
+  spec.csharp:
+  - uid: System.Decimal
+    name: decimal
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.decimal
+  - name: '?'
+  spec.vb:
+  - uid: System.Decimal
+    name: Decimal
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.decimal
+  - name: '?'
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetBool*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetBool
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetBool_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetBool
+  nameWithType: EntityExtensions.GetBool
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetBool
+- uid: System.Nullable{System.Boolean}
+  commentId: T:System.Nullable{System.Boolean}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool?
+  nameWithType: bool?
+  fullName: bool?
+  nameWithType.vb: Boolean?
+  fullName.vb: Boolean?
+  name.vb: Boolean?
+  spec.csharp:
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '?'
+  spec.vb:
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '?'
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAttributeValueOrDefault*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAttributeValueOrDefault
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_GetAttributeValueOrDefault__1_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetAttributeValueOrDefault
+  nameWithType: EntityExtensions.GetAttributeValueOrDefault
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.GetAttributeValueOrDefault
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.SetAttributeValue*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.SetAttributeValue
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_EntityExtensions_SetAttributeValue__1_Microsoft_Xrm_Sdk_Entity_System_String___0_
+  name: SetAttributeValue
+  nameWithType: EntityExtensions.SetAttributeValue
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions.SetAttributeValue
+shouldSkipMarkup: true

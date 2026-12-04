@@ -1,0 +1,1067 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  commentId: T:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  id: ManagedSecurityMonitoringPolicy
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.#ctor(System.String,System.String,System.String,System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationProfile})
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Application
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Deconstruct(System.String@,System.String@,System.String@,System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationProfile}@)
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.DisableForwarding
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Environment
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals(System.Object)
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.GetHashCode
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Instance
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxConcurrentPublications
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedGenerations
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedQueueCapacity
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.op_Equality(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy,MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.op_Inequality(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy,MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Profiles
+  - MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.ToString
+  langs:
+  - csharp
+  - vb
+  name: ManagedSecurityMonitoringPolicy
+  nameWithType: ManagedSecurityMonitoringPolicy
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  type: Class
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Deployment-owned policy copied at registration and fixed for the host lifetime.
+  example: []
+  syntax:
+    content: 'public sealed record ManagedSecurityMonitoringPolicy : IEquatable<ManagedSecurityMonitoringPolicy>'
+    content.vb: Public NotInheritable Class ManagedSecurityMonitoringPolicy Implements IEquatable(Of ManagedSecurityMonitoringPolicy)
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy}
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.#ctor(System.String,System.String,System.String,System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationProfile})
+  commentId: M:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.#ctor(System.String,System.String,System.String,System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationProfile})
+  id: '#ctor(System.String,System.String,System.String,System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationProfile})'
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: ManagedSecurityMonitoringPolicy(string, string, string, IReadOnlyList<ManagedDestinationProfile>)
+  nameWithType: ManagedSecurityMonitoringPolicy.ManagedSecurityMonitoringPolicy(string, string, string, IReadOnlyList<ManagedDestinationProfile>)
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.ManagedSecurityMonitoringPolicy(string, string, string, System.Collections.Generic.IReadOnlyList<MWTech.SecurityMonitoring.ManagedDestinationProfile>)
+  type: Constructor
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Deployment-owned policy copied at registration and fixed for the host lifetime.
+  example: []
+  syntax:
+    content: public ManagedSecurityMonitoringPolicy(string Application, string Environment, string Instance, IReadOnlyList<ManagedDestinationProfile> Profiles)
+    parameters:
+    - id: Application
+      type: System.String
+    - id: Environment
+      type: System.String
+    - id: Instance
+      type: System.String
+    - id: Profiles
+      type: System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationProfile}
+    content.vb: Public Sub New(Application As String, Environment As String, Instance As String, Profiles As IReadOnlyList(Of ManagedDestinationProfile))
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.#ctor*
+  nameWithType.vb: ManagedSecurityMonitoringPolicy.New(String, String, String, IReadOnlyList(Of ManagedDestinationProfile))
+  fullName.vb: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.New(String, String, String, System.Collections.Generic.IReadOnlyList(Of MWTech.SecurityMonitoring.ManagedDestinationProfile))
+  name.vb: New(String, String, String, IReadOnlyList(Of ManagedDestinationProfile))
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.ToString
+  commentId: M:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.ToString
+  id: ToString
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: ManagedSecurityMonitoringPolicy.ToString()
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.ToString()
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.ToString*
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.op_Inequality(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy,MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  commentId: M:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.op_Inequality(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy,MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  id: op_Inequality(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy,MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: operator !=(ManagedSecurityMonitoringPolicy?, ManagedSecurityMonitoringPolicy?)
+  nameWithType: ManagedSecurityMonitoringPolicy.operator !=(ManagedSecurityMonitoringPolicy?, ManagedSecurityMonitoringPolicy?)
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.operator !=(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy?, MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy?)
+  type: Operator
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public static bool operator !=(ManagedSecurityMonitoringPolicy? left, ManagedSecurityMonitoringPolicy? right)
+    parameters:
+    - id: left
+      type: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+    - id: right
+      type: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <>(left As ManagedSecurityMonitoringPolicy, right As ManagedSecurityMonitoringPolicy) As Boolean
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.op_Inequality*
+  nameWithType.vb: ManagedSecurityMonitoringPolicy.<>(ManagedSecurityMonitoringPolicy, ManagedSecurityMonitoringPolicy)
+  fullName.vb: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.<>(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy, MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  name.vb: <>(ManagedSecurityMonitoringPolicy, ManagedSecurityMonitoringPolicy)
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.op_Equality(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy,MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  commentId: M:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.op_Equality(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy,MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  id: op_Equality(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy,MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: operator ==(ManagedSecurityMonitoringPolicy?, ManagedSecurityMonitoringPolicy?)
+  nameWithType: ManagedSecurityMonitoringPolicy.operator ==(ManagedSecurityMonitoringPolicy?, ManagedSecurityMonitoringPolicy?)
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.operator ==(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy?, MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy?)
+  type: Operator
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public static bool operator ==(ManagedSecurityMonitoringPolicy? left, ManagedSecurityMonitoringPolicy? right)
+    parameters:
+    - id: left
+      type: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+    - id: right
+      type: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator =(left As ManagedSecurityMonitoringPolicy, right As ManagedSecurityMonitoringPolicy) As Boolean
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.op_Equality*
+  nameWithType.vb: ManagedSecurityMonitoringPolicy.=(ManagedSecurityMonitoringPolicy, ManagedSecurityMonitoringPolicy)
+  fullName.vb: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.=(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy, MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  name.vb: =(ManagedSecurityMonitoringPolicy, ManagedSecurityMonitoringPolicy)
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.GetHashCode
+  commentId: M:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.GetHashCode
+  id: GetHashCode
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: GetHashCode()
+  nameWithType: ManagedSecurityMonitoringPolicy.GetHashCode()
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.GetHashCode()
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public override int GetHashCode()
+    return:
+      type: System.Int32
+    content.vb: Public Overrides Function GetHashCode() As Integer
+  overridden: System.Object.GetHashCode
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.GetHashCode*
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals(System.Object)
+  commentId: M:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals(System.Object)
+  id: Equals(System.Object)
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: Equals(object?)
+  nameWithType: ManagedSecurityMonitoringPolicy.Equals(object?)
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals(object?)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public override bool Equals(object? obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Equals(obj As Object) As Boolean
+  overridden: System.Object.Equals(System.Object)
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals*
+  nameWithType.vb: ManagedSecurityMonitoringPolicy.Equals(Object)
+  fullName.vb: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals(Object)
+  name.vb: Equals(Object)
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  commentId: M:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  id: Equals(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: Equals(ManagedSecurityMonitoringPolicy?)
+  nameWithType: ManagedSecurityMonitoringPolicy.Equals(ManagedSecurityMonitoringPolicy?)
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy?)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public bool Equals(ManagedSecurityMonitoringPolicy? other)
+    parameters:
+    - id: other
+      type: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+    return:
+      type: System.Boolean
+    content.vb: Public Function Equals(other As ManagedSecurityMonitoringPolicy) As Boolean
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals*
+  implements:
+  - System.IEquatable{MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy}.Equals(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  nameWithType.vb: ManagedSecurityMonitoringPolicy.Equals(ManagedSecurityMonitoringPolicy)
+  fullName.vb: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  name.vb: Equals(ManagedSecurityMonitoringPolicy)
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Deconstruct(System.String@,System.String@,System.String@,System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationProfile}@)
+  commentId: M:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Deconstruct(System.String@,System.String@,System.String@,System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationProfile}@)
+  id: Deconstruct(System.String@,System.String@,System.String@,System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationProfile}@)
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: Deconstruct(out string, out string, out string, out IReadOnlyList<ManagedDestinationProfile>)
+  nameWithType: ManagedSecurityMonitoringPolicy.Deconstruct(out string, out string, out string, out IReadOnlyList<ManagedDestinationProfile>)
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Deconstruct(out string, out string, out string, out System.Collections.Generic.IReadOnlyList<MWTech.SecurityMonitoring.ManagedDestinationProfile>)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public void Deconstruct(out string Application, out string Environment, out string Instance, out IReadOnlyList<ManagedDestinationProfile> Profiles)
+    parameters:
+    - id: Application
+      type: System.String
+    - id: Environment
+      type: System.String
+    - id: Instance
+      type: System.String
+    - id: Profiles
+      type: System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationProfile}
+    content.vb: Public Sub Deconstruct(Application As String, Environment As String, Instance As String, Profiles As IReadOnlyList(Of ManagedDestinationProfile))
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Deconstruct*
+  nameWithType.vb: ManagedSecurityMonitoringPolicy.Deconstruct(String, String, String, IReadOnlyList(Of ManagedDestinationProfile))
+  fullName.vb: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Deconstruct(String, String, String, System.Collections.Generic.IReadOnlyList(Of MWTech.SecurityMonitoring.ManagedDestinationProfile))
+  name.vb: Deconstruct(String, String, String, IReadOnlyList(Of ManagedDestinationProfile))
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Application
+  commentId: P:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Application
+  id: Application
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: Application
+  nameWithType: ManagedSecurityMonitoringPolicy.Application
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Application
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public string Application { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Application As String
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Application*
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Environment
+  commentId: P:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Environment
+  id: Environment
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: Environment
+  nameWithType: ManagedSecurityMonitoringPolicy.Environment
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Environment
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public string Environment { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Environment As String
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Environment*
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Instance
+  commentId: P:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Instance
+  id: Instance
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: Instance
+  nameWithType: ManagedSecurityMonitoringPolicy.Instance
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Instance
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public string Instance { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Instance As String
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Instance*
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Profiles
+  commentId: P:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Profiles
+  id: Profiles
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: Profiles
+  nameWithType: ManagedSecurityMonitoringPolicy.Profiles
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Profiles
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public IReadOnlyList<ManagedDestinationProfile> Profiles { get; init; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationProfile}
+    content.vb: Public Property Profiles As IReadOnlyList(Of ManagedDestinationProfile)
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Profiles*
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.DisableForwarding
+  commentId: P:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.DisableForwarding
+  id: DisableForwarding
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: DisableForwarding
+  nameWithType: ManagedSecurityMonitoringPolicy.DisableForwarding
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.DisableForwarding
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Deployment emergency override. Blocks forwarding, probes and recovery.
+  example: []
+  syntax:
+    content: public bool DisableForwarding { get; init; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Property DisableForwarding As Boolean
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.DisableForwarding*
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedGenerations
+  commentId: P:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedGenerations
+  id: MaxReservedGenerations
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: MaxReservedGenerations
+  nameWithType: ManagedSecurityMonitoringPolicy.MaxReservedGenerations
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedGenerations
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Maximum active and closing/preparing generations in total, from 1 to 32.
+  example: []
+  syntax:
+    content: public int MaxReservedGenerations { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxReservedGenerations As Integer
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedGenerations*
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedQueueCapacity
+  commentId: P:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedQueueCapacity
+  id: MaxReservedQueueCapacity
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: MaxReservedQueueCapacity
+  nameWithType: ManagedSecurityMonitoringPolicy.MaxReservedQueueCapacity
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedQueueCapacity
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Maximum reserved queue slots across all generations, from 1 to 4096.
+  example: []
+  syntax:
+    content: public int MaxReservedQueueCapacity { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxReservedQueueCapacity As Integer
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedQueueCapacity*
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxConcurrentPublications
+  commentId: P:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxConcurrentPublications
+  id: MaxConcurrentPublications
+  parent: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  langs:
+  - csharp
+  - vb
+  name: MaxConcurrentPublications
+  nameWithType: ManagedSecurityMonitoringPolicy.MaxConcurrentPublications
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxConcurrentPublications
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Maximum simultaneous publications, from 1 to 256.
+  example: []
+  syntax:
+    content: public int MaxConcurrentPublications { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxConcurrentPublications As Integer
+  overload: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxConcurrentPublications*
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy}
+  commentId: T:System.IEquatable{MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<ManagedSecurityMonitoringPolicy>
+  nameWithType: IEquatable<ManagedSecurityMonitoringPolicy>
+  fullName: System.IEquatable<MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy>
+  nameWithType.vb: IEquatable(Of ManagedSecurityMonitoringPolicy)
+  fullName.vb: System.IEquatable(Of MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  name.vb: IEquatable(Of ManagedSecurityMonitoringPolicy)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+    name: ManagedSecurityMonitoringPolicy
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+    name: ManagedSecurityMonitoringPolicy
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.#ctor*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.#ctor
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy__ctor_System_String_System_String_System_String_System_Collections_Generic_IReadOnlyList_MWTech_SecurityMonitoring_ManagedDestinationProfile__
+  name: ManagedSecurityMonitoringPolicy
+  nameWithType: ManagedSecurityMonitoringPolicy.ManagedSecurityMonitoringPolicy
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.ManagedSecurityMonitoringPolicy
+  nameWithType.vb: ManagedSecurityMonitoringPolicy.New
+  fullName.vb: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.New
+  name.vb: New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationProfile}
+  commentId: T:System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.ManagedDestinationProfile}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<ManagedDestinationProfile>
+  nameWithType: IReadOnlyList<ManagedDestinationProfile>
+  fullName: System.Collections.Generic.IReadOnlyList<MWTech.SecurityMonitoring.ManagedDestinationProfile>
+  nameWithType.vb: IReadOnlyList(Of ManagedDestinationProfile)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of MWTech.SecurityMonitoring.ManagedDestinationProfile)
+  name.vb: IReadOnlyList(Of ManagedDestinationProfile)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - uid: MWTech.SecurityMonitoring.ManagedDestinationProfile
+    name: ManagedDestinationProfile
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedDestinationProfile.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.ManagedDestinationProfile
+    name: ManagedDestinationProfile
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedDestinationProfile.html
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.ToString*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.ToString
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_ToString
+  name: ToString
+  nameWithType: ManagedSecurityMonitoringPolicy.ToString
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.ToString
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.op_Inequality*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.op_Inequality
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_op_Inequality_MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_
+  name: operator !=
+  nameWithType: ManagedSecurityMonitoringPolicy.operator !=
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.operator !=
+  nameWithType.vb: ManagedSecurityMonitoringPolicy.<>
+  fullName.vb: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.<>
+  name.vb: <>
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.op_Inequality*
+    name: '!='
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_op_Inequality_MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  commentId: T:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html
+  name: ManagedSecurityMonitoringPolicy
+  nameWithType: ManagedSecurityMonitoringPolicy
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.op_Equality*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.op_Equality
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_op_Equality_MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_
+  name: operator ==
+  nameWithType: ManagedSecurityMonitoringPolicy.operator ==
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.operator ==
+  nameWithType.vb: ManagedSecurityMonitoringPolicy.=
+  fullName.vb: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.=
+  name.vb: =
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.op_Equality*
+    name: ==
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_op_Equality_MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.GetHashCode*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.GetHashCode
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_GetHashCode
+  name: GetHashCode
+  nameWithType: ManagedSecurityMonitoringPolicy.GetHashCode
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.GetHashCode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_Equals_System_Object_
+  name: Equals
+  nameWithType: ManagedSecurityMonitoringPolicy.Equals
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Equals
+- uid: System.IEquatable{MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy}.Equals(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  commentId: M:System.IEquatable{MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy}.Equals(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  parent: System.IEquatable{MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy}
+  definition: System.IEquatable`1.Equals(`0)
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(ManagedSecurityMonitoringPolicy)
+  nameWithType: IEquatable<ManagedSecurityMonitoringPolicy>.Equals(ManagedSecurityMonitoringPolicy)
+  fullName: System.IEquatable<MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy>.Equals(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  nameWithType.vb: IEquatable(Of ManagedSecurityMonitoringPolicy).Equals(ManagedSecurityMonitoringPolicy)
+  fullName.vb: System.IEquatable(Of MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy).Equals(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+  spec.csharp:
+  - uid: System.IEquatable{MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy}.Equals(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+    name: ManagedSecurityMonitoringPolicy
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable{MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy}.Equals(MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+    name: ManagedSecurityMonitoringPolicy
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html
+  - name: )
+- uid: System.IEquatable`1.Equals(`0)
+  commentId: M:System.IEquatable`1.Equals(`0)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(T)
+  nameWithType: IEquatable<T>.Equals(T)
+  fullName: System.IEquatable<T>.Equals(T)
+  nameWithType.vb: IEquatable(Of T).Equals(T)
+  fullName.vb: System.IEquatable(Of T).Equals(T)
+  spec.csharp:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Deconstruct*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Deconstruct
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_Deconstruct_System_String__System_String__System_String__System_Collections_Generic_IReadOnlyList_MWTech_SecurityMonitoring_ManagedDestinationProfile___
+  name: Deconstruct
+  nameWithType: ManagedSecurityMonitoringPolicy.Deconstruct
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Deconstruct
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Application*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Application
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_Application
+  name: Application
+  nameWithType: ManagedSecurityMonitoringPolicy.Application
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Application
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Environment*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Environment
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_Environment
+  name: Environment
+  nameWithType: ManagedSecurityMonitoringPolicy.Environment
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Environment
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Instance*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Instance
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_Instance
+  name: Instance
+  nameWithType: ManagedSecurityMonitoringPolicy.Instance
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Instance
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Profiles*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Profiles
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_Profiles
+  name: Profiles
+  nameWithType: ManagedSecurityMonitoringPolicy.Profiles
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.Profiles
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.DisableForwarding*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.DisableForwarding
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_DisableForwarding
+  name: DisableForwarding
+  nameWithType: ManagedSecurityMonitoringPolicy.DisableForwarding
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.DisableForwarding
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedGenerations*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedGenerations
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_MaxReservedGenerations
+  name: MaxReservedGenerations
+  nameWithType: ManagedSecurityMonitoringPolicy.MaxReservedGenerations
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedGenerations
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedQueueCapacity*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedQueueCapacity
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_MaxReservedQueueCapacity
+  name: MaxReservedQueueCapacity
+  nameWithType: ManagedSecurityMonitoringPolicy.MaxReservedQueueCapacity
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxReservedQueueCapacity
+- uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxConcurrentPublications*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxConcurrentPublications
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.html#MWTech_SecurityMonitoring_ManagedSecurityMonitoringPolicy_MaxConcurrentPublications
+  name: MaxConcurrentPublications
+  nameWithType: ManagedSecurityMonitoringPolicy.MaxConcurrentPublications
+  fullName: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy.MaxConcurrentPublications
+shouldSkipMarkup: true

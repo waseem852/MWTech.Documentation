@@ -1,0 +1,118 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  id: Extensions
+  parent: MWTech.Dotnet.EntityFramework.Helpers
+  children:
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryablePaginationExtensions
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.WebApplicationBuilderEntityFrameworkExtensions
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+references:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+  commentId: T:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.html
+  name: EntityFrameworkExtensions
+  nameWithType: EntityFrameworkExtensions
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  commentId: T:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html
+  name: QueryPage<TResult>
+  nameWithType: QueryPage<TResult>
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage<TResult>
+  nameWithType.vb: QueryPage(Of TResult)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage(Of TResult)
+  name.vb: QueryPage(Of TResult)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+    name: QueryPage
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+    name: QueryPage
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryablePaginationExtensions
+  commentId: T:MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryablePaginationExtensions
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryablePaginationExtensions.html
+  name: QueryablePaginationExtensions
+  nameWithType: QueryablePaginationExtensions
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryablePaginationExtensions
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.WebApplicationBuilderEntityFrameworkExtensions
+  commentId: T:MWTech.Dotnet.EntityFramework.Helpers.Extensions.WebApplicationBuilderEntityFrameworkExtensions
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.WebApplicationBuilderEntityFrameworkExtensions.html
+  name: WebApplicationBuilderEntityFrameworkExtensions
+  nameWithType: WebApplicationBuilderEntityFrameworkExtensions
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.WebApplicationBuilderEntityFrameworkExtensions
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+shouldSkipMarkup: true

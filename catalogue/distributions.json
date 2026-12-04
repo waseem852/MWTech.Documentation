@@ -1,0 +1,107 @@
+{
+  "packages": [
+    {
+      "id": "MWTech.DataProtection",
+      "version": "0.2.0",
+      "sha256": "7A9E8C4DFD79526BB32FEB3951E389C9A4E42077532C230E2C0ECDA5560931A4",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dataprotection/0.2.0/mwtech.dataprotection.0.2.0.nupkg"
+    },
+    {
+      "id": "MWTech.Dotnet.Azure.Helpers",
+      "version": "2.0.0",
+      "sha256": "F5E32CF334E490D606B9813B6026AD9344F1593883F0480B2D73076FDD144885",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dotnet.azure.helpers/2.0.0/mwtech.dotnet.azure.helpers.2.0.0.nupkg"
+    },
+    {
+      "id": "MWTech.Dotnet.AzureStorage.Helpers",
+      "version": "2.0.0",
+      "sha256": "599262D9458BF06FED7735D8003AC9372B976C51D6E0543D4D3C26C1E51BC6D9",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dotnet.azurestorage.helpers/2.0.0/mwtech.dotnet.azurestorage.helpers.2.0.0.nupkg"
+    },
+    {
+      "id": "MWTech.Dotnet.Blazor.Helpers",
+      "version": "2.0.0",
+      "sha256": "F6576FA6EE36173070376888DB9D28727B5E153C83A92B135EC0A7CD5BB4A2DB",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dotnet.blazor.helpers/2.0.0/mwtech.dotnet.blazor.helpers.2.0.0.nupkg"
+    },
+    {
+      "id": "MWTech.Dotnet.Common.Helpers",
+      "version": "2.0.0",
+      "sha256": "C93B5DE218F38BE3DDB6407E888363D0FAD009FA65917561BE6F1AB76517ED67",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dotnet.common.helpers/2.0.0/mwtech.dotnet.common.helpers.2.0.0.nupkg"
+    },
+    {
+      "id": "MWTech.Dotnet.DataImportExport",
+      "version": "0.1.0",
+      "sha256": "ACB4C11A00C551E928FEC049854CA7AFA6414F8C985A0AC802CCEB519272E83E",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dotnet.dataimportexport/0.1.0/mwtech.dotnet.dataimportexport.0.1.0.nupkg"
+    },
+    {
+      "id": "MWTech.Dotnet.Dataverse.Helpers",
+      "version": "2.0.0",
+      "sha256": "055F7F2D29273E2D1B101D0DE0E2252219C252101FE9B18AB43486501ECEDA75",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dotnet.dataverse.helpers/2.0.0/mwtech.dotnet.dataverse.helpers.2.0.0.nupkg"
+    },
+    {
+      "id": "MWTech.Dotnet.EmailSender.General",
+      "version": "2.0.0",
+      "sha256": "ACA16EDA24BDD23E0A525DA4FE62A1C6B9131263C56B9A704DDCF2AECB709DEB",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dotnet.emailsender.general/2.0.0/mwtech.dotnet.emailsender.general.2.0.0.nupkg"
+    },
+    {
+      "id": "MWTech.Dotnet.EntityFramework.Helpers",
+      "version": "2.0.0",
+      "sha256": "9996306B6D3A9807780A9BC19B1EC2654B898F42DD56A736A32335693DADD37B",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dotnet.entityframework.helpers/2.0.0/mwtech.dotnet.entityframework.helpers.2.0.0.nupkg"
+    },
+    {
+      "id": "MWTech.Dotnet.FileStorage",
+      "version": "0.1.0",
+      "sha256": "BB97E29B510D2464B2BCCAA4E6B227EB520CD7C11E8D03E7785ECBC28FEFA7A7",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dotnet.filestorage/0.1.0/mwtech.dotnet.filestorage.0.1.0.nupkg"
+    },
+    {
+      "id": "MWTech.Dotnet.FileStorage.AzureBlob",
+      "version": "0.1.0",
+      "sha256": "573B5740A5FB4E484825B1001021461113ED84FFBA25EA8F136CB0C48D6671AB",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dotnet.filestorage.azureblob/0.1.0/mwtech.dotnet.filestorage.azureblob.0.1.0.nupkg"
+    },
+    {
+      "id": "MWTech.Dotnet.Idempotency",
+      "version": "0.1.0",
+      "sha256": "6A54D0C3BFE6E599E402FB8D20C41FC19E5469F1D4C7647C38C92001613CE444",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dotnet.idempotency/0.1.0/mwtech.dotnet.idempotency.0.1.0.nupkg"
+    },
+    {
+      "id": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
+      "version": "0.1.0",
+      "sha256": "2C3D26EEDAF8EB4CB608654BFB48FF0DE8CF170784301F314F6EA1898AE4021B",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dotnet.idempotency.entityframeworkcore/0.1.0/mwtech.dotnet.idempotency.entityframeworkcore.0.1.0.nupkg"
+    },
+    {
+      "id": "MWTech.Dotnet.PushNotification.OneSignal",
+      "version": "2.0.0",
+      "sha256": "5A9B4F1AC476AC9B151CEEBDF3A08B974C7DA943A8D4B798EF1FB754A75B5A3B",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dotnet.pushnotification.onesignal/2.0.0/mwtech.dotnet.pushnotification.onesignal.2.0.0.nupkg"
+    },
+    {
+      "id": "MWTech.Dotnet.WebApp.Helpers",
+      "version": "1.1.0",
+      "sha256": "DA359CAE37AAEB977B46647854EB9CE71FBCC937F2873229F726899F0040A4A8",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.dotnet.webapp.helpers/1.1.0/mwtech.dotnet.webapp.helpers.1.1.0.nupkg"
+    },
+    {
+      "id": "MWTech.Email",
+      "version": "0.1.1",
+      "sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.email/0.1.1/mwtech.email.0.1.1.nupkg"
+    },
+    {
+      "id": "MWTech.SecurityMonitoring",
+      "version": "0.2.0",
+      "sha256": "8BC5EE43D09037644C82B99711A3F71D9698F67CF916015DC86A1803C00D2F6C",
+      "public_package_url": "https://api.nuget.org/v3-flatcontainer/mwtech.securitymonitoring/0.2.0/mwtech.securitymonitoring.0.2.0.nupkg"
+    }
+  ],
+  "policy": "Exact public distribution inputs; no private implementation source or binaries are committed."
+}

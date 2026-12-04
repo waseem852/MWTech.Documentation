@@ -1,0 +1,190 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+  commentId: T:MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+  id: OneSignalOutcome
+  parent: MWTech.Dotnet.PushNotification.OneSignal.Responses
+  children:
+  - MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.AcceptanceUnknown
+  - MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.Accepted
+  - MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.CancelledBeforeDispatch
+  - MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.HttpRejected
+  - MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.NotCreated
+  - MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.PartiallyAccepted
+  langs:
+  - csharp
+  - vb
+  name: OneSignalOutcome
+  nameWithType: OneSignalOutcome
+  fullName: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+  type: Enum
+  assemblies:
+  - MWTech.Dotnet.PushNotification.OneSignal
+  namespace: MWTech.Dotnet.PushNotification.OneSignal.Responses
+  syntax:
+    content: public enum OneSignalOutcome
+    content.vb: Public Enum OneSignalOutcome
+- uid: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.Accepted
+  commentId: F:MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.Accepted
+  id: Accepted
+  parent: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+  langs:
+  - csharp
+  - vb
+  name: Accepted
+  nameWithType: OneSignalOutcome.Accepted
+  fullName: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.Accepted
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.PushNotification.OneSignal
+  namespace: MWTech.Dotnet.PushNotification.OneSignal.Responses
+  syntax:
+    content: Accepted = 0
+    return:
+      type: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+- uid: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.PartiallyAccepted
+  commentId: F:MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.PartiallyAccepted
+  id: PartiallyAccepted
+  parent: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+  langs:
+  - csharp
+  - vb
+  name: PartiallyAccepted
+  nameWithType: OneSignalOutcome.PartiallyAccepted
+  fullName: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.PartiallyAccepted
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.PushNotification.OneSignal
+  namespace: MWTech.Dotnet.PushNotification.OneSignal.Responses
+  syntax:
+    content: PartiallyAccepted = 1
+    return:
+      type: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+- uid: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.NotCreated
+  commentId: F:MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.NotCreated
+  id: NotCreated
+  parent: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+  langs:
+  - csharp
+  - vb
+  name: NotCreated
+  nameWithType: OneSignalOutcome.NotCreated
+  fullName: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.NotCreated
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.PushNotification.OneSignal
+  namespace: MWTech.Dotnet.PushNotification.OneSignal.Responses
+  syntax:
+    content: NotCreated = 2
+    return:
+      type: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+- uid: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.HttpRejected
+  commentId: F:MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.HttpRejected
+  id: HttpRejected
+  parent: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+  langs:
+  - csharp
+  - vb
+  name: HttpRejected
+  nameWithType: OneSignalOutcome.HttpRejected
+  fullName: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.HttpRejected
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.PushNotification.OneSignal
+  namespace: MWTech.Dotnet.PushNotification.OneSignal.Responses
+  syntax:
+    content: HttpRejected = 3
+    return:
+      type: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+- uid: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.AcceptanceUnknown
+  commentId: F:MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.AcceptanceUnknown
+  id: AcceptanceUnknown
+  parent: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+  langs:
+  - csharp
+  - vb
+  name: AcceptanceUnknown
+  nameWithType: OneSignalOutcome.AcceptanceUnknown
+  fullName: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.AcceptanceUnknown
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.PushNotification.OneSignal
+  namespace: MWTech.Dotnet.PushNotification.OneSignal.Responses
+  syntax:
+    content: AcceptanceUnknown = 4
+    return:
+      type: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+- uid: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.CancelledBeforeDispatch
+  commentId: F:MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.CancelledBeforeDispatch
+  id: CancelledBeforeDispatch
+  parent: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+  langs:
+  - csharp
+  - vb
+  name: CancelledBeforeDispatch
+  nameWithType: OneSignalOutcome.CancelledBeforeDispatch
+  fullName: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.CancelledBeforeDispatch
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.PushNotification.OneSignal
+  namespace: MWTech.Dotnet.PushNotification.OneSignal.Responses
+  syntax:
+    content: CancelledBeforeDispatch = 5
+    return:
+      type: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+references:
+- uid: MWTech.Dotnet.PushNotification.OneSignal.Responses
+  commentId: N:MWTech.Dotnet.PushNotification.OneSignal.Responses
+  isExternal: true
+  name: MWTech.Dotnet.PushNotification.OneSignal.Responses
+  nameWithType: MWTech.Dotnet.PushNotification.OneSignal.Responses
+  fullName: MWTech.Dotnet.PushNotification.OneSignal.Responses
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification
+    name: PushNotification
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification.OneSignal
+    name: OneSignal
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification.OneSignal.Responses
+    name: Responses
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification
+    name: PushNotification
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification.OneSignal
+    name: OneSignal
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification.OneSignal.Responses
+    name: Responses
+    isExternal: true
+- uid: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+  commentId: T:MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+  parent: MWTech.Dotnet.PushNotification.OneSignal.Responses
+  isExternal: true
+  href: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome.html
+  name: OneSignalOutcome
+  nameWithType: OneSignalOutcome
+  fullName: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+shouldSkipMarkup: true

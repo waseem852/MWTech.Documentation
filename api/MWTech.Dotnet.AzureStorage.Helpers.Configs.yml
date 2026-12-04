@@ -1,0 +1,73 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  commentId: N:MWTech.Dotnet.AzureStorage.Helpers.Configs
+  id: Configs
+  parent: MWTech.Dotnet.AzureStorage.Helpers
+  children:
+  - MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  nameWithType: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+references:
+- uid: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+  commentId: T:MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+  parent: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration.html
+  name: AzureStorageConfiguration
+  nameWithType: AzureStorageConfiguration
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+- uid: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  commentId: N:MWTech.Dotnet.AzureStorage.Helpers.Configs
+  isExternal: true
+  name: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  nameWithType: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage
+    name: AzureStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers.Configs
+    name: Configs
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage
+    name: AzureStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers.Configs
+    name: Configs
+    isExternal: true
+shouldSkipMarkup: true

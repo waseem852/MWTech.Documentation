@@ -1,0 +1,34 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.WebApp.Helpers.Filters
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Filters
+  id: Filters
+  parent: MWTech.Dotnet.WebApp.Helpers
+  children:
+  - MWTech.Dotnet.WebApp.Helpers.Filters.AllowAnonymousFilter
+  - MWTech.Dotnet.WebApp.Helpers.Filters.ApiKeyFilter
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.WebApp.Helpers.Filters
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Filters
+  fullName: MWTech.Dotnet.WebApp.Helpers.Filters
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+references:
+- uid: MWTech.Dotnet.WebApp.Helpers.Filters.AllowAnonymousFilter
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Filters.AllowAnonymousFilter
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Filters.AllowAnonymousFilter.html
+  name: AllowAnonymousFilter
+  nameWithType: AllowAnonymousFilter
+  fullName: MWTech.Dotnet.WebApp.Helpers.Filters.AllowAnonymousFilter
+- uid: MWTech.Dotnet.WebApp.Helpers.Filters.ApiKeyFilter
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Filters.ApiKeyFilter
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Filters.ApiKeyFilter.html
+  name: ApiKeyFilter
+  nameWithType: ApiKeyFilter
+  fullName: MWTech.Dotnet.WebApp.Helpers.Filters.ApiKeyFilter
+shouldSkipMarkup: true

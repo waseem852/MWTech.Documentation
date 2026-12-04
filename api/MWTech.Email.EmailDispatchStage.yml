@@ -1,0 +1,204 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.EmailDispatchStage
+  commentId: T:MWTech.Email.EmailDispatchStage
+  id: EmailDispatchStage
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.EmailDispatchStage.Acceptance
+  - MWTech.Email.EmailDispatchStage.Admission
+  - MWTech.Email.EmailDispatchStage.Connection
+  - MWTech.Email.EmailDispatchStage.Credentials
+  - MWTech.Email.EmailDispatchStage.None
+  - MWTech.Email.EmailDispatchStage.Preparation
+  - MWTech.Email.EmailDispatchStage.Submission
+  - MWTech.Email.EmailDispatchStage.Validation
+  langs:
+  - csharp
+  - vb
+  name: EmailDispatchStage
+  nameWithType: EmailDispatchStage
+  fullName: MWTech.Email.EmailDispatchStage
+  type: Enum
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public enum EmailDispatchStage
+    content.vb: Public Enum EmailDispatchStage
+- uid: MWTech.Email.EmailDispatchStage.None
+  commentId: F:MWTech.Email.EmailDispatchStage.None
+  id: None
+  parent: MWTech.Email.EmailDispatchStage
+  langs:
+  - csharp
+  - vb
+  name: None
+  nameWithType: EmailDispatchStage.None
+  fullName: MWTech.Email.EmailDispatchStage.None
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: None = 0
+    return:
+      type: MWTech.Email.EmailDispatchStage
+- uid: MWTech.Email.EmailDispatchStage.Validation
+  commentId: F:MWTech.Email.EmailDispatchStage.Validation
+  id: Validation
+  parent: MWTech.Email.EmailDispatchStage
+  langs:
+  - csharp
+  - vb
+  name: Validation
+  nameWithType: EmailDispatchStage.Validation
+  fullName: MWTech.Email.EmailDispatchStage.Validation
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Validation = 1
+    return:
+      type: MWTech.Email.EmailDispatchStage
+- uid: MWTech.Email.EmailDispatchStage.Admission
+  commentId: F:MWTech.Email.EmailDispatchStage.Admission
+  id: Admission
+  parent: MWTech.Email.EmailDispatchStage
+  langs:
+  - csharp
+  - vb
+  name: Admission
+  nameWithType: EmailDispatchStage.Admission
+  fullName: MWTech.Email.EmailDispatchStage.Admission
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Admission = 2
+    return:
+      type: MWTech.Email.EmailDispatchStage
+- uid: MWTech.Email.EmailDispatchStage.Credentials
+  commentId: F:MWTech.Email.EmailDispatchStage.Credentials
+  id: Credentials
+  parent: MWTech.Email.EmailDispatchStage
+  langs:
+  - csharp
+  - vb
+  name: Credentials
+  nameWithType: EmailDispatchStage.Credentials
+  fullName: MWTech.Email.EmailDispatchStage.Credentials
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Credentials = 3
+    return:
+      type: MWTech.Email.EmailDispatchStage
+- uid: MWTech.Email.EmailDispatchStage.Preparation
+  commentId: F:MWTech.Email.EmailDispatchStage.Preparation
+  id: Preparation
+  parent: MWTech.Email.EmailDispatchStage
+  langs:
+  - csharp
+  - vb
+  name: Preparation
+  nameWithType: EmailDispatchStage.Preparation
+  fullName: MWTech.Email.EmailDispatchStage.Preparation
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Preparation = 4
+    return:
+      type: MWTech.Email.EmailDispatchStage
+- uid: MWTech.Email.EmailDispatchStage.Connection
+  commentId: F:MWTech.Email.EmailDispatchStage.Connection
+  id: Connection
+  parent: MWTech.Email.EmailDispatchStage
+  langs:
+  - csharp
+  - vb
+  name: Connection
+  nameWithType: EmailDispatchStage.Connection
+  fullName: MWTech.Email.EmailDispatchStage.Connection
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Connection = 5
+    return:
+      type: MWTech.Email.EmailDispatchStage
+- uid: MWTech.Email.EmailDispatchStage.Submission
+  commentId: F:MWTech.Email.EmailDispatchStage.Submission
+  id: Submission
+  parent: MWTech.Email.EmailDispatchStage
+  langs:
+  - csharp
+  - vb
+  name: Submission
+  nameWithType: EmailDispatchStage.Submission
+  fullName: MWTech.Email.EmailDispatchStage.Submission
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Submission = 6
+    return:
+      type: MWTech.Email.EmailDispatchStage
+- uid: MWTech.Email.EmailDispatchStage.Acceptance
+  commentId: F:MWTech.Email.EmailDispatchStage.Acceptance
+  id: Acceptance
+  parent: MWTech.Email.EmailDispatchStage
+  langs:
+  - csharp
+  - vb
+  name: Acceptance
+  nameWithType: EmailDispatchStage.Acceptance
+  fullName: MWTech.Email.EmailDispatchStage.Acceptance
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Acceptance = 7
+    return:
+      type: MWTech.Email.EmailDispatchStage
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: MWTech.Email.EmailDispatchStage
+  commentId: T:MWTech.Email.EmailDispatchStage
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailDispatchStage.html
+  name: EmailDispatchStage
+  nameWithType: EmailDispatchStage
+  fullName: MWTech.Email.EmailDispatchStage
+shouldSkipMarkup: true

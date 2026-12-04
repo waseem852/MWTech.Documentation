@@ -1,0 +1,201 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Dataverse.Helpers
+  id: Dataverse.Helpers
+  parent: MWTech.Dotnet
+  children:
+  - MWTech.Dotnet.Dataverse.Helpers.Core
+  - MWTech.Dotnet.Dataverse.Helpers.Extensions
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers
+  - MWTech.Dotnet.Dataverse.Helpers.WebApi
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Dataverse.Helpers
+  type: Namespace
+references:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Core
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.Core
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Core
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Core
+    name: Core
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Core
+    name: Core
+    isExternal: true
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Helpers
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+- uid: MWTech.Dotnet.Dataverse.Helpers.WebApi
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.WebApi
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.WebApi
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.WebApi
+  fullName: MWTech.Dotnet.Dataverse.Helpers.WebApi
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.WebApi
+    name: WebApi
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.WebApi
+    name: WebApi
+    isExternal: true
+shouldSkipMarkup: true

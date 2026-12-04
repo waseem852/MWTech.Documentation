@@ -1,0 +1,175 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Azure.Helpers
+  commentId: N:MWTech.Dotnet.Azure.Helpers
+  id: Azure.Helpers
+  parent: MWTech.Dotnet
+  children:
+  - MWTech.Dotnet.Azure.Helpers.AzureAuthException
+  - MWTech.Dotnet.Azure.Helpers.AzureUtilities
+  - MWTech.Dotnet.Azure.Helpers.Configs
+  - MWTech.Dotnet.Azure.Helpers.Extensions
+  - MWTech.Dotnet.Azure.Helpers.Models
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Azure.Helpers
+  nameWithType: MWTech.Dotnet.Azure.Helpers
+  fullName: MWTech.Dotnet.Azure.Helpers
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.Azure.Helpers
+references:
+- uid: MWTech.Dotnet.Azure.Helpers.Configs
+  commentId: N:MWTech.Dotnet.Azure.Helpers.Configs
+  isExternal: true
+  name: MWTech.Dotnet.Azure.Helpers.Configs
+  nameWithType: MWTech.Dotnet.Azure.Helpers.Configs
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure
+    name: Azure
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers.Configs
+    name: Configs
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure
+    name: Azure
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers.Configs
+    name: Configs
+    isExternal: true
+- uid: MWTech.Dotnet.Azure.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.Azure.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.Azure.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.Azure.Helpers.Extensions
+  fullName: MWTech.Dotnet.Azure.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure
+    name: Azure
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure
+    name: Azure
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+- uid: MWTech.Dotnet.Azure.Helpers.Models
+  commentId: N:MWTech.Dotnet.Azure.Helpers.Models
+  isExternal: true
+  name: MWTech.Dotnet.Azure.Helpers.Models
+  nameWithType: MWTech.Dotnet.Azure.Helpers.Models
+  fullName: MWTech.Dotnet.Azure.Helpers.Models
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure
+    name: Azure
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers.Models
+    name: Models
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure
+    name: Azure
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers.Models
+    name: Models
+    isExternal: true
+- uid: MWTech.Dotnet.Azure.Helpers.AzureAuthException
+  commentId: T:MWTech.Dotnet.Azure.Helpers.AzureAuthException
+  isExternal: true
+  href: MWTech.Dotnet.Azure.Helpers.AzureAuthException.html
+  name: AzureAuthException
+  nameWithType: AzureAuthException
+  fullName: MWTech.Dotnet.Azure.Helpers.AzureAuthException
+- uid: MWTech.Dotnet.Azure.Helpers.AzureUtilities
+  commentId: T:MWTech.Dotnet.Azure.Helpers.AzureUtilities
+  isExternal: true
+  href: MWTech.Dotnet.Azure.Helpers.AzureUtilities.html
+  name: AzureUtilities
+  nameWithType: AzureUtilities
+  fullName: MWTech.Dotnet.Azure.Helpers.AzureUtilities
+shouldSkipMarkup: true

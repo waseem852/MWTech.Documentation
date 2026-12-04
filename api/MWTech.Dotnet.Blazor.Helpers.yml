@@ -1,0 +1,81 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Blazor.Helpers
+  commentId: N:MWTech.Dotnet.Blazor.Helpers
+  id: Blazor.Helpers
+  parent: MWTech.Dotnet
+  children:
+  - MWTech.Dotnet.Blazor.Helpers._Imports
+  - MWTech.Dotnet.Blazor.Helpers.ExampleJsInterop
+  - MWTech.Dotnet.Blazor.Helpers.Extensions
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Blazor.Helpers
+  nameWithType: MWTech.Dotnet.Blazor.Helpers
+  fullName: MWTech.Dotnet.Blazor.Helpers
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.Blazor.Helpers
+references:
+- uid: MWTech.Dotnet.Blazor.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.Blazor.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.Blazor.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.Blazor.Helpers.Extensions
+  fullName: MWTech.Dotnet.Blazor.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Blazor
+    name: Blazor
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Blazor.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Blazor.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Blazor
+    name: Blazor
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Blazor.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Blazor.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+- uid: MWTech.Dotnet.Blazor.Helpers.ExampleJsInterop
+  commentId: T:MWTech.Dotnet.Blazor.Helpers.ExampleJsInterop
+  isExternal: true
+  href: MWTech.Dotnet.Blazor.Helpers.ExampleJsInterop.html
+  name: ExampleJsInterop
+  nameWithType: ExampleJsInterop
+  fullName: MWTech.Dotnet.Blazor.Helpers.ExampleJsInterop
+- uid: MWTech.Dotnet.Blazor.Helpers._Imports
+  commentId: T:MWTech.Dotnet.Blazor.Helpers._Imports
+  isExternal: true
+  href: MWTech.Dotnet.Blazor.Helpers._Imports.html
+  name: _Imports
+  nameWithType: _Imports
+  fullName: MWTech.Dotnet.Blazor.Helpers._Imports
+shouldSkipMarkup: true

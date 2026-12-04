@@ -1,0 +1,113 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.FileStorage
+  commentId: N:MWTech.Dotnet.FileStorage
+  id: FileStorage
+  parent: MWTech.Dotnet
+  children:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  - MWTech.Dotnet.FileStorage.IFileStorage
+  - MWTech.Dotnet.FileStorage.LocalFileStorage
+  - MWTech.Dotnet.FileStorage.StoredFileInfo
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.FileStorage
+  nameWithType: MWTech.Dotnet.FileStorage
+  fullName: MWTech.Dotnet.FileStorage
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.FileStorage
+references:
+- uid: MWTech.Dotnet.FileStorage.AzureBlob
+  commentId: N:MWTech.Dotnet.FileStorage.AzureBlob
+  isExternal: true
+  name: MWTech.Dotnet.FileStorage.AzureBlob
+  nameWithType: MWTech.Dotnet.FileStorage.AzureBlob
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage.AzureBlob
+    name: AzureBlob
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage.AzureBlob
+    name: AzureBlob
+    isExternal: true
+- uid: MWTech.Dotnet.FileStorage.IFileStorage
+  commentId: T:MWTech.Dotnet.FileStorage.IFileStorage
+  parent: MWTech.Dotnet.FileStorage
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.IFileStorage.html
+  name: IFileStorage
+  nameWithType: IFileStorage
+  fullName: MWTech.Dotnet.FileStorage.IFileStorage
+- uid: MWTech.Dotnet.FileStorage.LocalFileStorage
+  commentId: T:MWTech.Dotnet.FileStorage.LocalFileStorage
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.LocalFileStorage.html
+  name: LocalFileStorage
+  nameWithType: LocalFileStorage
+  fullName: MWTech.Dotnet.FileStorage.LocalFileStorage
+- uid: MWTech.Dotnet.FileStorage.StoredFileInfo
+  commentId: T:MWTech.Dotnet.FileStorage.StoredFileInfo
+  parent: MWTech.Dotnet.FileStorage
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.StoredFileInfo.html
+  name: StoredFileInfo
+  nameWithType: StoredFileInfo
+  fullName: MWTech.Dotnet.FileStorage.StoredFileInfo
+- uid: MWTech.Dotnet.FileStorage
+  commentId: N:MWTech.Dotnet.FileStorage
+  isExternal: true
+  name: MWTech.Dotnet.FileStorage
+  nameWithType: MWTech.Dotnet.FileStorage
+  fullName: MWTech.Dotnet.FileStorage
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+shouldSkipMarkup: true

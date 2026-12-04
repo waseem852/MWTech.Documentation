@@ -1,0 +1,63 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.EntityFramework.Helpers
+  id: EntityFramework.Helpers
+  parent: MWTech.Dotnet
+  children:
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.EntityFramework.Helpers
+  type: Namespace
+references:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository
+  isExternal: true
+shouldSkipMarkup: true

@@ -1,0 +1,1123 @@
+{
+  "schema_version": 1,
+  "docfx_version": "2.82.0",
+  "upstream_revision": "313077c44426d596596696a799f0d672bf347920",
+  "component_count": 58,
+  "components": [
+    {
+      "component": "@braintree/sanitize-url",
+      "version": "7.1.2",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/@braintree--sanitize-url-7.1.2/LICENSE",
+          "sha256": "0984740E0C3D725C8044DEC7EDCEFE1DBCE180EF5A7BC710C251E19607000158"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/@braintree/sanitize-url/-/sanitize-url-7.1.2.tgz",
+      "upstream_archive_sha256": "FD9A220C24C5CDD406433CCE1C3DB7F09222D8F7977F0FE087AEC914E1A63DC0",
+      "bundled_source_maps": [
+        "chunk-LOGFUDNP.min.js.map"
+      ]
+    },
+    {
+      "component": "@chevrotain/gast",
+      "version": "13.2.0",
+      "license_declared_upstream": "Apache-2.0",
+      "license_option_used": "Apache-2.0",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/@chevrotain--gast-13.2.0/LICENSE.txt",
+          "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/@chevrotain/gast/-/gast-13.2.0.tgz",
+      "upstream_archive_sha256": "9E30E0BC48EF56A23B8C2138587B39A0805AE9A4679E56F9D8855D95875805EB",
+      "bundled_source_maps": [
+        "usecaseDiagram-WPOLBNNX-QBAXAE4V.min.js.map"
+      ]
+    },
+    {
+      "component": "@chevrotain/regexp-to-ast",
+      "version": "13.2.0",
+      "license_declared_upstream": "Apache-2.0",
+      "license_option_used": "Apache-2.0",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/@chevrotain--regexp-to-ast-13.2.0/LICENSE.txt",
+          "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/@chevrotain/regexp-to-ast/-/regexp-to-ast-13.2.0.tgz",
+      "upstream_archive_sha256": "7AD58991F3BB9DA70513559746FAF373103BAE4857C4E77FBF4EFA1D3BD9EF0B",
+      "bundled_source_maps": [
+        "usecaseDiagram-WPOLBNNX-QBAXAE4V.min.js.map"
+      ]
+    },
+    {
+      "component": "@chevrotain/utils",
+      "version": "13.2.0",
+      "license_declared_upstream": "Apache-2.0",
+      "license_option_used": "Apache-2.0",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/@chevrotain--utils-13.2.0/LICENSE.txt",
+          "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/@chevrotain/utils/-/utils-13.2.0.tgz",
+      "upstream_archive_sha256": "F80040E4E1E6880A9C404E2EE33CFF3329AE455EFB3505BD9693CFE5BB5C93B9",
+      "bundled_source_maps": [
+        "usecaseDiagram-WPOLBNNX-QBAXAE4V.min.js.map"
+      ]
+    },
+    {
+      "component": "@iconify/utils",
+      "version": "3.1.0",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/@iconify--utils-3.1.0/license.txt",
+          "sha256": "A86793AC023162CE98B91899601C15F6712F44943163C4F92A0A4BF89152B3BF"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/@iconify/utils/-/utils-3.1.0.tgz",
+      "upstream_archive_sha256": "396FD1FCE751178C316B878CD50943427F0AAD8D9E70E2E60560C19573F00548",
+      "bundled_source_maps": [
+        "chunk-WSITBFXL.min.js.map"
+      ]
+    },
+    {
+      "component": "@mermaid-js/parser",
+      "version": "2.0.1",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/@mermaid-js--parser-2.0.1/LICENSE",
+          "sha256": "D374061C40BFB6F99C5033290CAEFDA97A9B3E7E477E5EE02F487143EF2177E8"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/@mermaid-js/parser/-/parser-2.0.1.tgz",
+      "upstream_archive_sha256": "52A8DD04E0AAE47DD2F17989F14CD60301ABE81F5D7096305C6FD05FC7D83CC5",
+      "bundled_source_maps": [
+        "chunk-3RI7E6FQ.min.js.map",
+        "chunk-4OD7XTK5.min.js.map",
+        "chunk-4WN2MB32.min.js.map",
+        "chunk-4WVEW476.min.js.map",
+        "chunk-7KA2KPC6.min.js.map",
+        "chunk-AV223ZD6.min.js.map",
+        "chunk-C3YAUA7U.min.js.map",
+        "chunk-HWU2WHPW.min.js.map",
+        "chunk-KCNEFSOX.min.js.map",
+        "chunk-OWFQSQWD.min.js.map",
+        "chunk-RKMXYQCT.min.js.map",
+        "chunk-TXO62TH7.min.js.map",
+        "chunk-TZFUKTNU.min.js.map",
+        "chunk-X7E4NN2F.min.js.map",
+        "chunk-Y3CQBRR5.min.js.map",
+        "chunk-YS3VQMHV.min.js.map",
+        "chunk-ZROLTGAI.min.js.map"
+      ]
+    },
+    {
+      "component": "@popperjs/core",
+      "version": "2.11.8",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/@popperjs--core-2.11.8/LICENSE.md",
+          "sha256": "BF67E2C9B7974543BB18CED3A0B37F53729AAFF953B442DD89A3ADAF90FD93E8"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz",
+      "upstream_archive_sha256": "8E09BDFA912035668E62CEA61321BCE27CBD011B85672055DB25D271BD63AF49",
+      "bundled_source_maps": [
+        "docfx.min.js.map"
+      ]
+    },
+    {
+      "component": "@upsetjs/venn.js",
+      "version": "2.0.0",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/@upsetjs--venn.js-2.0.0/LICENSE",
+          "sha256": "6A3508FEBF2CFCCFEE96597394543A6154A4BB0B1F91F28404BE42C09E9FCB54"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/@upsetjs/venn.js/-/venn.js-2.0.0.tgz",
+      "upstream_archive_sha256": "23C5DA5DE5C23351C6C6ED891D6416284C05C618E2774BD55484A4C4BEF321E4",
+      "bundled_source_maps": [
+        "vennDiagram-Q3Y3IDCW-TZE6KGDM.min.js.map"
+      ]
+    },
+    {
+      "component": "anchor-js",
+      "version": "5.0.0",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/anchor-js-5.0.0/LICENSE",
+          "sha256": "6B33F0BF2DE79CE6EE1165453B37B4F1DEDA813BEA9356DEC621835860F2BB68"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/anchor-js/-/anchor-js-5.0.0.tgz",
+      "upstream_archive_sha256": "BE7CF1BCAFF22CC295048D1B346AB2A0734E3028131A0CC7C588488A9A24F348",
+      "bundled_source_maps": [
+        "docfx.min.js.map"
+      ]
+    },
+    {
+      "component": "bootstrap",
+      "version": "5.3.8",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/bootstrap-5.3.8/LICENSE",
+          "sha256": "4620C84AD5CE8602FF65640ED6B7C8B78EBB9E036584F0EBC1CCC88206A4BB51"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.8.tgz",
+      "upstream_archive_sha256": "8B02D4A7482E0F0A2B1DA58F1C9C86830E96CC2F77F094F89E4681B19886BC38",
+      "bundled_source_maps": [
+        "docfx.min.css.map",
+        "docfx.min.js.map"
+      ]
+    },
+    {
+      "component": "bootstrap-icons",
+      "version": "1.13.1",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/bootstrap-icons-1.13.1/LICENSE",
+          "sha256": "0FB3E11BD57E896C5A512AFD64864D28A37DE45D19835016C87CA1AD19EAD969"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/bootstrap-icons/-/bootstrap-icons-1.13.1.tgz",
+      "upstream_archive_sha256": "5EC2A52A7DE279AC2F26D193DD5748343EC00BA613413BD5AB9202B36D06A8E2",
+      "bundled_source_maps": [
+        "docfx.min.css.map"
+      ]
+    },
+    {
+      "component": "chevrotain",
+      "version": "13.2.0",
+      "license_declared_upstream": "Apache-2.0",
+      "license_option_used": "Apache-2.0",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/chevrotain-13.2.0/LICENSE.txt",
+          "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/chevrotain/-/chevrotain-13.2.0.tgz",
+      "upstream_archive_sha256": "CE84DF5E0B1E990A5F5F5B2E1B719AC63391489AD28EF6B9AE2703DDE1C42233",
+      "bundled_source_maps": [
+        "usecaseDiagram-WPOLBNNX-QBAXAE4V.min.js.map"
+      ]
+    },
+    {
+      "component": "cose-base",
+      "version": "1.0.3",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/cose-base-1.0.3/LICENSE",
+          "sha256": "5FB3CF4A14C3C5AF6E473A192DF8BCA10C77754E3A0C6492C79FB92A76A5478A"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/cose-base/-/cose-base-1.0.3.tgz",
+      "upstream_archive_sha256": "A20640FB8C1A2CF226EB9195785E9F714BA1CCE1E80CB8F48D131D1BC0909D18",
+      "bundled_source_maps": [
+        "architectureDiagram-ZHVYKT53-UQMELOWP.min.js.map",
+        "cose-bilkent-JH36ORCC-DIXHYVLA.min.js.map"
+      ]
+    },
+    {
+      "component": "cytoscape",
+      "version": "3.34.0",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/cytoscape-3.34.0/LICENSE",
+          "sha256": "EB319C6E6F233607F71E8E2F450391751883CFC0EEB3CA7EF574C13D1D9C2203"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/cytoscape/-/cytoscape-3.34.0.tgz",
+      "upstream_archive_sha256": "4155F863F4408D18BB637AFB5808DFF7840CA7361437067FAF45BBE8C970E768",
+      "bundled_source_maps": [
+        "chunk-AKBTEDIL.min.js.map"
+      ]
+    },
+    {
+      "component": "cytoscape-cose-bilkent",
+      "version": "4.1.0",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/cytoscape-cose-bilkent-4.1.0/LICENSE",
+          "sha256": "440FC58A56A12814E417D2B341DA89B050DA052DC75BDB235607D37EC5FE74EF"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/cytoscape-cose-bilkent/-/cytoscape-cose-bilkent-4.1.0.tgz",
+      "upstream_archive_sha256": "9DF46B10952452B1D2A5D4CD942F70709A037BC6B7EF25CF1D9FB70BE73BB950",
+      "bundled_source_maps": [
+        "cose-bilkent-JH36ORCC-DIXHYVLA.min.js.map"
+      ]
+    },
+    {
+      "component": "cytoscape-fcose",
+      "version": "2.2.0",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/cytoscape-fcose-2.2.0/LICENSE",
+          "sha256": "2837634F403949215760FCDD2FA1ED0C64875D02099ECC8318C704B852F1421D"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/cytoscape-fcose/-/cytoscape-fcose-2.2.0.tgz",
+      "upstream_archive_sha256": "4E1F30E1821FDD4B66F21043C8EA40A8E2AD0BA75E4CCDD2C24D289CF5595432",
+      "bundled_source_maps": [
+        "architectureDiagram-ZHVYKT53-UQMELOWP.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-array",
+      "version": "3.2.4",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-array-3.2.4/LICENSE",
+          "sha256": "3E6849627F74FF73C257A3AE1EFB574015D94FC1035C05EC3C15805165EFCBC4"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-array/-/d3-array-3.2.4.tgz",
+      "upstream_archive_sha256": "6DBF3F2BE39E48F86775BE6E166A5D3E5A585CA7144453CD6AD1912F5AE4417F",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map",
+        "sankeyDiagram-SY24JHO5-OFKMTA6Y.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-axis",
+      "version": "3.0.0",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-axis-3.0.0/LICENSE",
+          "sha256": "E008C5E25A6BE382593089C29BFABBC553C6378EEE02895AEC46CE396CC404EE"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-axis/-/d3-axis-3.0.0.tgz",
+      "upstream_archive_sha256": "B5CA6E00B9A2503D6B473485684670564A370733CDC8565A45B63F9FB4D944F6",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-brush",
+      "version": "3.0.0",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-brush-3.0.0/LICENSE",
+          "sha256": "E008C5E25A6BE382593089C29BFABBC553C6378EEE02895AEC46CE396CC404EE"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-brush/-/d3-brush-3.0.0.tgz",
+      "upstream_archive_sha256": "FDE88A49B16F92D067401DF00ABF88BF07EEC3E091343EB902CAF9CAB02BDF2A",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-color",
+      "version": "3.1.0",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-color-3.1.0/LICENSE",
+          "sha256": "FAA682E3E430941F958D26180458F5934A62F58DAC4D70CCDD15608C15D0F884"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-color/-/d3-color-3.1.0.tgz",
+      "upstream_archive_sha256": "D41BBCD99DD4F00E696546BFFC73FED9B8FB6C3354905B6EA1721BFF25F33B42",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-dispatch",
+      "version": "3.0.1",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-dispatch-3.0.1/LICENSE",
+          "sha256": "E008C5E25A6BE382593089C29BFABBC553C6378EEE02895AEC46CE396CC404EE"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-dispatch/-/d3-dispatch-3.0.1.tgz",
+      "upstream_archive_sha256": "3D1A0B5C003E0E9608AD57F6CA21A0C8368031FCBE5F5317FE4E50B3F797EA23",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-ease",
+      "version": "3.0.1",
+      "license_declared_upstream": "BSD-3-Clause",
+      "license_option_used": "BSD-3-Clause",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-ease-3.0.1/LICENSE",
+          "sha256": "B989D9085148D21FF64A75E14462AEFA06B2589A55553B07B1460C70081C7D08"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-ease/-/d3-ease-3.0.1.tgz",
+      "upstream_archive_sha256": "B249AFE4AA8B741BEEAF2D14F625CCF49270ADB645E3F1C755D11476C1FDBE2A",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-format",
+      "version": "3.1.2",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-format-3.1.2/LICENSE",
+          "sha256": "2A6D2D5F32BA0B755DDBC1C833F766E30CDBE6EBE9A6D4E3E24427721F0B63D3"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-format/-/d3-format-3.1.2.tgz",
+      "upstream_archive_sha256": "5BC80E685F5707846D9405E8FD7AEC4425960D83CC98200BB94D64D6E6F63C10",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-hierarchy",
+      "version": "3.1.2",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-hierarchy-3.1.2/LICENSE",
+          "sha256": "E008C5E25A6BE382593089C29BFABBC553C6378EEE02895AEC46CE396CC404EE"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-hierarchy/-/d3-hierarchy-3.1.2.tgz",
+      "upstream_archive_sha256": "7681875F06440C088AFDA1FD834D853DD560166C945E731382EE0C636332360B",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-interpolate",
+      "version": "3.0.1",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-interpolate-3.0.1/LICENSE",
+          "sha256": "E008C5E25A6BE382593089C29BFABBC553C6378EEE02895AEC46CE396CC404EE"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-interpolate/-/d3-interpolate-3.0.1.tgz",
+      "upstream_archive_sha256": "7E8DF78D233CD102A0BB518658DC0B7D5C38442B6F2DBC8B95FFC14BA87C7C33",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-path",
+      "version": "3.1.0",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-path-3.1.0/LICENSE",
+          "sha256": "A09B0D6D76E768FCA2085FAD05743EE81DDD11946BCDA160A3CF5E1081A479AA"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-path/-/d3-path-3.1.0.tgz",
+      "upstream_archive_sha256": "94E9B69F82F113ED4ADA36703C05F6B7406723C55AFFE2A443D69729D6D5DA14",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map",
+        "sankeyDiagram-SY24JHO5-OFKMTA6Y.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-sankey",
+      "version": "0.12.3",
+      "license_declared_upstream": "BSD-3-Clause",
+      "license_option_used": "BSD-3-Clause",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-sankey-0.12.3/LICENSE",
+          "sha256": "2BF785E778D67A4F5266CFFCD4F2CC5BB98CDE73791666E7EFEB8002BA32DFA5"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-sankey/-/d3-sankey-0.12.3.tgz",
+      "upstream_archive_sha256": "6BD8CDB143D4088FF38179DEF70954419868D4B95F136C168FFEF2DAD004FF22",
+      "bundled_source_maps": [
+        "sankeyDiagram-SY24JHO5-OFKMTA6Y.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-scale",
+      "version": "4.0.2",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-scale-4.0.2/LICENSE",
+          "sha256": "E008C5E25A6BE382593089C29BFABBC553C6378EEE02895AEC46CE396CC404EE"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-scale/-/d3-scale-4.0.2.tgz",
+      "upstream_archive_sha256": "BF50A1F34BA0E6FA25CB7AE902ABE0B9E2F85CED39FDCA7B18FBE863FBAA39A7",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-scale-chromatic",
+      "version": "3.1.0",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-scale-chromatic-3.1.0/LICENSE",
+          "sha256": "0986D93944902CCA9AF86824B6A641B4B7C2D10602FC510C433A8BCD443919FE"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-scale-chromatic/-/d3-scale-chromatic-3.1.0.tgz",
+      "upstream_archive_sha256": "2573F980E0ACBBECC919F5C5FDF7CD3A8110EDA2497DA7B94AE303FAB9C32AA4",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-selection",
+      "version": "3.0.0",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-selection-3.0.0/LICENSE",
+          "sha256": "E008C5E25A6BE382593089C29BFABBC553C6378EEE02895AEC46CE396CC404EE"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-selection/-/d3-selection-3.0.0.tgz",
+      "upstream_archive_sha256": "A1F872F30DCA23B76DE89CAE9E882F56C325433E7F3AEE87B95FA830D12789F3",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-shape",
+      "version": "3.2.0",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-shape-3.2.0/LICENSE",
+          "sha256": "FAA682E3E430941F958D26180458F5934A62F58DAC4D70CCDD15608C15D0F884"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-shape/-/d3-shape-3.2.0.tgz",
+      "upstream_archive_sha256": "8B4B2BC9DAA99A957ABE17656C5944FD3F28EFB88F788E6B4FDBA346CB80E602",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map",
+        "sankeyDiagram-SY24JHO5-OFKMTA6Y.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-time",
+      "version": "3.1.0",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-time-3.1.0/LICENSE",
+          "sha256": "FAA682E3E430941F958D26180458F5934A62F58DAC4D70CCDD15608C15D0F884"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-time/-/d3-time-3.1.0.tgz",
+      "upstream_archive_sha256": "A9F2C8E177B76E7068E7C9C77722C4924C71C9E54F9B1E245D27EF11B28DBC08",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-time-format",
+      "version": "4.1.0",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-time-format-4.1.0/LICENSE",
+          "sha256": "E008C5E25A6BE382593089C29BFABBC553C6378EEE02895AEC46CE396CC404EE"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-time-format/-/d3-time-format-4.1.0.tgz",
+      "upstream_archive_sha256": "46F1492EF6BE8AFE04A844876A644A4A964DA7F87937E90E93F9585ACFF9D30E",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-timer",
+      "version": "3.0.1",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-timer-3.0.1/LICENSE",
+          "sha256": "E008C5E25A6BE382593089C29BFABBC553C6378EEE02895AEC46CE396CC404EE"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-timer/-/d3-timer-3.0.1.tgz",
+      "upstream_archive_sha256": "05CDF901E1876A7F24F4C365A879252752E22E3CC52B131CA616639F07E8ED05",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-transition",
+      "version": "3.0.1",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-transition-3.0.1/LICENSE",
+          "sha256": "E008C5E25A6BE382593089C29BFABBC553C6378EEE02895AEC46CE396CC404EE"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-transition/-/d3-transition-3.0.1.tgz",
+      "upstream_archive_sha256": "260EB8EAED565581AFC00634EC83C83FD3B7E830E2A6B73B49F3F744DCE0254C",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "d3-zoom",
+      "version": "3.0.0",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/d3-zoom-3.0.0/LICENSE",
+          "sha256": "E008C5E25A6BE382593089C29BFABBC553C6378EEE02895AEC46CE396CC404EE"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/d3-zoom/-/d3-zoom-3.0.0.tgz",
+      "upstream_archive_sha256": "846D28725C4889D6A2069C6CF084CA7E7730EE917A9B87960ECC53247F840F85",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "dagre-d3-es",
+      "version": "7.0.14",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/dagre-d3-es-7.0.14/LICENSE.md",
+          "sha256": "D01EB84CCCE437DBF5FD40853BCEEA0F287930920ACEA066597A4A25EAD63858"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/dagre-d3-es/-/dagre-d3-es-7.0.14.tgz",
+      "upstream_archive_sha256": "488D146FC076978029DA937A54628F840DBBCB48E6F95EA79E6C58CC384FE157",
+      "bundled_source_maps": [
+        "chunk-SVAJIFY2.min.js.map",
+        "dagre-NK4GIZVX-3RCWZOLV.min.js.map"
+      ]
+    },
+    {
+      "component": "dayjs",
+      "version": "1.11.21",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/dayjs-1.11.21/LICENSE",
+          "sha256": "5FAAB7526D055651BE3AAB769D58897BE6BD91F3D39D137F25F12DBA1B31D5DC"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/dayjs/-/dayjs-1.11.21.tgz",
+      "upstream_archive_sha256": "290EC8BF81878AE4927581D9BE74125F07722EA8BBEA2FF77A2226DCE12DF876",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map",
+        "ganttDiagram-R7GPNTJY-2ZEJ3S2W.min.js.map"
+      ]
+    },
+    {
+      "component": "dompurify",
+      "version": "3.4.17",
+      "license_declared_upstream": "(MPL-2.0 OR Apache-2.0)",
+      "license_option_used": "Apache-2.0",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/dompurify-3.4.17/LICENSE",
+          "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/dompurify/-/dompurify-3.4.17.tgz",
+      "upstream_archive_sha256": "056CBDAE276897208B88C21D1D779ADFA09AD7BE488A2F510A28E900D3BBFFE7",
+      "bundled_source_maps": [
+        "chunk-V2WB3PC7.min.js.map"
+      ]
+    },
+    {
+      "component": "elkjs",
+      "version": "0.9.3",
+      "license_declared_upstream": "EPL-2.0",
+      "license_option_used": "EPL-2.0",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/elkjs-0.9.3/LICENSE.md",
+          "sha256": "89591D4578FB1EBD91501312A3D25F021BD865A2E436641C1CF7B1BC7E3C1617"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/elkjs/-/elkjs-0.9.3.tgz",
+      "upstream_archive_sha256": "B95B224BD1AB71FD40F6D9A6365C28D989745DFF6B0D514407BC1EB68F2F561E",
+      "bundled_source_maps": [
+        "elk-QONTBCTQ-MYSBWVL6.min.js.map"
+      ]
+    },
+    {
+      "component": "es-toolkit",
+      "version": "1.47.0",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/es-toolkit-1.47.0/LICENSE",
+          "sha256": "ED68888A2A28F32A05E88F24D4D4EE75075A1BDA2B6372A1F2E00FA0576A5524"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/es-toolkit/-/es-toolkit-1.47.0.tgz",
+      "upstream_archive_sha256": "C3FE43C59DF2BC2136841D95FFD64D7DF12F7FEC8FAABB3652AE20AC80879ABF",
+      "bundled_source_maps": [
+        "chunk-CZHV5NTC.min.js.map"
+      ]
+    },
+    {
+      "component": "highlight.js",
+      "version": "11.11.1",
+      "license_declared_upstream": "BSD-3-Clause",
+      "license_option_used": "BSD-3-Clause",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/highlight.js-11.11.1/LICENSE",
+          "sha256": "6C081431591D9DF696C82DC598FE1423765B8A299B200ED00B281AFD0F64C490"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/highlight.js/-/highlight.js-11.11.1.tgz",
+      "upstream_archive_sha256": "FBC9443263E976583BD5640E550B77F84D8D7E19FC8408DFE53776A5BAE7ED39",
+      "bundled_source_maps": [
+        "docfx.min.css.map",
+        "es-SW5M7S7F.min.js.map"
+      ]
+    },
+    {
+      "component": "idb-keyval",
+      "version": "6.2.2",
+      "license_declared_upstream": "Apache-2.0",
+      "license_option_used": "Apache-2.0",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/idb-keyval-6.2.2/LICENCE",
+          "sha256": "20C27D6339619EEB3113CB865D4E98A3F559E52964FC75CAEA9CB5FA72674565"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/idb-keyval/-/idb-keyval-6.2.2.tgz",
+      "upstream_archive_sha256": "72CF7BC3C06A0ED615394DEE4757620B742EEE7019A6781ED54E7167D2294385",
+      "bundled_source_maps": [
+        "search-worker.min.js.map"
+      ]
+    },
+    {
+      "component": "internmap",
+      "version": "2.0.3",
+      "license_declared_upstream": "ISC",
+      "license_option_used": "ISC",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/internmap-2.0.3/LICENSE",
+          "sha256": "9EA8903938DAB5F12C4572D60725069BEC2D1B0DC3BCC210B09BAE946A5EBB1F"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/internmap/-/internmap-2.0.3.tgz",
+      "upstream_archive_sha256": "39D1936831A4D3F2BD6E088DB28A10DE4458D823F652C36B2C808BF5B978C48D",
+      "bundled_source_maps": [
+        "chunk-POMFSFKC.min.js.map"
+      ]
+    },
+    {
+      "component": "katex",
+      "version": "0.18.10",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/katex-0.18.10/LICENSE",
+          "sha256": "766CCC1F306C885AA45542A9846BBD0A505B27A0374F146778171C2254CE18E3"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/katex/-/katex-0.18.10.tgz",
+      "upstream_archive_sha256": "AB056AAE3031254CDFFC64E7B886CDC43C91114B219BD7B1B68E097B8B3DA6C2",
+      "bundled_source_maps": [
+        "katex-ATCWUDPD.min.js.map"
+      ]
+    },
+    {
+      "component": "khroma",
+      "version": "2.1.0",
+      "license_declared_upstream": null,
+      "license_option_used": "MIT (see original license text)",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/khroma-2.1.0/license",
+          "sha256": "66B333B0F66759A0B710459E03F7029ABE17F4358114A128D2C972E642961B49"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/khroma/-/khroma-2.1.0.tgz",
+      "upstream_archive_sha256": "8963D209F3A682374D7F7E45E5FA361A58FC060C8528DF6656FAE0FC7C508110",
+      "bundled_source_maps": [
+        "chunk-V2WB3PC7.min.js.map"
+      ]
+    },
+    {
+      "component": "layout-base",
+      "version": "1.0.2",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/layout-base-1.0.2/LICENSE",
+          "sha256": "EABB762D8A95109A39C9BE3247325529A5239A7ACA327D909C3CCDC41F3A06BF"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/layout-base/-/layout-base-1.0.2.tgz",
+      "upstream_archive_sha256": "EFEA1306903D9D043C42C1E7931B2D97B4F519CFF04B1347FA308032A52EEBAB",
+      "bundled_source_maps": [
+        "architectureDiagram-ZHVYKT53-UQMELOWP.min.js.map",
+        "cose-bilkent-JH36ORCC-DIXHYVLA.min.js.map"
+      ]
+    },
+    {
+      "component": "lit-html",
+      "version": "3.3.2",
+      "license_declared_upstream": "BSD-3-Clause",
+      "license_option_used": "BSD-3-Clause",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/lit-html-3.3.2/LICENSE",
+          "sha256": "2B66F9390AFDE29EDFE4314DAFF93F01FB182E1178053E228120178987E5DB75"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/lit-html/-/lit-html-3.3.2.tgz",
+      "upstream_archive_sha256": "82B5E0FEACC17112DC35C73CC9EA0BCE438201344B3A5B4E016E4D039FB339BA",
+      "bundled_source_maps": [
+        "chunk-EVMA3Y2G.min.js.map",
+        "docfx.min.js.map"
+      ]
+    },
+    {
+      "component": "lodash-es",
+      "version": "4.18.1",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/lodash-es-4.18.1/LICENSE",
+          "sha256": "F71E8ED126B46346494AAD5486874CD8F0AAFE95092ED67D2E3CB6110F939ABC"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/lodash-es/-/lodash-es-4.18.1.tgz",
+      "upstream_archive_sha256": "B0C810E5CD4CD580ED7B18FC71384B9A80C151DC5C85B1729BD656A49E3F16F8",
+      "bundled_source_maps": [
+        "chunk-SVAJIFY2.min.js.map"
+      ]
+    },
+    {
+      "component": "lunr",
+      "version": "2.3.9",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/lunr-2.3.9/LICENSE",
+          "sha256": "AE33F5A0D538CD93DE1136A052FFA734B59D6B28E7CFC19E03DE1D8B5D9F40EA"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/lunr/-/lunr-2.3.9.tgz",
+      "upstream_archive_sha256": "D886E7DC4339A7EDE2E5E7FE0E07E6A6FEEB1B3BCCA0ADEA836CF53C62699030",
+      "bundled_source_maps": [
+        "search-worker.min.js.map"
+      ]
+    },
+    {
+      "component": "lunr-languages",
+      "version": "1.14.0",
+      "license_declared_upstream": "MPL-1.1",
+      "license_option_used": "MPL-1.1",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/lunr-languages-1.14.0/build/snowball-js/LICENSE",
+          "sha256": "99B342D62F23B02F2829B93336BBA704B7C9468F0CF30CDA3CE0E42DB36D2DA8"
+        },
+        {
+          "path": "legal/site/modern/lunr-languages-1.14.0/LICENSE",
+          "sha256": "1A2C0A1E111A34CE11F56D6B7EE6270EFE616DFAA90C5858312D5052E5778D72"
+        },
+        {
+          "path": "legal/site/modern/lunr-languages-1.14.0/build/stopwords-filter/LICENSE.txt",
+          "sha256": "0905C5C7EFBF514976764BA3A8FE324EA3BF805EBBCE8E902517FBE02D750BCF"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/lunr-languages/-/lunr-languages-1.14.0.tgz",
+      "upstream_archive_sha256": "73A8E812B88C8842C091FDD62488E798AE1594E8D770FD415CC643D2F67D05BF",
+      "bundled_source_maps": [
+        "chunk-J5LC2IV3.min.js.map",
+        "lunr.ar-CBDPYHDQ.min.js.map",
+        "lunr.da-44KISHEY.min.js.map",
+        "lunr.de-WLIADSCE.min.js.map",
+        "lunr.du-KSXGVLQU.min.js.map",
+        "lunr.el-N7SRWBU5.min.js.map",
+        "lunr.es-5QOGQOE7.min.js.map",
+        "lunr.fi-CIOFSHA6.min.js.map",
+        "lunr.fr-7XK7KUN5.min.js.map",
+        "lunr.he-DUSRB7CV.min.js.map",
+        "lunr.hi-4EHGFY4B.min.js.map",
+        "lunr.hu-B5NIMLFD.min.js.map",
+        "lunr.hy-VOAZ5YLD.min.js.map",
+        "lunr.it-EHMCRH7G.min.js.map",
+        "lunr.jp-MWKFTKLG.min.js.map",
+        "lunr.kn-XXYBJBJ7.min.js.map",
+        "lunr.ko-ZBUOQS3F.min.js.map",
+        "lunr.nl-7S2LRZQ7.min.js.map",
+        "lunr.no-QH2AZMWP.min.js.map",
+        "lunr.pt-P2QCTZZF.min.js.map",
+        "lunr.ro-PT7GAXQR.min.js.map",
+        "lunr.ru-7WG2JYJ6.min.js.map",
+        "lunr.sa-6MU7WQTN.min.js.map",
+        "lunr.sv-6TNYPCDF.min.js.map",
+        "lunr.ta-AFHTKEJR.min.js.map",
+        "lunr.te-ZSXGROEO.min.js.map",
+        "lunr.th-H5GFEOGU.min.js.map",
+        "lunr.tr-PYVAZGQ6.min.js.map",
+        "lunr.vi-NNVKP342.min.js.map",
+        "search-worker.min.js.map"
+      ]
+    },
+    {
+      "component": "marked",
+      "version": "16.4.2",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/marked-16.4.2/LICENSE.md",
+          "sha256": "8E3A3F82F59A60958F56CA08F445647C32A4733DC7CA6C2C46F6EB898471AB9C"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/marked/-/marked-16.4.2.tgz",
+      "upstream_archive_sha256": "F8F87A61F0F9668A675309224C55A9BB96C04592BBF757DE5DE40AF7D2DEC872",
+      "bundled_source_maps": [
+        "chunk-BRA2U33R.min.js.map"
+      ]
+    },
+    {
+      "component": "mathjax",
+      "version": "3.2.2",
+      "license_declared_upstream": "Apache-2.0",
+      "license_option_used": "Apache-2.0",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/mathjax-3.2.2/LICENSE",
+          "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/mathjax/-/mathjax-3.2.2.tgz",
+      "upstream_archive_sha256": "1B9C0A1C44DF864E915690558E72ADB9CC5203360DAEFD385084CED3B6C64C09",
+      "bundled_source_maps": [
+        "tex-svg-full-3ZK6WH3N.min.js.map"
+      ]
+    },
+    {
+      "component": "mermaid",
+      "version": "12.2.0",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/mermaid-12.2.0/LICENSE",
+          "sha256": "EC9FB67DCB25ECCC416ED56E1AAB819222C805A2A4BFE4CB19E7556BF2FFDE80"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/mermaid/-/mermaid-12.2.0.tgz",
+      "upstream_archive_sha256": "071914164D0F6D53E5C26A10A220230D4AE8D37ED0F2263FBF072266F0AF3A0A",
+      "bundled_source_maps": [
+        "abnfDiagram-WEYOIA3C-5RBZQMKK.min.js.map",
+        "architectureDiagram-ZHVYKT53-UQMELOWP.min.js.map",
+        "blockDiagram-RJAE7QA3-UN52J3BU.min.js.map",
+        "c4Diagram-XDPPPE54-CKAN6RAJ.min.js.map",
+        "chunk-5CZP7QD2.min.js.map",
+        "chunk-7G2JVJLL.min.js.map",
+        "chunk-7YKE4TTA.min.js.map",
+        "chunk-B34LWZMA.min.js.map",
+        "chunk-B74SLRLD.min.js.map",
+        "chunk-BOCZERZO.min.js.map",
+        "chunk-BRA2U33R.min.js.map",
+        "chunk-BXMPTE4E.min.js.map",
+        "chunk-CKOB6X6K.min.js.map",
+        "chunk-CZHV5NTC.min.js.map",
+        "chunk-DSAZH6LG.min.js.map",
+        "chunk-FNHZJGUV.min.js.map",
+        "chunk-GKWDMXFY.min.js.map",
+        "chunk-IXVY4QCT.min.js.map",
+        "chunk-KI3VWED6.min.js.map",
+        "chunk-OG6MYDQR.min.js.map",
+        "chunk-POMFSFKC.min.js.map",
+        "chunk-SQEMW3GZ.min.js.map",
+        "chunk-SYZKIRNY.min.js.map",
+        "chunk-TXH23D2Y.min.js.map",
+        "chunk-UNU76QJQ.min.js.map",
+        "chunk-V2WB3PC7.min.js.map",
+        "chunk-WSITBFXL.min.js.map",
+        "chunk-XCYYKS7A.min.js.map",
+        "chunk-Y3R5HHIJ.min.js.map",
+        "chunk-ZPFWXLUG.min.js.map",
+        "classDiagram-v2-4MYWR3UA-LLBKE65T.min.js.map",
+        "cose-bilkent-JH36ORCC-DIXHYVLA.min.js.map",
+        "cynefinDiagram-WF24UDRP-U6B57MYI.min.js.map",
+        "dagre-NK4GIZVX-3RCWZOLV.min.js.map",
+        "diagram-CBK3MWTC-6ATBA7RB.min.js.map",
+        "diagram-I5XIIV2D-OL6N4ZIV.min.js.map",
+        "diagram-ODIL2UCW-YHEHV52H.min.js.map",
+        "diagram-PFBEJUXE-ZG6S6IEQ.min.js.map",
+        "diagram-RJA3I4VV-QEROEDYM.min.js.map",
+        "diagram-TYUNFSNR-2SN4PJTD.min.js.map",
+        "ebnfDiagram-V4P3TTPT-SLHIRWWJ.min.js.map",
+        "elk-QONTBCTQ-MYSBWVL6.min.js.map",
+        "erDiagram-KYQIGQAA-2HO3C2EJ.min.js.map",
+        "ganttDiagram-R7GPNTJY-2ZEJ3S2W.min.js.map",
+        "gitGraphDiagram-PDYL7XHY-AY5SUZ7M.min.js.map",
+        "infoDiagram-MVDRKAX5-ZPN2K3TK.min.js.map",
+        "ishikawaDiagram-HPEHV2GE-SHISU2II.min.js.map",
+        "journeyDiagram-BOSHW7O7-QYUTGA4B.min.js.map",
+        "kanban-definition-FNSA4HC5-AIHIM4HB.min.js.map",
+        "mermaid.core-OKFT4JDT.min.js.map",
+        "mindmap-definition-6OY57UG3-NIZ3GL26.min.js.map",
+        "pegDiagram-ECIUJNBX-DX5Q62BR.min.js.map",
+        "pieDiagram-GNMPY74T-SXVBQJNF.min.js.map",
+        "quadrantDiagram-D57K4MC3-LTH53RPI.min.js.map",
+        "railroadDiagram-Y72NRBL7-VSP3RREL.min.js.map",
+        "requirementDiagram-EQYSW5RA-LTWQ4P64.min.js.map",
+        "sankeyDiagram-SY24JHO5-OFKMTA6Y.min.js.map",
+        "sequenceDiagram-BLEHNHQU-Z2UIAR3R.min.js.map",
+        "sizeCapture-INFHLROL-D52WGIFQ.min.js.map",
+        "stateDiagram-v2-A6IESKWZ-T6YHQHWF.min.js.map",
+        "swimlanes-B3ENRKFQ-PVTRKSUG.min.js.map",
+        "swimlanesDiagram-AYQRV4AK-BZPO46GO.min.js.map",
+        "timeline-definition-JXYKGLGB-TIWZD5EQ.min.js.map",
+        "usecaseDiagram-WPOLBNNX-QBAXAE4V.min.js.map",
+        "vennDiagram-Q3Y3IDCW-TZE6KGDM.min.js.map",
+        "wardleyDiagram-IVAIDKWA-N2ZZPBNP.min.js.map",
+        "xychartDiagram-4URNHDU4-HNXCLOJV.min.js.map"
+      ]
+    },
+    {
+      "component": "roughjs",
+      "version": "4.6.6",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/roughjs-4.6.6/LICENSE",
+          "sha256": "DCA9A392272606AC748AC0976A2A1133F14EEF841C27BEAA51A844D53C56A09D"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/roughjs/-/roughjs-4.6.6.tgz",
+      "upstream_archive_sha256": "373873B2C3F1B7DDBA878525C774816057C5818029780C7FBA081F06018BA78C",
+      "bundled_source_maps": [
+        "chunk-NTMILJIW.min.js.map"
+      ]
+    },
+    {
+      "component": "stylis",
+      "version": "4.3.6",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/stylis-4.3.6/LICENSE",
+          "sha256": "88C579C6EE44B41137A21321190D177982E5B17D4FA1B83A4A2E3EA325A8FC9A"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/stylis/-/stylis-4.3.6.tgz",
+      "upstream_archive_sha256": "57BD37727276E7E30D2F15472A43C5D5B8AE6CD9CEBD36DBB84880C500DE568E",
+      "bundled_source_maps": [
+        "mermaid.core-OKFT4JDT.min.js.map"
+      ]
+    },
+    {
+      "component": "ts-dedent",
+      "version": "2.2.0",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/ts-dedent-2.2.0/LICENSE",
+          "sha256": "EFF13095D9D762C3BD9DDA74370C81E2130C28F2691BC455603ABF973BAC25B9"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/ts-dedent/-/ts-dedent-2.2.0.tgz",
+      "upstream_archive_sha256": "F04CDDC15CE3AAD91287AEBDCB0D6B6997B85222769C35C910038F59BFD2234D",
+      "bundled_source_maps": [
+        "chunk-BRA2U33R.min.js.map"
+      ]
+    },
+    {
+      "component": "uuid",
+      "version": "11.1.1",
+      "license_declared_upstream": "MIT",
+      "license_option_used": "MIT",
+      "original_legal_files": [
+        {
+          "path": "legal/site/modern/uuid-11.1.1/LICENSE.md",
+          "sha256": "BEAA6B04FB82E41DD2AD679E19E27953AFB5999B1ABBB455B6564E78EBFEB332"
+        }
+      ],
+      "upstream_source_url": "https://registry.npmjs.org/uuid/-/uuid-11.1.1.tgz",
+      "upstream_archive_sha256": "82739FC18CF288807D2314F6F52FE8887C6359751569A8252572F16ABB151141",
+      "bundled_source_maps": [
+        "mindmap-definition-6OY57UG3-NIZ3GL26.min.js.map"
+      ]
+    }
+  ]
+}

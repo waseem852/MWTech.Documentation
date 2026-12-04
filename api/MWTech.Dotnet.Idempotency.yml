@@ -1,0 +1,113 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Idempotency
+  commentId: N:MWTech.Dotnet.Idempotency
+  id: Idempotency
+  parent: MWTech.Dotnet
+  children:
+  - MWTech.Dotnet.Idempotency.ClaimResult
+  - MWTech.Dotnet.Idempotency.ClaimStatus
+  - MWTech.Dotnet.Idempotency.EntityFrameworkCore
+  - MWTech.Dotnet.Idempotency.InMemoryIdempotencyStore
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Idempotency
+  nameWithType: MWTech.Dotnet.Idempotency
+  fullName: MWTech.Dotnet.Idempotency
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+references:
+- uid: MWTech.Dotnet.Idempotency.EntityFrameworkCore
+  commentId: N:MWTech.Dotnet.Idempotency.EntityFrameworkCore
+  isExternal: true
+  name: MWTech.Dotnet.Idempotency.EntityFrameworkCore
+  nameWithType: MWTech.Dotnet.Idempotency.EntityFrameworkCore
+  fullName: MWTech.Dotnet.Idempotency.EntityFrameworkCore
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Idempotency
+    name: Idempotency
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Idempotency.EntityFrameworkCore
+    name: EntityFrameworkCore
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Idempotency
+    name: Idempotency
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Idempotency.EntityFrameworkCore
+    name: EntityFrameworkCore
+    isExternal: true
+- uid: MWTech.Dotnet.Idempotency.ClaimResult
+  commentId: T:MWTech.Dotnet.Idempotency.ClaimResult
+  parent: MWTech.Dotnet.Idempotency
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimResult.html
+  name: ClaimResult
+  nameWithType: ClaimResult
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult
+- uid: MWTech.Dotnet.Idempotency.ClaimStatus
+  commentId: T:MWTech.Dotnet.Idempotency.ClaimStatus
+  parent: MWTech.Dotnet.Idempotency
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimStatus.html
+  name: ClaimStatus
+  nameWithType: ClaimStatus
+  fullName: MWTech.Dotnet.Idempotency.ClaimStatus
+- uid: MWTech.Dotnet.Idempotency.InMemoryIdempotencyStore
+  commentId: T:MWTech.Dotnet.Idempotency.InMemoryIdempotencyStore
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.InMemoryIdempotencyStore.html
+  name: InMemoryIdempotencyStore
+  nameWithType: InMemoryIdempotencyStore
+  fullName: MWTech.Dotnet.Idempotency.InMemoryIdempotencyStore
+- uid: MWTech.Dotnet.Idempotency
+  commentId: N:MWTech.Dotnet.Idempotency
+  isExternal: true
+  name: MWTech.Dotnet.Idempotency
+  nameWithType: MWTech.Dotnet.Idempotency
+  fullName: MWTech.Dotnet.Idempotency
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Idempotency
+    name: Idempotency
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Idempotency
+    name: Idempotency
+    isExternal: true
+shouldSkipMarkup: true

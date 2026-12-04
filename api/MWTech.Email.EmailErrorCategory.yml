@@ -1,0 +1,413 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.EmailErrorCategory
+  commentId: T:MWTech.Email.EmailErrorCategory
+  id: EmailErrorCategory
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.EmailErrorCategory.Authentication
+  - MWTech.Email.EmailErrorCategory.Cancellation
+  - MWTech.Email.EmailErrorCategory.Capacity
+  - MWTech.Email.EmailErrorCategory.ConfigurationUnavailable
+  - MWTech.Email.EmailErrorCategory.Connection
+  - MWTech.Email.EmailErrorCategory.Credential
+  - MWTech.Email.EmailErrorCategory.Disabled
+  - MWTech.Email.EmailErrorCategory.NetworkPolicy
+  - MWTech.Email.EmailErrorCategory.None
+  - MWTech.Email.EmailErrorCategory.PermanentProvider
+  - MWTech.Email.EmailErrorCategory.Protocol
+  - MWTech.Email.EmailErrorCategory.ProviderUnavailable
+  - MWTech.Email.EmailErrorCategory.Size
+  - MWTech.Email.EmailErrorCategory.Throttled
+  - MWTech.Email.EmailErrorCategory.Timeout
+  - MWTech.Email.EmailErrorCategory.Tls
+  - MWTech.Email.EmailErrorCategory.TransientProvider
+  - MWTech.Email.EmailErrorCategory.UnsupportedCapability
+  - MWTech.Email.EmailErrorCategory.Validation
+  langs:
+  - csharp
+  - vb
+  name: EmailErrorCategory
+  nameWithType: EmailErrorCategory
+  fullName: MWTech.Email.EmailErrorCategory
+  type: Enum
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public enum EmailErrorCategory
+    content.vb: Public Enum EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.None
+  commentId: F:MWTech.Email.EmailErrorCategory.None
+  id: None
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: None
+  nameWithType: EmailErrorCategory.None
+  fullName: MWTech.Email.EmailErrorCategory.None
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: None = 0
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.Validation
+  commentId: F:MWTech.Email.EmailErrorCategory.Validation
+  id: Validation
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: Validation
+  nameWithType: EmailErrorCategory.Validation
+  fullName: MWTech.Email.EmailErrorCategory.Validation
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Validation = 1
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.Disabled
+  commentId: F:MWTech.Email.EmailErrorCategory.Disabled
+  id: Disabled
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: Disabled
+  nameWithType: EmailErrorCategory.Disabled
+  fullName: MWTech.Email.EmailErrorCategory.Disabled
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Disabled = 2
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.ConfigurationUnavailable
+  commentId: F:MWTech.Email.EmailErrorCategory.ConfigurationUnavailable
+  id: ConfigurationUnavailable
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: ConfigurationUnavailable
+  nameWithType: EmailErrorCategory.ConfigurationUnavailable
+  fullName: MWTech.Email.EmailErrorCategory.ConfigurationUnavailable
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: ConfigurationUnavailable = 3
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.Capacity
+  commentId: F:MWTech.Email.EmailErrorCategory.Capacity
+  id: Capacity
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: Capacity
+  nameWithType: EmailErrorCategory.Capacity
+  fullName: MWTech.Email.EmailErrorCategory.Capacity
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Capacity = 4
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.Credential
+  commentId: F:MWTech.Email.EmailErrorCategory.Credential
+  id: Credential
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: Credential
+  nameWithType: EmailErrorCategory.Credential
+  fullName: MWTech.Email.EmailErrorCategory.Credential
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Credential = 5
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.NetworkPolicy
+  commentId: F:MWTech.Email.EmailErrorCategory.NetworkPolicy
+  id: NetworkPolicy
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: NetworkPolicy
+  nameWithType: EmailErrorCategory.NetworkPolicy
+  fullName: MWTech.Email.EmailErrorCategory.NetworkPolicy
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: NetworkPolicy = 6
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.Connection
+  commentId: F:MWTech.Email.EmailErrorCategory.Connection
+  id: Connection
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: Connection
+  nameWithType: EmailErrorCategory.Connection
+  fullName: MWTech.Email.EmailErrorCategory.Connection
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Connection = 7
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.Tls
+  commentId: F:MWTech.Email.EmailErrorCategory.Tls
+  id: Tls
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: Tls
+  nameWithType: EmailErrorCategory.Tls
+  fullName: MWTech.Email.EmailErrorCategory.Tls
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Tls = 8
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.Authentication
+  commentId: F:MWTech.Email.EmailErrorCategory.Authentication
+  id: Authentication
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: Authentication
+  nameWithType: EmailErrorCategory.Authentication
+  fullName: MWTech.Email.EmailErrorCategory.Authentication
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Authentication = 9
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.ProviderUnavailable
+  commentId: F:MWTech.Email.EmailErrorCategory.ProviderUnavailable
+  id: ProviderUnavailable
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: ProviderUnavailable
+  nameWithType: EmailErrorCategory.ProviderUnavailable
+  fullName: MWTech.Email.EmailErrorCategory.ProviderUnavailable
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: ProviderUnavailable = 10
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.UnsupportedCapability
+  commentId: F:MWTech.Email.EmailErrorCategory.UnsupportedCapability
+  id: UnsupportedCapability
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: UnsupportedCapability
+  nameWithType: EmailErrorCategory.UnsupportedCapability
+  fullName: MWTech.Email.EmailErrorCategory.UnsupportedCapability
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: UnsupportedCapability = 11
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.Size
+  commentId: F:MWTech.Email.EmailErrorCategory.Size
+  id: Size
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: Size
+  nameWithType: EmailErrorCategory.Size
+  fullName: MWTech.Email.EmailErrorCategory.Size
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Size = 12
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.Throttled
+  commentId: F:MWTech.Email.EmailErrorCategory.Throttled
+  id: Throttled
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: Throttled
+  nameWithType: EmailErrorCategory.Throttled
+  fullName: MWTech.Email.EmailErrorCategory.Throttled
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Throttled = 13
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.TransientProvider
+  commentId: F:MWTech.Email.EmailErrorCategory.TransientProvider
+  id: TransientProvider
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: TransientProvider
+  nameWithType: EmailErrorCategory.TransientProvider
+  fullName: MWTech.Email.EmailErrorCategory.TransientProvider
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: TransientProvider = 14
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.PermanentProvider
+  commentId: F:MWTech.Email.EmailErrorCategory.PermanentProvider
+  id: PermanentProvider
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: PermanentProvider
+  nameWithType: EmailErrorCategory.PermanentProvider
+  fullName: MWTech.Email.EmailErrorCategory.PermanentProvider
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: PermanentProvider = 15
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.Protocol
+  commentId: F:MWTech.Email.EmailErrorCategory.Protocol
+  id: Protocol
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: Protocol
+  nameWithType: EmailErrorCategory.Protocol
+  fullName: MWTech.Email.EmailErrorCategory.Protocol
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Protocol = 16
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.Timeout
+  commentId: F:MWTech.Email.EmailErrorCategory.Timeout
+  id: Timeout
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: Timeout
+  nameWithType: EmailErrorCategory.Timeout
+  fullName: MWTech.Email.EmailErrorCategory.Timeout
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Timeout = 17
+    return:
+      type: MWTech.Email.EmailErrorCategory
+- uid: MWTech.Email.EmailErrorCategory.Cancellation
+  commentId: F:MWTech.Email.EmailErrorCategory.Cancellation
+  id: Cancellation
+  parent: MWTech.Email.EmailErrorCategory
+  langs:
+  - csharp
+  - vb
+  name: Cancellation
+  nameWithType: EmailErrorCategory.Cancellation
+  fullName: MWTech.Email.EmailErrorCategory.Cancellation
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Cancellation = 18
+    return:
+      type: MWTech.Email.EmailErrorCategory
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: MWTech.Email.EmailErrorCategory
+  commentId: T:MWTech.Email.EmailErrorCategory
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailErrorCategory.html
+  name: EmailErrorCategory
+  nameWithType: EmailErrorCategory
+  fullName: MWTech.Email.EmailErrorCategory
+shouldSkipMarkup: true

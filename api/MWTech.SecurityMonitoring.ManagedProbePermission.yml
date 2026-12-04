@@ -1,0 +1,117 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.ManagedProbePermission
+  commentId: T:MWTech.SecurityMonitoring.ManagedProbePermission
+  id: ManagedProbePermission
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.ManagedProbePermission.Connection
+  - MWTech.SecurityMonitoring.ManagedProbePermission.None
+  - MWTech.SecurityMonitoring.ManagedProbePermission.Synthetic
+  langs:
+  - csharp
+  - vb
+  name: ManagedProbePermission
+  nameWithType: ManagedProbePermission
+  fullName: MWTech.SecurityMonitoring.ManagedProbePermission
+  type: Enum
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Deployment-granted permission to test a profile.
+  example: []
+  syntax:
+    content: public enum ManagedProbePermission
+    content.vb: Public Enum ManagedProbePermission
+- uid: MWTech.SecurityMonitoring.ManagedProbePermission.None
+  commentId: F:MWTech.SecurityMonitoring.ManagedProbePermission.None
+  id: None
+  parent: MWTech.SecurityMonitoring.ManagedProbePermission
+  langs:
+  - csharp
+  - vb
+  name: None
+  nameWithType: ManagedProbePermission.None
+  fullName: MWTech.SecurityMonitoring.ManagedProbePermission.None
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: No probe traffic.
+  example: []
+  syntax:
+    content: None = 0
+    return:
+      type: MWTech.SecurityMonitoring.ManagedProbePermission
+- uid: MWTech.SecurityMonitoring.ManagedProbePermission.Connection
+  commentId: F:MWTech.SecurityMonitoring.ManagedProbePermission.Connection
+  id: Connection
+  parent: MWTech.SecurityMonitoring.ManagedProbePermission
+  langs:
+  - csharp
+  - vb
+  name: Connection
+  nameWithType: ManagedProbePermission.Connection
+  fullName: MWTech.SecurityMonitoring.ManagedProbePermission.Connection
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Connection and authenticated TLS handshake only.
+  example: []
+  syntax:
+    content: Connection = 1
+    return:
+      type: MWTech.SecurityMonitoring.ManagedProbePermission
+- uid: MWTech.SecurityMonitoring.ManagedProbePermission.Synthetic
+  commentId: F:MWTech.SecurityMonitoring.ManagedProbePermission.Synthetic
+  id: Synthetic
+  parent: MWTech.SecurityMonitoring.ManagedProbePermission
+  langs:
+  - csharp
+  - vb
+  name: Synthetic
+  nameWithType: ManagedProbePermission.Synthetic
+  fullName: MWTech.SecurityMonitoring.ManagedProbePermission.Synthetic
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: One synthetic network submission or one isolated file write.
+  example: []
+  syntax:
+    content: Synthetic = 2
+    return:
+      type: MWTech.SecurityMonitoring.ManagedProbePermission
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: MWTech.SecurityMonitoring.ManagedProbePermission
+  commentId: T:MWTech.SecurityMonitoring.ManagedProbePermission
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedProbePermission.html
+  name: ManagedProbePermission
+  nameWithType: ManagedProbePermission
+  fullName: MWTech.SecurityMonitoring.ManagedProbePermission
+shouldSkipMarkup: true

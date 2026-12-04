@@ -1,0 +1,74 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.WebApp.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Extensions
+  id: Extensions
+  parent: MWTech.Dotnet.WebApp.Helpers
+  children:
+  - MWTech.Dotnet.WebApp.Helpers.Extensions.ApiKeyAuthenticationExtensions
+  - MWTech.Dotnet.WebApp.Helpers.Extensions.EndpointFilterExtensions
+  - MWTech.Dotnet.WebApp.Helpers.Extensions.ExceptionMiddlewareExtensions
+  - MWTech.Dotnet.WebApp.Helpers.Extensions.HttpContextExtensions
+  - MWTech.Dotnet.WebApp.Helpers.Extensions.TraceCorrelationExtensions
+  - MWTech.Dotnet.WebApp.Helpers.Extensions.WebApplicationBuilderExtensions
+  - MWTech.Dotnet.WebApp.Helpers.Extensions.WebApplicationExtensions
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.WebApp.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Extensions
+  fullName: MWTech.Dotnet.WebApp.Helpers.Extensions
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+references:
+- uid: MWTech.Dotnet.WebApp.Helpers.Extensions.ApiKeyAuthenticationExtensions
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Extensions.ApiKeyAuthenticationExtensions
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Extensions.ApiKeyAuthenticationExtensions.html
+  name: ApiKeyAuthenticationExtensions
+  nameWithType: ApiKeyAuthenticationExtensions
+  fullName: MWTech.Dotnet.WebApp.Helpers.Extensions.ApiKeyAuthenticationExtensions
+- uid: MWTech.Dotnet.WebApp.Helpers.Extensions.EndpointFilterExtensions
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Extensions.EndpointFilterExtensions
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Extensions.EndpointFilterExtensions.html
+  name: EndpointFilterExtensions
+  nameWithType: EndpointFilterExtensions
+  fullName: MWTech.Dotnet.WebApp.Helpers.Extensions.EndpointFilterExtensions
+- uid: MWTech.Dotnet.WebApp.Helpers.Extensions.ExceptionMiddlewareExtensions
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Extensions.ExceptionMiddlewareExtensions
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Extensions.ExceptionMiddlewareExtensions.html
+  name: ExceptionMiddlewareExtensions
+  nameWithType: ExceptionMiddlewareExtensions
+  fullName: MWTech.Dotnet.WebApp.Helpers.Extensions.ExceptionMiddlewareExtensions
+- uid: MWTech.Dotnet.WebApp.Helpers.Extensions.HttpContextExtensions
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Extensions.HttpContextExtensions
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Extensions.HttpContextExtensions.html
+  name: HttpContextExtensions
+  nameWithType: HttpContextExtensions
+  fullName: MWTech.Dotnet.WebApp.Helpers.Extensions.HttpContextExtensions
+- uid: MWTech.Dotnet.WebApp.Helpers.Extensions.TraceCorrelationExtensions
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Extensions.TraceCorrelationExtensions
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Extensions.TraceCorrelationExtensions.html
+  name: TraceCorrelationExtensions
+  nameWithType: TraceCorrelationExtensions
+  fullName: MWTech.Dotnet.WebApp.Helpers.Extensions.TraceCorrelationExtensions
+- uid: MWTech.Dotnet.WebApp.Helpers.Extensions.WebApplicationBuilderExtensions
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Extensions.WebApplicationBuilderExtensions
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Extensions.WebApplicationBuilderExtensions.html
+  name: WebApplicationBuilderExtensions
+  nameWithType: WebApplicationBuilderExtensions
+  fullName: MWTech.Dotnet.WebApp.Helpers.Extensions.WebApplicationBuilderExtensions
+- uid: MWTech.Dotnet.WebApp.Helpers.Extensions.WebApplicationExtensions
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Extensions.WebApplicationExtensions
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Extensions.WebApplicationExtensions.html
+  name: WebApplicationExtensions
+  nameWithType: WebApplicationExtensions
+  fullName: MWTech.Dotnet.WebApp.Helpers.Extensions.WebApplicationExtensions
+shouldSkipMarkup: true

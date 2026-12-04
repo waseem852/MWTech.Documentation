@@ -1,0 +1,138 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.ManagedRuntimeState
+  commentId: T:MWTech.SecurityMonitoring.ManagedRuntimeState
+  id: ManagedRuntimeState
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.ManagedRuntimeState.Created
+  - MWTech.SecurityMonitoring.ManagedRuntimeState.Running
+  - MWTech.SecurityMonitoring.ManagedRuntimeState.Stopped
+  - MWTech.SecurityMonitoring.ManagedRuntimeState.Stopping
+  langs:
+  - csharp
+  - vb
+  name: ManagedRuntimeState
+  nameWithType: ManagedRuntimeState
+  fullName: MWTech.SecurityMonitoring.ManagedRuntimeState
+  type: Enum
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Runtime state for consumer reconciliation.
+  example: []
+  syntax:
+    content: public enum ManagedRuntimeState
+    content.vb: Public Enum ManagedRuntimeState
+- uid: MWTech.SecurityMonitoring.ManagedRuntimeState.Created
+  commentId: F:MWTech.SecurityMonitoring.ManagedRuntimeState.Created
+  id: Created
+  parent: MWTech.SecurityMonitoring.ManagedRuntimeState
+  langs:
+  - csharp
+  - vb
+  name: Created
+  nameWithType: ManagedRuntimeState.Created
+  fullName: MWTech.SecurityMonitoring.ManagedRuntimeState.Created
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The hosted runtime has not started.
+  example: []
+  syntax:
+    content: Created = 0
+    return:
+      type: MWTech.SecurityMonitoring.ManagedRuntimeState
+- uid: MWTech.SecurityMonitoring.ManagedRuntimeState.Running
+  commentId: F:MWTech.SecurityMonitoring.ManagedRuntimeState.Running
+  id: Running
+  parent: MWTech.SecurityMonitoring.ManagedRuntimeState
+  langs:
+  - csharp
+  - vb
+  name: Running
+  nameWithType: ManagedRuntimeState.Running
+  fullName: MWTech.SecurityMonitoring.ManagedRuntimeState.Running
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The host accepts management operations.
+  example: []
+  syntax:
+    content: Running = 1
+    return:
+      type: MWTech.SecurityMonitoring.ManagedRuntimeState
+- uid: MWTech.SecurityMonitoring.ManagedRuntimeState.Stopping
+  commentId: F:MWTech.SecurityMonitoring.ManagedRuntimeState.Stopping
+  id: Stopping
+  parent: MWTech.SecurityMonitoring.ManagedRuntimeState
+  langs:
+  - csharp
+  - vb
+  name: Stopping
+  nameWithType: ManagedRuntimeState.Stopping
+  fullName: MWTech.SecurityMonitoring.ManagedRuntimeState.Stopping
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The host has begun shutdown.
+  example: []
+  syntax:
+    content: Stopping = 2
+    return:
+      type: MWTech.SecurityMonitoring.ManagedRuntimeState
+- uid: MWTech.SecurityMonitoring.ManagedRuntimeState.Stopped
+  commentId: F:MWTech.SecurityMonitoring.ManagedRuntimeState.Stopped
+  id: Stopped
+  parent: MWTech.SecurityMonitoring.ManagedRuntimeState
+  langs:
+  - csharp
+  - vb
+  name: Stopped
+  nameWithType: ManagedRuntimeState.Stopped
+  fullName: MWTech.SecurityMonitoring.ManagedRuntimeState.Stopped
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The host has joined owned operations.
+  example: []
+  syntax:
+    content: Stopped = 3
+    return:
+      type: MWTech.SecurityMonitoring.ManagedRuntimeState
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: MWTech.SecurityMonitoring.ManagedRuntimeState
+  commentId: T:MWTech.SecurityMonitoring.ManagedRuntimeState
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedRuntimeState.html
+  name: ManagedRuntimeState
+  nameWithType: ManagedRuntimeState
+  fullName: MWTech.SecurityMonitoring.ManagedRuntimeState
+shouldSkipMarkup: true

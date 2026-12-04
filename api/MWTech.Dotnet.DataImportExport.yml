@@ -1,0 +1,238 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.DataImportExport
+  commentId: N:MWTech.Dotnet.DataImportExport
+  id: DataImportExport
+  parent: MWTech.Dotnet
+  children:
+  - MWTech.Dotnet.DataImportExport.CsvData
+  - MWTech.Dotnet.DataImportExport.ImportRow`1
+  - MWTech.Dotnet.DataImportExport.XlsxCellError
+  - MWTech.Dotnet.DataImportExport.XlsxCellKind
+  - MWTech.Dotnet.DataImportExport.XlsxData
+  - MWTech.Dotnet.DataImportExport.XlsxExportColumn`1
+  - MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+  - MWTech.Dotnet.DataImportExport.XlsxImportColumn
+  - MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  - MWTech.Dotnet.DataImportExport.XlsxImportRow`1
+  - MWTech.Dotnet.DataImportExport.XlsxLimits
+  - MWTech.Dotnet.DataImportExport.XlsxWorksheet`1
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.DataImportExport
+  nameWithType: MWTech.Dotnet.DataImportExport
+  fullName: MWTech.Dotnet.DataImportExport
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+references:
+- uid: MWTech.Dotnet.DataImportExport.CsvData
+  commentId: T:MWTech.Dotnet.DataImportExport.CsvData
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.CsvData.html
+  name: CsvData
+  nameWithType: CsvData
+  fullName: MWTech.Dotnet.DataImportExport.CsvData
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1
+  commentId: T:MWTech.Dotnet.DataImportExport.ImportRow`1
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.ImportRow-1.html
+  name: ImportRow<T>
+  nameWithType: ImportRow<T>
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>
+  nameWithType.vb: ImportRow(Of T)
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T)
+  name.vb: ImportRow(Of T)
+  spec.csharp:
+  - uid: MWTech.Dotnet.DataImportExport.ImportRow`1
+    name: ImportRow
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.ImportRow-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: MWTech.Dotnet.DataImportExport.ImportRow`1
+    name: ImportRow
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.ImportRow-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxCellError
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellError.html
+  name: XlsxCellError
+  nameWithType: XlsxCellError
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellKind
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxCellKind
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellKind.html
+  name: XlsxCellKind
+  nameWithType: XlsxCellKind
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellKind
+- uid: MWTech.Dotnet.DataImportExport.XlsxData
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxData
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxData.html
+  name: XlsxData
+  nameWithType: XlsxData
+  fullName: MWTech.Dotnet.DataImportExport.XlsxData
+- uid: MWTech.Dotnet.DataImportExport.XlsxExportColumn`1
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxExportColumn`1
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxExportColumn-1.html
+  name: XlsxExportColumn<T>
+  nameWithType: XlsxExportColumn<T>
+  fullName: MWTech.Dotnet.DataImportExport.XlsxExportColumn<T>
+  nameWithType.vb: XlsxExportColumn(Of T)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxExportColumn(Of T)
+  name.vb: XlsxExportColumn(Of T)
+  spec.csharp:
+  - uid: MWTech.Dotnet.DataImportExport.XlsxExportColumn`1
+    name: XlsxExportColumn
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxExportColumn-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: MWTech.Dotnet.DataImportExport.XlsxExportColumn`1
+    name: XlsxExportColumn
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxExportColumn-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy.html
+  name: XlsxFormulaPolicy
+  nameWithType: XlsxFormulaPolicy
+  fullName: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportColumn
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxImportColumn
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportColumn.html
+  name: XlsxImportColumn
+  nameWithType: XlsxImportColumn
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportColumn
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxImportOptions
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportOptions.html
+  name: XlsxImportOptions
+  nameWithType: XlsxImportOptions
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+- uid: MWTech.Dotnet.DataImportExport.XlsxImportRow`1
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxImportRow`1
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxImportRow-1.html
+  name: XlsxImportRow<T>
+  nameWithType: XlsxImportRow<T>
+  fullName: MWTech.Dotnet.DataImportExport.XlsxImportRow<T>
+  nameWithType.vb: XlsxImportRow(Of T)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxImportRow(Of T)
+  name.vb: XlsxImportRow(Of T)
+  spec.csharp:
+  - uid: MWTech.Dotnet.DataImportExport.XlsxImportRow`1
+    name: XlsxImportRow
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxImportRow-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: MWTech.Dotnet.DataImportExport.XlsxImportRow`1
+    name: XlsxImportRow
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxImportRow-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxLimits
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html
+  name: XlsxLimits
+  nameWithType: XlsxLimits
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits
+- uid: MWTech.Dotnet.DataImportExport.XlsxWorksheet`1
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxWorksheet`1
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxWorksheet-1.html
+  name: XlsxWorksheet<T>
+  nameWithType: XlsxWorksheet<T>
+  fullName: MWTech.Dotnet.DataImportExport.XlsxWorksheet<T>
+  nameWithType.vb: XlsxWorksheet(Of T)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxWorksheet(Of T)
+  name.vb: XlsxWorksheet(Of T)
+  spec.csharp:
+  - uid: MWTech.Dotnet.DataImportExport.XlsxWorksheet`1
+    name: XlsxWorksheet
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxWorksheet-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: MWTech.Dotnet.DataImportExport.XlsxWorksheet`1
+    name: XlsxWorksheet
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxWorksheet-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport
+  commentId: N:MWTech.Dotnet.DataImportExport
+  isExternal: true
+  name: MWTech.Dotnet.DataImportExport
+  nameWithType: MWTech.Dotnet.DataImportExport
+  fullName: MWTech.Dotnet.DataImportExport
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+shouldSkipMarkup: true

@@ -1,0 +1,533 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions
+  commentId: T:MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions
+  id: ClaimsPrincipalExtensions
+  parent: MWTech.Dotnet.Common.Helpers.Extensions
+  children:
+  - MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.GetPropertyValueFromUser(System.Security.Claims.ClaimsPrincipal,System.String[])
+  - MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAllRole(System.Security.Claims.ClaimsPrincipal,System.String[])
+  - MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAnyRole(System.Security.Claims.ClaimsPrincipal,System.String[])
+  langs:
+  - csharp
+  - vb
+  name: ClaimsPrincipalExtensions
+  nameWithType: ClaimsPrincipalExtensions
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Claim lookup and role composition over the supplied principal.
+  example: []
+  syntax:
+    content: public static class ClaimsPrincipalExtensions
+    content.vb: Public Module ClaimsPrincipalExtensions
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.GetPropertyValueFromUser(System.Security.Claims.ClaimsPrincipal,System.String[])
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.GetPropertyValueFromUser(System.Security.Claims.ClaimsPrincipal,System.String[])
+  id: GetPropertyValueFromUser(System.Security.Claims.ClaimsPrincipal,System.String[])
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions
+  langs:
+  - csharp
+  - vb
+  name: GetPropertyValueFromUser(ClaimsPrincipal, params string[])
+  nameWithType: ClaimsPrincipalExtensions.GetPropertyValueFromUser(ClaimsPrincipal, params string[])
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.GetPropertyValueFromUser(System.Security.Claims.ClaimsPrincipal, params string[])
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: >-
+    Retrieves the value of the specified claim type(s) from the ClaimsPrincipal.
+
+    Returns an empty string if not found.
+  example: []
+  syntax:
+    content: public static string GetPropertyValueFromUser(this ClaimsPrincipal user, params string[] claimTypes)
+    parameters:
+    - id: user
+      type: System.Security.Claims.ClaimsPrincipal
+    - id: claimTypes
+      type: System.String[]
+      description: One or more claim types to look for
+    return:
+      type: System.String
+      description: The claim value or empty string
+    content.vb: Public Shared Function GetPropertyValueFromUser(user As ClaimsPrincipal, ParamArray claimTypes As String()) As String
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.GetPropertyValueFromUser*
+  nameWithType.vb: ClaimsPrincipalExtensions.GetPropertyValueFromUser(ClaimsPrincipal, ParamArray String())
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.GetPropertyValueFromUser(System.Security.Claims.ClaimsPrincipal, ParamArray String())
+  name.vb: GetPropertyValueFromUser(ClaimsPrincipal, ParamArray String())
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAnyRole(System.Security.Claims.ClaimsPrincipal,System.String[])
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAnyRole(System.Security.Claims.ClaimsPrincipal,System.String[])
+  id: IsInAnyRole(System.Security.Claims.ClaimsPrincipal,System.String[])
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions
+  langs:
+  - csharp
+  - vb
+  name: IsInAnyRole(ClaimsPrincipal, params string[])
+  nameWithType: ClaimsPrincipalExtensions.IsInAnyRole(ClaimsPrincipal, params string[])
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAnyRole(System.Security.Claims.ClaimsPrincipal, params string[])
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Checks if the user has at least one of the specified roles.
+  example: []
+  syntax:
+    content: public static bool IsInAnyRole(this ClaimsPrincipal user, params string[] roleNames)
+    parameters:
+    - id: user
+      type: System.Security.Claims.ClaimsPrincipal
+    - id: roleNames
+      type: System.String[]
+      description: The role names to check
+    return:
+      type: System.Boolean
+      description: True if the user has any of the roles, false otherwise
+    content.vb: Public Shared Function IsInAnyRole(user As ClaimsPrincipal, ParamArray roleNames As String()) As Boolean
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAnyRole*
+  nameWithType.vb: ClaimsPrincipalExtensions.IsInAnyRole(ClaimsPrincipal, ParamArray String())
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAnyRole(System.Security.Claims.ClaimsPrincipal, ParamArray String())
+  name.vb: IsInAnyRole(ClaimsPrincipal, ParamArray String())
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAllRole(System.Security.Claims.ClaimsPrincipal,System.String[])
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAllRole(System.Security.Claims.ClaimsPrincipal,System.String[])
+  id: IsInAllRole(System.Security.Claims.ClaimsPrincipal,System.String[])
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions
+  langs:
+  - csharp
+  - vb
+  name: IsInAllRole(ClaimsPrincipal, params string[])
+  nameWithType: ClaimsPrincipalExtensions.IsInAllRole(ClaimsPrincipal, params string[])
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAllRole(System.Security.Claims.ClaimsPrincipal, params string[])
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Checks if the user has all the specified roles.
+  example: []
+  syntax:
+    content: public static bool IsInAllRole(this ClaimsPrincipal user, params string[] roleNames)
+    parameters:
+    - id: user
+      type: System.Security.Claims.ClaimsPrincipal
+    - id: roleNames
+      type: System.String[]
+      description: The role names to check
+    return:
+      type: System.Boolean
+      description: True if the user has all the roles, false otherwise
+    content.vb: Public Shared Function IsInAllRole(user As ClaimsPrincipal, ParamArray roleNames As String()) As Boolean
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAllRole*
+  nameWithType.vb: ClaimsPrincipalExtensions.IsInAllRole(ClaimsPrincipal, ParamArray String())
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAllRole(System.Security.Claims.ClaimsPrincipal, ParamArray String())
+  name.vb: IsInAllRole(ClaimsPrincipal, ParamArray String())
+references:
+- uid: MWTech.Dotnet.Common.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.Common.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.Common.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.Common.Helpers.Extensions
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.GetPropertyValueFromUser*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.GetPropertyValueFromUser
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_ClaimsPrincipalExtensions_GetPropertyValueFromUser_System_Security_Claims_ClaimsPrincipal_System_String___
+  name: GetPropertyValueFromUser
+  nameWithType: ClaimsPrincipalExtensions.GetPropertyValueFromUser
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.GetPropertyValueFromUser
+- uid: System.Security.Claims.ClaimsPrincipal
+  commentId: T:System.Security.Claims.ClaimsPrincipal
+  parent: System.Security.Claims
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.security.claims.claimsprincipal
+  name: ClaimsPrincipal
+  nameWithType: ClaimsPrincipal
+  fullName: System.Security.Claims.ClaimsPrincipal
+- uid: System.String[]
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string[]
+  nameWithType: string[]
+  fullName: string[]
+  nameWithType.vb: String()
+  fullName.vb: String()
+  name.vb: String()
+  spec.csharp:
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: (
+  - name: )
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Security.Claims
+  commentId: N:System.Security.Claims
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Security.Claims
+  nameWithType: System.Security.Claims
+  fullName: System.Security.Claims
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Security
+    name: Security
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.security
+  - name: .
+  - uid: System.Security.Claims
+    name: Claims
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.security.claims
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Security
+    name: Security
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.security
+  - name: .
+  - uid: System.Security.Claims
+    name: Claims
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.security.claims
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAnyRole*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAnyRole
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_ClaimsPrincipalExtensions_IsInAnyRole_System_Security_Claims_ClaimsPrincipal_System_String___
+  name: IsInAnyRole
+  nameWithType: ClaimsPrincipalExtensions.IsInAnyRole
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAnyRole
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAllRole*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAllRole
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_ClaimsPrincipalExtensions_IsInAllRole_System_Security_Claims_ClaimsPrincipal_System_String___
+  name: IsInAllRole
+  nameWithType: ClaimsPrincipalExtensions.IsInAllRole
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions.IsInAllRole
+shouldSkipMarkup: true

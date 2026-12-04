@@ -1,0 +1,411 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.DeliveryFailure
+  commentId: T:MWTech.SecurityMonitoring.DeliveryFailure
+  id: DeliveryFailure
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.DeliveryFailure.Authentication
+  - MWTech.SecurityMonitoring.DeliveryFailure.CapacityExceeded
+  - MWTech.SecurityMonitoring.DeliveryFailure.DestinationFailure
+  - MWTech.SecurityMonitoring.DeliveryFailure.Disabled
+  - MWTech.SecurityMonitoring.DeliveryFailure.FileSystem
+  - MWTech.SecurityMonitoring.DeliveryFailure.Filtered
+  - MWTech.SecurityMonitoring.DeliveryFailure.InvalidDestinationResult
+  - MWTech.SecurityMonitoring.DeliveryFailure.Network
+  - MWTech.SecurityMonitoring.DeliveryFailure.None
+  - MWTech.SecurityMonitoring.DeliveryFailure.NotRunning
+  - MWTech.SecurityMonitoring.DeliveryFailure.RateLimited
+  - MWTech.SecurityMonitoring.DeliveryFailure.Rejected
+  - MWTech.SecurityMonitoring.DeliveryFailure.RemoteUnavailable
+  - MWTech.SecurityMonitoring.DeliveryFailure.SecretUnavailable
+  - MWTech.SecurityMonitoring.DeliveryFailure.Shutdown
+  - MWTech.SecurityMonitoring.DeliveryFailure.Timeout
+  - MWTech.SecurityMonitoring.DeliveryFailure.Tls
+  langs:
+  - csharp
+  - vb
+  name: DeliveryFailure
+  nameWithType: DeliveryFailure
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure
+  type: Enum
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Fixed, payload-free rejection and operation classifications.
+  example: []
+  syntax:
+    content: public enum DeliveryFailure
+    content.vb: Public Enum DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.None
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.None
+  id: None
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: None
+  nameWithType: DeliveryFailure.None
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.None
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: No failure is recorded.
+  example: []
+  syntax:
+    content: None = 0
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.Disabled
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.Disabled
+  id: Disabled
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: Disabled
+  nameWithType: DeliveryFailure.Disabled
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.Disabled
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Global forwarding or this destination is disabled.
+  example: []
+  syntax:
+    content: Disabled = 1
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.Filtered
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.Filtered
+  id: Filtered
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: Filtered
+  nameWithType: DeliveryFailure.Filtered
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.Filtered
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The event does not match severity or category filtering.
+  example: []
+  syntax:
+    content: Filtered = 2
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.CapacityExceeded
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.CapacityExceeded
+  id: CapacityExceeded
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: CapacityExceeded
+  nameWithType: DeliveryFailure.CapacityExceeded
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.CapacityExceeded
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Immediate publication or route queue capacity was unavailable.
+  example: []
+  syntax:
+    content: CapacityExceeded = 3
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.DestinationFailure
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.DestinationFailure
+  id: DestinationFailure
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: DestinationFailure
+  nameWithType: DeliveryFailure.DestinationFailure
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.DestinationFailure
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: A destination failed without a more specific safe classification.
+  example: []
+  syntax:
+    content: DestinationFailure = 4
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.InvalidDestinationResult
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.InvalidDestinationResult
+  id: InvalidDestinationResult
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: InvalidDestinationResult
+  nameWithType: DeliveryFailure.InvalidDestinationResult
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.InvalidDestinationResult
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: A custom destination returned a stage unsupported for completed operations.
+  example: []
+  syntax:
+    content: InvalidDestinationResult = 5
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.NotRunning
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.NotRunning
+  id: NotRunning
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: NotRunning
+  nameWithType: DeliveryFailure.NotRunning
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.NotRunning
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: An enabled route has not started its hosted worker.
+  example: []
+  syntax:
+    content: NotRunning = 6
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.Shutdown
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.Shutdown
+  id: Shutdown
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: Shutdown
+  nameWithType: DeliveryFailure.Shutdown
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.Shutdown
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Admission closed or accepted work was aborted during shutdown.
+  example: []
+  syntax:
+    content: Shutdown = 7
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.Timeout
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.Timeout
+  id: Timeout
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: Timeout
+  nameWithType: DeliveryFailure.Timeout
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.Timeout
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The cooperative operation or delivery cancellation budget expired.
+  example: []
+  syntax:
+    content: Timeout = 8
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.Network
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.Network
+  id: Network
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: Network
+  nameWithType: DeliveryFailure.Network
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.Network
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: A transport connection or network operation failed.
+  example: []
+  syntax:
+    content: Network = 9
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.Tls
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.Tls
+  id: Tls
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: Tls
+  nameWithType: DeliveryFailure.Tls
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.Tls
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: TLS authentication, certificate validation or configured trust material failed.
+  example: []
+  syntax:
+    content: Tls = 10
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.Authentication
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.Authentication
+  id: Authentication
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: Authentication
+  nameWithType: DeliveryFailure.Authentication
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.Authentication
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The HTTP endpoint rejected authentication or authorization.
+  example: []
+  syntax:
+    content: Authentication = 11
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.Rejected
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.Rejected
+  id: Rejected
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: Rejected
+  nameWithType: DeliveryFailure.Rejected
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.Rejected
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The remote endpoint permanently rejected the request, including redirects.
+  example: []
+  syntax:
+    content: Rejected = 12
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.RateLimited
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.RateLimited
+  id: RateLimited
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: RateLimited
+  nameWithType: DeliveryFailure.RateLimited
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.RateLimited
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The HTTP endpoint requested rate limiting.
+  example: []
+  syntax:
+    content: RateLimited = 13
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.RemoteUnavailable
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.RemoteUnavailable
+  id: RemoteUnavailable
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: RemoteUnavailable
+  nameWithType: DeliveryFailure.RemoteUnavailable
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.RemoteUnavailable
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The HTTP endpoint reported a retryable availability failure.
+  example: []
+  syntax:
+    content: RemoteUnavailable = 14
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.SecretUnavailable
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.SecretUnavailable
+  id: SecretUnavailable
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: SecretUnavailable
+  nameWithType: DeliveryFailure.SecretUnavailable
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.SecretUnavailable
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: A credential reference could not yield an acceptable secret.
+  example: []
+  syntax:
+    content: SecretUnavailable = 15
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: MWTech.SecurityMonitoring.DeliveryFailure.FileSystem
+  commentId: F:MWTech.SecurityMonitoring.DeliveryFailure.FileSystem
+  id: FileSystem
+  parent: MWTech.SecurityMonitoring.DeliveryFailure
+  langs:
+  - csharp
+  - vb
+  name: FileSystem
+  nameWithType: DeliveryFailure.FileSystem
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure.FileSystem
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: A file, permission or storage-maintenance operation failed.
+  example: []
+  syntax:
+    content: FileSystem = 16
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: MWTech.SecurityMonitoring.DeliveryFailure
+  commentId: T:MWTech.SecurityMonitoring.DeliveryFailure
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.DeliveryFailure.html
+  name: DeliveryFailure
+  nameWithType: DeliveryFailure
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure
+shouldSkipMarkup: true

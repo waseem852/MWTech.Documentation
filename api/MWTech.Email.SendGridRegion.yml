@@ -1,0 +1,90 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.SendGridRegion
+  commentId: T:MWTech.Email.SendGridRegion
+  id: SendGridRegion
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.SendGridRegion.Europe
+  - MWTech.Email.SendGridRegion.Global
+  langs:
+  - csharp
+  - vb
+  name: SendGridRegion
+  nameWithType: SendGridRegion
+  fullName: MWTech.Email.SendGridRegion
+  type: Enum
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public enum SendGridRegion
+    content.vb: Public Enum SendGridRegion
+- uid: MWTech.Email.SendGridRegion.Global
+  commentId: F:MWTech.Email.SendGridRegion.Global
+  id: Global
+  parent: MWTech.Email.SendGridRegion
+  langs:
+  - csharp
+  - vb
+  name: Global
+  nameWithType: SendGridRegion.Global
+  fullName: MWTech.Email.SendGridRegion.Global
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Global = 0
+    return:
+      type: MWTech.Email.SendGridRegion
+- uid: MWTech.Email.SendGridRegion.Europe
+  commentId: F:MWTech.Email.SendGridRegion.Europe
+  id: Europe
+  parent: MWTech.Email.SendGridRegion
+  langs:
+  - csharp
+  - vb
+  name: Europe
+  nameWithType: SendGridRegion.Europe
+  fullName: MWTech.Email.SendGridRegion.Europe
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Europe = 1
+    return:
+      type: MWTech.Email.SendGridRegion
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: MWTech.Email.SendGridRegion
+  commentId: T:MWTech.Email.SendGridRegion
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.SendGridRegion.html
+  name: SendGridRegion
+  nameWithType: SendGridRegion
+  fullName: MWTech.Email.SendGridRegion
+shouldSkipMarkup: true

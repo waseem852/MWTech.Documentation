@@ -1,0 +1,622 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.DataProtection.DataProtectionConfiguration
+  commentId: T:MWTech.DataProtection.DataProtectionConfiguration
+  id: DataProtectionConfiguration
+  parent: MWTech.DataProtection
+  children:
+  - MWTech.DataProtection.DataProtectionConfiguration.#ctor(System.Guid,System.String,System.Guid,System.Collections.Generic.IEnumerable{System.Guid},System.Collections.Generic.IEnumerable{System.Security.Cryptography.X509Certificates.X509Certificate2})
+  - MWTech.DataProtection.DataProtectionConfiguration.#ctor(System.Guid,System.String,System.Guid,System.Collections.Generic.IEnumerable{System.Guid},System.Collections.Generic.IEnumerable{System.Security.Cryptography.X509Certificates.X509Certificate2},MWTech.DataProtection.DataProtectionPayloadLimits)
+  - MWTech.DataProtection.DataProtectionConfiguration.ActiveKeyId
+  - MWTech.DataProtection.DataProtectionConfiguration.InstallationId
+  - MWTech.DataProtection.DataProtectionConfiguration.KeyRingDirectory
+  - MWTech.DataProtection.DataProtectionConfiguration.PayloadLimits
+  langs:
+  - csharp
+  - vb
+  name: DataProtectionConfiguration
+  nameWithType: DataProtectionConfiguration
+  fullName: MWTech.DataProtection.DataProtectionConfiguration
+  type: Class
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: public sealed class DataProtectionConfiguration
+    content.vb: Public NotInheritable Class DataProtectionConfiguration
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.DataProtection.DataProtectionConfiguration.#ctor(System.Guid,System.String,System.Guid,System.Collections.Generic.IEnumerable{System.Guid},System.Collections.Generic.IEnumerable{System.Security.Cryptography.X509Certificates.X509Certificate2})
+  commentId: M:MWTech.DataProtection.DataProtectionConfiguration.#ctor(System.Guid,System.String,System.Guid,System.Collections.Generic.IEnumerable{System.Guid},System.Collections.Generic.IEnumerable{System.Security.Cryptography.X509Certificates.X509Certificate2})
+  id: '#ctor(System.Guid,System.String,System.Guid,System.Collections.Generic.IEnumerable{System.Guid},System.Collections.Generic.IEnumerable{System.Security.Cryptography.X509Certificates.X509Certificate2})'
+  parent: MWTech.DataProtection.DataProtectionConfiguration
+  langs:
+  - csharp
+  - vb
+  name: DataProtectionConfiguration(Guid, string, Guid, IEnumerable<Guid>, IEnumerable<X509Certificate2>)
+  nameWithType: DataProtectionConfiguration.DataProtectionConfiguration(Guid, string, Guid, IEnumerable<Guid>, IEnumerable<X509Certificate2>)
+  fullName: MWTech.DataProtection.DataProtectionConfiguration.DataProtectionConfiguration(System.Guid, string, System.Guid, System.Collections.Generic.IEnumerable<System.Guid>, System.Collections.Generic.IEnumerable<System.Security.Cryptography.X509Certificates.X509Certificate2>)
+  type: Constructor
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: public DataProtectionConfiguration(Guid installationId, string keyRingDirectory, Guid activeKeyId, IEnumerable<Guid> requiredKeyIds, IEnumerable<X509Certificate2> wrappingCertificates)
+    parameters:
+    - id: installationId
+      type: System.Guid
+    - id: keyRingDirectory
+      type: System.String
+    - id: activeKeyId
+      type: System.Guid
+    - id: requiredKeyIds
+      type: System.Collections.Generic.IEnumerable{System.Guid}
+    - id: wrappingCertificates
+      type: System.Collections.Generic.IEnumerable{System.Security.Cryptography.X509Certificates.X509Certificate2}
+    content.vb: Public Sub New(installationId As Guid, keyRingDirectory As String, activeKeyId As Guid, requiredKeyIds As IEnumerable(Of Guid), wrappingCertificates As IEnumerable(Of X509Certificate2))
+  overload: MWTech.DataProtection.DataProtectionConfiguration.#ctor*
+  nameWithType.vb: DataProtectionConfiguration.New(Guid, String, Guid, IEnumerable(Of Guid), IEnumerable(Of X509Certificate2))
+  fullName.vb: MWTech.DataProtection.DataProtectionConfiguration.New(System.Guid, String, System.Guid, System.Collections.Generic.IEnumerable(Of System.Guid), System.Collections.Generic.IEnumerable(Of System.Security.Cryptography.X509Certificates.X509Certificate2))
+  name.vb: New(Guid, String, Guid, IEnumerable(Of Guid), IEnumerable(Of X509Certificate2))
+- uid: MWTech.DataProtection.DataProtectionConfiguration.#ctor(System.Guid,System.String,System.Guid,System.Collections.Generic.IEnumerable{System.Guid},System.Collections.Generic.IEnumerable{System.Security.Cryptography.X509Certificates.X509Certificate2},MWTech.DataProtection.DataProtectionPayloadLimits)
+  commentId: M:MWTech.DataProtection.DataProtectionConfiguration.#ctor(System.Guid,System.String,System.Guid,System.Collections.Generic.IEnumerable{System.Guid},System.Collections.Generic.IEnumerable{System.Security.Cryptography.X509Certificates.X509Certificate2},MWTech.DataProtection.DataProtectionPayloadLimits)
+  id: '#ctor(System.Guid,System.String,System.Guid,System.Collections.Generic.IEnumerable{System.Guid},System.Collections.Generic.IEnumerable{System.Security.Cryptography.X509Certificates.X509Certificate2},MWTech.DataProtection.DataProtectionPayloadLimits)'
+  parent: MWTech.DataProtection.DataProtectionConfiguration
+  langs:
+  - csharp
+  - vb
+  name: DataProtectionConfiguration(Guid, string, Guid, IEnumerable<Guid>, IEnumerable<X509Certificate2>, DataProtectionPayloadLimits)
+  nameWithType: DataProtectionConfiguration.DataProtectionConfiguration(Guid, string, Guid, IEnumerable<Guid>, IEnumerable<X509Certificate2>, DataProtectionPayloadLimits)
+  fullName: MWTech.DataProtection.DataProtectionConfiguration.DataProtectionConfiguration(System.Guid, string, System.Guid, System.Collections.Generic.IEnumerable<System.Guid>, System.Collections.Generic.IEnumerable<System.Security.Cryptography.X509Certificates.X509Certificate2>, MWTech.DataProtection.DataProtectionPayloadLimits)
+  type: Constructor
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: public DataProtectionConfiguration(Guid installationId, string keyRingDirectory, Guid activeKeyId, IEnumerable<Guid> requiredKeyIds, IEnumerable<X509Certificate2> wrappingCertificates, DataProtectionPayloadLimits payloadLimits)
+    parameters:
+    - id: installationId
+      type: System.Guid
+    - id: keyRingDirectory
+      type: System.String
+    - id: activeKeyId
+      type: System.Guid
+    - id: requiredKeyIds
+      type: System.Collections.Generic.IEnumerable{System.Guid}
+    - id: wrappingCertificates
+      type: System.Collections.Generic.IEnumerable{System.Security.Cryptography.X509Certificates.X509Certificate2}
+    - id: payloadLimits
+      type: MWTech.DataProtection.DataProtectionPayloadLimits
+    content.vb: Public Sub New(installationId As Guid, keyRingDirectory As String, activeKeyId As Guid, requiredKeyIds As IEnumerable(Of Guid), wrappingCertificates As IEnumerable(Of X509Certificate2), payloadLimits As DataProtectionPayloadLimits)
+  overload: MWTech.DataProtection.DataProtectionConfiguration.#ctor*
+  nameWithType.vb: DataProtectionConfiguration.New(Guid, String, Guid, IEnumerable(Of Guid), IEnumerable(Of X509Certificate2), DataProtectionPayloadLimits)
+  fullName.vb: MWTech.DataProtection.DataProtectionConfiguration.New(System.Guid, String, System.Guid, System.Collections.Generic.IEnumerable(Of System.Guid), System.Collections.Generic.IEnumerable(Of System.Security.Cryptography.X509Certificates.X509Certificate2), MWTech.DataProtection.DataProtectionPayloadLimits)
+  name.vb: New(Guid, String, Guid, IEnumerable(Of Guid), IEnumerable(Of X509Certificate2), DataProtectionPayloadLimits)
+- uid: MWTech.DataProtection.DataProtectionConfiguration.InstallationId
+  commentId: P:MWTech.DataProtection.DataProtectionConfiguration.InstallationId
+  id: InstallationId
+  parent: MWTech.DataProtection.DataProtectionConfiguration
+  langs:
+  - csharp
+  - vb
+  name: InstallationId
+  nameWithType: DataProtectionConfiguration.InstallationId
+  fullName: MWTech.DataProtection.DataProtectionConfiguration.InstallationId
+  type: Property
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: public Guid InstallationId { get; }
+    parameters: []
+    return:
+      type: System.Guid
+    content.vb: Public ReadOnly Property InstallationId As Guid
+  overload: MWTech.DataProtection.DataProtectionConfiguration.InstallationId*
+- uid: MWTech.DataProtection.DataProtectionConfiguration.KeyRingDirectory
+  commentId: P:MWTech.DataProtection.DataProtectionConfiguration.KeyRingDirectory
+  id: KeyRingDirectory
+  parent: MWTech.DataProtection.DataProtectionConfiguration
+  langs:
+  - csharp
+  - vb
+  name: KeyRingDirectory
+  nameWithType: DataProtectionConfiguration.KeyRingDirectory
+  fullName: MWTech.DataProtection.DataProtectionConfiguration.KeyRingDirectory
+  type: Property
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: public string KeyRingDirectory { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property KeyRingDirectory As String
+  overload: MWTech.DataProtection.DataProtectionConfiguration.KeyRingDirectory*
+- uid: MWTech.DataProtection.DataProtectionConfiguration.ActiveKeyId
+  commentId: P:MWTech.DataProtection.DataProtectionConfiguration.ActiveKeyId
+  id: ActiveKeyId
+  parent: MWTech.DataProtection.DataProtectionConfiguration
+  langs:
+  - csharp
+  - vb
+  name: ActiveKeyId
+  nameWithType: DataProtectionConfiguration.ActiveKeyId
+  fullName: MWTech.DataProtection.DataProtectionConfiguration.ActiveKeyId
+  type: Property
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: public Guid ActiveKeyId { get; }
+    parameters: []
+    return:
+      type: System.Guid
+    content.vb: Public ReadOnly Property ActiveKeyId As Guid
+  overload: MWTech.DataProtection.DataProtectionConfiguration.ActiveKeyId*
+- uid: MWTech.DataProtection.DataProtectionConfiguration.PayloadLimits
+  commentId: P:MWTech.DataProtection.DataProtectionConfiguration.PayloadLimits
+  id: PayloadLimits
+  parent: MWTech.DataProtection.DataProtectionConfiguration
+  langs:
+  - csharp
+  - vb
+  name: PayloadLimits
+  nameWithType: DataProtectionConfiguration.PayloadLimits
+  fullName: MWTech.DataProtection.DataProtectionConfiguration.PayloadLimits
+  type: Property
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: public DataProtectionPayloadLimits PayloadLimits { get; }
+    parameters: []
+    return:
+      type: MWTech.DataProtection.DataProtectionPayloadLimits
+    content.vb: Public ReadOnly Property PayloadLimits As DataProtectionPayloadLimits
+  overload: MWTech.DataProtection.DataProtectionConfiguration.PayloadLimits*
+references:
+- uid: MWTech.DataProtection
+  commentId: N:MWTech.DataProtection
+  isExternal: true
+  name: MWTech.DataProtection
+  nameWithType: MWTech.DataProtection
+  fullName: MWTech.DataProtection
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.DataProtection
+    name: DataProtection
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.DataProtection
+    name: DataProtection
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.DataProtection.DataProtectionConfiguration.#ctor*
+  commentId: Overload:MWTech.DataProtection.DataProtectionConfiguration.#ctor
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionConfiguration.html#MWTech_DataProtection_DataProtectionConfiguration__ctor_System_Guid_System_String_System_Guid_System_Collections_Generic_IEnumerable_System_Guid__System_Collections_Generic_IEnumerable_System_Security_Cryptography_X509Certificates_X509Certificate2__
+  name: DataProtectionConfiguration
+  nameWithType: DataProtectionConfiguration.DataProtectionConfiguration
+  fullName: MWTech.DataProtection.DataProtectionConfiguration.DataProtectionConfiguration
+  nameWithType.vb: DataProtectionConfiguration.New
+  fullName.vb: MWTech.DataProtection.DataProtectionConfiguration.New
+  name.vb: New
+- uid: System.Guid
+  commentId: T:System.Guid
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.guid
+  name: Guid
+  nameWithType: Guid
+  fullName: System.Guid
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Collections.Generic.IEnumerable{System.Guid}
+  commentId: T:System.Collections.Generic.IEnumerable{System.Guid}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<Guid>
+  nameWithType: IEnumerable<Guid>
+  fullName: System.Collections.Generic.IEnumerable<System.Guid>
+  nameWithType.vb: IEnumerable(Of Guid)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of System.Guid)
+  name.vb: IEnumerable(Of Guid)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: )
+- uid: System.Collections.Generic.IEnumerable{System.Security.Cryptography.X509Certificates.X509Certificate2}
+  commentId: T:System.Collections.Generic.IEnumerable{System.Security.Cryptography.X509Certificates.X509Certificate2}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<X509Certificate2>
+  nameWithType: IEnumerable<X509Certificate2>
+  fullName: System.Collections.Generic.IEnumerable<System.Security.Cryptography.X509Certificates.X509Certificate2>
+  nameWithType.vb: IEnumerable(Of X509Certificate2)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of System.Security.Cryptography.X509Certificates.X509Certificate2)
+  name.vb: IEnumerable(Of X509Certificate2)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: System.Security.Cryptography.X509Certificates.X509Certificate2
+    name: X509Certificate2
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.security.cryptography.x509certificates.x509certificate2
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Security.Cryptography.X509Certificates.X509Certificate2
+    name: X509Certificate2
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.security.cryptography.x509certificates.x509certificate2
+  - name: )
+- uid: System.Collections.Generic.IEnumerable`1
+  commentId: T:System.Collections.Generic.IEnumerable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: MWTech.DataProtection.DataProtectionPayloadLimits
+  commentId: T:MWTech.DataProtection.DataProtectionPayloadLimits
+  parent: MWTech.DataProtection
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionPayloadLimits.html
+  name: DataProtectionPayloadLimits
+  nameWithType: DataProtectionPayloadLimits
+  fullName: MWTech.DataProtection.DataProtectionPayloadLimits
+- uid: MWTech.DataProtection.DataProtectionConfiguration.InstallationId*
+  commentId: Overload:MWTech.DataProtection.DataProtectionConfiguration.InstallationId
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionConfiguration.html#MWTech_DataProtection_DataProtectionConfiguration_InstallationId
+  name: InstallationId
+  nameWithType: DataProtectionConfiguration.InstallationId
+  fullName: MWTech.DataProtection.DataProtectionConfiguration.InstallationId
+- uid: MWTech.DataProtection.DataProtectionConfiguration.KeyRingDirectory*
+  commentId: Overload:MWTech.DataProtection.DataProtectionConfiguration.KeyRingDirectory
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionConfiguration.html#MWTech_DataProtection_DataProtectionConfiguration_KeyRingDirectory
+  name: KeyRingDirectory
+  nameWithType: DataProtectionConfiguration.KeyRingDirectory
+  fullName: MWTech.DataProtection.DataProtectionConfiguration.KeyRingDirectory
+- uid: MWTech.DataProtection.DataProtectionConfiguration.ActiveKeyId*
+  commentId: Overload:MWTech.DataProtection.DataProtectionConfiguration.ActiveKeyId
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionConfiguration.html#MWTech_DataProtection_DataProtectionConfiguration_ActiveKeyId
+  name: ActiveKeyId
+  nameWithType: DataProtectionConfiguration.ActiveKeyId
+  fullName: MWTech.DataProtection.DataProtectionConfiguration.ActiveKeyId
+- uid: MWTech.DataProtection.DataProtectionConfiguration.PayloadLimits*
+  commentId: Overload:MWTech.DataProtection.DataProtectionConfiguration.PayloadLimits
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionConfiguration.html#MWTech_DataProtection_DataProtectionConfiguration_PayloadLimits
+  name: PayloadLimits
+  nameWithType: DataProtectionConfiguration.PayloadLimits
+  fullName: MWTech.DataProtection.DataProtectionConfiguration.PayloadLimits
+shouldSkipMarkup: true

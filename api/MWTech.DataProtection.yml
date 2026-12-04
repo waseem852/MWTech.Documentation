@@ -1,0 +1,144 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.DataProtection
+  commentId: N:MWTech.DataProtection
+  id: DataProtection
+  parent: MWTech
+  children:
+  - MWTech.DataProtection.DataProtectionCertificateHealth
+  - MWTech.DataProtection.DataProtectionConfiguration
+  - MWTech.DataProtection.DataProtectionDiagnostics
+  - MWTech.DataProtection.DataProtectionException
+  - MWTech.DataProtection.DataProtectionFailure
+  - MWTech.DataProtection.DataProtectionKeyHealth
+  - MWTech.DataProtection.DataProtectionPayloadLimits
+  - MWTech.DataProtection.DataProtectionReadiness
+  - MWTech.DataProtection.DataProtectionService
+  - MWTech.DataProtection.DataProtectionServiceCollectionExtensions
+  - MWTech.DataProtection.KeyRingAdministration
+  - MWTech.DataProtection.ProtectionContext
+  langs:
+  - csharp
+  - vb
+  name: MWTech.DataProtection
+  nameWithType: MWTech.DataProtection
+  fullName: MWTech.DataProtection
+  type: Namespace
+  assemblies:
+  - MWTech.DataProtection
+references:
+- uid: MWTech.DataProtection.DataProtectionCertificateHealth
+  commentId: T:MWTech.DataProtection.DataProtectionCertificateHealth
+  parent: MWTech.DataProtection
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionCertificateHealth.html
+  name: DataProtectionCertificateHealth
+  nameWithType: DataProtectionCertificateHealth
+  fullName: MWTech.DataProtection.DataProtectionCertificateHealth
+- uid: MWTech.DataProtection.DataProtectionConfiguration
+  commentId: T:MWTech.DataProtection.DataProtectionConfiguration
+  parent: MWTech.DataProtection
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionConfiguration.html
+  name: DataProtectionConfiguration
+  nameWithType: DataProtectionConfiguration
+  fullName: MWTech.DataProtection.DataProtectionConfiguration
+- uid: MWTech.DataProtection.DataProtectionDiagnostics
+  commentId: T:MWTech.DataProtection.DataProtectionDiagnostics
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionDiagnostics.html
+  name: DataProtectionDiagnostics
+  nameWithType: DataProtectionDiagnostics
+  fullName: MWTech.DataProtection.DataProtectionDiagnostics
+- uid: MWTech.DataProtection.DataProtectionException
+  commentId: T:MWTech.DataProtection.DataProtectionException
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionException.html
+  name: DataProtectionException
+  nameWithType: DataProtectionException
+  fullName: MWTech.DataProtection.DataProtectionException
+- uid: MWTech.DataProtection.DataProtectionFailure
+  commentId: T:MWTech.DataProtection.DataProtectionFailure
+  parent: MWTech.DataProtection
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionFailure.html
+  name: DataProtectionFailure
+  nameWithType: DataProtectionFailure
+  fullName: MWTech.DataProtection.DataProtectionFailure
+- uid: MWTech.DataProtection.DataProtectionKeyHealth
+  commentId: T:MWTech.DataProtection.DataProtectionKeyHealth
+  parent: MWTech.DataProtection
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionKeyHealth.html
+  name: DataProtectionKeyHealth
+  nameWithType: DataProtectionKeyHealth
+  fullName: MWTech.DataProtection.DataProtectionKeyHealth
+- uid: MWTech.DataProtection.DataProtectionPayloadLimits
+  commentId: T:MWTech.DataProtection.DataProtectionPayloadLimits
+  parent: MWTech.DataProtection
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionPayloadLimits.html
+  name: DataProtectionPayloadLimits
+  nameWithType: DataProtectionPayloadLimits
+  fullName: MWTech.DataProtection.DataProtectionPayloadLimits
+- uid: MWTech.DataProtection.DataProtectionReadiness
+  commentId: T:MWTech.DataProtection.DataProtectionReadiness
+  parent: MWTech.DataProtection
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionReadiness.html
+  name: DataProtectionReadiness
+  nameWithType: DataProtectionReadiness
+  fullName: MWTech.DataProtection.DataProtectionReadiness
+- uid: MWTech.DataProtection.DataProtectionService
+  commentId: T:MWTech.DataProtection.DataProtectionService
+  parent: MWTech.DataProtection
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionService.html
+  name: DataProtectionService
+  nameWithType: DataProtectionService
+  fullName: MWTech.DataProtection.DataProtectionService
+- uid: MWTech.DataProtection.DataProtectionServiceCollectionExtensions
+  commentId: T:MWTech.DataProtection.DataProtectionServiceCollectionExtensions
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionServiceCollectionExtensions.html
+  name: DataProtectionServiceCollectionExtensions
+  nameWithType: DataProtectionServiceCollectionExtensions
+  fullName: MWTech.DataProtection.DataProtectionServiceCollectionExtensions
+- uid: MWTech.DataProtection.KeyRingAdministration
+  commentId: T:MWTech.DataProtection.KeyRingAdministration
+  isExternal: true
+  href: MWTech.DataProtection.KeyRingAdministration.html
+  name: KeyRingAdministration
+  nameWithType: KeyRingAdministration
+  fullName: MWTech.DataProtection.KeyRingAdministration
+- uid: MWTech.DataProtection.ProtectionContext
+  commentId: T:MWTech.DataProtection.ProtectionContext
+  parent: MWTech.DataProtection
+  isExternal: true
+  href: MWTech.DataProtection.ProtectionContext.html
+  name: ProtectionContext
+  nameWithType: ProtectionContext
+  fullName: MWTech.DataProtection.ProtectionContext
+- uid: MWTech.DataProtection
+  commentId: N:MWTech.DataProtection
+  isExternal: true
+  name: MWTech.DataProtection
+  nameWithType: MWTech.DataProtection
+  fullName: MWTech.DataProtection
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.DataProtection
+    name: DataProtection
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.DataProtection
+    name: DataProtection
+    isExternal: true
+shouldSkipMarkup: true

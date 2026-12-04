@@ -1,0 +1,42 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Idempotency.EntityFrameworkCore
+  commentId: N:MWTech.Dotnet.Idempotency.EntityFrameworkCore
+  id: EntityFrameworkCore
+  parent: MWTech.Dotnet.Idempotency
+  children:
+  - MWTech.Dotnet.Idempotency.EntityFrameworkCore.EfCoreIdempotencyStore
+  - MWTech.Dotnet.Idempotency.EntityFrameworkCore.IdempotencyEntityFrameworkExtensions
+  - MWTech.Dotnet.Idempotency.EntityFrameworkCore.IdempotencyRecord
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Idempotency.EntityFrameworkCore
+  nameWithType: MWTech.Dotnet.Idempotency.EntityFrameworkCore
+  fullName: MWTech.Dotnet.Idempotency.EntityFrameworkCore
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.Idempotency.EntityFrameworkCore
+references:
+- uid: MWTech.Dotnet.Idempotency.EntityFrameworkCore.EfCoreIdempotencyStore
+  commentId: T:MWTech.Dotnet.Idempotency.EntityFrameworkCore.EfCoreIdempotencyStore
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.EntityFrameworkCore.EfCoreIdempotencyStore.html
+  name: EfCoreIdempotencyStore
+  nameWithType: EfCoreIdempotencyStore
+  fullName: MWTech.Dotnet.Idempotency.EntityFrameworkCore.EfCoreIdempotencyStore
+- uid: MWTech.Dotnet.Idempotency.EntityFrameworkCore.IdempotencyEntityFrameworkExtensions
+  commentId: T:MWTech.Dotnet.Idempotency.EntityFrameworkCore.IdempotencyEntityFrameworkExtensions
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.EntityFrameworkCore.IdempotencyEntityFrameworkExtensions.html
+  name: IdempotencyEntityFrameworkExtensions
+  nameWithType: IdempotencyEntityFrameworkExtensions
+  fullName: MWTech.Dotnet.Idempotency.EntityFrameworkCore.IdempotencyEntityFrameworkExtensions
+- uid: MWTech.Dotnet.Idempotency.EntityFrameworkCore.IdempotencyRecord
+  commentId: T:MWTech.Dotnet.Idempotency.EntityFrameworkCore.IdempotencyRecord
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.EntityFrameworkCore.IdempotencyRecord.html
+  name: IdempotencyRecord
+  nameWithType: IdempotencyRecord
+  fullName: MWTech.Dotnet.Idempotency.EntityFrameworkCore.IdempotencyRecord
+shouldSkipMarkup: true

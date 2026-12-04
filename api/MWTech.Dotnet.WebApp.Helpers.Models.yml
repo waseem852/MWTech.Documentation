@@ -1,0 +1,26 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.WebApp.Helpers.Models
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Models
+  id: Models
+  parent: MWTech.Dotnet.WebApp.Helpers
+  children:
+  - MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.WebApp.Helpers.Models
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Models
+  fullName: MWTech.Dotnet.WebApp.Helpers.Models
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+references:
+- uid: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.html
+  name: ErrorDetails
+  nameWithType: ErrorDetails
+  fullName: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails
+shouldSkipMarkup: true

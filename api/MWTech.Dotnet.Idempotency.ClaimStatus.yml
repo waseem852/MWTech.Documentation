@@ -1,0 +1,167 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Idempotency.ClaimStatus
+  commentId: T:MWTech.Dotnet.Idempotency.ClaimStatus
+  id: ClaimStatus
+  parent: MWTech.Dotnet.Idempotency
+  children:
+  - MWTech.Dotnet.Idempotency.ClaimStatus.Completed
+  - MWTech.Dotnet.Idempotency.ClaimStatus.Indeterminate
+  - MWTech.Dotnet.Idempotency.ClaimStatus.InProgress
+  - MWTech.Dotnet.Idempotency.ClaimStatus.PayloadConflict
+  - MWTech.Dotnet.Idempotency.ClaimStatus.Started
+  langs:
+  - csharp
+  - vb
+  name: ClaimStatus
+  nameWithType: ClaimStatus
+  fullName: MWTech.Dotnet.Idempotency.ClaimStatus
+  type: Enum
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  summary: The outcome of an atomic, process-local request claim.
+  example: []
+  syntax:
+    content: public enum ClaimStatus
+    content.vb: Public Enum ClaimStatus
+- uid: MWTech.Dotnet.Idempotency.ClaimStatus.Started
+  commentId: F:MWTech.Dotnet.Idempotency.ClaimStatus.Started
+  id: Started
+  parent: MWTech.Dotnet.Idempotency.ClaimStatus
+  langs:
+  - csharp
+  - vb
+  name: Started
+  nameWithType: ClaimStatus.Started
+  fullName: MWTech.Dotnet.Idempotency.ClaimStatus.Started
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  summary: The caller owns the new claim.
+  example: []
+  syntax:
+    content: Started = 0
+    return:
+      type: MWTech.Dotnet.Idempotency.ClaimStatus
+- uid: MWTech.Dotnet.Idempotency.ClaimStatus.InProgress
+  commentId: F:MWTech.Dotnet.Idempotency.ClaimStatus.InProgress
+  id: InProgress
+  parent: MWTech.Dotnet.Idempotency.ClaimStatus
+  langs:
+  - csharp
+  - vb
+  name: InProgress
+  nameWithType: ClaimStatus.InProgress
+  fullName: MWTech.Dotnet.Idempotency.ClaimStatus.InProgress
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  summary: A caller still owns the operation; it must not be repeated.
+  example: []
+  syntax:
+    content: InProgress = 1
+    return:
+      type: MWTech.Dotnet.Idempotency.ClaimStatus
+- uid: MWTech.Dotnet.Idempotency.ClaimStatus.Completed
+  commentId: F:MWTech.Dotnet.Idempotency.ClaimStatus.Completed
+  id: Completed
+  parent: MWTech.Dotnet.Idempotency.ClaimStatus
+  langs:
+  - csharp
+  - vb
+  name: Completed
+  nameWithType: ClaimStatus.Completed
+  fullName: MWTech.Dotnet.Idempotency.ClaimStatus.Completed
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  summary: A completed response snapshot is available.
+  example: []
+  syntax:
+    content: Completed = 2
+    return:
+      type: MWTech.Dotnet.Idempotency.ClaimStatus
+- uid: MWTech.Dotnet.Idempotency.ClaimStatus.Indeterminate
+  commentId: F:MWTech.Dotnet.Idempotency.ClaimStatus.Indeterminate
+  id: Indeterminate
+  parent: MWTech.Dotnet.Idempotency.ClaimStatus
+  langs:
+  - csharp
+  - vb
+  name: Indeterminate
+  nameWithType: ClaimStatus.Indeterminate
+  fullName: MWTech.Dotnet.Idempotency.ClaimStatus.Indeterminate
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  summary: Execution failed or its outcome is unknown; automatic replay is prohibited.
+  example: []
+  syntax:
+    content: Indeterminate = 3
+    return:
+      type: MWTech.Dotnet.Idempotency.ClaimStatus
+- uid: MWTech.Dotnet.Idempotency.ClaimStatus.PayloadConflict
+  commentId: F:MWTech.Dotnet.Idempotency.ClaimStatus.PayloadConflict
+  id: PayloadConflict
+  parent: MWTech.Dotnet.Idempotency.ClaimStatus
+  langs:
+  - csharp
+  - vb
+  name: PayloadConflict
+  nameWithType: ClaimStatus.PayloadConflict
+  fullName: MWTech.Dotnet.Idempotency.ClaimStatus.PayloadConflict
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  summary: The key was previously used with another payload identity.
+  example: []
+  syntax:
+    content: PayloadConflict = 4
+    return:
+      type: MWTech.Dotnet.Idempotency.ClaimStatus
+references:
+- uid: MWTech.Dotnet.Idempotency
+  commentId: N:MWTech.Dotnet.Idempotency
+  isExternal: true
+  name: MWTech.Dotnet.Idempotency
+  nameWithType: MWTech.Dotnet.Idempotency
+  fullName: MWTech.Dotnet.Idempotency
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Idempotency
+    name: Idempotency
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Idempotency
+    name: Idempotency
+    isExternal: true
+- uid: MWTech.Dotnet.Idempotency.ClaimStatus
+  commentId: T:MWTech.Dotnet.Idempotency.ClaimStatus
+  parent: MWTech.Dotnet.Idempotency
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimStatus.html
+  name: ClaimStatus
+  nameWithType: ClaimStatus
+  fullName: MWTech.Dotnet.Idempotency.ClaimStatus
+shouldSkipMarkup: true

@@ -1,0 +1,9 @@
+# Migration to proposed 2.0.0
+
+Preserved package ID, MailMessage class/property names, EmailConfiguration names, static SendEmail(config,message)/SendEmailAsync(config,message) signatures and Html IResult extension. Nullable optional Cc/Attachments now have safe defaults; nullable annotations may affect analyzer results. Added injected IEmailSender SendEmailAsync returning EmailDeliveryResult and cancellation overloads.
+
+Breaking semantics: BypassCert=true rejects before any dispatch; delivery goes through MWTech.Email 0.1.1 and its stricter sender/credential/TLS/endpoint/attachment/input/deadline policies. Mandatory STARTTLS remains in the legacy bridge; unsupported private/custom SMTP destination requires explicit engine outbound policy via the injected sender. Original HTML/address/attachments intent remains; any old permissive/oversized case is rejected deliberately, never silently sent differently. Rebuild clients; transitive runtime dependencies now belong to MWTech.Email rather than independent MailKit/MimeKit references.
+
+Forward: map legacy inputs using injected-sender overload, register MWTech.Email once in application composition, retain explicit sender authorization and secret resolver, consume exact outcome/retry-safety evidence and drain before provider disposal. Next migrate directly to native EmailMessage/EmailAttachment, especially for workers avoiding ASP.NET dependency. Keep HTML helper separately as needed; no retirement is automatically executed.
+
+Rollback: pause/drain active deliveries; retain returned operation/provider IDs/acceptance journal and exact config/credential history. A legacy downgrade cannot certify nonexecution. Do not restore certificate bypass, run two engines for the same logical message, or replay accepted/partial/unknown operations. No automatic stored-message/database migration occurs. Insecure legacy trust is not an authorized rollback path.

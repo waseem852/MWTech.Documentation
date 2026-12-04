@@ -1,0 +1,90 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.SmtpTlsMode
+  commentId: T:MWTech.Email.SmtpTlsMode
+  id: SmtpTlsMode
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.SmtpTlsMode.ImplicitTls
+  - MWTech.Email.SmtpTlsMode.StartTls
+  langs:
+  - csharp
+  - vb
+  name: SmtpTlsMode
+  nameWithType: SmtpTlsMode
+  fullName: MWTech.Email.SmtpTlsMode
+  type: Enum
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public enum SmtpTlsMode
+    content.vb: Public Enum SmtpTlsMode
+- uid: MWTech.Email.SmtpTlsMode.StartTls
+  commentId: F:MWTech.Email.SmtpTlsMode.StartTls
+  id: StartTls
+  parent: MWTech.Email.SmtpTlsMode
+  langs:
+  - csharp
+  - vb
+  name: StartTls
+  nameWithType: SmtpTlsMode.StartTls
+  fullName: MWTech.Email.SmtpTlsMode.StartTls
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: StartTls = 0
+    return:
+      type: MWTech.Email.SmtpTlsMode
+- uid: MWTech.Email.SmtpTlsMode.ImplicitTls
+  commentId: F:MWTech.Email.SmtpTlsMode.ImplicitTls
+  id: ImplicitTls
+  parent: MWTech.Email.SmtpTlsMode
+  langs:
+  - csharp
+  - vb
+  name: ImplicitTls
+  nameWithType: SmtpTlsMode.ImplicitTls
+  fullName: MWTech.Email.SmtpTlsMode.ImplicitTls
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: ImplicitTls = 1
+    return:
+      type: MWTech.Email.SmtpTlsMode
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: MWTech.Email.SmtpTlsMode
+  commentId: T:MWTech.Email.SmtpTlsMode
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.SmtpTlsMode.html
+  name: SmtpTlsMode
+  nameWithType: SmtpTlsMode
+  fullName: MWTech.Email.SmtpTlsMode
+shouldSkipMarkup: true

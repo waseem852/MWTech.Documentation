@@ -1,0 +1,1261 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  commentId: T:MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  id: ManagedDestinationDefinition
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.#ctor(System.String,System.String)
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.Categories
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.CredentialVersion
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.Deconstruct(System.String@,System.String@)
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.DeliveryTimeoutMilliseconds
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals(MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals(System.Object)
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.EventCodes
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.GetHashCode
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.Id
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.MaxAttempts
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.MinimumSeverity
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.op_Equality(MWTech.SecurityMonitoring.ManagedDestinationDefinition,MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.op_Inequality(MWTech.SecurityMonitoring.ManagedDestinationDefinition,MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.OperationTimeoutMilliseconds
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.Outcomes
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.ProfileId
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.QueueCapacity
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryBaseDelayMilliseconds
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryMaxDelayMilliseconds
+  - MWTech.SecurityMonitoring.ManagedDestinationDefinition.ToString
+  langs:
+  - csharp
+  - vb
+  name: ManagedDestinationDefinition
+  nameWithType: ManagedDestinationDefinition
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  type: Class
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: A consumer-selected destination and its bounded routing and delivery parameters.
+  example: []
+  syntax:
+    content: 'public sealed record ManagedDestinationDefinition : IEquatable<ManagedDestinationDefinition>'
+    content.vb: Public NotInheritable Class ManagedDestinationDefinition Implements IEquatable(Of ManagedDestinationDefinition)
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{MWTech.SecurityMonitoring.ManagedDestinationDefinition}
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.#ctor(System.String,System.String)
+  commentId: M:MWTech.SecurityMonitoring.ManagedDestinationDefinition.#ctor(System.String,System.String)
+  id: '#ctor(System.String,System.String)'
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: ManagedDestinationDefinition(string, string)
+  nameWithType: ManagedDestinationDefinition.ManagedDestinationDefinition(string, string)
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.ManagedDestinationDefinition(string, string)
+  type: Constructor
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: A consumer-selected destination and its bounded routing and delivery parameters.
+  example: []
+  syntax:
+    content: public ManagedDestinationDefinition(string Id, string ProfileId)
+    parameters:
+    - id: Id
+      type: System.String
+    - id: ProfileId
+      type: System.String
+    content.vb: Public Sub New(Id As String, ProfileId As String)
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.#ctor*
+  nameWithType.vb: ManagedDestinationDefinition.New(String, String)
+  fullName.vb: MWTech.SecurityMonitoring.ManagedDestinationDefinition.New(String, String)
+  name.vb: New(String, String)
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.ToString
+  commentId: M:MWTech.SecurityMonitoring.ManagedDestinationDefinition.ToString
+  id: ToString
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: ManagedDestinationDefinition.ToString()
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.ToString()
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.ToString*
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.op_Inequality(MWTech.SecurityMonitoring.ManagedDestinationDefinition,MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  commentId: M:MWTech.SecurityMonitoring.ManagedDestinationDefinition.op_Inequality(MWTech.SecurityMonitoring.ManagedDestinationDefinition,MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  id: op_Inequality(MWTech.SecurityMonitoring.ManagedDestinationDefinition,MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: operator !=(ManagedDestinationDefinition?, ManagedDestinationDefinition?)
+  nameWithType: ManagedDestinationDefinition.operator !=(ManagedDestinationDefinition?, ManagedDestinationDefinition?)
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.operator !=(MWTech.SecurityMonitoring.ManagedDestinationDefinition?, MWTech.SecurityMonitoring.ManagedDestinationDefinition?)
+  type: Operator
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public static bool operator !=(ManagedDestinationDefinition? left, ManagedDestinationDefinition? right)
+    parameters:
+    - id: left
+      type: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+    - id: right
+      type: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <>(left As ManagedDestinationDefinition, right As ManagedDestinationDefinition) As Boolean
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.op_Inequality*
+  nameWithType.vb: ManagedDestinationDefinition.<>(ManagedDestinationDefinition, ManagedDestinationDefinition)
+  fullName.vb: MWTech.SecurityMonitoring.ManagedDestinationDefinition.<>(MWTech.SecurityMonitoring.ManagedDestinationDefinition, MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  name.vb: <>(ManagedDestinationDefinition, ManagedDestinationDefinition)
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.op_Equality(MWTech.SecurityMonitoring.ManagedDestinationDefinition,MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  commentId: M:MWTech.SecurityMonitoring.ManagedDestinationDefinition.op_Equality(MWTech.SecurityMonitoring.ManagedDestinationDefinition,MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  id: op_Equality(MWTech.SecurityMonitoring.ManagedDestinationDefinition,MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: operator ==(ManagedDestinationDefinition?, ManagedDestinationDefinition?)
+  nameWithType: ManagedDestinationDefinition.operator ==(ManagedDestinationDefinition?, ManagedDestinationDefinition?)
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.operator ==(MWTech.SecurityMonitoring.ManagedDestinationDefinition?, MWTech.SecurityMonitoring.ManagedDestinationDefinition?)
+  type: Operator
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public static bool operator ==(ManagedDestinationDefinition? left, ManagedDestinationDefinition? right)
+    parameters:
+    - id: left
+      type: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+    - id: right
+      type: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator =(left As ManagedDestinationDefinition, right As ManagedDestinationDefinition) As Boolean
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.op_Equality*
+  nameWithType.vb: ManagedDestinationDefinition.=(ManagedDestinationDefinition, ManagedDestinationDefinition)
+  fullName.vb: MWTech.SecurityMonitoring.ManagedDestinationDefinition.=(MWTech.SecurityMonitoring.ManagedDestinationDefinition, MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  name.vb: =(ManagedDestinationDefinition, ManagedDestinationDefinition)
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.GetHashCode
+  commentId: M:MWTech.SecurityMonitoring.ManagedDestinationDefinition.GetHashCode
+  id: GetHashCode
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: GetHashCode()
+  nameWithType: ManagedDestinationDefinition.GetHashCode()
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.GetHashCode()
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public override int GetHashCode()
+    return:
+      type: System.Int32
+    content.vb: Public Overrides Function GetHashCode() As Integer
+  overridden: System.Object.GetHashCode
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.GetHashCode*
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals(System.Object)
+  commentId: M:MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals(System.Object)
+  id: Equals(System.Object)
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: Equals(object?)
+  nameWithType: ManagedDestinationDefinition.Equals(object?)
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals(object?)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public override bool Equals(object? obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Equals(obj As Object) As Boolean
+  overridden: System.Object.Equals(System.Object)
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals*
+  nameWithType.vb: ManagedDestinationDefinition.Equals(Object)
+  fullName.vb: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals(Object)
+  name.vb: Equals(Object)
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals(MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  commentId: M:MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals(MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  id: Equals(MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: Equals(ManagedDestinationDefinition?)
+  nameWithType: ManagedDestinationDefinition.Equals(ManagedDestinationDefinition?)
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals(MWTech.SecurityMonitoring.ManagedDestinationDefinition?)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public bool Equals(ManagedDestinationDefinition? other)
+    parameters:
+    - id: other
+      type: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+    return:
+      type: System.Boolean
+    content.vb: Public Function Equals(other As ManagedDestinationDefinition) As Boolean
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals*
+  implements:
+  - System.IEquatable{MWTech.SecurityMonitoring.ManagedDestinationDefinition}.Equals(MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  nameWithType.vb: ManagedDestinationDefinition.Equals(ManagedDestinationDefinition)
+  fullName.vb: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals(MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  name.vb: Equals(ManagedDestinationDefinition)
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Deconstruct(System.String@,System.String@)
+  commentId: M:MWTech.SecurityMonitoring.ManagedDestinationDefinition.Deconstruct(System.String@,System.String@)
+  id: Deconstruct(System.String@,System.String@)
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: Deconstruct(out string, out string)
+  nameWithType: ManagedDestinationDefinition.Deconstruct(out string, out string)
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Deconstruct(out string, out string)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public void Deconstruct(out string Id, out string ProfileId)
+    parameters:
+    - id: Id
+      type: System.String
+    - id: ProfileId
+      type: System.String
+    content.vb: Public Sub Deconstruct(Id As String, ProfileId As String)
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Deconstruct*
+  nameWithType.vb: ManagedDestinationDefinition.Deconstruct(String, String)
+  fullName.vb: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Deconstruct(String, String)
+  name.vb: Deconstruct(String, String)
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Id
+  commentId: P:MWTech.SecurityMonitoring.ManagedDestinationDefinition.Id
+  id: Id
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: ManagedDestinationDefinition.Id
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Id
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public string Id { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Id As String
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Id*
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.ProfileId
+  commentId: P:MWTech.SecurityMonitoring.ManagedDestinationDefinition.ProfileId
+  id: ProfileId
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: ProfileId
+  nameWithType: ManagedDestinationDefinition.ProfileId
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.ProfileId
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public string ProfileId { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property ProfileId As String
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.ProfileId*
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.CredentialVersion
+  commentId: P:MWTech.SecurityMonitoring.ManagedDestinationDefinition.CredentialVersion
+  id: CredentialVersion
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: CredentialVersion
+  nameWithType: ManagedDestinationDefinition.CredentialVersion
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.CredentialVersion
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Immutable credential version for an authenticated profile.
+  example: []
+  syntax:
+    content: public string? CredentialVersion { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property CredentialVersion As String
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.CredentialVersion*
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.QueueCapacity
+  commentId: P:MWTech.SecurityMonitoring.ManagedDestinationDefinition.QueueCapacity
+  id: QueueCapacity
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: QueueCapacity
+  nameWithType: ManagedDestinationDefinition.QueueCapacity
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.QueueCapacity
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Queued event slots, from 1 to 1024.
+  example: []
+  syntax:
+    content: public int QueueCapacity { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property QueueCapacity As Integer
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.QueueCapacity*
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.OperationTimeoutMilliseconds
+  commentId: P:MWTech.SecurityMonitoring.ManagedDestinationDefinition.OperationTimeoutMilliseconds
+  id: OperationTimeoutMilliseconds
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: OperationTimeoutMilliseconds
+  nameWithType: ManagedDestinationDefinition.OperationTimeoutMilliseconds
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.OperationTimeoutMilliseconds
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Cooperative attempt deadline, from 1 to 60000 milliseconds.
+  example: []
+  syntax:
+    content: public int OperationTimeoutMilliseconds { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property OperationTimeoutMilliseconds As Integer
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.OperationTimeoutMilliseconds*
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.MaxAttempts
+  commentId: P:MWTech.SecurityMonitoring.ManagedDestinationDefinition.MaxAttempts
+  id: MaxAttempts
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: MaxAttempts
+  nameWithType: ManagedDestinationDefinition.MaxAttempts
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.MaxAttempts
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Total attempts per event, from 1 to 10.
+  example: []
+  syntax:
+    content: public int MaxAttempts { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxAttempts As Integer
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.MaxAttempts*
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.DeliveryTimeoutMilliseconds
+  commentId: P:MWTech.SecurityMonitoring.ManagedDestinationDefinition.DeliveryTimeoutMilliseconds
+  id: DeliveryTimeoutMilliseconds
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: DeliveryTimeoutMilliseconds
+  nameWithType: ManagedDestinationDefinition.DeliveryTimeoutMilliseconds
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.DeliveryTimeoutMilliseconds
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Delivery deadline after dequeue, from 1 to 300000 milliseconds.
+  example: []
+  syntax:
+    content: public int DeliveryTimeoutMilliseconds { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property DeliveryTimeoutMilliseconds As Integer
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.DeliveryTimeoutMilliseconds*
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryBaseDelayMilliseconds
+  commentId: P:MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryBaseDelayMilliseconds
+  id: RetryBaseDelayMilliseconds
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: RetryBaseDelayMilliseconds
+  nameWithType: ManagedDestinationDefinition.RetryBaseDelayMilliseconds
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryBaseDelayMilliseconds
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Retry base from 1 to 60000 milliseconds.
+  example: []
+  syntax:
+    content: public int RetryBaseDelayMilliseconds { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property RetryBaseDelayMilliseconds As Integer
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryBaseDelayMilliseconds*
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryMaxDelayMilliseconds
+  commentId: P:MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryMaxDelayMilliseconds
+  id: RetryMaxDelayMilliseconds
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: RetryMaxDelayMilliseconds
+  nameWithType: ManagedDestinationDefinition.RetryMaxDelayMilliseconds
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryMaxDelayMilliseconds
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Retry ceiling from the base to 60000 milliseconds.
+  example: []
+  syntax:
+    content: public int RetryMaxDelayMilliseconds { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property RetryMaxDelayMilliseconds As Integer
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryMaxDelayMilliseconds*
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.MinimumSeverity
+  commentId: P:MWTech.SecurityMonitoring.ManagedDestinationDefinition.MinimumSeverity
+  id: MinimumSeverity
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: MinimumSeverity
+  nameWithType: ManagedDestinationDefinition.MinimumSeverity
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.MinimumSeverity
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Minimum included severity.
+  example: []
+  syntax:
+    content: public SecuritySeverity MinimumSeverity { get; init; }
+    parameters: []
+    return:
+      type: MWTech.SecurityMonitoring.SecuritySeverity
+    content.vb: Public Property MinimumSeverity As SecuritySeverity
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.MinimumSeverity*
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Categories
+  commentId: P:MWTech.SecurityMonitoring.ManagedDestinationDefinition.Categories
+  id: Categories
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: Categories
+  nameWithType: ManagedDestinationDefinition.Categories
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Categories
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Up to 32 exact ordinal categories. Empty matches any category.
+  example: []
+  syntax:
+    content: public IReadOnlyList<string> Categories { get; init; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{System.String}
+    content.vb: Public Property Categories As IReadOnlyList(Of String)
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Categories*
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.EventCodes
+  commentId: P:MWTech.SecurityMonitoring.ManagedDestinationDefinition.EventCodes
+  id: EventCodes
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: EventCodes
+  nameWithType: ManagedDestinationDefinition.EventCodes
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.EventCodes
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Up to 32 exact ordinal event codes. Empty matches any code.
+  example: []
+  syntax:
+    content: public IReadOnlyList<string> EventCodes { get; init; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{System.String}
+    content.vb: Public Property EventCodes As IReadOnlyList(Of String)
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.EventCodes*
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Outcomes
+  commentId: P:MWTech.SecurityMonitoring.ManagedDestinationDefinition.Outcomes
+  id: Outcomes
+  parent: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  langs:
+  - csharp
+  - vb
+  name: Outcomes
+  nameWithType: ManagedDestinationDefinition.Outcomes
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Outcomes
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Up to four included outcomes. Empty matches any outcome.
+  example: []
+  syntax:
+    content: public IReadOnlyList<SecurityOutcome> Outcomes { get; init; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.SecurityOutcome}
+    content.vb: Public Property Outcomes As IReadOnlyList(Of SecurityOutcome)
+  overload: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Outcomes*
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{MWTech.SecurityMonitoring.ManagedDestinationDefinition}
+  commentId: T:System.IEquatable{MWTech.SecurityMonitoring.ManagedDestinationDefinition}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<ManagedDestinationDefinition>
+  nameWithType: IEquatable<ManagedDestinationDefinition>
+  fullName: System.IEquatable<MWTech.SecurityMonitoring.ManagedDestinationDefinition>
+  nameWithType.vb: IEquatable(Of ManagedDestinationDefinition)
+  fullName.vb: System.IEquatable(Of MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  name.vb: IEquatable(Of ManagedDestinationDefinition)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+    name: ManagedDestinationDefinition
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+    name: ManagedDestinationDefinition
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.#ctor*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.#ctor
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition__ctor_System_String_System_String_
+  name: ManagedDestinationDefinition
+  nameWithType: ManagedDestinationDefinition.ManagedDestinationDefinition
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.ManagedDestinationDefinition
+  nameWithType.vb: ManagedDestinationDefinition.New
+  fullName.vb: MWTech.SecurityMonitoring.ManagedDestinationDefinition.New
+  name.vb: New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.ToString*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.ToString
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_ToString
+  name: ToString
+  nameWithType: ManagedDestinationDefinition.ToString
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.ToString
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.op_Inequality*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.op_Inequality
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_op_Inequality_MWTech_SecurityMonitoring_ManagedDestinationDefinition_MWTech_SecurityMonitoring_ManagedDestinationDefinition_
+  name: operator !=
+  nameWithType: ManagedDestinationDefinition.operator !=
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.operator !=
+  nameWithType.vb: ManagedDestinationDefinition.<>
+  fullName.vb: MWTech.SecurityMonitoring.ManagedDestinationDefinition.<>
+  name.vb: <>
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.op_Inequality*
+    name: '!='
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_op_Inequality_MWTech_SecurityMonitoring_ManagedDestinationDefinition_MWTech_SecurityMonitoring_ManagedDestinationDefinition_
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  commentId: T:MWTech.SecurityMonitoring.ManagedDestinationDefinition
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html
+  name: ManagedDestinationDefinition
+  nameWithType: ManagedDestinationDefinition
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.op_Equality*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.op_Equality
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_op_Equality_MWTech_SecurityMonitoring_ManagedDestinationDefinition_MWTech_SecurityMonitoring_ManagedDestinationDefinition_
+  name: operator ==
+  nameWithType: ManagedDestinationDefinition.operator ==
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.operator ==
+  nameWithType.vb: ManagedDestinationDefinition.=
+  fullName.vb: MWTech.SecurityMonitoring.ManagedDestinationDefinition.=
+  name.vb: =
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.op_Equality*
+    name: ==
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_op_Equality_MWTech_SecurityMonitoring_ManagedDestinationDefinition_MWTech_SecurityMonitoring_ManagedDestinationDefinition_
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.GetHashCode*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.GetHashCode
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_GetHashCode
+  name: GetHashCode
+  nameWithType: ManagedDestinationDefinition.GetHashCode
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.GetHashCode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_Equals_System_Object_
+  name: Equals
+  nameWithType: ManagedDestinationDefinition.Equals
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Equals
+- uid: System.IEquatable{MWTech.SecurityMonitoring.ManagedDestinationDefinition}.Equals(MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  commentId: M:System.IEquatable{MWTech.SecurityMonitoring.ManagedDestinationDefinition}.Equals(MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  parent: System.IEquatable{MWTech.SecurityMonitoring.ManagedDestinationDefinition}
+  definition: System.IEquatable`1.Equals(`0)
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(ManagedDestinationDefinition)
+  nameWithType: IEquatable<ManagedDestinationDefinition>.Equals(ManagedDestinationDefinition)
+  fullName: System.IEquatable<MWTech.SecurityMonitoring.ManagedDestinationDefinition>.Equals(MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  nameWithType.vb: IEquatable(Of ManagedDestinationDefinition).Equals(ManagedDestinationDefinition)
+  fullName.vb: System.IEquatable(Of MWTech.SecurityMonitoring.ManagedDestinationDefinition).Equals(MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+  spec.csharp:
+  - uid: System.IEquatable{MWTech.SecurityMonitoring.ManagedDestinationDefinition}.Equals(MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+    name: ManagedDestinationDefinition
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable{MWTech.SecurityMonitoring.ManagedDestinationDefinition}.Equals(MWTech.SecurityMonitoring.ManagedDestinationDefinition)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+    name: ManagedDestinationDefinition
+    isExternal: true
+    href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html
+  - name: )
+- uid: System.IEquatable`1.Equals(`0)
+  commentId: M:System.IEquatable`1.Equals(`0)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(T)
+  nameWithType: IEquatable<T>.Equals(T)
+  fullName: System.IEquatable<T>.Equals(T)
+  nameWithType.vb: IEquatable(Of T).Equals(T)
+  fullName.vb: System.IEquatable(Of T).Equals(T)
+  spec.csharp:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Deconstruct*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.Deconstruct
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_Deconstruct_System_String__System_String__
+  name: Deconstruct
+  nameWithType: ManagedDestinationDefinition.Deconstruct
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Deconstruct
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Id*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.Id
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_Id
+  name: Id
+  nameWithType: ManagedDestinationDefinition.Id
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Id
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.ProfileId*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.ProfileId
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_ProfileId
+  name: ProfileId
+  nameWithType: ManagedDestinationDefinition.ProfileId
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.ProfileId
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.CredentialVersion*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.CredentialVersion
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_CredentialVersion
+  name: CredentialVersion
+  nameWithType: ManagedDestinationDefinition.CredentialVersion
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.CredentialVersion
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.QueueCapacity*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.QueueCapacity
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_QueueCapacity
+  name: QueueCapacity
+  nameWithType: ManagedDestinationDefinition.QueueCapacity
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.QueueCapacity
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.OperationTimeoutMilliseconds*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.OperationTimeoutMilliseconds
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_OperationTimeoutMilliseconds
+  name: OperationTimeoutMilliseconds
+  nameWithType: ManagedDestinationDefinition.OperationTimeoutMilliseconds
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.OperationTimeoutMilliseconds
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.MaxAttempts*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.MaxAttempts
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_MaxAttempts
+  name: MaxAttempts
+  nameWithType: ManagedDestinationDefinition.MaxAttempts
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.MaxAttempts
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.DeliveryTimeoutMilliseconds*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.DeliveryTimeoutMilliseconds
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_DeliveryTimeoutMilliseconds
+  name: DeliveryTimeoutMilliseconds
+  nameWithType: ManagedDestinationDefinition.DeliveryTimeoutMilliseconds
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.DeliveryTimeoutMilliseconds
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryBaseDelayMilliseconds*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryBaseDelayMilliseconds
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_RetryBaseDelayMilliseconds
+  name: RetryBaseDelayMilliseconds
+  nameWithType: ManagedDestinationDefinition.RetryBaseDelayMilliseconds
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryBaseDelayMilliseconds
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryMaxDelayMilliseconds*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryMaxDelayMilliseconds
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_RetryMaxDelayMilliseconds
+  name: RetryMaxDelayMilliseconds
+  nameWithType: ManagedDestinationDefinition.RetryMaxDelayMilliseconds
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.RetryMaxDelayMilliseconds
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.MinimumSeverity*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.MinimumSeverity
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_MinimumSeverity
+  name: MinimumSeverity
+  nameWithType: ManagedDestinationDefinition.MinimumSeverity
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.MinimumSeverity
+- uid: MWTech.SecurityMonitoring.SecuritySeverity
+  commentId: T:MWTech.SecurityMonitoring.SecuritySeverity
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecuritySeverity.html
+  name: SecuritySeverity
+  nameWithType: SecuritySeverity
+  fullName: MWTech.SecurityMonitoring.SecuritySeverity
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Categories*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.Categories
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_Categories
+  name: Categories
+  nameWithType: ManagedDestinationDefinition.Categories
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Categories
+- uid: System.Collections.Generic.IReadOnlyList{System.String}
+  commentId: T:System.Collections.Generic.IReadOnlyList{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<string>
+  nameWithType: IReadOnlyList<string>
+  fullName: System.Collections.Generic.IReadOnlyList<string>
+  nameWithType.vb: IReadOnlyList(Of String)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of String)
+  name.vb: IReadOnlyList(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.EventCodes*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.EventCodes
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_EventCodes
+  name: EventCodes
+  nameWithType: ManagedDestinationDefinition.EventCodes
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.EventCodes
+- uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Outcomes*
+  commentId: Overload:MWTech.SecurityMonitoring.ManagedDestinationDefinition.Outcomes
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ManagedDestinationDefinition.html#MWTech_SecurityMonitoring_ManagedDestinationDefinition_Outcomes
+  name: Outcomes
+  nameWithType: ManagedDestinationDefinition.Outcomes
+  fullName: MWTech.SecurityMonitoring.ManagedDestinationDefinition.Outcomes
+- uid: System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.SecurityOutcome}
+  commentId: T:System.Collections.Generic.IReadOnlyList{MWTech.SecurityMonitoring.SecurityOutcome}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<SecurityOutcome>
+  nameWithType: IReadOnlyList<SecurityOutcome>
+  fullName: System.Collections.Generic.IReadOnlyList<MWTech.SecurityMonitoring.SecurityOutcome>
+  nameWithType.vb: IReadOnlyList(Of SecurityOutcome)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of MWTech.SecurityMonitoring.SecurityOutcome)
+  name.vb: IReadOnlyList(Of SecurityOutcome)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - uid: MWTech.SecurityMonitoring.SecurityOutcome
+    name: SecurityOutcome
+    isExternal: true
+    href: MWTech.SecurityMonitoring.SecurityOutcome.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.SecurityOutcome
+    name: SecurityOutcome
+    isExternal: true
+    href: MWTech.SecurityMonitoring.SecurityOutcome.html
+  - name: )
+shouldSkipMarkup: true

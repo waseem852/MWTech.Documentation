@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><RestorePackagesWithLockFile>true</RestorePackagesWithLockFile></PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="MWTech.Dotnet.WebApp.Helpers" Version="1.1.0" />
+    <PackageReference Include="MWTech.Dotnet.EntityFramework.Helpers" Version="2.0.0" />
+    <PackageReference Include="MWTech.Dotnet.Idempotency.EntityFrameworkCore" Version="0.1.0" />
+    <PackageReference Include="MWTech.Dotnet.FileStorage.AzureBlob" Version="0.1.0" />
+    <PackageReference Include="MWTech.Dotnet.Azure.Helpers" Version="2.0.0" />
+    <PackageReference Include="MWTech.Dotnet.AzureStorage.Helpers" Version="2.0.0" />
+    <PackageReference Include="MWTech.Dotnet.EmailSender.General" Version="2.0.0" />
+    <PackageReference Include="MWTech.Dotnet.PushNotification.OneSignal" Version="2.0.0" />
+    <PackageReference Include="MWTech.Email" Version="0.1.1" />
+    <PackageReference Include="MWTech.DataProtection" Version="0.2.0" />
+    <PackageReference Include="MWTech.SecurityMonitoring" Version="0.2.0" />
+  </ItemGroup>
+</Project>

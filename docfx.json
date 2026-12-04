@@ -1,0 +1,70 @@
+{
+  "build": {
+    "content": [
+      {
+        "files": [
+          "index.md",
+          "toc.yml"
+        ]
+      },
+      {
+        "files": [
+          "docs/**/*.md",
+          "docs/**/toc.yml"
+        ]
+      },
+      {
+        "files": [
+          "api/**/*.md",
+          "api/**/*.yml"
+        ]
+      },
+      {
+        "files": [
+          "samples/README.md"
+        ]
+      }
+    ],
+    "resource": [
+      {
+        "files": [
+          "assets/packages/**/*.png"
+        ]
+      },
+      {
+        "files": [
+          "legal/**/*",
+          "catalogue/*.json",
+          "docs/assurance/MWD-D01/*.json"
+        ]
+      },
+      {
+        "files": [
+          "LICENSE",
+          "NOTICE"
+        ]
+      }
+    ],
+    "output": "_site",
+    "template": [
+      "default",
+      "modern",
+      "templates/mwtech"
+    ],
+    "globalMetadata": {
+      "_appTitle": "MWTech .NET documentation",
+      "_appName": "MWTech docs",
+      "_appFooter": "MWTech developer documentation. Packages are independently consumable; support and provider limits are documented per version.",
+      "_appLogoPath": "assets/packages/MWTech.Dotnet.Common.Helpers/2.0.0/icon.png",
+      "_appFaviconPath": "assets/packages/MWTech.Dotnet.Common.Helpers/2.0.0/icon.png",
+      "_enableSearch": true,
+      "_disableContribution": true,
+      "_disableNewTab": true,
+      "_lang": "en",
+      "_description": "Versioned installation guides, examples, migrations and API reference for MWTech .NET NuGet packages."
+    },
+    "sitemap": {
+      "baseUrl": "https://waseem852.github.io/MWTech.Documentation/"
+    }
+  }
+}

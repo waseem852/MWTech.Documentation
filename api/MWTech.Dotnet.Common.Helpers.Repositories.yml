@@ -1,0 +1,123 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Common.Helpers.Repositories
+  id: Repositories
+  parent: MWTech.Dotnet.Common.Helpers
+  children:
+  - MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  - MWTech.Dotnet.Common.Helpers.Repositories.Services
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Common.Helpers.Repositories
+  type: Namespace
+references:
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  commentId: N:MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  isExternal: true
+  name: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  nameWithType: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+    name: IServices
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+    name: IServices
+    isExternal: true
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  commentId: N:MWTech.Dotnet.Common.Helpers.Repositories.Services
+  isExternal: true
+  name: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  nameWithType: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories.Services
+    name: Services
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories.Services
+    name: Services
+    isExternal: true
+shouldSkipMarkup: true

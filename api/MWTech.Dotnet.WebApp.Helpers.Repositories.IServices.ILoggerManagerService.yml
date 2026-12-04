@@ -1,0 +1,299 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService
+  id: ILoggerManagerService
+  parent: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  children:
+  - MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogDebug(System.String,System.Object[])
+  - MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogError(System.String,System.Object[])
+  - MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogFatal(System.String,System.Object[])
+  - MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogInfo(System.String,System.Object[])
+  - MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogWarn(System.String,System.Object[])
+  langs:
+  - csharp
+  - vb
+  name: ILoggerManagerService
+  nameWithType: ILoggerManagerService
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService
+  type: Interface
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  summary: Compatibility logging contract implemented and managed by the consuming host.
+  example: []
+  syntax:
+    content: public interface ILoggerManagerService
+    content.vb: Public Interface ILoggerManagerService
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogInfo(System.String,System.Object[])
+  commentId: M:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogInfo(System.String,System.Object[])
+  id: LogInfo(System.String,System.Object[])
+  parent: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService
+  langs:
+  - csharp
+  - vb
+  name: LogInfo(string, params object[])
+  nameWithType: ILoggerManagerService.LogInfo(string, params object[])
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogInfo(string, params object[])
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  summary: Records informational messages and associated values.
+  example: []
+  syntax:
+    content: void LogInfo(string message, params object[] info)
+    parameters:
+    - id: message
+      type: System.String
+    - id: info
+      type: System.Object[]
+    content.vb: Sub LogInfo(message As String, ParamArray info As Object())
+  overload: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogInfo*
+  nameWithType.vb: ILoggerManagerService.LogInfo(String, ParamArray Object())
+  fullName.vb: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogInfo(String, ParamArray Object())
+  name.vb: LogInfo(String, ParamArray Object())
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogWarn(System.String,System.Object[])
+  commentId: M:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogWarn(System.String,System.Object[])
+  id: LogWarn(System.String,System.Object[])
+  parent: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService
+  langs:
+  - csharp
+  - vb
+  name: LogWarn(string, params object[])
+  nameWithType: ILoggerManagerService.LogWarn(string, params object[])
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogWarn(string, params object[])
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  summary: Records warning messages and associated values.
+  example: []
+  syntax:
+    content: void LogWarn(string message, params object[] info)
+    parameters:
+    - id: message
+      type: System.String
+    - id: info
+      type: System.Object[]
+    content.vb: Sub LogWarn(message As String, ParamArray info As Object())
+  overload: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogWarn*
+  nameWithType.vb: ILoggerManagerService.LogWarn(String, ParamArray Object())
+  fullName.vb: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogWarn(String, ParamArray Object())
+  name.vb: LogWarn(String, ParamArray Object())
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogDebug(System.String,System.Object[])
+  commentId: M:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogDebug(System.String,System.Object[])
+  id: LogDebug(System.String,System.Object[])
+  parent: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService
+  langs:
+  - csharp
+  - vb
+  name: LogDebug(string, params object[])
+  nameWithType: ILoggerManagerService.LogDebug(string, params object[])
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogDebug(string, params object[])
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  summary: Records diagnostic messages and associated values.
+  example: []
+  syntax:
+    content: void LogDebug(string message, params object[] info)
+    parameters:
+    - id: message
+      type: System.String
+    - id: info
+      type: System.Object[]
+    content.vb: Sub LogDebug(message As String, ParamArray info As Object())
+  overload: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogDebug*
+  nameWithType.vb: ILoggerManagerService.LogDebug(String, ParamArray Object())
+  fullName.vb: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogDebug(String, ParamArray Object())
+  name.vb: LogDebug(String, ParamArray Object())
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogError(System.String,System.Object[])
+  commentId: M:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogError(System.String,System.Object[])
+  id: LogError(System.String,System.Object[])
+  parent: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService
+  langs:
+  - csharp
+  - vb
+  name: LogError(string, params object[])
+  nameWithType: ILoggerManagerService.LogError(string, params object[])
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogError(string, params object[])
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  summary: Records errors; helper middleware supplies only generic text and bounded trace correlation.
+  example: []
+  syntax:
+    content: void LogError(string message, params object[] info)
+    parameters:
+    - id: message
+      type: System.String
+    - id: info
+      type: System.Object[]
+    content.vb: Sub LogError(message As String, ParamArray info As Object())
+  overload: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogError*
+  nameWithType.vb: ILoggerManagerService.LogError(String, ParamArray Object())
+  fullName.vb: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogError(String, ParamArray Object())
+  name.vb: LogError(String, ParamArray Object())
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogFatal(System.String,System.Object[])
+  commentId: M:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogFatal(System.String,System.Object[])
+  id: LogFatal(System.String,System.Object[])
+  parent: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService
+  langs:
+  - csharp
+  - vb
+  name: LogFatal(string, params object[])
+  nameWithType: ILoggerManagerService.LogFatal(string, params object[])
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogFatal(string, params object[])
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  summary: Records fatal messages and associated values.
+  example: []
+  syntax:
+    content: void LogFatal(string message, params object[] info)
+    parameters:
+    - id: message
+      type: System.String
+    - id: info
+      type: System.Object[]
+    content.vb: Sub LogFatal(message As String, ParamArray info As Object())
+  overload: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogFatal*
+  nameWithType.vb: ILoggerManagerService.LogFatal(String, ParamArray Object())
+  fullName.vb: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogFatal(String, ParamArray Object())
+  name.vb: LogFatal(String, ParamArray Object())
+references:
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  isExternal: true
+  name: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+    name: IServices
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+    name: IServices
+    isExternal: true
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogInfo*
+  commentId: Overload:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogInfo
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.html#MWTech_Dotnet_WebApp_Helpers_Repositories_IServices_ILoggerManagerService_LogInfo_System_String_System_Object___
+  name: LogInfo
+  nameWithType: ILoggerManagerService.LogInfo
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogInfo
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Object[]
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object[]
+  nameWithType: object[]
+  fullName: object[]
+  nameWithType.vb: Object()
+  fullName.vb: Object()
+  name.vb: Object()
+  spec.csharp:
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogWarn*
+  commentId: Overload:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogWarn
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.html#MWTech_Dotnet_WebApp_Helpers_Repositories_IServices_ILoggerManagerService_LogWarn_System_String_System_Object___
+  name: LogWarn
+  nameWithType: ILoggerManagerService.LogWarn
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogWarn
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogDebug*
+  commentId: Overload:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogDebug
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.html#MWTech_Dotnet_WebApp_Helpers_Repositories_IServices_ILoggerManagerService_LogDebug_System_String_System_Object___
+  name: LogDebug
+  nameWithType: ILoggerManagerService.LogDebug
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogDebug
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogError*
+  commentId: Overload:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogError
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.html#MWTech_Dotnet_WebApp_Helpers_Repositories_IServices_ILoggerManagerService_LogError_System_String_System_Object___
+  name: LogError
+  nameWithType: ILoggerManagerService.LogError
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogError
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogFatal*
+  commentId: Overload:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogFatal
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.html#MWTech_Dotnet_WebApp_Helpers_Repositories_IServices_ILoggerManagerService_LogFatal_System_String_System_Object___
+  name: LogFatal
+  nameWithType: ILoggerManagerService.LogFatal
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.LogFatal
+shouldSkipMarkup: true

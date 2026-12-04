@@ -1,0 +1,87 @@
+- name: Package catalogue
+  href: index.md
+- name: MWTech.DataProtection 0.2.0
+  href: MWTech.DataProtection/0.2.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.DataProtection/0.2.0/toc.yml
+- name: MWTech.Dotnet.Azure.Helpers 2.0.0
+  href: MWTech.Dotnet.Azure.Helpers/2.0.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Dotnet.Azure.Helpers/2.0.0/toc.yml
+- name: MWTech.Dotnet.AzureStorage.Helpers 2.0.0
+  href: MWTech.Dotnet.AzureStorage.Helpers/2.0.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Dotnet.AzureStorage.Helpers/2.0.0/toc.yml
+- name: MWTech.Dotnet.Blazor.Helpers 2.0.0
+  href: MWTech.Dotnet.Blazor.Helpers/2.0.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Dotnet.Blazor.Helpers/2.0.0/toc.yml
+- name: MWTech.Dotnet.Common.Helpers 2.0.0
+  href: MWTech.Dotnet.Common.Helpers/2.0.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Dotnet.Common.Helpers/2.0.0/toc.yml
+- name: MWTech.Dotnet.DataImportExport 0.1.0
+  href: MWTech.Dotnet.DataImportExport/0.1.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Dotnet.DataImportExport/0.1.0/toc.yml
+- name: MWTech.Dotnet.Dataverse.Helpers 2.0.0
+  href: MWTech.Dotnet.Dataverse.Helpers/2.0.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Dotnet.Dataverse.Helpers/2.0.0/toc.yml
+- name: MWTech.Dotnet.EmailSender.General 2.0.0
+  href: MWTech.Dotnet.EmailSender.General/2.0.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Dotnet.EmailSender.General/2.0.0/toc.yml
+- name: MWTech.Dotnet.EntityFramework.Helpers 2.0.0
+  href: MWTech.Dotnet.EntityFramework.Helpers/2.0.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Dotnet.EntityFramework.Helpers/2.0.0/toc.yml
+- name: MWTech.Dotnet.FileStorage 0.1.0
+  href: MWTech.Dotnet.FileStorage/0.1.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Dotnet.FileStorage/0.1.0/toc.yml
+- name: MWTech.Dotnet.FileStorage.AzureBlob 0.1.0
+  href: MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/toc.yml
+- name: MWTech.Dotnet.Idempotency 0.1.0
+  href: MWTech.Dotnet.Idempotency/0.1.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Dotnet.Idempotency/0.1.0/toc.yml
+- name: MWTech.Dotnet.Idempotency.EntityFrameworkCore 0.1.0
+  href: MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/toc.yml
+- name: MWTech.Dotnet.PushNotification.OneSignal 2.0.0
+  href: MWTech.Dotnet.PushNotification.OneSignal/2.0.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Dotnet.PushNotification.OneSignal/2.0.0/toc.yml
+- name: MWTech.Dotnet.WebApp.Helpers 1.1.0
+  href: MWTech.Dotnet.WebApp.Helpers/1.1.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Dotnet.WebApp.Helpers/1.1.0/toc.yml
+- name: MWTech.Email 0.1.1
+  href: MWTech.Email/0.1.1/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.Email/0.1.1/toc.yml
+- name: MWTech.SecurityMonitoring 0.2.0
+  href: MWTech.SecurityMonitoring/0.2.0/index.md
+  items:
+  - name: Versioned guides
+    href: MWTech.SecurityMonitoring/0.2.0/toc.yml

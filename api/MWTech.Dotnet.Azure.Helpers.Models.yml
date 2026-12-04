@@ -1,0 +1,26 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Azure.Helpers.Models
+  commentId: N:MWTech.Dotnet.Azure.Helpers.Models
+  id: Models
+  parent: MWTech.Dotnet.Azure.Helpers
+  children:
+  - MWTech.Dotnet.Azure.Helpers.Models.AzureAuthenticationResult
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Azure.Helpers.Models
+  nameWithType: MWTech.Dotnet.Azure.Helpers.Models
+  fullName: MWTech.Dotnet.Azure.Helpers.Models
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.Azure.Helpers
+references:
+- uid: MWTech.Dotnet.Azure.Helpers.Models.AzureAuthenticationResult
+  commentId: T:MWTech.Dotnet.Azure.Helpers.Models.AzureAuthenticationResult
+  isExternal: true
+  href: MWTech.Dotnet.Azure.Helpers.Models.AzureAuthenticationResult.html
+  name: AzureAuthenticationResult
+  nameWithType: AzureAuthenticationResult
+  fullName: MWTech.Dotnet.Azure.Helpers.Models.AzureAuthenticationResult
+shouldSkipMarkup: true

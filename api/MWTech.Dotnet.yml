@@ -1,0 +1,349 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet
+  id: Dotnet
+  parent: MWTech
+  children:
+  - MWTech.Dotnet.Azure.Helpers
+  - MWTech.Dotnet.AzureStorage.Helpers
+  - MWTech.Dotnet.Blazor.Helpers
+  - MWTech.Dotnet.Common.Helpers
+  - MWTech.Dotnet.DataImportExport
+  - MWTech.Dotnet.Dataverse.Helpers
+  - MWTech.Dotnet.EmailSender.General
+  - MWTech.Dotnet.EntityFramework.Helpers
+  - MWTech.Dotnet.FileStorage
+  - MWTech.Dotnet.Idempotency
+  - MWTech.Dotnet.PushNotification.OneSignal
+  - MWTech.Dotnet.WebApp.Helpers
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet
+  type: Namespace
+references:
+- uid: MWTech.Dotnet.DataImportExport
+  commentId: N:MWTech.Dotnet.DataImportExport
+  isExternal: true
+  name: MWTech.Dotnet.DataImportExport
+  nameWithType: MWTech.Dotnet.DataImportExport
+  fullName: MWTech.Dotnet.DataImportExport
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+- uid: MWTech.Dotnet.FileStorage
+  commentId: N:MWTech.Dotnet.FileStorage
+  isExternal: true
+  name: MWTech.Dotnet.FileStorage
+  nameWithType: MWTech.Dotnet.FileStorage
+  fullName: MWTech.Dotnet.FileStorage
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+- uid: MWTech.Dotnet.Idempotency
+  commentId: N:MWTech.Dotnet.Idempotency
+  isExternal: true
+  name: MWTech.Dotnet.Idempotency
+  nameWithType: MWTech.Dotnet.Idempotency
+  fullName: MWTech.Dotnet.Idempotency
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Idempotency
+    name: Idempotency
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Idempotency
+    name: Idempotency
+    isExternal: true
+- uid: MWTech.Dotnet.Azure.Helpers
+  commentId: N:MWTech.Dotnet.Azure.Helpers
+  isExternal: true
+  name: MWTech.Dotnet.Azure.Helpers
+  nameWithType: MWTech.Dotnet.Azure.Helpers
+  fullName: MWTech.Dotnet.Azure.Helpers
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure
+    name: Azure
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers
+    name: Helpers
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure
+    name: Azure
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers
+    name: Helpers
+    isExternal: true
+- uid: MWTech.Dotnet.AzureStorage.Helpers
+  commentId: N:MWTech.Dotnet.AzureStorage.Helpers
+  isExternal: true
+  name: MWTech.Dotnet.AzureStorage.Helpers
+  nameWithType: MWTech.Dotnet.AzureStorage.Helpers
+  fullName: MWTech.Dotnet.AzureStorage.Helpers
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage
+    name: AzureStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers
+    name: Helpers
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage
+    name: AzureStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers
+    name: Helpers
+    isExternal: true
+- uid: MWTech.Dotnet.Blazor.Helpers
+  commentId: N:MWTech.Dotnet.Blazor.Helpers
+  isExternal: true
+  name: MWTech.Dotnet.Blazor.Helpers
+  nameWithType: MWTech.Dotnet.Blazor.Helpers
+  fullName: MWTech.Dotnet.Blazor.Helpers
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Blazor
+    name: Blazor
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Blazor.Helpers
+    name: Helpers
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Blazor
+    name: Blazor
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Blazor.Helpers
+    name: Helpers
+    isExternal: true
+- uid: MWTech.Dotnet.Common.Helpers
+  commentId: N:MWTech.Dotnet.Common.Helpers
+  isExternal: true
+  name: MWTech.Dotnet.Common.Helpers
+  nameWithType: MWTech.Dotnet.Common.Helpers
+  fullName: MWTech.Dotnet.Common.Helpers
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+- uid: MWTech.Dotnet.Dataverse.Helpers
+  isExternal: true
+- uid: MWTech.Dotnet.EmailSender.General
+  commentId: N:MWTech.Dotnet.EmailSender.General
+  isExternal: true
+  name: MWTech.Dotnet.EmailSender.General
+  nameWithType: MWTech.Dotnet.EmailSender.General
+  fullName: MWTech.Dotnet.EmailSender.General
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender
+    name: EmailSender
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender.General
+    name: General
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender
+    name: EmailSender
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender.General
+    name: General
+    isExternal: true
+- uid: MWTech.Dotnet.EntityFramework.Helpers
+  isExternal: true
+- uid: MWTech.Dotnet.PushNotification.OneSignal
+  commentId: N:MWTech.Dotnet.PushNotification.OneSignal
+  isExternal: true
+  name: MWTech.Dotnet.PushNotification.OneSignal
+  nameWithType: MWTech.Dotnet.PushNotification.OneSignal
+  fullName: MWTech.Dotnet.PushNotification.OneSignal
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification
+    name: PushNotification
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification.OneSignal
+    name: OneSignal
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification
+    name: PushNotification
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification.OneSignal
+    name: OneSignal
+    isExternal: true
+- uid: MWTech.Dotnet.WebApp.Helpers
+  isExternal: true
+shouldSkipMarkup: true

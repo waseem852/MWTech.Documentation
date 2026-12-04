@@ -1,0 +1,26 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  commentId: N:MWTech.Dotnet.Common.Helpers.Repositories.Services
+  id: Services
+  parent: MWTech.Dotnet.Common.Helpers.Repositories
+  children:
+  - MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  nameWithType: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+references:
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService
+  commentId: T:MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.html
+  name: CryptoService
+  nameWithType: CryptoService
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService
+shouldSkipMarkup: true

@@ -1,0 +1,117 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.RuntimeCleanupState
+  commentId: T:MWTech.SecurityMonitoring.RuntimeCleanupState
+  id: RuntimeCleanupState
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.RuntimeCleanupState.Complete
+  - MWTech.SecurityMonitoring.RuntimeCleanupState.Failed
+  - MWTech.SecurityMonitoring.RuntimeCleanupState.Pending
+  langs:
+  - csharp
+  - vb
+  name: RuntimeCleanupState
+  nameWithType: RuntimeCleanupState
+  fullName: MWTech.SecurityMonitoring.RuntimeCleanupState
+  type: Enum
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Whether a committed operation's old resources have been released.
+  example: []
+  syntax:
+    content: public enum RuntimeCleanupState
+    content.vb: Public Enum RuntimeCleanupState
+- uid: MWTech.SecurityMonitoring.RuntimeCleanupState.Complete
+  commentId: F:MWTech.SecurityMonitoring.RuntimeCleanupState.Complete
+  id: Complete
+  parent: MWTech.SecurityMonitoring.RuntimeCleanupState
+  langs:
+  - csharp
+  - vb
+  name: Complete
+  nameWithType: RuntimeCleanupState.Complete
+  fullName: MWTech.SecurityMonitoring.RuntimeCleanupState.Complete
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: All associated resources are released or no cleanup was needed.
+  example: []
+  syntax:
+    content: Complete = 0
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeCleanupState
+- uid: MWTech.SecurityMonitoring.RuntimeCleanupState.Pending
+  commentId: F:MWTech.SecurityMonitoring.RuntimeCleanupState.Pending
+  id: Pending
+  parent: MWTech.SecurityMonitoring.RuntimeCleanupState
+  langs:
+  - csharp
+  - vb
+  name: Pending
+  nameWithType: RuntimeCleanupState.Pending
+  fullName: MWTech.SecurityMonitoring.RuntimeCleanupState.Pending
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Cooperative cancellation, worker join or disposal is still in progress.
+  example: []
+  syntax:
+    content: Pending = 1
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeCleanupState
+- uid: MWTech.SecurityMonitoring.RuntimeCleanupState.Failed
+  commentId: F:MWTech.SecurityMonitoring.RuntimeCleanupState.Failed
+  id: Failed
+  parent: MWTech.SecurityMonitoring.RuntimeCleanupState
+  langs:
+  - csharp
+  - vb
+  name: Failed
+  nameWithType: RuntimeCleanupState.Failed
+  fullName: MWTech.SecurityMonitoring.RuntimeCleanupState.Failed
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Cleanup failed. The associated reservations remain held.
+  example: []
+  syntax:
+    content: Failed = 2
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeCleanupState
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: MWTech.SecurityMonitoring.RuntimeCleanupState
+  commentId: T:MWTech.SecurityMonitoring.RuntimeCleanupState
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeCleanupState.html
+  name: RuntimeCleanupState
+  nameWithType: RuntimeCleanupState
+  fullName: MWTech.SecurityMonitoring.RuntimeCleanupState
+shouldSkipMarkup: true

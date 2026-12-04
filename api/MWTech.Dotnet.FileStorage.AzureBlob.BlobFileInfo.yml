@@ -1,0 +1,1138 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  commentId: T:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  id: BlobFileInfo
+  parent: MWTech.Dotnet.FileStorage.AzureBlob
+  children:
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.#ctor(System.String,System.Int64,System.DateTimeOffset,Azure.ETag,System.String,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Uri)
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ContentType
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Deconstruct(System.String@,System.Int64@,System.DateTimeOffset@,Azure.ETag@,System.String@,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String}@,System.Uri@)
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals(System.Object)
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ETag
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.GetHashCode
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Key
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.LastModifiedUtc
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Length
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Locator
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Metadata
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.op_Equality(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo,MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.op_Inequality(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo,MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ToString
+  langs:
+  - csharp
+  - vb
+  name: BlobFileInfo
+  nameWithType: BlobFileInfo
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  summary: Blob metadata and a credential-free resource locator. Metadata values remain caller-owned data.
+  example: []
+  syntax:
+    content: 'public sealed record BlobFileInfo : IEquatable<BlobFileInfo>'
+    content.vb: Public NotInheritable Class BlobFileInfo Implements IEquatable(Of BlobFileInfo)
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo}
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.#ctor(System.String,System.Int64,System.DateTimeOffset,Azure.ETag,System.String,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Uri)
+  commentId: M:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.#ctor(System.String,System.Int64,System.DateTimeOffset,Azure.ETag,System.String,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Uri)
+  id: '#ctor(System.String,System.Int64,System.DateTimeOffset,Azure.ETag,System.String,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String},System.Uri)'
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: BlobFileInfo(string, long, DateTimeOffset, ETag, string?, IReadOnlyDictionary<string, string>, Uri)
+  nameWithType: BlobFileInfo.BlobFileInfo(string, long, DateTimeOffset, ETag, string?, IReadOnlyDictionary<string, string>, Uri)
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.BlobFileInfo(string, long, System.DateTimeOffset, Azure.ETag, string?, System.Collections.Generic.IReadOnlyDictionary<string, string>, System.Uri)
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  summary: Blob metadata and a credential-free resource locator. Metadata values remain caller-owned data.
+  example: []
+  syntax:
+    content: public BlobFileInfo(string Key, long Length, DateTimeOffset LastModifiedUtc, ETag ETag, string? ContentType, IReadOnlyDictionary<string, string> Metadata, Uri Locator)
+    parameters:
+    - id: Key
+      type: System.String
+      description: Provider-relative, case-sensitive key, excluding the configured root prefix.
+    - id: Length
+      type: System.Int64
+      description: Content length in bytes.
+    - id: LastModifiedUtc
+      type: System.DateTimeOffset
+      description: Provider modification time.
+    - id: ETag
+      type: Azure.ETag
+      description: Opaque native concurrency token.
+    - id: ContentType
+      type: System.String
+      description: Stored content type; it is not a content safety certification.
+    - id: Metadata
+      type: System.Collections.Generic.IReadOnlyDictionary{System.String,System.String}
+      description: A copied read-only metadata snapshot.
+    - id: Locator
+      type: System.Uri
+      description: Resource URI with no query, userinfo or fragment. It does not grant access.
+    content.vb: Public Sub New(Key As String, Length As Long, LastModifiedUtc As DateTimeOffset, ETag As ETag, ContentType As String, Metadata As IReadOnlyDictionary(Of String, String), Locator As Uri)
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.#ctor*
+  nameWithType.vb: BlobFileInfo.New(String, Long, DateTimeOffset, ETag, String, IReadOnlyDictionary(Of String, String), Uri)
+  fullName.vb: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.New(String, Long, System.DateTimeOffset, Azure.ETag, String, System.Collections.Generic.IReadOnlyDictionary(Of String, String), System.Uri)
+  name.vb: New(String, Long, DateTimeOffset, ETag, String, IReadOnlyDictionary(Of String, String), Uri)
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ToString
+  commentId: M:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ToString
+  id: ToString
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: BlobFileInfo.ToString()
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ToString()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ToString*
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.op_Inequality(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo,MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  commentId: M:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.op_Inequality(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo,MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  id: op_Inequality(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo,MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: operator !=(BlobFileInfo?, BlobFileInfo?)
+  nameWithType: BlobFileInfo.operator !=(BlobFileInfo?, BlobFileInfo?)
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.operator !=(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo?, MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  syntax:
+    content: public static bool operator !=(BlobFileInfo? left, BlobFileInfo? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+    - id: right
+      type: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <>(left As BlobFileInfo, right As BlobFileInfo) As Boolean
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.op_Inequality*
+  nameWithType.vb: BlobFileInfo.<>(BlobFileInfo, BlobFileInfo)
+  fullName.vb: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.<>(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo, MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  name.vb: <>(BlobFileInfo, BlobFileInfo)
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.op_Equality(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo,MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  commentId: M:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.op_Equality(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo,MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  id: op_Equality(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo,MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: operator ==(BlobFileInfo?, BlobFileInfo?)
+  nameWithType: BlobFileInfo.operator ==(BlobFileInfo?, BlobFileInfo?)
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.operator ==(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo?, MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  syntax:
+    content: public static bool operator ==(BlobFileInfo? left, BlobFileInfo? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+    - id: right
+      type: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator =(left As BlobFileInfo, right As BlobFileInfo) As Boolean
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.op_Equality*
+  nameWithType.vb: BlobFileInfo.=(BlobFileInfo, BlobFileInfo)
+  fullName.vb: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.=(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo, MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  name.vb: =(BlobFileInfo, BlobFileInfo)
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.GetHashCode
+  commentId: M:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.GetHashCode
+  id: GetHashCode
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: GetHashCode()
+  nameWithType: BlobFileInfo.GetHashCode()
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.GetHashCode()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  example: []
+  syntax:
+    content: public override int GetHashCode()
+    return:
+      type: System.Int32
+    content.vb: Public Overrides Function GetHashCode() As Integer
+  overridden: System.Object.GetHashCode
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.GetHashCode*
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals(System.Object)
+  commentId: M:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals(System.Object)
+  id: Equals(System.Object)
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: Equals(object?)
+  nameWithType: BlobFileInfo.Equals(object?)
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals(object?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  example: []
+  syntax:
+    content: public override bool Equals(object? obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Equals(obj As Object) As Boolean
+  overridden: System.Object.Equals(System.Object)
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals*
+  nameWithType.vb: BlobFileInfo.Equals(Object)
+  fullName.vb: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals(Object)
+  name.vb: Equals(Object)
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  commentId: M:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  id: Equals(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: Equals(BlobFileInfo?)
+  nameWithType: BlobFileInfo.Equals(BlobFileInfo?)
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  example: []
+  syntax:
+    content: public bool Equals(BlobFileInfo? other)
+    parameters:
+    - id: other
+      type: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+    return:
+      type: System.Boolean
+    content.vb: Public Function Equals(other As BlobFileInfo) As Boolean
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals*
+  implements:
+  - System.IEquatable{MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo}.Equals(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  nameWithType.vb: BlobFileInfo.Equals(BlobFileInfo)
+  fullName.vb: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  name.vb: Equals(BlobFileInfo)
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Deconstruct(System.String@,System.Int64@,System.DateTimeOffset@,Azure.ETag@,System.String@,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String}@,System.Uri@)
+  commentId: M:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Deconstruct(System.String@,System.Int64@,System.DateTimeOffset@,Azure.ETag@,System.String@,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String}@,System.Uri@)
+  id: Deconstruct(System.String@,System.Int64@,System.DateTimeOffset@,Azure.ETag@,System.String@,System.Collections.Generic.IReadOnlyDictionary{System.String,System.String}@,System.Uri@)
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: Deconstruct(out string, out long, out DateTimeOffset, out ETag, out string?, out IReadOnlyDictionary<string, string>, out Uri)
+  nameWithType: BlobFileInfo.Deconstruct(out string, out long, out DateTimeOffset, out ETag, out string?, out IReadOnlyDictionary<string, string>, out Uri)
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Deconstruct(out string, out long, out System.DateTimeOffset, out Azure.ETag, out string?, out System.Collections.Generic.IReadOnlyDictionary<string, string>, out System.Uri)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  syntax:
+    content: public void Deconstruct(out string Key, out long Length, out DateTimeOffset LastModifiedUtc, out ETag ETag, out string? ContentType, out IReadOnlyDictionary<string, string> Metadata, out Uri Locator)
+    parameters:
+    - id: Key
+      type: System.String
+    - id: Length
+      type: System.Int64
+    - id: LastModifiedUtc
+      type: System.DateTimeOffset
+    - id: ETag
+      type: Azure.ETag
+    - id: ContentType
+      type: System.String
+    - id: Metadata
+      type: System.Collections.Generic.IReadOnlyDictionary{System.String,System.String}
+    - id: Locator
+      type: System.Uri
+    content.vb: Public Sub Deconstruct(Key As String, Length As Long, LastModifiedUtc As DateTimeOffset, ETag As ETag, ContentType As String, Metadata As IReadOnlyDictionary(Of String, String), Locator As Uri)
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Deconstruct*
+  nameWithType.vb: BlobFileInfo.Deconstruct(String, Long, DateTimeOffset, ETag, String, IReadOnlyDictionary(Of String, String), Uri)
+  fullName.vb: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Deconstruct(String, Long, System.DateTimeOffset, Azure.ETag, String, System.Collections.Generic.IReadOnlyDictionary(Of String, String), System.Uri)
+  name.vb: Deconstruct(String, Long, DateTimeOffset, ETag, String, IReadOnlyDictionary(Of String, String), Uri)
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Key
+  commentId: P:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Key
+  id: Key
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: Key
+  nameWithType: BlobFileInfo.Key
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Key
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  summary: Provider-relative, case-sensitive key, excluding the configured root prefix.
+  example: []
+  syntax:
+    content: public string Key { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Key As String
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Key*
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Length
+  commentId: P:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Length
+  id: Length
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: Length
+  nameWithType: BlobFileInfo.Length
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Length
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  summary: Content length in bytes.
+  example: []
+  syntax:
+    content: public long Length { get; init; }
+    parameters: []
+    return:
+      type: System.Int64
+    content.vb: Public Property Length As Long
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Length*
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.LastModifiedUtc
+  commentId: P:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.LastModifiedUtc
+  id: LastModifiedUtc
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: LastModifiedUtc
+  nameWithType: BlobFileInfo.LastModifiedUtc
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.LastModifiedUtc
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  summary: Provider modification time.
+  example: []
+  syntax:
+    content: public DateTimeOffset LastModifiedUtc { get; init; }
+    parameters: []
+    return:
+      type: System.DateTimeOffset
+    content.vb: Public Property LastModifiedUtc As DateTimeOffset
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.LastModifiedUtc*
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ETag
+  commentId: P:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ETag
+  id: ETag
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: ETag
+  nameWithType: BlobFileInfo.ETag
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ETag
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  summary: Opaque native concurrency token.
+  example: []
+  syntax:
+    content: public ETag ETag { get; init; }
+    parameters: []
+    return:
+      type: Azure.ETag
+    content.vb: Public Property ETag As ETag
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ETag*
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ContentType
+  commentId: P:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ContentType
+  id: ContentType
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: ContentType
+  nameWithType: BlobFileInfo.ContentType
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ContentType
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  summary: Stored content type; it is not a content safety certification.
+  example: []
+  syntax:
+    content: public string? ContentType { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property ContentType As String
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ContentType*
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Metadata
+  commentId: P:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Metadata
+  id: Metadata
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: Metadata
+  nameWithType: BlobFileInfo.Metadata
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Metadata
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  summary: A copied read-only metadata snapshot.
+  example: []
+  syntax:
+    content: public IReadOnlyDictionary<string, string> Metadata { get; init; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyDictionary{System.String,System.String}
+    content.vb: Public Property Metadata As IReadOnlyDictionary(Of String, String)
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Metadata*
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Locator
+  commentId: P:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Locator
+  id: Locator
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  langs:
+  - csharp
+  - vb
+  name: Locator
+  nameWithType: BlobFileInfo.Locator
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Locator
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  summary: Resource URI with no query, userinfo or fragment. It does not grant access.
+  example: []
+  syntax:
+    content: public Uri Locator { get; init; }
+    parameters: []
+    return:
+      type: System.Uri
+    content.vb: Public Property Locator As Uri
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Locator*
+references:
+- uid: MWTech.Dotnet.FileStorage.AzureBlob
+  commentId: N:MWTech.Dotnet.FileStorage.AzureBlob
+  isExternal: true
+  name: MWTech.Dotnet.FileStorage.AzureBlob
+  nameWithType: MWTech.Dotnet.FileStorage.AzureBlob
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage.AzureBlob
+    name: AzureBlob
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage.AzureBlob
+    name: AzureBlob
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo}
+  commentId: T:System.IEquatable{MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<BlobFileInfo>
+  nameWithType: IEquatable<BlobFileInfo>
+  fullName: System.IEquatable<MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo>
+  nameWithType.vb: IEquatable(Of BlobFileInfo)
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  name.vb: IEquatable(Of BlobFileInfo)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+    name: BlobFileInfo
+    isExternal: true
+    href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+    name: BlobFileInfo
+    isExternal: true
+    href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.#ctor*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo__ctor_System_String_System_Int64_System_DateTimeOffset_Azure_ETag_System_String_System_Collections_Generic_IReadOnlyDictionary_System_String_System_String__System_Uri_
+  name: BlobFileInfo
+  nameWithType: BlobFileInfo.BlobFileInfo
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.BlobFileInfo
+  nameWithType.vb: BlobFileInfo.New
+  fullName.vb: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.New
+  name.vb: New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Int64
+  commentId: T:System.Int64
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int64
+  name: long
+  nameWithType: long
+  fullName: long
+  nameWithType.vb: Long
+  fullName.vb: Long
+  name.vb: Long
+- uid: System.DateTimeOffset
+  commentId: T:System.DateTimeOffset
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.datetimeoffset
+  name: DateTimeOffset
+  nameWithType: DateTimeOffset
+  fullName: System.DateTimeOffset
+- uid: Azure.ETag
+  commentId: T:Azure.ETag
+  parent: Azure
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/azure.etag
+  name: ETag
+  nameWithType: ETag
+  fullName: Azure.ETag
+- uid: System.Collections.Generic.IReadOnlyDictionary{System.String,System.String}
+  commentId: T:System.Collections.Generic.IReadOnlyDictionary{System.String,System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyDictionary`2
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2
+  name: IReadOnlyDictionary<string, string>
+  nameWithType: IReadOnlyDictionary<string, string>
+  fullName: System.Collections.Generic.IReadOnlyDictionary<string, string>
+  nameWithType.vb: IReadOnlyDictionary(Of String, String)
+  fullName.vb: System.Collections.Generic.IReadOnlyDictionary(Of String, String)
+  name.vb: IReadOnlyDictionary(Of String, String)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyDictionary`2
+    name: IReadOnlyDictionary
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyDictionary`2
+    name: IReadOnlyDictionary
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Uri
+  commentId: T:System.Uri
+  parent: System
+  isExternal: true
+  name: Uri
+  nameWithType: Uri
+  fullName: System.Uri
+- uid: Azure
+  commentId: N:Azure
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/azure
+  name: Azure
+  nameWithType: Azure
+  fullName: Azure
+- uid: System.Collections.Generic.IReadOnlyDictionary`2
+  commentId: T:System.Collections.Generic.IReadOnlyDictionary`2
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2
+  name: IReadOnlyDictionary<TKey, TValue>
+  nameWithType: IReadOnlyDictionary<TKey, TValue>
+  fullName: System.Collections.Generic.IReadOnlyDictionary<TKey, TValue>
+  nameWithType.vb: IReadOnlyDictionary(Of TKey, TValue)
+  fullName.vb: System.Collections.Generic.IReadOnlyDictionary(Of TKey, TValue)
+  name.vb: IReadOnlyDictionary(Of TKey, TValue)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyDictionary`2
+    name: IReadOnlyDictionary
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2
+  - name: <
+  - name: TKey
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyDictionary`2
+    name: IReadOnlyDictionary
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TKey
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ToString*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ToString
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_ToString
+  name: ToString
+  nameWithType: BlobFileInfo.ToString
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ToString
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.op_Inequality*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.op_Inequality
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_op_Inequality_MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_
+  name: operator !=
+  nameWithType: BlobFileInfo.operator !=
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.operator !=
+  nameWithType.vb: BlobFileInfo.<>
+  fullName.vb: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.<>
+  name.vb: <>
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.op_Inequality*
+    name: '!='
+    isExternal: true
+    href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_op_Inequality_MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  commentId: T:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  parent: MWTech.Dotnet.FileStorage.AzureBlob
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html
+  name: BlobFileInfo
+  nameWithType: BlobFileInfo
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.op_Equality*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.op_Equality
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_op_Equality_MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_
+  name: operator ==
+  nameWithType: BlobFileInfo.operator ==
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.operator ==
+  nameWithType.vb: BlobFileInfo.=
+  fullName.vb: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.=
+  name.vb: =
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.op_Equality*
+    name: ==
+    isExternal: true
+    href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_op_Equality_MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.GetHashCode*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.GetHashCode
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_GetHashCode
+  name: GetHashCode
+  nameWithType: BlobFileInfo.GetHashCode
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.GetHashCode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_Equals_System_Object_
+  name: Equals
+  nameWithType: BlobFileInfo.Equals
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Equals
+- uid: System.IEquatable{MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo}.Equals(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  commentId: M:System.IEquatable{MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo}.Equals(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  parent: System.IEquatable{MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo}
+  definition: System.IEquatable`1.Equals(`0)
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(BlobFileInfo)
+  nameWithType: IEquatable<BlobFileInfo>.Equals(BlobFileInfo)
+  fullName: System.IEquatable<MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo>.Equals(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  nameWithType.vb: IEquatable(Of BlobFileInfo).Equals(BlobFileInfo)
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo).Equals(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+  spec.csharp:
+  - uid: System.IEquatable{MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo}.Equals(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+    name: BlobFileInfo
+    isExternal: true
+    href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable{MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo}.Equals(MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+    name: BlobFileInfo
+    isExternal: true
+    href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html
+  - name: )
+- uid: System.IEquatable`1.Equals(`0)
+  commentId: M:System.IEquatable`1.Equals(`0)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(T)
+  nameWithType: IEquatable<T>.Equals(T)
+  fullName: System.IEquatable<T>.Equals(T)
+  nameWithType.vb: IEquatable(Of T).Equals(T)
+  fullName.vb: System.IEquatable(Of T).Equals(T)
+  spec.csharp:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Deconstruct*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Deconstruct
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_Deconstruct_System_String__System_Int64__System_DateTimeOffset__Azure_ETag__System_String__System_Collections_Generic_IReadOnlyDictionary_System_String_System_String___System_Uri__
+  name: Deconstruct
+  nameWithType: BlobFileInfo.Deconstruct
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Deconstruct
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Key*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Key
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_Key
+  name: Key
+  nameWithType: BlobFileInfo.Key
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Key
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Length*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Length
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_Length
+  name: Length
+  nameWithType: BlobFileInfo.Length
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Length
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.LastModifiedUtc*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.LastModifiedUtc
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_LastModifiedUtc
+  name: LastModifiedUtc
+  nameWithType: BlobFileInfo.LastModifiedUtc
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.LastModifiedUtc
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ETag*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ETag
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_ETag
+  name: ETag
+  nameWithType: BlobFileInfo.ETag
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ETag
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ContentType*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ContentType
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_ContentType
+  name: ContentType
+  nameWithType: BlobFileInfo.ContentType
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.ContentType
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Metadata*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Metadata
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_Metadata
+  name: Metadata
+  nameWithType: BlobFileInfo.Metadata
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Metadata
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Locator*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Locator
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html#MWTech_Dotnet_FileStorage_AzureBlob_BlobFileInfo_Locator
+  name: Locator
+  nameWithType: BlobFileInfo.Locator
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.Locator
+shouldSkipMarkup: true

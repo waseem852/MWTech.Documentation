@@ -1,0 +1,7 @@
+MWTech.Email
+Copyright 2026 MWTech
+
+Original MWTech.Email code is licensed under Apache-2.0.
+The restored MailKit, MimeKit.Core, MSAL and Microsoft dependency graph is licensed under MIT.
+Exact third-party license/provenance inventory is recorded in evidence/dependencies.json.
+See THIRD_PARTY_NOTICES.md. Engineering packaging is prepared; publication and exact-package acceptance remain unauthorized/pending.

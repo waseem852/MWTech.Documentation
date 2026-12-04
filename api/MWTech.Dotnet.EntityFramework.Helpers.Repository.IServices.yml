@@ -1,0 +1,53 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  commentId: N:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  id: IServices
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository
+  children:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  nameWithType: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+references:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2
+  commentId: T:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html
+  name: IRepository<TEntity, T>
+  nameWithType: IRepository<TEntity, T>
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>
+  nameWithType.vb: IRepository(Of TEntity, T)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T)
+  name.vb: IRepository(Of TEntity, T)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2
+    name: IRepository
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html
+  - name: <
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2
+    name: IRepository
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - name: T
+  - name: )
+shouldSkipMarkup: true

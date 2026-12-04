@@ -1,0 +1,10 @@
+THIRD-PARTY NOTICES - MWTech.Dotnet.Common.Helpers
+MWD-A02-R1: actual net10.0 production NuGet dependency closure, 4 December 2026.
+MWTech LICENSE.txt covers only authorized MWTech-owned code and code documentation.
+It does not relicense dependencies, framework components, artwork, logos or trademarks.
+The helper NuGet package references rather than embeds dependency assemblies. The material below preserves available published package copyrights and full terms for application redistribution.
+When distributing dependency binaries, retain their own supplied licenses/notices and comply with their terms. MIT declarations below do not override separate native-component terms.
+Artwork is included under separate Product Owner packaging/hosting authorization; no MIT artwork/trademark grant is made. Artwork ownership and downstream use remain subject to separate owner terms.
+The .NET and ASP.NET shared frameworks are supplied separately. Framework-dependent packages do not embed them. Self-contained deployments must preserve the license and notices from the exact runtime distribution they ship; this package notice does not substitute for those materials.
+
+No external NuGet packages are present in this production graph. Native .NET APIs are supplied by the shared framework.

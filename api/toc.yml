@@ -1,0 +1,801 @@
+### YamlMime:TableOfContent
+items:
+- name: API overview
+  href: index.md
+- uid: MWTech
+  name: MWTech
+  type: Namespace
+  items:
+  - uid: MWTech.DataProtection
+    name: DataProtection
+    type: Namespace
+    items:
+    - uid: MWTech.DataProtection.DataProtectionCertificateHealth
+      name: DataProtectionCertificateHealth
+      type: Class
+    - uid: MWTech.DataProtection.DataProtectionConfiguration
+      name: DataProtectionConfiguration
+      type: Class
+    - uid: MWTech.DataProtection.DataProtectionDiagnostics
+      name: DataProtectionDiagnostics
+      type: Class
+    - uid: MWTech.DataProtection.DataProtectionException
+      name: DataProtectionException
+      type: Class
+    - uid: MWTech.DataProtection.DataProtectionFailure
+      name: DataProtectionFailure
+      type: Enum
+    - uid: MWTech.DataProtection.DataProtectionKeyHealth
+      name: DataProtectionKeyHealth
+      type: Class
+    - uid: MWTech.DataProtection.DataProtectionPayloadLimits
+      name: DataProtectionPayloadLimits
+      type: Class
+    - uid: MWTech.DataProtection.DataProtectionReadiness
+      name: DataProtectionReadiness
+      type: Class
+    - uid: MWTech.DataProtection.DataProtectionService
+      name: DataProtectionService
+      type: Class
+    - uid: MWTech.DataProtection.DataProtectionServiceCollectionExtensions
+      name: DataProtectionServiceCollectionExtensions
+      type: Class
+    - uid: MWTech.DataProtection.KeyRingAdministration
+      name: KeyRingAdministration
+      type: Class
+    - uid: MWTech.DataProtection.ProtectionContext
+      name: ProtectionContext
+      type: Class
+  - uid: MWTech.Dataverse.Helpers.Core
+    name: Dataverse.Helpers.Core
+    type: Namespace
+    items:
+    - uid: MWTech.Dataverse.Helpers.Core.CrmServiceFactory
+      name: CrmServiceFactory
+      type: Class
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    type: Namespace
+    items:
+    - uid: MWTech.Dotnet.Azure.Helpers
+      name: Azure.Helpers
+      type: Namespace
+      items:
+      - uid: MWTech.Dotnet.Azure.Helpers.Configs
+        name: Configs
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration
+          name: AzureAuthConfiguration
+          type: Class
+      - uid: MWTech.Dotnet.Azure.Helpers.Extensions
+        name: Extensions
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.Azure.Helpers.Extensions.AzureAuthServiceCollectionExtensions
+          name: AzureAuthServiceCollectionExtensions
+          type: Class
+      - uid: MWTech.Dotnet.Azure.Helpers.Models
+        name: Models
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.Azure.Helpers.Models.AzureAuthenticationResult
+          name: AzureAuthenticationResult
+          type: Class
+      - uid: MWTech.Dotnet.Azure.Helpers.AzureAuthException
+        name: AzureAuthException
+        type: Class
+      - uid: MWTech.Dotnet.Azure.Helpers.AzureUtilities
+        name: AzureUtilities
+        type: Class
+    - uid: MWTech.Dotnet.AzureStorage.Helpers
+      name: AzureStorage.Helpers
+      type: Namespace
+      items:
+      - uid: MWTech.Dotnet.AzureStorage.Helpers.Configs
+        name: Configs
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.AzureStorage.Helpers.Configs.AzureStorageConfiguration
+          name: AzureStorageConfiguration
+          type: Class
+      - uid: MWTech.Dotnet.AzureStorage.Helpers.Extensions
+        name: Extensions
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.AzureStorage.Helpers.Extensions.BlobStorageUtilsServiceCollectionExtensions
+          name: BlobStorageUtilsServiceCollectionExtensions
+          type: Class
+      - uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+        name: BlobStorageUtils
+        type: Class
+    - uid: MWTech.Dotnet.Blazor.Helpers
+      name: Blazor.Helpers
+      type: Namespace
+      items:
+      - uid: MWTech.Dotnet.Blazor.Helpers.Extensions
+        name: Extensions
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.Blazor.Helpers.Extensions.JsRuntimeExtensions
+          name: JsRuntimeExtensions
+          type: Class
+      - uid: MWTech.Dotnet.Blazor.Helpers._Imports
+        name: _Imports
+        type: Class
+      - uid: MWTech.Dotnet.Blazor.Helpers.ExampleJsInterop
+        name: ExampleJsInterop
+        type: Class
+    - uid: MWTech.Dotnet.Common.Helpers
+      name: Common.Helpers
+      type: Namespace
+      items:
+      - uid: MWTech.Dotnet.Common.Helpers.Configs
+        name: Configs
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration
+          name: SecurityConfiguration
+          type: Class
+      - uid: MWTech.Dotnet.Common.Helpers.Extensions
+        name: Extensions
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.Common.Helpers.Extensions.ClaimsPrincipalExtensions
+          name: ClaimsPrincipalExtensions
+          type: Class
+        - uid: MWTech.Dotnet.Common.Helpers.Extensions.CryptoExtensions
+          name: CryptoExtensions
+          type: Class
+        - uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions
+          name: DoubleExtensions
+          type: Class
+        - uid: MWTech.Dotnet.Common.Helpers.Extensions.EnumerableExtensions
+          name: EnumerableExtensions
+          type: Class
+        - uid: MWTech.Dotnet.Common.Helpers.Extensions.EnumExtensions
+          name: EnumExtensions
+          type: Class
+        - uid: MWTech.Dotnet.Common.Helpers.Extensions.FileExtensions
+          name: FileExtensions
+          type: Class
+        - uid: MWTech.Dotnet.Common.Helpers.Extensions.IntExtensions
+          name: IntExtensions
+          type: Class
+        - uid: MWTech.Dotnet.Common.Helpers.Extensions.LongExtensions
+          name: LongExtensions
+          type: Class
+        - uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+          name: StringExtensions
+          type: Class
+      - uid: MWTech.Dotnet.Common.Helpers.Repositories
+        name: Repositories
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+          name: IServices
+          type: Namespace
+          items:
+          - uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService
+            name: ICryptoService
+            type: Interface
+        - uid: MWTech.Dotnet.Common.Helpers.Repositories.Services
+          name: Services
+          type: Namespace
+          items:
+          - uid: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService
+            name: CryptoService
+            type: Class
+      - uid: MWTech.Dotnet.Common.Helpers.Utilities
+        name: Utilities
+        type: Class
+    - uid: MWTech.Dotnet.DataImportExport
+      name: DataImportExport
+      type: Namespace
+      items:
+      - uid: MWTech.Dotnet.DataImportExport.CsvData
+        name: CsvData
+        type: Class
+      - uid: MWTech.Dotnet.DataImportExport.ImportRow`1
+        name: ImportRow<T>
+        type: Class
+      - uid: MWTech.Dotnet.DataImportExport.XlsxCellError
+        name: XlsxCellError
+        type: Class
+      - uid: MWTech.Dotnet.DataImportExport.XlsxCellKind
+        name: XlsxCellKind
+        type: Enum
+      - uid: MWTech.Dotnet.DataImportExport.XlsxData
+        name: XlsxData
+        type: Class
+      - uid: MWTech.Dotnet.DataImportExport.XlsxExportColumn`1
+        name: XlsxExportColumn<T>
+        type: Class
+      - uid: MWTech.Dotnet.DataImportExport.XlsxFormulaPolicy
+        name: XlsxFormulaPolicy
+        type: Enum
+      - uid: MWTech.Dotnet.DataImportExport.XlsxImportColumn
+        name: XlsxImportColumn
+        type: Class
+      - uid: MWTech.Dotnet.DataImportExport.XlsxImportOptions
+        name: XlsxImportOptions
+        type: Class
+      - uid: MWTech.Dotnet.DataImportExport.XlsxImportRow`1
+        name: XlsxImportRow<T>
+        type: Class
+      - uid: MWTech.Dotnet.DataImportExport.XlsxLimits
+        name: XlsxLimits
+        type: Class
+      - uid: MWTech.Dotnet.DataImportExport.XlsxWorksheet`1
+        name: XlsxWorksheet<T>
+        type: Class
+    - uid: MWTech.Dotnet.Dataverse.Helpers
+      name: Dataverse.Helpers
+      type: Namespace
+      items:
+      - uid: MWTech.Dotnet.Dataverse.Helpers.Core
+        name: Core
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+          name: DataverseService
+          type: Class
+      - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions
+        name: Extensions
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.EntityExtensions
+          name: EntityExtensions
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions
+          name: IOrganizationServiceExtensions
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.JsonExtensions
+          name: JsonExtensions
+          type: Class
+      - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+        name: Helpers
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.AnnotationHelper
+          name: AnnotationHelper
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.BatchHelper
+          name: BatchHelper
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper
+          name: CacheHelper
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.ChildEntityAttribute
+          name: ChildEntityAttribute
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.ComplexEntityMapper
+          name: ComplexEntityMapper
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.DateTimeHelper
+          name: DateTimeHelper
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.EntityMapper
+          name: EntityMapper
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder
+          name: FetchXmlBuilder
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder.LinkEntityBuilder
+          name: FetchXmlBuilder.LinkEntityBuilder
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+          name: LoggingHelper
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper
+          name: MetadataHelper
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+          name: OptionSetHelper
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper
+          name: PagingHelper
+          type: Class
+        - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+          name: QueryHelper
+          type: Class
+      - uid: MWTech.Dotnet.Dataverse.Helpers.WebApi
+        name: WebApi
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.Dataverse.Helpers.WebApi.DataverseWebApiClient
+          name: DataverseWebApiClient
+          type: Class
+    - uid: MWTech.Dotnet.EmailSender.General
+      name: EmailSender.General
+      type: Namespace
+      items:
+      - uid: MWTech.Dotnet.EmailSender.General.Configs
+        name: Configs
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.EmailSender.General.Configs.EmailConfiguration
+          name: EmailConfiguration
+          type: Class
+      - uid: MWTech.Dotnet.EmailSender.General.Extensions
+        name: Extensions
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.EmailSender.General.Extensions.ResultsExtensions
+          name: ResultsExtensions
+          type: Class
+      - uid: MWTech.Dotnet.EmailSender.General.Models
+        name: Models
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.EmailSender.General.Models.MailMessage
+          name: MailMessage
+          type: Class
+      - uid: MWTech.Dotnet.EmailSender.General.EmailSender
+        name: EmailSender
+        type: Class
+    - uid: MWTech.Dotnet.EntityFramework.Helpers
+      name: EntityFramework.Helpers
+      type: Namespace
+      items:
+      - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+        name: Extensions
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+          name: EntityFrameworkExtensions
+          type: Class
+        - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryablePaginationExtensions
+          name: QueryablePaginationExtensions
+          type: Class
+        - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.QueryPage`1
+          name: QueryPage<TResult>
+          type: Class
+        - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.WebApplicationBuilderEntityFrameworkExtensions
+          name: WebApplicationBuilderEntityFrameworkExtensions
+          type: Class
+      - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository
+        name: Repository
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+          name: IServices
+          type: Namespace
+          items:
+          - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2
+            name: IRepository<TEntity, T>
+            type: Interface
+        - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+          name: Services
+          type: Namespace
+          items:
+          - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+            name: BorrowedContextRepository<TEntity, T>
+            type: Class
+          - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+            name: Repository<TEntity, T>
+            type: Class
+    - uid: MWTech.Dotnet.FileStorage
+      name: FileStorage
+      type: Namespace
+      items:
+      - uid: MWTech.Dotnet.FileStorage.AzureBlob
+        name: AzureBlob
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorage
+          name: AzureBlobFileStorage
+          type: Class
+        - uid: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions
+          name: AzureBlobFileStorageServiceCollectionExtensions
+          type: Class
+        - uid: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobStorageException
+          name: AzureBlobStorageException
+          type: Class
+        - uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+          name: BlobFileInfo
+          type: Class
+        - uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobWriteResult
+          name: BlobWriteResult
+          type: Class
+      - uid: MWTech.Dotnet.FileStorage.IFileStorage
+        name: IFileStorage
+        type: Interface
+      - uid: MWTech.Dotnet.FileStorage.LocalFileStorage
+        name: LocalFileStorage
+        type: Class
+      - uid: MWTech.Dotnet.FileStorage.StoredFileInfo
+        name: StoredFileInfo
+        type: Class
+    - uid: MWTech.Dotnet.Idempotency
+      name: Idempotency
+      type: Namespace
+      items:
+      - uid: MWTech.Dotnet.Idempotency.EntityFrameworkCore
+        name: EntityFrameworkCore
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.Idempotency.EntityFrameworkCore.EfCoreIdempotencyStore
+          name: EfCoreIdempotencyStore
+          type: Class
+        - uid: MWTech.Dotnet.Idempotency.EntityFrameworkCore.IdempotencyEntityFrameworkExtensions
+          name: IdempotencyEntityFrameworkExtensions
+          type: Class
+        - uid: MWTech.Dotnet.Idempotency.EntityFrameworkCore.IdempotencyRecord
+          name: IdempotencyRecord
+          type: Class
+      - uid: MWTech.Dotnet.Idempotency.ClaimResult
+        name: ClaimResult
+        type: Class
+      - uid: MWTech.Dotnet.Idempotency.ClaimStatus
+        name: ClaimStatus
+        type: Enum
+      - uid: MWTech.Dotnet.Idempotency.InMemoryIdempotencyStore
+        name: InMemoryIdempotencyStore
+        type: Class
+    - uid: MWTech.Dotnet.PushNotification.OneSignal
+      name: PushNotification.OneSignal
+      type: Namespace
+      items:
+      - uid: MWTech.Dotnet.PushNotification.OneSignal.Requests
+        name: Requests
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.PushNotification.OneSignal.Requests.OneSignalRequest
+          name: OneSignalRequest
+          type: Class
+      - uid: MWTech.Dotnet.PushNotification.OneSignal.Responses
+        name: Responses
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalOutcome
+          name: OneSignalOutcome
+          type: Enum
+        - uid: MWTech.Dotnet.PushNotification.OneSignal.Responses.OneSignalResponse
+          name: OneSignalResponse
+          type: Class
+      - uid: MWTech.Dotnet.PushNotification.OneSignal.OneSignal
+        name: OneSignal
+        type: Class
+    - uid: MWTech.Dotnet.WebApp.Helpers
+      name: WebApp.Helpers
+      type: Namespace
+      items:
+      - uid: MWTech.Dotnet.WebApp.Helpers.Attributes
+        name: Attributes
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.WebApp.Helpers.Attributes.AllowAnonymousApiKeyAttribute
+          name: AllowAnonymousApiKeyAttribute
+          type: Class
+      - uid: MWTech.Dotnet.WebApp.Helpers.Authentication
+        name: Authentication
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationHandler
+          name: ApiKeyAuthenticationHandler
+          type: Class
+        - uid: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions
+          name: ApiKeyAuthenticationOptions
+          type: Class
+      - uid: MWTech.Dotnet.WebApp.Helpers.Extensions
+        name: Extensions
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.WebApp.Helpers.Extensions.ApiKeyAuthenticationExtensions
+          name: ApiKeyAuthenticationExtensions
+          type: Class
+        - uid: MWTech.Dotnet.WebApp.Helpers.Extensions.EndpointFilterExtensions
+          name: EndpointFilterExtensions
+          type: Class
+        - uid: MWTech.Dotnet.WebApp.Helpers.Extensions.ExceptionMiddlewareExtensions
+          name: ExceptionMiddlewareExtensions
+          type: Class
+        - uid: MWTech.Dotnet.WebApp.Helpers.Extensions.HttpContextExtensions
+          name: HttpContextExtensions
+          type: Class
+        - uid: MWTech.Dotnet.WebApp.Helpers.Extensions.TraceCorrelationExtensions
+          name: TraceCorrelationExtensions
+          type: Class
+        - uid: MWTech.Dotnet.WebApp.Helpers.Extensions.WebApplicationBuilderExtensions
+          name: WebApplicationBuilderExtensions
+          type: Class
+        - uid: MWTech.Dotnet.WebApp.Helpers.Extensions.WebApplicationExtensions
+          name: WebApplicationExtensions
+          type: Class
+      - uid: MWTech.Dotnet.WebApp.Helpers.Filters
+        name: Filters
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.WebApp.Helpers.Filters.AllowAnonymousFilter
+          name: AllowAnonymousFilter
+          type: Class
+        - uid: MWTech.Dotnet.WebApp.Helpers.Filters.ApiKeyFilter
+          name: ApiKeyFilter
+          type: Class
+      - uid: MWTech.Dotnet.WebApp.Helpers.Middleware
+        name: Middleware
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.WebApp.Helpers.Middleware.ExceptionMiddleware
+          name: ExceptionMiddleware
+          type: Class
+      - uid: MWTech.Dotnet.WebApp.Helpers.Models
+        name: Models
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails
+          name: ErrorDetails
+          type: Class
+      - uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+        name: Repositories.IServices
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService
+          name: ILoggerManagerService
+          type: Interface
+      - uid: MWTech.Dotnet.WebApp.Helpers.Transformers
+        name: Transformers
+        type: Namespace
+        items:
+        - uid: MWTech.Dotnet.WebApp.Helpers.Transformers.BearerSecuritySchemeTransformer
+          name: BearerSecuritySchemeTransformer
+          type: Class
+  - uid: MWTech.Email
+    name: Email
+    type: Namespace
+    items:
+    - uid: MWTech.Email.EmailAddress
+      name: EmailAddress
+      type: Class
+    - uid: MWTech.Email.EmailAttachment
+      name: EmailAttachment
+      type: Class
+    - uid: MWTech.Email.EmailCertificateLease
+      name: EmailCertificateLease
+      type: Class
+    - uid: MWTech.Email.EmailConfigurationOptions
+      name: EmailConfigurationOptions
+      type: Class
+    - uid: MWTech.Email.EmailConfigurationSnapshot
+      name: EmailConfigurationSnapshot
+      type: Class
+    - uid: MWTech.Email.EmailCredentialBindingOptions
+      name: EmailCredentialBindingOptions
+      type: Class
+    - uid: MWTech.Email.EmailCredentialLease
+      name: EmailCredentialLease
+      type: Class
+    - uid: MWTech.Email.EmailCredentialPurpose
+      name: EmailCredentialPurpose
+      type: Enum
+    - uid: MWTech.Email.EmailCredentialReference
+      name: EmailCredentialReference
+      type: Class
+    - uid: MWTech.Email.EmailCredentialRequest
+      name: EmailCredentialRequest
+      type: Class
+    - uid: MWTech.Email.EmailCredentialResolutionException
+      name: EmailCredentialResolutionException
+      type: Class
+    - uid: MWTech.Email.EmailDeliveryResult
+      name: EmailDeliveryResult
+      type: Class
+    - uid: MWTech.Email.EmailDispatchStage
+      name: EmailDispatchStage
+      type: Enum
+    - uid: MWTech.Email.EmailErrorCategory
+      name: EmailErrorCategory
+      type: Enum
+    - uid: MWTech.Email.EmailInstallationLimits
+      name: EmailInstallationLimits
+      type: Class
+    - uid: MWTech.Email.EmailMessage
+      name: EmailMessage
+      type: Class
+    - uid: MWTech.Email.EmailOperationLimitBindingOptions
+      name: EmailOperationLimitBindingOptions
+      type: Class
+    - uid: MWTech.Email.EmailOperationLimits
+      name: EmailOperationLimits
+      type: Class
+    - uid: MWTech.Email.EmailOptions
+      name: EmailOptions
+      type: Class
+    - uid: MWTech.Email.EmailOutboundPolicy
+      name: EmailOutboundPolicy
+      type: Class
+    - uid: MWTech.Email.EmailOutcome
+      name: EmailOutcome
+      type: Enum
+    - uid: MWTech.Email.EmailProvider
+      name: EmailProvider
+      type: Enum
+    - uid: MWTech.Email.EmailRecipientKind
+      name: EmailRecipientKind
+      type: Enum
+    - uid: MWTech.Email.EmailRecipientOutcome
+      name: EmailRecipientOutcome
+      type: Enum
+    - uid: MWTech.Email.EmailRecipientResult
+      name: EmailRecipientResult
+      type: Class
+    - uid: MWTech.Email.EmailRetrySafety
+      name: EmailRetrySafety
+      type: Enum
+    - uid: MWTech.Email.EmailSecretLease
+      name: EmailSecretLease
+      type: Class
+    - uid: MWTech.Email.EmailServiceCollectionExtensions
+      name: EmailServiceCollectionExtensions
+      type: Class
+    - uid: MWTech.Email.EmailSmtpRelayGrant
+      name: EmailSmtpRelayGrant
+      type: Class
+    - uid: MWTech.Email.GraphBindingOptions
+      name: GraphBindingOptions
+      type: Class
+    - uid: MWTech.Email.GraphConfiguration
+      name: GraphConfiguration
+      type: Class
+    - uid: MWTech.Email.IEmailConfigurationResolver
+      name: IEmailConfigurationResolver
+      type: Interface
+    - uid: MWTech.Email.IEmailCredentialResolver
+      name: IEmailCredentialResolver
+      type: Interface
+    - uid: MWTech.Email.IEmailSender
+      name: IEmailSender
+      type: Interface
+    - uid: MWTech.Email.SendGridBindingOptions
+      name: SendGridBindingOptions
+      type: Class
+    - uid: MWTech.Email.SendGridConfiguration
+      name: SendGridConfiguration
+      type: Class
+    - uid: MWTech.Email.SendGridRegion
+      name: SendGridRegion
+      type: Enum
+    - uid: MWTech.Email.SmtpBindingOptions
+      name: SmtpBindingOptions
+      type: Class
+    - uid: MWTech.Email.SmtpConfiguration
+      name: SmtpConfiguration
+      type: Class
+    - uid: MWTech.Email.SmtpTlsMode
+      name: SmtpTlsMode
+      type: Enum
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    type: Namespace
+    items:
+    - uid: MWTech.SecurityMonitoring.DeliveryFailure
+      name: DeliveryFailure
+      type: Enum
+    - uid: MWTech.SecurityMonitoring.DeliveryStage
+      name: DeliveryStage
+      type: Enum
+    - uid: MWTech.SecurityMonitoring.DestinationConfiguration
+      name: DestinationConfiguration
+      type: Class
+    - uid: MWTech.SecurityMonitoring.DestinationHealth
+      name: DestinationHealth
+      type: Enum
+    - uid: MWTech.SecurityMonitoring.DestinationOperationException
+      name: DestinationOperationException
+      type: Class
+    - uid: MWTech.SecurityMonitoring.DestinationResult
+      name: DestinationResult
+      type: Class
+    - uid: MWTech.SecurityMonitoring.DestinationStatus
+      name: DestinationStatus
+      type: Class
+    - uid: MWTech.SecurityMonitoring.EnvironmentSecretResolver
+      name: EnvironmentSecretResolver
+      type: Class
+    - uid: MWTech.SecurityMonitoring.HttpsAuthentication
+      name: HttpsAuthentication
+      type: Enum
+    - uid: MWTech.SecurityMonitoring.HttpsJsonOptions
+      name: HttpsJsonOptions
+      type: Class
+    - uid: MWTech.SecurityMonitoring.IManagedSecurityCredentialResolver
+      name: IManagedSecurityCredentialResolver
+      type: Interface
+    - uid: MWTech.SecurityMonitoring.ISecurityEventDestination
+      name: ISecurityEventDestination
+      type: Interface
+    - uid: MWTech.SecurityMonitoring.ISecurityEventPublisher
+      name: ISecurityEventPublisher
+      type: Interface
+    - uid: MWTech.SecurityMonitoring.ISecurityMonitoringDiagnostics
+      name: ISecurityMonitoringDiagnostics
+      type: Interface
+    - uid: MWTech.SecurityMonitoring.ISecurityMonitoringRuntime
+      name: ISecurityMonitoringRuntime
+      type: Interface
+    - uid: MWTech.SecurityMonitoring.ISecuritySecretResolver
+      name: ISecuritySecretResolver
+      type: Interface
+    - uid: MWTech.SecurityMonitoring.JsonFileOptions
+      name: JsonFileOptions
+      type: Class
+    - uid: MWTech.SecurityMonitoring.ManagedCredentialBinding
+      name: ManagedCredentialBinding
+      type: Class
+    - uid: MWTech.SecurityMonitoring.ManagedCredentialResolution
+      name: ManagedCredentialResolution
+      type: Class
+    - uid: MWTech.SecurityMonitoring.ManagedCredentialState
+      name: ManagedCredentialState
+      type: Enum
+    - uid: MWTech.SecurityMonitoring.ManagedDestinationDefinition
+      name: ManagedDestinationDefinition
+      type: Class
+    - uid: MWTech.SecurityMonitoring.ManagedDestinationProfile
+      name: ManagedDestinationProfile
+      type: Class
+    - uid: MWTech.SecurityMonitoring.ManagedDestinationStatus
+      name: ManagedDestinationStatus
+      type: Class
+    - uid: MWTech.SecurityMonitoring.ManagedGenerationState
+      name: ManagedGenerationState
+      type: Enum
+    - uid: MWTech.SecurityMonitoring.ManagedProbePermission
+      name: ManagedProbePermission
+      type: Enum
+    - uid: MWTech.SecurityMonitoring.ManagedRuntimeState
+      name: ManagedRuntimeState
+      type: Enum
+    - uid: MWTech.SecurityMonitoring.ManagedRuntimeStatus
+      name: ManagedRuntimeStatus
+      type: Class
+    - uid: MWTech.SecurityMonitoring.ManagedSecurityMonitoringPolicy
+      name: ManagedSecurityMonitoringPolicy
+      type: Class
+    - uid: MWTech.SecurityMonitoring.PublicationResult
+      name: PublicationResult
+      type: Class
+    - uid: MWTech.SecurityMonitoring.RuntimeCleanupState
+      name: RuntimeCleanupState
+      type: Enum
+    - uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+      name: RuntimeOperationOutcome
+      type: Enum
+    - uid: MWTech.SecurityMonitoring.RuntimeOperationResult
+      name: RuntimeOperationResult
+      type: Class
+    - uid: MWTech.SecurityMonitoring.RuntimeProbeResult
+      name: RuntimeProbeResult
+      type: Class
+    - uid: MWTech.SecurityMonitoring.RuntimeRevision
+      name: RuntimeRevision
+      type: Struct
+    - uid: MWTech.SecurityMonitoring.SecurityDestinationOptions
+      name: SecurityDestinationOptions
+      type: Class
+    - uid: MWTech.SecurityMonitoring.SecurityEvent
+      name: SecurityEvent
+      type: Class
+    - uid: MWTech.SecurityMonitoring.SecurityEventValidation
+      name: SecurityEventValidation
+      type: Class
+    - uid: MWTech.SecurityMonitoring.SecurityEventValidationException
+      name: SecurityEventValidationException
+      type: Class
+    - uid: MWTech.SecurityMonitoring.SecurityMonitoringOptions
+      name: SecurityMonitoringOptions
+      type: Class
+    - uid: MWTech.SecurityMonitoring.SecurityMonitoringServiceCollectionExtensions
+      name: SecurityMonitoringServiceCollectionExtensions
+      type: Class
+    - uid: MWTech.SecurityMonitoring.SecurityOutcome
+      name: SecurityOutcome
+      type: Enum
+    - uid: MWTech.SecurityMonitoring.SecuritySeverity
+      name: SecuritySeverity
+      type: Enum
+    - uid: MWTech.SecurityMonitoring.SyslogTlsOptions
+      name: SyslogTlsOptions
+      type: Class
+memberLayout: SamePage

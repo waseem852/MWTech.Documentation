@@ -1,0 +1,528 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+  id: LoggingHelper
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  children:
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging``1(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  langs:
+  - csharp
+  - vb
+  name: LoggingHelper
+  nameWithType: LoggingHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Redacted best-effort diagnostics which never change request outcomes.
+  example: []
+  syntax:
+    content: public static class LoggingHelper
+    content.vb: Public Module LoggingHelper
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging``1(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging``1(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  id: ExecuteWithLogging``1(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+  langs:
+  - csharp
+  - vb
+  name: ExecuteWithLogging<T>(IOrganizationService, OrganizationRequest, Action<string>?)
+  nameWithType: LoggingHelper.ExecuteWithLogging<T>(IOrganizationService, OrganizationRequest, Action<string>?)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging<T>(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.OrganizationRequest, System.Action<string>?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Executes one native request and emits constant best-effort diagnostic messages; logging failure never masks the SDK outcome.
+  example: []
+  syntax:
+    content: 'public static T ExecuteWithLogging<T>(this IOrganizationService service, OrganizationRequest request, Action<string>? log = null) where T : OrganizationResponse'
+    parameters:
+    - id: service
+      type: Microsoft.Xrm.Sdk.IOrganizationService
+    - id: request
+      type: Microsoft.Xrm.Sdk.OrganizationRequest
+    - id: log
+      type: System.Action{System.String}
+    typeParameters:
+    - id: T
+    return:
+      type: '{T}'
+    content.vb: Public Shared Function ExecuteWithLogging(Of T As OrganizationResponse)(service As IOrganizationService, request As OrganizationRequest, log As Action(Of String) = Nothing) As T
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging*
+  nameWithType.vb: LoggingHelper.ExecuteWithLogging(Of T)(IOrganizationService, OrganizationRequest, Action(Of String))
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Of T)(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.OrganizationRequest, System.Action(Of String))
+  name.vb: ExecuteWithLogging(Of T)(IOrganizationService, OrganizationRequest, Action(Of String))
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  id: ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+  langs:
+  - csharp
+  - vb
+  name: ExecuteWithLogging(IOrganizationService, OrganizationRequest, Action<string>?)
+  nameWithType: LoggingHelper.ExecuteWithLogging(IOrganizationService, OrganizationRequest, Action<string>?)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.OrganizationRequest, System.Action<string>?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Executes one native request and emits constant best-effort diagnostic messages; logging failure never masks the SDK outcome.
+  example: []
+  syntax:
+    content: public static OrganizationResponse ExecuteWithLogging(this IOrganizationService service, OrganizationRequest request, Action<string>? log = null)
+    parameters:
+    - id: service
+      type: Microsoft.Xrm.Sdk.IOrganizationService
+    - id: request
+      type: Microsoft.Xrm.Sdk.OrganizationRequest
+    - id: log
+      type: System.Action{System.String}
+    return:
+      type: Microsoft.Xrm.Sdk.OrganizationResponse
+    content.vb: Public Shared Function ExecuteWithLogging(service As IOrganizationService, request As OrganizationRequest, log As Action(Of String) = Nothing) As OrganizationResponse
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging*
+  nameWithType.vb: LoggingHelper.ExecuteWithLogging(IOrganizationService, OrganizationRequest, Action(Of String))
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.OrganizationRequest, System.Action(Of String))
+  name.vb: ExecuteWithLogging(IOrganizationService, OrganizationRequest, Action(Of String))
+references:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Helpers
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_LoggingHelper_ExecuteWithLogging__1_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest_System_Action_System_String__
+  name: ExecuteWithLogging
+  nameWithType: LoggingHelper.ExecuteWithLogging
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging
+- uid: Microsoft.Xrm.Sdk.IOrganizationService
+  commentId: T:Microsoft.Xrm.Sdk.IOrganizationService
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  name: IOrganizationService
+  nameWithType: IOrganizationService
+  fullName: Microsoft.Xrm.Sdk.IOrganizationService
+- uid: Microsoft.Xrm.Sdk.OrganizationRequest
+  commentId: T:Microsoft.Xrm.Sdk.OrganizationRequest
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  name: OrganizationRequest
+  nameWithType: OrganizationRequest
+  fullName: Microsoft.Xrm.Sdk.OrganizationRequest
+- uid: System.Action{System.String}
+  commentId: T:System.Action{System.String}
+  parent: System
+  definition: System.Action`1
+  href: https://learn.microsoft.com/dotnet/api/system.action-1
+  name: Action<string>
+  nameWithType: Action<string>
+  fullName: System.Action<string>
+  nameWithType.vb: Action(Of String)
+  fullName.vb: System.Action(Of String)
+  name.vb: Action(Of String)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: Microsoft.Xrm.Sdk
+  commentId: N:Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Xrm.Sdk
+  nameWithType: Microsoft.Xrm.Sdk
+  fullName: Microsoft.Xrm.Sdk
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+- uid: System.Action`1
+  commentId: T:System.Action`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.action-1
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: Microsoft.Xrm.Sdk.OrganizationResponse
+  commentId: T:Microsoft.Xrm.Sdk.OrganizationResponse
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationresponse
+  name: OrganizationResponse
+  nameWithType: OrganizationResponse
+  fullName: Microsoft.Xrm.Sdk.OrganizationResponse
+shouldSkipMarkup: true

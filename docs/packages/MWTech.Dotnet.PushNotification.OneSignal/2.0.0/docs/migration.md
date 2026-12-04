@@ -1,0 +1,9 @@
+# Migration to proposed2.0.0
+
+Package ID, OneSignal static class and Task SendToAll/SendToSpecific signatures, request fields and response compatibility members preserved. Added cancellable result APIs with native HttpClient injection, idempotency key/status/retry/partial/unknown evidence; raw provider error text is no longer populated in normal adapter results. Source callers can retain shape but must recompile/test intentional semantic changes and dependency closure.
+
+Breaking wire semantics: old onesignal.com/api/v1 endpoint/Basic authentication/include_external_user_ids replaced with the verified current endpoint/Key/include_aliases.external_id/target_channel contract. Nonempty creation ID is required; partial/errors/no-subscribers are observable rather than silently successful. Input/config/resource checks reject invalid keys/audiences/images/custom nonJSON objects/lazy sequences. Accepted is creation, not delivery. Legacy exceptions must not trigger automatic retries.
+
+Forward: persist logical operation UUID and identical payload/target, move to SubmitToSpecificAsync or SubmitToAllAsync with caller-owned client/cancellation and explicit outcome journaling. Retain provider creation ID/Errors privately. Reconcile partial/unknown outcomes; no whole-audience automatic replay. Endpoint/client/credential rollout must be atomic at application composition, with old active operations drained. New requests can overlap only if distinct logical operations/keys; do not invoke both legacy/current transports for one operation.
+
+Rollback: pause/drain, preserve operation/key/payload/response evidence. Downgrade does not establish nonexecution and legacy provider API remains externally unqualified. Never replay accepted/partial/unknown submissions or switch auth/payload to old endpoint merely to verify it. Idempotency window expiry requires fresh application recovery decisions. No production storage/schema migration occurs.

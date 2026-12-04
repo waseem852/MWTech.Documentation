@@ -1,0 +1,1045 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+  id: OptionSetHelper
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  children:
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.Create(System.Int32)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetLabel(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOption(Microsoft.Xrm.Sdk.Entity,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions(Microsoft.Xrm.Sdk.IOrganizationService,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions(Microsoft.Xrm.Sdk.IOrganizationService,System.String,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetValue(Microsoft.Xrm.Sdk.OptionSetValue)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToPair(Microsoft.Xrm.Sdk.OptionSetValue)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToTuple(Microsoft.Xrm.Sdk.OptionSetValue)
+  langs:
+  - csharp
+  - vb
+  name: OptionSetHelper
+  nameWithType: OptionSetHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Convenience helpers for working with option set / picklist values.
+  example: []
+  syntax:
+    content: public static class OptionSetHelper
+    content.vb: Public Module OptionSetHelper
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetValue(Microsoft.Xrm.Sdk.OptionSetValue)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetValue(Microsoft.Xrm.Sdk.OptionSetValue)
+  id: GetValue(Microsoft.Xrm.Sdk.OptionSetValue)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+  langs:
+  - csharp
+  - vb
+  name: GetValue(OptionSetValue)
+  nameWithType: OptionSetHelper.GetValue(OptionSetValue)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetValue(Microsoft.Xrm.Sdk.OptionSetValue)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Returns the OptionSetValue numeric value, or null for a null input.
+  example: []
+  syntax:
+    content: public static int? GetValue(OptionSetValue option)
+    parameters:
+    - id: option
+      type: Microsoft.Xrm.Sdk.OptionSetValue
+    return:
+      type: System.Nullable{System.Int32}
+    content.vb: Public Shared Function GetValue([option] As OptionSetValue) As Integer?
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetValue*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToPair(Microsoft.Xrm.Sdk.OptionSetValue)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToPair(Microsoft.Xrm.Sdk.OptionSetValue)
+  id: ToPair(Microsoft.Xrm.Sdk.OptionSetValue)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+  langs:
+  - csharp
+  - vb
+  name: ToPair(OptionSetValue)
+  nameWithType: OptionSetHelper.ToPair(OptionSetValue)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToPair(Microsoft.Xrm.Sdk.OptionSetValue)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: >-
+    Convert an OptionSetValue to a KeyValuePair&lt;int,string&gt; where the
+
+    key is the numeric value and the value is the same textified string.
+
+    This mirrors the behaviour of the <xref href="MWTech.Dotnet.Dataverse.Helpers.Helpers.EntityMapper" data-throw-if-not-resolved="false"></xref> mapping.
+  example: []
+  syntax:
+    content: public static KeyValuePair<int, string> ToPair(OptionSetValue option)
+    parameters:
+    - id: option
+      type: Microsoft.Xrm.Sdk.OptionSetValue
+    return:
+      type: System.Collections.Generic.KeyValuePair{System.Int32,System.String}
+    content.vb: Public Shared Function ToPair([option] As OptionSetValue) As KeyValuePair(Of Integer, String)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToPair*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToTuple(Microsoft.Xrm.Sdk.OptionSetValue)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToTuple(Microsoft.Xrm.Sdk.OptionSetValue)
+  id: ToTuple(Microsoft.Xrm.Sdk.OptionSetValue)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+  langs:
+  - csharp
+  - vb
+  name: ToTuple(OptionSetValue)
+  nameWithType: OptionSetHelper.ToTuple(OptionSetValue)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToTuple(Microsoft.Xrm.Sdk.OptionSetValue)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: >-
+    Convert an OptionSetValue to a tuple (int Value, string Label).  The
+
+    label is simply the numeric value converted to string.
+  example: []
+  syntax:
+    content: public static (int Value, string Label) ToTuple(OptionSetValue option)
+    parameters:
+    - id: option
+      type: Microsoft.Xrm.Sdk.OptionSetValue
+    return:
+      type: System.ValueTuple{System.Int32,System.String}
+    content.vb: Public Shared Function ToTuple([option] As OptionSetValue) As (Value As Integer, Label As String)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToTuple*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetLabel(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetLabel(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetLabel(Microsoft.Xrm.Sdk.Entity,System.String)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+  langs:
+  - csharp
+  - vb
+  name: GetLabel(Entity, string)
+  nameWithType: OptionSetHelper.GetLabel(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetLabel(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Returns an SDK formatted attribute label, or null when it is unavailable.
+  example: []
+  syntax:
+    content: public static string? GetLabel(Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function GetLabel(entity As Entity, attributeName As String) As String
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetLabel*
+  nameWithType.vb: OptionSetHelper.GetLabel(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetLabel(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetLabel(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.Create(System.Int32)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.Create(System.Int32)
+  id: Create(System.Int32)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+  langs:
+  - csharp
+  - vb
+  name: Create(int)
+  nameWithType: OptionSetHelper.Create(int)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.Create(int)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Creates a native OptionSetValue with the supplied numeric value.
+  example: []
+  syntax:
+    content: public static OptionSetValue Create(int value)
+    parameters:
+    - id: value
+      type: System.Int32
+    return:
+      type: Microsoft.Xrm.Sdk.OptionSetValue
+    content.vb: Public Shared Function Create(value As Integer) As OptionSetValue
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.Create*
+  nameWithType.vb: OptionSetHelper.Create(Integer)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.Create(Integer)
+  name.vb: Create(Integer)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOption(Microsoft.Xrm.Sdk.Entity,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOption(Microsoft.Xrm.Sdk.Entity,System.String)
+  id: GetOption(Microsoft.Xrm.Sdk.Entity,System.String)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+  langs:
+  - csharp
+  - vb
+  name: GetOption(Entity, string)
+  nameWithType: OptionSetHelper.GetOption(Entity, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOption(Microsoft.Xrm.Sdk.Entity, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Returns an attribute already stored as OptionSetValue, or null when absent or incompatible.
+  example: []
+  syntax:
+    content: public static OptionSetValue? GetOption(Entity entity, string attributeName)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: attributeName
+      type: System.String
+    return:
+      type: Microsoft.Xrm.Sdk.OptionSetValue
+    content.vb: Public Shared Function GetOption(entity As Entity, attributeName As String) As OptionSetValue
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOption*
+  nameWithType.vb: OptionSetHelper.GetOption(Entity, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOption(Microsoft.Xrm.Sdk.Entity, String)
+  name.vb: GetOption(Entity, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions(Microsoft.Xrm.Sdk.IOrganizationService,System.String,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions(Microsoft.Xrm.Sdk.IOrganizationService,System.String,System.String)
+  id: GetOptions(Microsoft.Xrm.Sdk.IOrganizationService,System.String,System.String)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+  langs:
+  - csharp
+  - vb
+  name: GetOptions(IOrganizationService, string, string)
+  nameWithType: OptionSetHelper.GetOptions(IOrganizationService, string, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions(Microsoft.Xrm.Sdk.IOrganizationService, string, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: >-
+    Returns the set of allowed values for an optionset field by querying the
+
+    attribute metadata.  The returned list contains (value,label) pairs.  A
+
+    global option set is handled transparently as well.
+  example: []
+  syntax:
+    content: public static IList<KeyValuePair<int, string>> GetOptions(IOrganizationService service, string entityLogicalName, string attributeLogicalName)
+    parameters:
+    - id: service
+      type: Microsoft.Xrm.Sdk.IOrganizationService
+    - id: entityLogicalName
+      type: System.String
+    - id: attributeLogicalName
+      type: System.String
+    return:
+      type: System.Collections.Generic.IList{System.Collections.Generic.KeyValuePair{System.Int32,System.String}}
+    content.vb: Public Shared Function GetOptions(service As IOrganizationService, entityLogicalName As String, attributeLogicalName As String) As IList(Of KeyValuePair(Of Integer, String))
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions*
+  nameWithType.vb: OptionSetHelper.GetOptions(IOrganizationService, String, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions(Microsoft.Xrm.Sdk.IOrganizationService, String, String)
+  name.vb: GetOptions(IOrganizationService, String, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions(Microsoft.Xrm.Sdk.IOrganizationService,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions(Microsoft.Xrm.Sdk.IOrganizationService,System.String)
+  id: GetOptions(Microsoft.Xrm.Sdk.IOrganizationService,System.String)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+  langs:
+  - csharp
+  - vb
+  name: GetOptions(IOrganizationService, string)
+  nameWithType: OptionSetHelper.GetOptions(IOrganizationService, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions(Microsoft.Xrm.Sdk.IOrganizationService, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: >-
+    Retrieves a global (shared) option set definition by name and returns the
+
+    list of values/labels.  Useful when the options are not attached to a
+
+    specific entity.
+  example: []
+  syntax:
+    content: public static IList<KeyValuePair<int, string>> GetOptions(IOrganizationService service, string globalOptionSetName)
+    parameters:
+    - id: service
+      type: Microsoft.Xrm.Sdk.IOrganizationService
+    - id: globalOptionSetName
+      type: System.String
+    return:
+      type: System.Collections.Generic.IList{System.Collections.Generic.KeyValuePair{System.Int32,System.String}}
+    content.vb: Public Shared Function GetOptions(service As IOrganizationService, globalOptionSetName As String) As IList(Of KeyValuePair(Of Integer, String))
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions*
+  nameWithType.vb: OptionSetHelper.GetOptions(IOrganizationService, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions(Microsoft.Xrm.Sdk.IOrganizationService, String)
+  name.vb: GetOptions(IOrganizationService, String)
+references:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Helpers
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetValue*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetValue
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_OptionSetHelper_GetValue_Microsoft_Xrm_Sdk_OptionSetValue_
+  name: GetValue
+  nameWithType: OptionSetHelper.GetValue
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetValue
+- uid: Microsoft.Xrm.Sdk.OptionSetValue
+  commentId: T:Microsoft.Xrm.Sdk.OptionSetValue
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.optionsetvalue
+  name: OptionSetValue
+  nameWithType: OptionSetValue
+  fullName: Microsoft.Xrm.Sdk.OptionSetValue
+- uid: System.Nullable{System.Int32}
+  commentId: T:System.Nullable{System.Int32}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int?
+  nameWithType: int?
+  fullName: int?
+  nameWithType.vb: Integer?
+  fullName.vb: Integer?
+  name.vb: Integer?
+  spec.csharp:
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '?'
+  spec.vb:
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '?'
+- uid: Microsoft.Xrm.Sdk
+  commentId: N:Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Xrm.Sdk
+  nameWithType: Microsoft.Xrm.Sdk
+  fullName: Microsoft.Xrm.Sdk
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.EntityMapper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.EntityMapper
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.EntityMapper.html
+  name: EntityMapper
+  nameWithType: EntityMapper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.EntityMapper
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToPair*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToPair
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_OptionSetHelper_ToPair_Microsoft_Xrm_Sdk_OptionSetValue_
+  name: ToPair
+  nameWithType: OptionSetHelper.ToPair
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToPair
+- uid: System.Collections.Generic.KeyValuePair{System.Int32,System.String}
+  commentId: T:System.Collections.Generic.KeyValuePair{System.Int32,System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.KeyValuePair`2
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2
+  name: KeyValuePair<int, string>
+  nameWithType: KeyValuePair<int, string>
+  fullName: System.Collections.Generic.KeyValuePair<int, string>
+  nameWithType.vb: KeyValuePair(Of Integer, String)
+  fullName.vb: System.Collections.Generic.KeyValuePair(Of Integer, String)
+  name.vb: KeyValuePair(Of Integer, String)
+  spec.csharp:
+  - uid: System.Collections.Generic.KeyValuePair`2
+    name: KeyValuePair
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.KeyValuePair`2
+    name: KeyValuePair
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Collections.Generic.KeyValuePair`2
+  commentId: T:System.Collections.Generic.KeyValuePair`2
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2
+  name: KeyValuePair<TKey, TValue>
+  nameWithType: KeyValuePair<TKey, TValue>
+  fullName: System.Collections.Generic.KeyValuePair<TKey, TValue>
+  nameWithType.vb: KeyValuePair(Of TKey, TValue)
+  fullName.vb: System.Collections.Generic.KeyValuePair(Of TKey, TValue)
+  name.vb: KeyValuePair(Of TKey, TValue)
+  spec.csharp:
+  - uid: System.Collections.Generic.KeyValuePair`2
+    name: KeyValuePair
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2
+  - name: <
+  - name: TKey
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.KeyValuePair`2
+    name: KeyValuePair
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TKey
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToTuple*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToTuple
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_OptionSetHelper_ToTuple_Microsoft_Xrm_Sdk_OptionSetValue_
+  name: ToTuple
+  nameWithType: OptionSetHelper.ToTuple
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.ToTuple
+- uid: System.ValueTuple{System.Int32,System.String}
+  commentId: T:System.ValueTuple{System.Int32,System.String}
+  parent: System
+  definition: System.ValueTuple`2
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: (int Value, string Label)
+  nameWithType: (int Value, string Label)
+  fullName: (int Value, string Label)
+  nameWithType.vb: (Value As Integer, Label As String)
+  fullName.vb: (Value As Integer, Label As String)
+  name.vb: (Value As Integer, Label As String)
+  spec.csharp:
+  - name: (
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: " "
+  - uid: System.ValueTuple{System.Int32,System.String}.Value
+    name: Value
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetuple-system.int32,system.string-.value
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: " "
+  - uid: System.ValueTuple{System.Int32,System.String}.Label
+    name: Label
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetuple-system.int32,system.string-.label
+  - name: )
+  spec.vb:
+  - name: (
+  - uid: System.ValueTuple{System.Int32,System.String}.Value
+    name: Value
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetuple-system.int32,system.string-.value
+  - name: " "
+  - name: As
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: ','
+  - name: " "
+  - uid: System.ValueTuple{System.Int32,System.String}.Label
+    name: Label
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetuple-system.int32,system.string-.label
+  - name: " "
+  - name: As
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.ValueTuple`2
+  commentId: T:System.ValueTuple`2
+  name: (T1, T2)
+  nameWithType: (T1, T2)
+  fullName: (T1, T2)
+  spec.csharp:
+  - name: (
+  - name: T1
+  - name: ','
+  - name: " "
+  - name: T2
+  - name: )
+  spec.vb:
+  - name: (
+  - name: T1
+  - name: ','
+  - name: " "
+  - name: T2
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetLabel*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetLabel
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_OptionSetHelper_GetLabel_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetLabel
+  nameWithType: OptionSetHelper.GetLabel
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetLabel
+- uid: Microsoft.Xrm.Sdk.Entity
+  commentId: T:Microsoft.Xrm.Sdk.Entity
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  name: Entity
+  nameWithType: Entity
+  fullName: Microsoft.Xrm.Sdk.Entity
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.Create*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.Create
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_OptionSetHelper_Create_System_Int32_
+  name: Create
+  nameWithType: OptionSetHelper.Create
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.Create
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOption*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOption
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_OptionSetHelper_GetOption_Microsoft_Xrm_Sdk_Entity_System_String_
+  name: GetOption
+  nameWithType: OptionSetHelper.GetOption
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOption
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_OptionSetHelper_GetOptions_Microsoft_Xrm_Sdk_IOrganizationService_System_String_System_String_
+  name: GetOptions
+  nameWithType: OptionSetHelper.GetOptions
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.GetOptions
+- uid: Microsoft.Xrm.Sdk.IOrganizationService
+  commentId: T:Microsoft.Xrm.Sdk.IOrganizationService
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  name: IOrganizationService
+  nameWithType: IOrganizationService
+  fullName: Microsoft.Xrm.Sdk.IOrganizationService
+- uid: System.Collections.Generic.IList{System.Collections.Generic.KeyValuePair{System.Int32,System.String}}
+  commentId: T:System.Collections.Generic.IList{System.Collections.Generic.KeyValuePair{System.Int32,System.String}}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IList`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ilist-1
+  name: IList<KeyValuePair<int, string>>
+  nameWithType: IList<KeyValuePair<int, string>>
+  fullName: System.Collections.Generic.IList<System.Collections.Generic.KeyValuePair<int, string>>
+  nameWithType.vb: IList(Of KeyValuePair(Of Integer, String))
+  fullName.vb: System.Collections.Generic.IList(Of System.Collections.Generic.KeyValuePair(Of Integer, String))
+  name.vb: IList(Of KeyValuePair(Of Integer, String))
+  spec.csharp:
+  - uid: System.Collections.Generic.IList`1
+    name: IList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ilist-1
+  - name: <
+  - uid: System.Collections.Generic.KeyValuePair`2
+    name: KeyValuePair
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IList`1
+    name: IList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ilist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Collections.Generic.KeyValuePair`2
+    name: KeyValuePair
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.keyvaluepair-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  - name: )
+- uid: System.Collections.Generic.IList`1
+  commentId: T:System.Collections.Generic.IList`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ilist-1
+  name: IList<T>
+  nameWithType: IList<T>
+  fullName: System.Collections.Generic.IList<T>
+  nameWithType.vb: IList(Of T)
+  fullName.vb: System.Collections.Generic.IList(Of T)
+  name.vb: IList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IList`1
+    name: IList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ilist-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IList`1
+    name: IList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ilist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+shouldSkipMarkup: true

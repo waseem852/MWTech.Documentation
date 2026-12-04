@@ -1,0 +1,258 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.ISecurityEventPublisher
+  commentId: T:MWTech.SecurityMonitoring.ISecurityEventPublisher
+  id: ISecurityEventPublisher
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.ISecurityEventPublisher.PublishAsync(MWTech.SecurityMonitoring.SecurityEvent,System.Threading.CancellationToken)
+  langs:
+  - csharp
+  - vb
+  name: ISecurityEventPublisher
+  nameWithType: ISecurityEventPublisher
+  fullName: MWTech.SecurityMonitoring.ISecurityEventPublisher
+  type: Interface
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Validates and snapshots events for immediate bounded queue admission.
+  example: []
+  syntax:
+    content: public interface ISecurityEventPublisher
+    content.vb: Public Interface ISecurityEventPublisher
+- uid: MWTech.SecurityMonitoring.ISecurityEventPublisher.PublishAsync(MWTech.SecurityMonitoring.SecurityEvent,System.Threading.CancellationToken)
+  commentId: M:MWTech.SecurityMonitoring.ISecurityEventPublisher.PublishAsync(MWTech.SecurityMonitoring.SecurityEvent,System.Threading.CancellationToken)
+  id: PublishAsync(MWTech.SecurityMonitoring.SecurityEvent,System.Threading.CancellationToken)
+  parent: MWTech.SecurityMonitoring.ISecurityEventPublisher
+  langs:
+  - csharp
+  - vb
+  name: PublishAsync(SecurityEvent, CancellationToken)
+  nameWithType: ISecurityEventPublisher.PublishAsync(SecurityEvent, CancellationToken)
+  fullName: MWTech.SecurityMonitoring.ISecurityEventPublisher.PublishAsync(MWTech.SecurityMonitoring.SecurityEvent, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Publishes to matching routes without waiting for transport delivery.
+  example: []
+  syntax:
+    content: ValueTask<PublicationResult> PublishAsync(SecurityEvent securityEvent, CancellationToken cancellationToken = default)
+    parameters:
+    - id: securityEvent
+      type: MWTech.SecurityMonitoring.SecurityEvent
+      description: Caller event; configured application identity is stamped before enabled publication.
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+      description: Cancellation before acceptance; after acceptance it cannot retract queued work.
+    return:
+      type: System.Threading.Tasks.ValueTask{MWTech.SecurityMonitoring.PublicationResult}
+      description: Stable event identity and independent route acceptance, rejection or skipping outcomes.
+    content.vb: Function PublishAsync(securityEvent As SecurityEvent, cancellationToken As CancellationToken = Nothing) As ValueTask(Of PublicationResult)
+  overload: MWTech.SecurityMonitoring.ISecurityEventPublisher.PublishAsync*
+  exceptions:
+  - type: System.ArgumentNullException
+    commentId: T:System.ArgumentNullException
+    description: The event is null.
+  - type: MWTech.SecurityMonitoring.SecurityEventValidationException
+    commentId: T:MWTech.SecurityMonitoring.SecurityEventValidationException
+    description: An enabled publication violates event constraints.
+  - type: System.OperationCanceledException
+    commentId: T:System.OperationCanceledException
+    description: Cancellation is observed before acceptance.
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: System.ArgumentNullException
+  commentId: T:System.ArgumentNullException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.argumentnullexception
+  name: ArgumentNullException
+  nameWithType: ArgumentNullException
+  fullName: System.ArgumentNullException
+- uid: MWTech.SecurityMonitoring.SecurityEventValidationException
+  commentId: T:MWTech.SecurityMonitoring.SecurityEventValidationException
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityEventValidationException.html
+  name: SecurityEventValidationException
+  nameWithType: SecurityEventValidationException
+  fullName: MWTech.SecurityMonitoring.SecurityEventValidationException
+- uid: System.OperationCanceledException
+  commentId: T:System.OperationCanceledException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.operationcanceledexception
+  name: OperationCanceledException
+  nameWithType: OperationCanceledException
+  fullName: System.OperationCanceledException
+- uid: MWTech.SecurityMonitoring.ISecurityEventPublisher.PublishAsync*
+  commentId: Overload:MWTech.SecurityMonitoring.ISecurityEventPublisher.PublishAsync
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ISecurityEventPublisher.html#MWTech_SecurityMonitoring_ISecurityEventPublisher_PublishAsync_MWTech_SecurityMonitoring_SecurityEvent_System_Threading_CancellationToken_
+  name: PublishAsync
+  nameWithType: ISecurityEventPublisher.PublishAsync
+  fullName: MWTech.SecurityMonitoring.ISecurityEventPublisher.PublishAsync
+- uid: MWTech.SecurityMonitoring.SecurityEvent
+  commentId: T:MWTech.SecurityMonitoring.SecurityEvent
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityEvent.html
+  name: SecurityEvent
+  nameWithType: SecurityEvent
+  fullName: MWTech.SecurityMonitoring.SecurityEvent
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading.Tasks.ValueTask{MWTech.SecurityMonitoring.PublicationResult}
+  commentId: T:System.Threading.Tasks.ValueTask{MWTech.SecurityMonitoring.PublicationResult}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.ValueTask`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  name: ValueTask<PublicationResult>
+  nameWithType: ValueTask<PublicationResult>
+  fullName: System.Threading.Tasks.ValueTask<MWTech.SecurityMonitoring.PublicationResult>
+  nameWithType.vb: ValueTask(Of PublicationResult)
+  fullName.vb: System.Threading.Tasks.ValueTask(Of MWTech.SecurityMonitoring.PublicationResult)
+  name.vb: ValueTask(Of PublicationResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: <
+  - uid: MWTech.SecurityMonitoring.PublicationResult
+    name: PublicationResult
+    isExternal: true
+    href: MWTech.SecurityMonitoring.PublicationResult.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.PublicationResult
+    name: PublicationResult
+    isExternal: true
+    href: MWTech.SecurityMonitoring.PublicationResult.html
+  - name: )
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks.ValueTask`1
+  commentId: T:System.Threading.Tasks.ValueTask`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  name: ValueTask<TResult>
+  nameWithType: ValueTask<TResult>
+  fullName: System.Threading.Tasks.ValueTask<TResult>
+  nameWithType.vb: ValueTask(Of TResult)
+  fullName.vb: System.Threading.Tasks.ValueTask(Of TResult)
+  name.vb: ValueTask(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+shouldSkipMarkup: true

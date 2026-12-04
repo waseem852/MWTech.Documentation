@@ -1,0 +1,26 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Blazor.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.Blazor.Helpers.Extensions
+  id: Extensions
+  parent: MWTech.Dotnet.Blazor.Helpers
+  children:
+  - MWTech.Dotnet.Blazor.Helpers.Extensions.JsRuntimeExtensions
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Blazor.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.Blazor.Helpers.Extensions
+  fullName: MWTech.Dotnet.Blazor.Helpers.Extensions
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.Blazor.Helpers
+references:
+- uid: MWTech.Dotnet.Blazor.Helpers.Extensions.JsRuntimeExtensions
+  commentId: T:MWTech.Dotnet.Blazor.Helpers.Extensions.JsRuntimeExtensions
+  isExternal: true
+  href: MWTech.Dotnet.Blazor.Helpers.Extensions.JsRuntimeExtensions.html
+  name: JsRuntimeExtensions
+  nameWithType: JsRuntimeExtensions
+  fullName: MWTech.Dotnet.Blazor.Helpers.Extensions.JsRuntimeExtensions
+shouldSkipMarkup: true

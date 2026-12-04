@@ -1,0 +1,12 @@
+- name: Overview
+  href: index.md
+- name: Usage
+  href: docs/readme.md
+- name: migration-v1.1
+  href: docs/migration-v1.1.md
+- name: release-notes-v1.1
+  href: docs/release-notes-v1.1.md
+- name: License
+  href: license.md
+- name: Third-party notices
+  href: third-party-notices.md

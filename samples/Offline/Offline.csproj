@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><RestorePackagesWithLockFile>true</RestorePackagesWithLockFile></PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MWTech.Dotnet.Common.Helpers" Version="2.0.0" />
+    <PackageReference Include="MWTech.Dotnet.DataImportExport" Version="0.1.0" />
+    <PackageReference Include="MWTech.Dotnet.FileStorage" Version="0.1.0" />
+    <PackageReference Include="MWTech.Dotnet.Idempotency" Version="0.1.0" />
+    <PackageReference Include="MWTech.Dotnet.Dataverse.Helpers" Version="2.0.0" />
+    <PackageReference Include="MWTech.Email" Version="0.1.1" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.15" />
+  </ItemGroup>
+</Project>

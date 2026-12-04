@@ -1,0 +1,1105 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+  commentId: T:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+  id: EntityFrameworkExtensions
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  children:
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.ConfigureEntityFramework``1(Microsoft.AspNetCore.Builder.WebApplicationBuilder,System.Action{Microsoft.EntityFrameworkCore.DbContextOptionsBuilder},Microsoft.Extensions.DependencyInjection.ServiceLifetime,System.Boolean,Microsoft.Extensions.DependencyInjection.ServiceLifetime)
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateAndSeedDatabase``1(Microsoft.AspNetCore.Builder.WebApplication,System.Action{``0},Microsoft.Extensions.Logging.ILogger)
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabase``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger)
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger)
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseIf``1(Microsoft.AspNetCore.Builder.WebApplication,System.Func{Microsoft.Extensions.Hosting.IHostEnvironment,System.Boolean},Microsoft.Extensions.Logging.ILogger)
+  - MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseWithRetry``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger,System.Int32,System.Int32)
+  langs:
+  - csharp
+  - vb
+  name: EntityFrameworkExtensions
+  nameWithType: EntityFrameworkExtensions
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  summary: Context registration and caller-selected application migration conveniences; no business transaction ownership.
+  example: []
+  syntax:
+    content: public static class EntityFrameworkExtensions
+    content.vb: Public Module EntityFrameworkExtensions
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.ConfigureEntityFramework``1(Microsoft.AspNetCore.Builder.WebApplicationBuilder,System.Action{Microsoft.EntityFrameworkCore.DbContextOptionsBuilder},Microsoft.Extensions.DependencyInjection.ServiceLifetime,System.Boolean,Microsoft.Extensions.DependencyInjection.ServiceLifetime)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.ConfigureEntityFramework``1(Microsoft.AspNetCore.Builder.WebApplicationBuilder,System.Action{Microsoft.EntityFrameworkCore.DbContextOptionsBuilder},Microsoft.Extensions.DependencyInjection.ServiceLifetime,System.Boolean,Microsoft.Extensions.DependencyInjection.ServiceLifetime)
+  id: ConfigureEntityFramework``1(Microsoft.AspNetCore.Builder.WebApplicationBuilder,System.Action{Microsoft.EntityFrameworkCore.DbContextOptionsBuilder},Microsoft.Extensions.DependencyInjection.ServiceLifetime,System.Boolean,Microsoft.Extensions.DependencyInjection.ServiceLifetime)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+  langs:
+  - csharp
+  - vb
+  name: ConfigureEntityFramework<T>(WebApplicationBuilder, Action<DbContextOptionsBuilder>, ServiceLifetime, bool, ServiceLifetime)
+  nameWithType: EntityFrameworkExtensions.ConfigureEntityFramework<T>(WebApplicationBuilder, Action<DbContextOptionsBuilder>, ServiceLifetime, bool, ServiceLifetime)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.ConfigureEntityFramework<T>(Microsoft.AspNetCore.Builder.WebApplicationBuilder, System.Action<Microsoft.EntityFrameworkCore.DbContextOptionsBuilder>, Microsoft.Extensions.DependencyInjection.ServiceLifetime, bool, Microsoft.Extensions.DependencyInjection.ServiceLifetime)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  summary: Registers a Scoped or Transient direct context and an optional factory; defaults direct ownership to Scoped.
+  example: []
+  syntax:
+    content: 'public static void ConfigureEntityFramework<T>(this WebApplicationBuilder builder, Action<DbContextOptionsBuilder> optionsAction, ServiceLifetime dbContextLifeTime = ServiceLifetime.Scoped, bool factoryRequired = true, ServiceLifetime factoryLifeTime = ServiceLifetime.Singleton) where T : DbContext'
+    parameters:
+    - id: builder
+      type: Microsoft.AspNetCore.Builder.WebApplicationBuilder
+    - id: optionsAction
+      type: System.Action{Microsoft.EntityFrameworkCore.DbContextOptionsBuilder}
+    - id: dbContextLifeTime
+      type: Microsoft.Extensions.DependencyInjection.ServiceLifetime
+    - id: factoryRequired
+      type: System.Boolean
+    - id: factoryLifeTime
+      type: Microsoft.Extensions.DependencyInjection.ServiceLifetime
+    typeParameters:
+    - id: T
+    content.vb: Public Shared Sub ConfigureEntityFramework(Of T As DbContext)(builder As WebApplicationBuilder, optionsAction As Action(Of DbContextOptionsBuilder), dbContextLifeTime As ServiceLifetime = ServiceLifetime.Scoped, factoryRequired As Boolean = True, factoryLifeTime As ServiceLifetime = ServiceLifetime.Singleton)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.ConfigureEntityFramework*
+  exceptions:
+  - type: System.ArgumentOutOfRangeException
+    commentId: T:System.ArgumentOutOfRangeException
+    description: Direct lifetime is Singleton or either lifetime value is invalid.
+  - type: System.InvalidOperationException
+    commentId: T:System.InvalidOperationException
+    description: The context already has context, typed options, factory or options configuration registration.
+  nameWithType.vb: EntityFrameworkExtensions.ConfigureEntityFramework(Of T)(WebApplicationBuilder, Action(Of DbContextOptionsBuilder), ServiceLifetime, Boolean, ServiceLifetime)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.ConfigureEntityFramework(Of T)(Microsoft.AspNetCore.Builder.WebApplicationBuilder, System.Action(Of Microsoft.EntityFrameworkCore.DbContextOptionsBuilder), Microsoft.Extensions.DependencyInjection.ServiceLifetime, Boolean, Microsoft.Extensions.DependencyInjection.ServiceLifetime)
+  name.vb: ConfigureEntityFramework(Of T)(WebApplicationBuilder, Action(Of DbContextOptionsBuilder), ServiceLifetime, Boolean, ServiceLifetime)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabase``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabase``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger)
+  id: MigrateDatabase``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+  langs:
+  - csharp
+  - vb
+  name: MigrateDatabase<T>(WebApplication, ILogger?)
+  nameWithType: EntityFrameworkExtensions.MigrateDatabase<T>(WebApplication, ILogger?)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabase<T>(Microsoft.AspNetCore.Builder.WebApplication, Microsoft.Extensions.Logging.ILogger?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  summary: Applies migrations using a DI-resolved context; the owning scope handles disposal and migration failures propagate.
+  example: []
+  syntax:
+    content: 'public static WebApplication MigrateDatabase<T>(this WebApplication app, ILogger? logger = null) where T : notnull, DbContext'
+    parameters:
+    - id: app
+      type: Microsoft.AspNetCore.Builder.WebApplication
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger
+    typeParameters:
+    - id: T
+    return:
+      type: Microsoft.AspNetCore.Builder.WebApplication
+    content.vb: Public Shared Function MigrateDatabase(Of T As DbContext)(app As WebApplication, logger As ILogger = Nothing) As WebApplication
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabase*
+  nameWithType.vb: EntityFrameworkExtensions.MigrateDatabase(Of T)(WebApplication, ILogger)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabase(Of T)(Microsoft.AspNetCore.Builder.WebApplication, Microsoft.Extensions.Logging.ILogger)
+  name.vb: MigrateDatabase(Of T)(WebApplication, ILogger)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger)
+  id: MigrateDatabaseAsync``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+  langs:
+  - csharp
+  - vb
+  name: MigrateDatabaseAsync<T>(WebApplication, ILogger?)
+  nameWithType: EntityFrameworkExtensions.MigrateDatabaseAsync<T>(WebApplication, ILogger?)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync<T>(Microsoft.AspNetCore.Builder.WebApplication, Microsoft.Extensions.Logging.ILogger?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  summary: Applies migrations asynchronously; owns the DI scope, forwards cancellation when supplied, and propagates failures.
+  example: []
+  syntax:
+    content: 'public static Task<WebApplication> MigrateDatabaseAsync<T>(this WebApplication app, ILogger? logger = null) where T : notnull, DbContext'
+    parameters:
+    - id: app
+      type: Microsoft.AspNetCore.Builder.WebApplication
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger
+    typeParameters:
+    - id: T
+    return:
+      type: System.Threading.Tasks.Task{Microsoft.AspNetCore.Builder.WebApplication}
+    content.vb: Public Shared Function MigrateDatabaseAsync(Of T As DbContext)(app As WebApplication, logger As ILogger = Nothing) As Task(Of WebApplication)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync*
+  nameWithType.vb: EntityFrameworkExtensions.MigrateDatabaseAsync(Of T)(WebApplication, ILogger)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync(Of T)(Microsoft.AspNetCore.Builder.WebApplication, Microsoft.Extensions.Logging.ILogger)
+  name.vb: MigrateDatabaseAsync(Of T)(WebApplication, ILogger)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  id: MigrateDatabaseAsync``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger,System.Threading.CancellationToken)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+  langs:
+  - csharp
+  - vb
+  name: MigrateDatabaseAsync<T>(WebApplication, ILogger?, CancellationToken)
+  nameWithType: EntityFrameworkExtensions.MigrateDatabaseAsync<T>(WebApplication, ILogger?, CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync<T>(Microsoft.AspNetCore.Builder.WebApplication, Microsoft.Extensions.Logging.ILogger?, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  summary: Applies migrations asynchronously; owns the DI scope, forwards cancellation when supplied, and propagates failures.
+  example: []
+  syntax:
+    content: 'public static Task<WebApplication> MigrateDatabaseAsync<T>(this WebApplication app, ILogger? logger, CancellationToken cancellationToken) where T : notnull, DbContext'
+    parameters:
+    - id: app
+      type: Microsoft.AspNetCore.Builder.WebApplication
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    typeParameters:
+    - id: T
+    return:
+      type: System.Threading.Tasks.Task{Microsoft.AspNetCore.Builder.WebApplication}
+    content.vb: Public Shared Function MigrateDatabaseAsync(Of T As DbContext)(app As WebApplication, logger As ILogger, cancellationToken As CancellationToken) As Task(Of WebApplication)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync*
+  nameWithType.vb: EntityFrameworkExtensions.MigrateDatabaseAsync(Of T)(WebApplication, ILogger, CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync(Of T)(Microsoft.AspNetCore.Builder.WebApplication, Microsoft.Extensions.Logging.ILogger, System.Threading.CancellationToken)
+  name.vb: MigrateDatabaseAsync(Of T)(WebApplication, ILogger, CancellationToken)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseWithRetry``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger,System.Int32,System.Int32)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseWithRetry``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger,System.Int32,System.Int32)
+  id: MigrateDatabaseWithRetry``1(Microsoft.AspNetCore.Builder.WebApplication,Microsoft.Extensions.Logging.ILogger,System.Int32,System.Int32)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+  langs:
+  - csharp
+  - vb
+  name: MigrateDatabaseWithRetry<T>(WebApplication, ILogger?, int, int)
+  nameWithType: EntityFrameworkExtensions.MigrateDatabaseWithRetry<T>(WebApplication, ILogger?, int, int)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseWithRetry<T>(Microsoft.AspNetCore.Builder.WebApplication, Microsoft.Extensions.Logging.ILogger?, int, int)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  summary: Applies migrations with positive total-attempt count and nonnegative blocking delay; retries reuse one DI-resolved context.
+  example: []
+  syntax:
+    content: 'public static WebApplication MigrateDatabaseWithRetry<T>(this WebApplication app, ILogger? logger = null, int maxRetries = 3, int delaySeconds = 5) where T : notnull, DbContext'
+    parameters:
+    - id: app
+      type: Microsoft.AspNetCore.Builder.WebApplication
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger
+    - id: maxRetries
+      type: System.Int32
+    - id: delaySeconds
+      type: System.Int32
+    typeParameters:
+    - id: T
+    return:
+      type: Microsoft.AspNetCore.Builder.WebApplication
+    content.vb: Public Shared Function MigrateDatabaseWithRetry(Of T As DbContext)(app As WebApplication, logger As ILogger = Nothing, maxRetries As Integer = 3, delaySeconds As Integer = 5) As WebApplication
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseWithRetry*
+  nameWithType.vb: EntityFrameworkExtensions.MigrateDatabaseWithRetry(Of T)(WebApplication, ILogger, Integer, Integer)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseWithRetry(Of T)(Microsoft.AspNetCore.Builder.WebApplication, Microsoft.Extensions.Logging.ILogger, Integer, Integer)
+  name.vb: MigrateDatabaseWithRetry(Of T)(WebApplication, ILogger, Integer, Integer)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseIf``1(Microsoft.AspNetCore.Builder.WebApplication,System.Func{Microsoft.Extensions.Hosting.IHostEnvironment,System.Boolean},Microsoft.Extensions.Logging.ILogger)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseIf``1(Microsoft.AspNetCore.Builder.WebApplication,System.Func{Microsoft.Extensions.Hosting.IHostEnvironment,System.Boolean},Microsoft.Extensions.Logging.ILogger)
+  id: MigrateDatabaseIf``1(Microsoft.AspNetCore.Builder.WebApplication,System.Func{Microsoft.Extensions.Hosting.IHostEnvironment,System.Boolean},Microsoft.Extensions.Logging.ILogger)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+  langs:
+  - csharp
+  - vb
+  name: MigrateDatabaseIf<T>(WebApplication, Func<IHostEnvironment, bool>, ILogger?)
+  nameWithType: EntityFrameworkExtensions.MigrateDatabaseIf<T>(WebApplication, Func<IHostEnvironment, bool>, ILogger?)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseIf<T>(Microsoft.AspNetCore.Builder.WebApplication, System.Func<Microsoft.Extensions.Hosting.IHostEnvironment, bool>, Microsoft.Extensions.Logging.ILogger?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  summary: Applies migrations only when the environment predicate permits; failures propagate and the DI scope owns the context.
+  example: []
+  syntax:
+    content: 'public static WebApplication MigrateDatabaseIf<T>(this WebApplication app, Func<IHostEnvironment, bool> condition, ILogger? logger = null) where T : notnull, DbContext'
+    parameters:
+    - id: app
+      type: Microsoft.AspNetCore.Builder.WebApplication
+    - id: condition
+      type: System.Func{Microsoft.Extensions.Hosting.IHostEnvironment,System.Boolean}
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger
+    typeParameters:
+    - id: T
+    return:
+      type: Microsoft.AspNetCore.Builder.WebApplication
+    content.vb: Public Shared Function MigrateDatabaseIf(Of T As DbContext)(app As WebApplication, condition As Func(Of IHostEnvironment, Boolean), logger As ILogger = Nothing) As WebApplication
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseIf*
+  nameWithType.vb: EntityFrameworkExtensions.MigrateDatabaseIf(Of T)(WebApplication, Func(Of IHostEnvironment, Boolean), ILogger)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseIf(Of T)(Microsoft.AspNetCore.Builder.WebApplication, System.Func(Of Microsoft.Extensions.Hosting.IHostEnvironment, Boolean), Microsoft.Extensions.Logging.ILogger)
+  name.vb: MigrateDatabaseIf(Of T)(WebApplication, Func(Of IHostEnvironment, Boolean), ILogger)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateAndSeedDatabase``1(Microsoft.AspNetCore.Builder.WebApplication,System.Action{``0},Microsoft.Extensions.Logging.ILogger)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateAndSeedDatabase``1(Microsoft.AspNetCore.Builder.WebApplication,System.Action{``0},Microsoft.Extensions.Logging.ILogger)
+  id: MigrateAndSeedDatabase``1(Microsoft.AspNetCore.Builder.WebApplication,System.Action{``0},Microsoft.Extensions.Logging.ILogger)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions
+  langs:
+  - csharp
+  - vb
+  name: MigrateAndSeedDatabase<T>(WebApplication, Action<T>, ILogger?)
+  nameWithType: EntityFrameworkExtensions.MigrateAndSeedDatabase<T>(WebApplication, Action<T>, ILogger?)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateAndSeedDatabase<T>(Microsoft.AspNetCore.Builder.WebApplication, System.Action<T>, Microsoft.Extensions.Logging.ILogger?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  summary: Applies migrations then invokes the seed callback; the callback owns saving and idempotency, and failures propagate.
+  example: []
+  syntax:
+    content: 'public static WebApplication MigrateAndSeedDatabase<T>(this WebApplication app, Action<T> seedAction, ILogger? logger = null) where T : notnull, DbContext'
+    parameters:
+    - id: app
+      type: Microsoft.AspNetCore.Builder.WebApplication
+    - id: seedAction
+      type: System.Action{{T}}
+    - id: logger
+      type: Microsoft.Extensions.Logging.ILogger
+    typeParameters:
+    - id: T
+    return:
+      type: Microsoft.AspNetCore.Builder.WebApplication
+    content.vb: Public Shared Function MigrateAndSeedDatabase(Of T As DbContext)(app As WebApplication, seedAction As Action(Of T), logger As ILogger = Nothing) As WebApplication
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateAndSeedDatabase*
+  nameWithType.vb: EntityFrameworkExtensions.MigrateAndSeedDatabase(Of T)(WebApplication, Action(Of T), ILogger)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateAndSeedDatabase(Of T)(Microsoft.AspNetCore.Builder.WebApplication, System.Action(Of T), Microsoft.Extensions.Logging.ILogger)
+  name.vb: MigrateAndSeedDatabase(Of T)(WebApplication, Action(Of T), ILogger)
+references:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.ArgumentOutOfRangeException
+  commentId: T:System.ArgumentOutOfRangeException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception
+  name: ArgumentOutOfRangeException
+  nameWithType: ArgumentOutOfRangeException
+  fullName: System.ArgumentOutOfRangeException
+- uid: System.InvalidOperationException
+  commentId: T:System.InvalidOperationException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.invalidoperationexception
+  name: InvalidOperationException
+  nameWithType: InvalidOperationException
+  fullName: System.InvalidOperationException
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.ConfigureEntityFramework*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.ConfigureEntityFramework
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_EntityFrameworkExtensions_ConfigureEntityFramework__1_Microsoft_AspNetCore_Builder_WebApplicationBuilder_System_Action_Microsoft_EntityFrameworkCore_DbContextOptionsBuilder__Microsoft_Extensions_DependencyInjection_ServiceLifetime_System_Boolean_Microsoft_Extensions_DependencyInjection_ServiceLifetime_
+  name: ConfigureEntityFramework
+  nameWithType: EntityFrameworkExtensions.ConfigureEntityFramework
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.ConfigureEntityFramework
+- uid: Microsoft.AspNetCore.Builder.WebApplicationBuilder
+  commentId: T:Microsoft.AspNetCore.Builder.WebApplicationBuilder
+  parent: Microsoft.AspNetCore.Builder
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.builder.webapplicationbuilder
+  name: WebApplicationBuilder
+  nameWithType: WebApplicationBuilder
+  fullName: Microsoft.AspNetCore.Builder.WebApplicationBuilder
+- uid: System.Action{Microsoft.EntityFrameworkCore.DbContextOptionsBuilder}
+  commentId: T:System.Action{Microsoft.EntityFrameworkCore.DbContextOptionsBuilder}
+  parent: System
+  definition: System.Action`1
+  href: https://learn.microsoft.com/dotnet/api/system.action-1
+  name: Action<DbContextOptionsBuilder>
+  nameWithType: Action<DbContextOptionsBuilder>
+  fullName: System.Action<Microsoft.EntityFrameworkCore.DbContextOptionsBuilder>
+  nameWithType.vb: Action(Of DbContextOptionsBuilder)
+  fullName.vb: System.Action(Of Microsoft.EntityFrameworkCore.DbContextOptionsBuilder)
+  name.vb: Action(Of DbContextOptionsBuilder)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - uid: Microsoft.EntityFrameworkCore.DbContextOptionsBuilder
+    name: DbContextOptionsBuilder
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore.dbcontextoptionsbuilder
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Microsoft.EntityFrameworkCore.DbContextOptionsBuilder
+    name: DbContextOptionsBuilder
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore.dbcontextoptionsbuilder
+  - name: )
+- uid: Microsoft.Extensions.DependencyInjection.ServiceLifetime
+  commentId: T:Microsoft.Extensions.DependencyInjection.ServiceLifetime
+  parent: Microsoft.Extensions.DependencyInjection
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.dependencyinjection.servicelifetime
+  name: ServiceLifetime
+  nameWithType: ServiceLifetime
+  fullName: Microsoft.Extensions.DependencyInjection.ServiceLifetime
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: Microsoft.AspNetCore.Builder
+  commentId: N:Microsoft.AspNetCore.Builder
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.AspNetCore.Builder
+  nameWithType: Microsoft.AspNetCore.Builder
+  fullName: Microsoft.AspNetCore.Builder
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.AspNetCore
+    name: AspNetCore
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore
+  - name: .
+  - uid: Microsoft.AspNetCore.Builder
+    name: Builder
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.builder
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.AspNetCore
+    name: AspNetCore
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore
+  - name: .
+  - uid: Microsoft.AspNetCore.Builder
+    name: Builder
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.builder
+- uid: System.Action`1
+  commentId: T:System.Action`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.action-1
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Microsoft.Extensions.DependencyInjection
+  commentId: N:Microsoft.Extensions.DependencyInjection
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Extensions.DependencyInjection
+  nameWithType: Microsoft.Extensions.DependencyInjection
+  fullName: Microsoft.Extensions.DependencyInjection
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.DependencyInjection
+    name: DependencyInjection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.dependencyinjection
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.DependencyInjection
+    name: DependencyInjection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.dependencyinjection
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabase*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabase
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_EntityFrameworkExtensions_MigrateDatabase__1_Microsoft_AspNetCore_Builder_WebApplication_Microsoft_Extensions_Logging_ILogger_
+  name: MigrateDatabase
+  nameWithType: EntityFrameworkExtensions.MigrateDatabase
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabase
+- uid: Microsoft.AspNetCore.Builder.WebApplication
+  commentId: T:Microsoft.AspNetCore.Builder.WebApplication
+  parent: Microsoft.AspNetCore.Builder
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.builder.webapplication
+  name: WebApplication
+  nameWithType: WebApplication
+  fullName: Microsoft.AspNetCore.Builder.WebApplication
+- uid: Microsoft.Extensions.Logging.ILogger
+  commentId: T:Microsoft.Extensions.Logging.ILogger
+  parent: Microsoft.Extensions.Logging
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging.ilogger
+  name: ILogger
+  nameWithType: ILogger
+  fullName: Microsoft.Extensions.Logging.ILogger
+- uid: Microsoft.Extensions.Logging
+  commentId: N:Microsoft.Extensions.Logging
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Extensions.Logging
+  nameWithType: Microsoft.Extensions.Logging
+  fullName: Microsoft.Extensions.Logging
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.Logging
+    name: Logging
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.Logging
+    name: Logging
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_EntityFrameworkExtensions_MigrateDatabaseAsync__1_Microsoft_AspNetCore_Builder_WebApplication_Microsoft_Extensions_Logging_ILogger_
+  name: MigrateDatabaseAsync
+  nameWithType: EntityFrameworkExtensions.MigrateDatabaseAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseAsync
+- uid: System.Threading.Tasks.Task{Microsoft.AspNetCore.Builder.WebApplication}
+  commentId: T:System.Threading.Tasks.Task{Microsoft.AspNetCore.Builder.WebApplication}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<WebApplication>
+  nameWithType: Task<WebApplication>
+  fullName: System.Threading.Tasks.Task<Microsoft.AspNetCore.Builder.WebApplication>
+  nameWithType.vb: Task(Of WebApplication)
+  fullName.vb: System.Threading.Tasks.Task(Of Microsoft.AspNetCore.Builder.WebApplication)
+  name.vb: Task(Of WebApplication)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: Microsoft.AspNetCore.Builder.WebApplication
+    name: WebApplication
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.builder.webapplication
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Microsoft.AspNetCore.Builder.WebApplication
+    name: WebApplication
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.builder.webapplication
+  - name: )
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseWithRetry*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseWithRetry
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_EntityFrameworkExtensions_MigrateDatabaseWithRetry__1_Microsoft_AspNetCore_Builder_WebApplication_Microsoft_Extensions_Logging_ILogger_System_Int32_System_Int32_
+  name: MigrateDatabaseWithRetry
+  nameWithType: EntityFrameworkExtensions.MigrateDatabaseWithRetry
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseWithRetry
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseIf*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseIf
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_EntityFrameworkExtensions_MigrateDatabaseIf__1_Microsoft_AspNetCore_Builder_WebApplication_System_Func_Microsoft_Extensions_Hosting_IHostEnvironment_System_Boolean__Microsoft_Extensions_Logging_ILogger_
+  name: MigrateDatabaseIf
+  nameWithType: EntityFrameworkExtensions.MigrateDatabaseIf
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateDatabaseIf
+- uid: System.Func{Microsoft.Extensions.Hosting.IHostEnvironment,System.Boolean}
+  commentId: T:System.Func{Microsoft.Extensions.Hosting.IHostEnvironment,System.Boolean}
+  parent: System
+  definition: System.Func`2
+  href: https://learn.microsoft.com/dotnet/api/system.func-2
+  name: Func<IHostEnvironment, bool>
+  nameWithType: Func<IHostEnvironment, bool>
+  fullName: System.Func<Microsoft.Extensions.Hosting.IHostEnvironment, bool>
+  nameWithType.vb: Func(Of IHostEnvironment, Boolean)
+  fullName.vb: System.Func(Of Microsoft.Extensions.Hosting.IHostEnvironment, Boolean)
+  name.vb: Func(Of IHostEnvironment, Boolean)
+  spec.csharp:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - uid: Microsoft.Extensions.Hosting.IHostEnvironment
+    name: IHostEnvironment
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.hosting.ihostenvironment
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  spec.vb:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Microsoft.Extensions.Hosting.IHostEnvironment
+    name: IHostEnvironment
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.hosting.ihostenvironment
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+- uid: System.Func`2
+  commentId: T:System.Func`2
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.func-2
+  name: Func<T, TResult>
+  nameWithType: Func<T, TResult>
+  fullName: System.Func<T, TResult>
+  nameWithType.vb: Func(Of T, TResult)
+  fullName.vb: System.Func(Of T, TResult)
+  name.vb: Func(Of T, TResult)
+  spec.csharp:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateAndSeedDatabase*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateAndSeedDatabase
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.html#MWTech_Dotnet_EntityFramework_Helpers_Extensions_EntityFrameworkExtensions_MigrateAndSeedDatabase__1_Microsoft_AspNetCore_Builder_WebApplication_System_Action___0__Microsoft_Extensions_Logging_ILogger_
+  name: MigrateAndSeedDatabase
+  nameWithType: EntityFrameworkExtensions.MigrateAndSeedDatabase
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Extensions.EntityFrameworkExtensions.MigrateAndSeedDatabase
+- uid: System.Action{{T}}
+  commentId: T:System.Action{``0}
+  parent: System
+  definition: System.Action`1
+  href: https://learn.microsoft.com/dotnet/api/system.action-1
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+shouldSkipMarkup: true

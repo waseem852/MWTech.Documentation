@@ -1,0 +1,167 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.EmailSender.General
+  commentId: N:MWTech.Dotnet.EmailSender.General
+  id: EmailSender.General
+  parent: MWTech.Dotnet
+  children:
+  - MWTech.Dotnet.EmailSender.General.Configs
+  - MWTech.Dotnet.EmailSender.General.EmailSender
+  - MWTech.Dotnet.EmailSender.General.Extensions
+  - MWTech.Dotnet.EmailSender.General.Models
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.EmailSender.General
+  nameWithType: MWTech.Dotnet.EmailSender.General
+  fullName: MWTech.Dotnet.EmailSender.General
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.EmailSender.General
+references:
+- uid: MWTech.Dotnet.EmailSender.General.Configs
+  commentId: N:MWTech.Dotnet.EmailSender.General.Configs
+  isExternal: true
+  name: MWTech.Dotnet.EmailSender.General.Configs
+  nameWithType: MWTech.Dotnet.EmailSender.General.Configs
+  fullName: MWTech.Dotnet.EmailSender.General.Configs
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender
+    name: EmailSender
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender.General
+    name: General
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender.General.Configs
+    name: Configs
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender
+    name: EmailSender
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender.General
+    name: General
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender.General.Configs
+    name: Configs
+    isExternal: true
+- uid: MWTech.Dotnet.EmailSender.General.Extensions
+  commentId: N:MWTech.Dotnet.EmailSender.General.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.EmailSender.General.Extensions
+  nameWithType: MWTech.Dotnet.EmailSender.General.Extensions
+  fullName: MWTech.Dotnet.EmailSender.General.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender
+    name: EmailSender
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender.General
+    name: General
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender.General.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender
+    name: EmailSender
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender.General
+    name: General
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender.General.Extensions
+    name: Extensions
+    isExternal: true
+- uid: MWTech.Dotnet.EmailSender.General.Models
+  commentId: N:MWTech.Dotnet.EmailSender.General.Models
+  isExternal: true
+  name: MWTech.Dotnet.EmailSender.General.Models
+  nameWithType: MWTech.Dotnet.EmailSender.General.Models
+  fullName: MWTech.Dotnet.EmailSender.General.Models
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender
+    name: EmailSender
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender.General
+    name: General
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender.General.Models
+    name: Models
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender
+    name: EmailSender
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender.General
+    name: General
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EmailSender.General.Models
+    name: Models
+    isExternal: true
+- uid: MWTech.Dotnet.EmailSender.General.EmailSender
+  commentId: T:MWTech.Dotnet.EmailSender.General.EmailSender
+  isExternal: true
+  href: MWTech.Dotnet.EmailSender.General.EmailSender.html
+  name: EmailSender
+  nameWithType: EmailSender
+  fullName: MWTech.Dotnet.EmailSender.General.EmailSender
+shouldSkipMarkup: true

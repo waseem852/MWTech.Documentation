@@ -1,0 +1,16 @@
+# Dataverse 2.0 migration
+
+Upgrade deliberately from published1.0.0.15; do not drop this DLL into old applications without rebuilding.
+
+1. Replace ambiguous int/string/Guid/pair/tuple writes with explicit SDK types: plain integer fields use int, choices OptionSetValue, currency Money, lookups EntityReference(target,id). Guid text remains text. Inspect affected callers before promotion; previously miswritten records need authoritative reconciliation, not an automatic rewrite.
+2. Read mapping is strict for present incompatible values. Fix DTO types/attributes; nullable null and absent values differ. Existing nullable GUID Id now works. Null POCO writes still omit fields; clearing uses Entity[attribute]=null.
+3. Async consumers must supply IOrganizationServiceAsync2 and cancellation; synchronous-only integrations use sync members. Wrapper retries and public RetryHelper are removed. Never replay an uncertain write just because the new wrapper returns its error sooner. SDK native retries remain separately configured/owned.
+4. Construct/register concrete ServiceClient for explicit disposal. DataverseService borrows it. Retain connection secret custody in application configuration; do not log connection/provider exception detail.
+5. CacheHelper static/global calls become scoped instance calls. Bound count1024/positive TTL; own organization/user/locale isolation and metadata invalidation.
+6. Rename linked alias Select(attribute,alias) to SelectAliased(attribute,alias). Two-string Select now selects two columns. Aggregate/group aliases are generated if omitted; verify downstream alias DTO names.
+7. Paging starts from page1 in a private query copy, requires explicit stable order and rejects TopCount/top. Specify actual unique ordering and elastic count≤500. Use maxRecords for result budgets; simple paging beyond50,000 throws rather than truncating silently.
+8. ChildEntity(alias,primaryKey) requires actual child key projection. Unannotated lists are ignored; missing parent/child IDs reject. Request explicit columns or AttributeLogicalName on Id; QueryHelper no longer guesses table-name+id.
+9. netstandard2.1 is removed: SDK1.2.27 offers net10/net8/.NET Framework assets, not a compatible netstandard implementation. The retained net8 consumer tests qualify that target locally; .NET Framework plugin support was never supplied by netstandard2.1. Move server plugins to a separately supported native SDK project.
+10. DataverseWebApiClient enforces HTTPS/path-safe URLs and entity sets, supports cancellation and case-insensitive DTO reads. Caller disposes/checks raw responses and owns HTTP auth/redirect/payload policies. Sample is offline/synthetic; integrate with an authenticated authorized host before real deployment.
+
+Forward path: compile migrated callers, run deterministic/package-only tests, review actual SDK request shapes, then separately authorize organization qualification with nonproduction records. Keep old package/binaries for investigation; rollback must not reinstate unsafe replay or blindly reconcile persisted wrong values. No persisted format/schema migration or live record repair is performed. Mixed versions can coexist in separate processes; do not share global cache state or duplicate ambiguous writes across them.

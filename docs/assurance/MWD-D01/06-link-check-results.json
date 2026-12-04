@@ -1,0 +1,20 @@
+{
+  "scope": "Local DocFX artifact and anonymous NuGet/approved-branding HTTP checks",
+  "deployedPagesChecked": false,
+  "passed": true,
+  "negativeFixtures": [
+    "broken-link",
+    "private-path",
+    "wrong-version",
+    "project-base-path",
+    "valid-fragment",
+    "prior-documentation-reuse"
+  ],
+  "sourceFiles": 546,
+  "htmlPages": 379,
+  "localReferencesChecked": 4642,
+  "anonymousExternalLinksChecked": 48,
+  "approvedBrandingImagesDecoded": 14,
+  "providerOperationUrlsSyntaxOnly": 3,
+  "failureCount": 0
+}

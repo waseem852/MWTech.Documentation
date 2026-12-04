@@ -1,0 +1,6 @@
+_site/
+.cache/
+artifacts/
+**/bin/
+**/obj/
+!samples/**/packages.lock.json

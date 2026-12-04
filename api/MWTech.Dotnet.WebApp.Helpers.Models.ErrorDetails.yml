@@ -1,0 +1,463 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails
+  id: ErrorDetails
+  parent: MWTech.Dotnet.WebApp.Helpers.Models
+  children:
+  - MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.#ctor
+  - MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.Message
+  - MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.StatusCode
+  - MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.ToString
+  langs:
+  - csharp
+  - vb
+  name: ErrorDetails
+  nameWithType: ErrorDetails
+  fullName: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Models
+  summary: Legacy JSON error payload with preserved property names.
+  example: []
+  syntax:
+    content: public class ErrorDetails
+    content.vb: Public Class ErrorDetails
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.ToString
+  commentId: M:MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.ToString
+  id: ToString
+  parent: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: ErrorDetails.ToString()
+  fullName: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.ToString()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Models
+  summary: Serializes the legacy property names using the established JSON representation.
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.ToString*
+- uid: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.#ctor
+  commentId: M:MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.#ctor
+  id: '#ctor'
+  parent: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails
+  langs:
+  - csharp
+  - vb
+  name: ErrorDetails()
+  nameWithType: ErrorDetails.ErrorDetails()
+  fullName: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.ErrorDetails()
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Models
+  syntax:
+    content: public ErrorDetails()
+    content.vb: Public Sub New()
+  overload: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.#ctor*
+  nameWithType.vb: ErrorDetails.New()
+  fullName.vb: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.New()
+  name.vb: New()
+- uid: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.StatusCode
+  commentId: P:MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.StatusCode
+  id: StatusCode
+  parent: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails
+  langs:
+  - csharp
+  - vb
+  name: StatusCode
+  nameWithType: ErrorDetails.StatusCode
+  fullName: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.StatusCode
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Models
+  summary: HTTP status reported by the legacy error response.
+  example: []
+  syntax:
+    content: public int StatusCode { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property StatusCode As Integer
+  overload: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.StatusCode*
+- uid: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.Message
+  commentId: P:MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.Message
+  id: Message
+  parent: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails
+  langs:
+  - csharp
+  - vb
+  name: Message
+  nameWithType: ErrorDetails.Message
+  fullName: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.Message
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+  namespace: MWTech.Dotnet.WebApp.Helpers.Models
+  summary: Generic client-safe message; callers must not include secrets or exception details.
+  example: []
+  syntax:
+    content: public string? Message { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Message As String
+  overload: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.Message*
+references:
+- uid: MWTech.Dotnet.WebApp.Helpers.Models
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Models
+  isExternal: true
+  name: MWTech.Dotnet.WebApp.Helpers.Models
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Models
+  fullName: MWTech.Dotnet.WebApp.Helpers.Models
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Models
+    name: Models
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Models
+    name: Models
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.ToString*
+  commentId: Overload:MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.ToString
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.html#MWTech_Dotnet_WebApp_Helpers_Models_ErrorDetails_ToString
+  name: ToString
+  nameWithType: ErrorDetails.ToString
+  fullName: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.ToString
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.#ctor*
+  commentId: Overload:MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.html#MWTech_Dotnet_WebApp_Helpers_Models_ErrorDetails__ctor
+  name: ErrorDetails
+  nameWithType: ErrorDetails.ErrorDetails
+  fullName: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.ErrorDetails
+  nameWithType.vb: ErrorDetails.New
+  fullName.vb: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.New
+  name.vb: New
+- uid: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.StatusCode*
+  commentId: Overload:MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.StatusCode
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.html#MWTech_Dotnet_WebApp_Helpers_Models_ErrorDetails_StatusCode
+  name: StatusCode
+  nameWithType: ErrorDetails.StatusCode
+  fullName: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.StatusCode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.Message*
+  commentId: Overload:MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.Message
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.html#MWTech_Dotnet_WebApp_Helpers_Models_ErrorDetails_Message
+  name: Message
+  nameWithType: ErrorDetails.Message
+  fullName: MWTech.Dotnet.WebApp.Helpers.Models.ErrorDetails.Message
+shouldSkipMarkup: true

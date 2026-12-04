@@ -1,0 +1,1102 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  id: QueryHelper
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  children:
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddFilter(Microsoft.Xrm.Sdk.Query.QueryExpression,Microsoft.Xrm.Sdk.Query.FilterExpression)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddLink(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String,System.String,System.String,Microsoft.Xrm.Sdk.Query.JoinOperator)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.Eq(System.String,System.Object)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.In(System.String,System.Object[])
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.New(System.String,System.Boolean)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.OrderBy(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String,Microsoft.Xrm.Sdk.Query.OrderType)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithBinaryFields(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String[])
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumns(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String[])
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.LinkEntity)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.LinkEntity,System.String[])
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String[])
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithEntityImage(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  langs:
+  - csharp
+  - vb
+  name: QueryHelper
+  nameWithType: QueryHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Simplified helper for building common QueryExpression objects.
+  example: []
+  syntax:
+    content: public static class QueryHelper
+    content.vb: Public Module QueryHelper
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.New(System.String,System.Boolean)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.New(System.String,System.Boolean)
+  id: New(System.String,System.Boolean)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  langs:
+  - csharp
+  - vb
+  name: New(string, bool)
+  nameWithType: QueryHelper.New(string, bool)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.New(string, bool)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Creates a query with no selected columns by default; all-column retrieval requires explicit opt-in.
+  example: []
+  syntax:
+    content: public static QueryExpression New(string entityName, bool allColumns = false)
+    parameters:
+    - id: entityName
+      type: System.String
+    - id: allColumns
+      type: System.Boolean
+    return:
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    content.vb: Public Shared Function [New](entityName As String, allColumns As Boolean = False) As QueryExpression
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.New*
+  nameWithType.vb: QueryHelper.New(String, Boolean)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.New(String, Boolean)
+  name.vb: New(String, Boolean)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumns(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String[])
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumns(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String[])
+  id: WithColumns(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String[])
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  langs:
+  - csharp
+  - vb
+  name: WithColumns(QueryExpression, params string[])
+  nameWithType: QueryHelper.WithColumns(QueryExpression, params string[])
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumns(Microsoft.Xrm.Sdk.Query.QueryExpression, params string[])
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Replaces selected columns when a nonempty list is supplied and returns the same query.
+  example: []
+  syntax:
+    content: public static QueryExpression WithColumns(this QueryExpression query, params string[] columns)
+    parameters:
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    - id: columns
+      type: System.String[]
+    return:
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    content.vb: Public Shared Function WithColumns(query As QueryExpression, ParamArray columns As String()) As QueryExpression
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumns*
+  nameWithType.vb: QueryHelper.WithColumns(QueryExpression, ParamArray String())
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumns(Microsoft.Xrm.Sdk.Query.QueryExpression, ParamArray String())
+  name.vb: WithColumns(QueryExpression, ParamArray String())
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithEntityImage(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithEntityImage(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  id: WithEntityImage(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  langs:
+  - csharp
+  - vb
+  name: WithEntityImage(QueryExpression)
+  nameWithType: QueryHelper.WithEntityImage(QueryExpression)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithEntityImage(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: >-
+    Adds the special image attribute (`entityimage`) to the column set.  Note
+
+    that `ColumnSet(true)`/`allColumns` does *not* automatically include
+
+    blob fields, so if you need the binary image you must request it
+
+    explicitly.
+  example: []
+  syntax:
+    content: public static QueryExpression WithEntityImage(this QueryExpression query)
+    parameters:
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    return:
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    content.vb: Public Shared Function WithEntityImage(query As QueryExpression) As QueryExpression
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithEntityImage*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithBinaryFields(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String[])
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithBinaryFields(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String[])
+  id: WithBinaryFields(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String[])
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  langs:
+  - csharp
+  - vb
+  name: WithBinaryFields(QueryExpression, params string[])
+  nameWithType: QueryHelper.WithBinaryFields(QueryExpression, params string[])
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithBinaryFields(Microsoft.Xrm.Sdk.Query.QueryExpression, params string[])
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: >-
+    Adds one or more binary/blob columns to the column set.  Large fields such
+
+    as images, files, or other blobs are excluded from a default select even
+
+    when <code>allColumns</code> is true, so you must request them explicitly.
+  example: []
+  syntax:
+    content: public static QueryExpression WithBinaryFields(this QueryExpression query, params string[] names)
+    parameters:
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    - id: names
+      type: System.String[]
+    return:
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    content.vb: Public Shared Function WithBinaryFields(query As QueryExpression, ParamArray names As String()) As QueryExpression
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithBinaryFields*
+  nameWithType.vb: QueryHelper.WithBinaryFields(QueryExpression, ParamArray String())
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithBinaryFields(Microsoft.Xrm.Sdk.Query.QueryExpression, ParamArray String())
+  name.vb: WithBinaryFields(QueryExpression, ParamArray String())
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  id: WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  langs:
+  - csharp
+  - vb
+  name: WithColumnsFrom<T>(QueryExpression)
+  nameWithType: QueryHelper.WithColumnsFrom<T>(QueryExpression)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom<T>(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: >-
+    Adds columns based on the public properties of the specified POCO type.
+
+    The logical name of each property is taken from
+
+    <xref href="Microsoft.Xrm.Sdk.AttributeLogicalNameAttribute" data-throw-if-not-resolved="false"></xref> if present; otherwise the
+
+    CLR name is lowercased.  Properties that do not have a simple attribute
+
+    name (e.g. complex types) are ignored.
+  example: []
+  syntax:
+    content: 'public static QueryExpression WithColumnsFrom<T>(this QueryExpression query) where T : class'
+    parameters:
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    typeParameters:
+    - id: T
+    return:
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    content.vb: Public Shared Function WithColumnsFrom(Of T As Class)(query As QueryExpression) As QueryExpression
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom*
+  nameWithType.vb: QueryHelper.WithColumnsFrom(Of T)(QueryExpression)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom(Of T)(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  name.vb: WithColumnsFrom(Of T)(QueryExpression)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String[])
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String[])
+  id: WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String[])
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  langs:
+  - csharp
+  - vb
+  name: WithColumnsFrom<T>(QueryExpression, params string[]?)
+  nameWithType: QueryHelper.WithColumnsFrom<T>(QueryExpression, params string[]?)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom<T>(Microsoft.Xrm.Sdk.Query.QueryExpression, params string[]?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: >-
+    Same as <xref href="MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom%60%601(Microsoft.Xrm.Sdk.Query.QueryExpression)" data-throw-if-not-resolved="false"></xref>, but allows you to
+
+    supply additional column names that will be appended to the list.  Useful
+
+    when the POCO does not include every field you wish to retrieve.
+  example: []
+  syntax:
+    content: 'public static QueryExpression WithColumnsFrom<T>(this QueryExpression query, params string[]? extra) where T : class'
+    parameters:
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    - id: extra
+      type: System.String[]
+    typeParameters:
+    - id: T
+    return:
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    content.vb: Public Shared Function WithColumnsFrom(Of T As Class)(query As QueryExpression, ParamArray extra As String()) As QueryExpression
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom*
+  nameWithType.vb: QueryHelper.WithColumnsFrom(Of T)(QueryExpression, ParamArray String())
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom(Of T)(Microsoft.Xrm.Sdk.Query.QueryExpression, ParamArray String())
+  name.vb: WithColumnsFrom(Of T)(QueryExpression, ParamArray String())
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddFilter(Microsoft.Xrm.Sdk.Query.QueryExpression,Microsoft.Xrm.Sdk.Query.FilterExpression)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddFilter(Microsoft.Xrm.Sdk.Query.QueryExpression,Microsoft.Xrm.Sdk.Query.FilterExpression)
+  id: AddFilter(Microsoft.Xrm.Sdk.Query.QueryExpression,Microsoft.Xrm.Sdk.Query.FilterExpression)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  langs:
+  - csharp
+  - vb
+  name: AddFilter(QueryExpression, FilterExpression)
+  nameWithType: QueryHelper.AddFilter(QueryExpression, FilterExpression)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddFilter(Microsoft.Xrm.Sdk.Query.QueryExpression, Microsoft.Xrm.Sdk.Query.FilterExpression)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Appends the supplied filter to the existing query and returns the same query.
+  example: []
+  syntax:
+    content: public static QueryExpression AddFilter(this QueryExpression query, FilterExpression filter)
+    parameters:
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    - id: filter
+      type: Microsoft.Xrm.Sdk.Query.FilterExpression
+    return:
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    content.vb: Public Shared Function AddFilter(query As QueryExpression, filter As FilterExpression) As QueryExpression
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddFilter*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.OrderBy(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String,Microsoft.Xrm.Sdk.Query.OrderType)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.OrderBy(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String,Microsoft.Xrm.Sdk.Query.OrderType)
+  id: OrderBy(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String,Microsoft.Xrm.Sdk.Query.OrderType)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  langs:
+  - csharp
+  - vb
+  name: OrderBy(QueryExpression, string, OrderType)
+  nameWithType: QueryHelper.OrderBy(QueryExpression, string, OrderType)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.OrderBy(Microsoft.Xrm.Sdk.Query.QueryExpression, string, Microsoft.Xrm.Sdk.Query.OrderType)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Appends a native order to the existing query; callers own deterministic paging order.
+  example: []
+  syntax:
+    content: public static QueryExpression OrderBy(this QueryExpression query, string attribute, OrderType orderType = OrderType.Ascending)
+    parameters:
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    - id: attribute
+      type: System.String
+    - id: orderType
+      type: Microsoft.Xrm.Sdk.Query.OrderType
+    return:
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    content.vb: Public Shared Function OrderBy(query As QueryExpression, attribute As String, orderType As OrderType = OrderType.Ascending) As QueryExpression
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.OrderBy*
+  nameWithType.vb: QueryHelper.OrderBy(QueryExpression, String, OrderType)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.OrderBy(Microsoft.Xrm.Sdk.Query.QueryExpression, String, Microsoft.Xrm.Sdk.Query.OrderType)
+  name.vb: OrderBy(QueryExpression, String, OrderType)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddLink(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String,System.String,System.String,Microsoft.Xrm.Sdk.Query.JoinOperator)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddLink(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String,System.String,System.String,Microsoft.Xrm.Sdk.Query.JoinOperator)
+  id: AddLink(Microsoft.Xrm.Sdk.Query.QueryExpression,System.String,System.String,System.String,Microsoft.Xrm.Sdk.Query.JoinOperator)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  langs:
+  - csharp
+  - vb
+  name: AddLink(QueryExpression, string, string, string, JoinOperator)
+  nameWithType: QueryHelper.AddLink(QueryExpression, string, string, string, JoinOperator)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddLink(Microsoft.Xrm.Sdk.Query.QueryExpression, string, string, string, Microsoft.Xrm.Sdk.Query.JoinOperator)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: >-
+    Adds a <xref href="Microsoft.Xrm.Sdk.Query.LinkEntity" data-throw-if-not-resolved="false"></xref> to the query and returns it so the caller
+
+    can further configure filters or columns.  Useful for both 1:N and N:N
+
+    joins.
+  example: []
+  syntax:
+    content: public static LinkEntity AddLink(this QueryExpression query, string toEntityName, string fromAttribute, string toAttribute, JoinOperator joinOperator = JoinOperator.Inner)
+    parameters:
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    - id: toEntityName
+      type: System.String
+    - id: fromAttribute
+      type: System.String
+    - id: toAttribute
+      type: System.String
+    - id: joinOperator
+      type: Microsoft.Xrm.Sdk.Query.JoinOperator
+    return:
+      type: Microsoft.Xrm.Sdk.Query.LinkEntity
+    content.vb: Public Shared Function AddLink(query As QueryExpression, toEntityName As String, fromAttribute As String, toAttribute As String, joinOperator As JoinOperator = JoinOperator.Inner) As LinkEntity
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddLink*
+  nameWithType.vb: QueryHelper.AddLink(QueryExpression, String, String, String, JoinOperator)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddLink(Microsoft.Xrm.Sdk.Query.QueryExpression, String, String, String, Microsoft.Xrm.Sdk.Query.JoinOperator)
+  name.vb: AddLink(QueryExpression, String, String, String, JoinOperator)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.LinkEntity)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.LinkEntity)
+  id: WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.LinkEntity)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  langs:
+  - csharp
+  - vb
+  name: WithColumnsFrom<T>(LinkEntity)
+  nameWithType: QueryHelper.WithColumnsFrom<T>(LinkEntity)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom<T>(Microsoft.Xrm.Sdk.Query.LinkEntity)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: >-
+    Automatically populates the <xref href="Microsoft.Xrm.Sdk.Query.LinkEntity.Columns" data-throw-if-not-resolved="false"></xref> collection based
+
+    on the public properties of <code class="typeparamref">T</code>.  Behaves like the
+
+    <code>WithColumnsFrom</code> method on <xref href="Microsoft.Xrm.Sdk.Query.QueryExpression" data-throw-if-not-resolved="false"></xref> but acts on
+
+    links.
+  example: []
+  syntax:
+    content: 'public static LinkEntity WithColumnsFrom<T>(this LinkEntity link) where T : class'
+    parameters:
+    - id: link
+      type: Microsoft.Xrm.Sdk.Query.LinkEntity
+    typeParameters:
+    - id: T
+    return:
+      type: Microsoft.Xrm.Sdk.Query.LinkEntity
+    content.vb: Public Shared Function WithColumnsFrom(Of T As Class)(link As LinkEntity) As LinkEntity
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom*
+  nameWithType.vb: QueryHelper.WithColumnsFrom(Of T)(LinkEntity)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom(Of T)(Microsoft.Xrm.Sdk.Query.LinkEntity)
+  name.vb: WithColumnsFrom(Of T)(LinkEntity)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.LinkEntity,System.String[])
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.LinkEntity,System.String[])
+  id: WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.LinkEntity,System.String[])
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  langs:
+  - csharp
+  - vb
+  name: WithColumnsFrom<T>(LinkEntity, params string[]?)
+  nameWithType: QueryHelper.WithColumnsFrom<T>(LinkEntity, params string[]?)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom<T>(Microsoft.Xrm.Sdk.Query.LinkEntity, params string[]?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: >-
+    Like <xref href="MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom%60%601(Microsoft.Xrm.Sdk.Query.LinkEntity)" data-throw-if-not-resolved="false"></xref> but allows extra columns
+
+    to be specified manually as well.
+  example: []
+  syntax:
+    content: 'public static LinkEntity WithColumnsFrom<T>(this LinkEntity link, params string[]? extra) where T : class'
+    parameters:
+    - id: link
+      type: Microsoft.Xrm.Sdk.Query.LinkEntity
+    - id: extra
+      type: System.String[]
+    typeParameters:
+    - id: T
+    return:
+      type: Microsoft.Xrm.Sdk.Query.LinkEntity
+    content.vb: Public Shared Function WithColumnsFrom(Of T As Class)(link As LinkEntity, ParamArray extra As String()) As LinkEntity
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom*
+  nameWithType.vb: QueryHelper.WithColumnsFrom(Of T)(LinkEntity, ParamArray String())
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom(Of T)(Microsoft.Xrm.Sdk.Query.LinkEntity, ParamArray String())
+  name.vb: WithColumnsFrom(Of T)(LinkEntity, ParamArray String())
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.Eq(System.String,System.Object)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.Eq(System.String,System.Object)
+  id: Eq(System.String,System.Object)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  langs:
+  - csharp
+  - vb
+  name: Eq(string, object)
+  nameWithType: QueryHelper.Eq(string, object)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.Eq(string, object)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Creates a native equality condition without converting the supplied attribute value.
+  example: []
+  syntax:
+    content: public static ConditionExpression Eq(string attr, object val)
+    parameters:
+    - id: attr
+      type: System.String
+    - id: val
+      type: System.Object
+    return:
+      type: Microsoft.Xrm.Sdk.Query.ConditionExpression
+    content.vb: Public Shared Function Eq(attr As String, val As Object) As ConditionExpression
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.Eq*
+  nameWithType.vb: QueryHelper.Eq(String, Object)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.Eq(String, Object)
+  name.vb: Eq(String, Object)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.In(System.String,System.Object[])
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.In(System.String,System.Object[])
+  id: In(System.String,System.Object[])
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  langs:
+  - csharp
+  - vb
+  name: In(string, params object[])
+  nameWithType: QueryHelper.In(string, params object[])
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.In(string, params object[])
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Creates a native IN condition without converting the supplied values.
+  example: []
+  syntax:
+    content: public static ConditionExpression In(string attr, params object[] vals)
+    parameters:
+    - id: attr
+      type: System.String
+    - id: vals
+      type: System.Object[]
+    return:
+      type: Microsoft.Xrm.Sdk.Query.ConditionExpression
+    content.vb: Public Shared Function [In](attr As String, ParamArray vals As Object()) As ConditionExpression
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.In*
+  nameWithType.vb: QueryHelper.In(String, ParamArray Object())
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.In(String, ParamArray Object())
+  name.vb: In(String, ParamArray Object())
+references:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Helpers
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.New*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.New
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_New_System_String_System_Boolean_
+  name: New
+  nameWithType: QueryHelper.New
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: Microsoft.Xrm.Sdk.Query.QueryExpression
+  commentId: T:Microsoft.Xrm.Sdk.Query.QueryExpression
+  parent: Microsoft.Xrm.Sdk.Query
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.queryexpression
+  name: QueryExpression
+  nameWithType: QueryExpression
+  fullName: Microsoft.Xrm.Sdk.Query.QueryExpression
+- uid: Microsoft.Xrm.Sdk.Query
+  commentId: N:Microsoft.Xrm.Sdk.Query
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Xrm.Sdk.Query
+  nameWithType: Microsoft.Xrm.Sdk.Query
+  fullName: Microsoft.Xrm.Sdk.Query
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+  - name: .
+  - uid: Microsoft.Xrm.Sdk.Query
+    name: Query
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+  - name: .
+  - uid: Microsoft.Xrm.Sdk.Query
+    name: Query
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumns*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumns
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_WithColumns_Microsoft_Xrm_Sdk_Query_QueryExpression_System_String___
+  name: WithColumns
+  nameWithType: QueryHelper.WithColumns
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumns
+- uid: System.String[]
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string[]
+  nameWithType: string[]
+  fullName: string[]
+  nameWithType.vb: String()
+  fullName.vb: String()
+  name.vb: String()
+  spec.csharp:
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithEntityImage*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithEntityImage
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_WithEntityImage_Microsoft_Xrm_Sdk_Query_QueryExpression_
+  name: WithEntityImage
+  nameWithType: QueryHelper.WithEntityImage
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithEntityImage
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithBinaryFields*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithBinaryFields
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_WithBinaryFields_Microsoft_Xrm_Sdk_Query_QueryExpression_System_String___
+  name: WithBinaryFields
+  nameWithType: QueryHelper.WithBinaryFields
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithBinaryFields
+- uid: Microsoft.Xrm.Sdk.AttributeLogicalNameAttribute
+  commentId: T:Microsoft.Xrm.Sdk.AttributeLogicalNameAttribute
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.attributelogicalnameattribute
+  name: AttributeLogicalNameAttribute
+  nameWithType: AttributeLogicalNameAttribute
+  fullName: Microsoft.Xrm.Sdk.AttributeLogicalNameAttribute
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_WithColumnsFrom__1_Microsoft_Xrm_Sdk_Query_QueryExpression_
+  name: WithColumnsFrom
+  nameWithType: QueryHelper.WithColumnsFrom
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_WithColumnsFrom__1_Microsoft_Xrm_Sdk_Query_QueryExpression_
+  name: WithColumnsFrom<T>(QueryExpression)
+  nameWithType: QueryHelper.WithColumnsFrom<T>(QueryExpression)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom<T>(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  nameWithType.vb: QueryHelper.WithColumnsFrom(Of T)(QueryExpression)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom(Of T)(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  name.vb: WithColumnsFrom(Of T)(QueryExpression)
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.QueryExpression)
+    name: WithColumnsFrom
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_WithColumnsFrom__1_Microsoft_Xrm_Sdk_Query_QueryExpression_
+  - name: <
+  - name: T
+  - name: '>'
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.Query.QueryExpression
+    name: QueryExpression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.queryexpression
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.QueryExpression)
+    name: WithColumnsFrom
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_WithColumnsFrom__1_Microsoft_Xrm_Sdk_Query_QueryExpression_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.Query.QueryExpression
+    name: QueryExpression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.queryexpression
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddFilter*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddFilter
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_AddFilter_Microsoft_Xrm_Sdk_Query_QueryExpression_Microsoft_Xrm_Sdk_Query_FilterExpression_
+  name: AddFilter
+  nameWithType: QueryHelper.AddFilter
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddFilter
+- uid: Microsoft.Xrm.Sdk.Query.FilterExpression
+  commentId: T:Microsoft.Xrm.Sdk.Query.FilterExpression
+  parent: Microsoft.Xrm.Sdk.Query
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.filterexpression
+  name: FilterExpression
+  nameWithType: FilterExpression
+  fullName: Microsoft.Xrm.Sdk.Query.FilterExpression
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.OrderBy*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.OrderBy
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_OrderBy_Microsoft_Xrm_Sdk_Query_QueryExpression_System_String_Microsoft_Xrm_Sdk_Query_OrderType_
+  name: OrderBy
+  nameWithType: QueryHelper.OrderBy
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.OrderBy
+- uid: Microsoft.Xrm.Sdk.Query.OrderType
+  commentId: T:Microsoft.Xrm.Sdk.Query.OrderType
+  parent: Microsoft.Xrm.Sdk.Query
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.ordertype
+  name: OrderType
+  nameWithType: OrderType
+  fullName: Microsoft.Xrm.Sdk.Query.OrderType
+- uid: Microsoft.Xrm.Sdk.Query.LinkEntity
+  commentId: T:Microsoft.Xrm.Sdk.Query.LinkEntity
+  parent: Microsoft.Xrm.Sdk.Query
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.linkentity
+  name: LinkEntity
+  nameWithType: LinkEntity
+  fullName: Microsoft.Xrm.Sdk.Query.LinkEntity
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddLink*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddLink
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_AddLink_Microsoft_Xrm_Sdk_Query_QueryExpression_System_String_System_String_System_String_Microsoft_Xrm_Sdk_Query_JoinOperator_
+  name: AddLink
+  nameWithType: QueryHelper.AddLink
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.AddLink
+- uid: Microsoft.Xrm.Sdk.Query.JoinOperator
+  commentId: T:Microsoft.Xrm.Sdk.Query.JoinOperator
+  parent: Microsoft.Xrm.Sdk.Query
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.joinoperator
+  name: JoinOperator
+  nameWithType: JoinOperator
+  fullName: Microsoft.Xrm.Sdk.Query.JoinOperator
+- uid: Microsoft.Xrm.Sdk.Query.LinkEntity.Columns
+  commentId: P:Microsoft.Xrm.Sdk.Query.LinkEntity.Columns
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.linkentity.columns
+  name: Columns
+  nameWithType: LinkEntity.Columns
+  fullName: Microsoft.Xrm.Sdk.Query.LinkEntity.Columns
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.LinkEntity)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.LinkEntity)
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_WithColumnsFrom__1_Microsoft_Xrm_Sdk_Query_LinkEntity_
+  name: WithColumnsFrom<T>(LinkEntity)
+  nameWithType: QueryHelper.WithColumnsFrom<T>(LinkEntity)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom<T>(Microsoft.Xrm.Sdk.Query.LinkEntity)
+  nameWithType.vb: QueryHelper.WithColumnsFrom(Of T)(LinkEntity)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom(Of T)(Microsoft.Xrm.Sdk.Query.LinkEntity)
+  name.vb: WithColumnsFrom(Of T)(LinkEntity)
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.LinkEntity)
+    name: WithColumnsFrom
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_WithColumnsFrom__1_Microsoft_Xrm_Sdk_Query_LinkEntity_
+  - name: <
+  - name: T
+  - name: '>'
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.Query.LinkEntity
+    name: LinkEntity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.linkentity
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.WithColumnsFrom``1(Microsoft.Xrm.Sdk.Query.LinkEntity)
+    name: WithColumnsFrom
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_WithColumnsFrom__1_Microsoft_Xrm_Sdk_Query_LinkEntity_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.Query.LinkEntity
+    name: LinkEntity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.linkentity
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.Eq*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.Eq
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_Eq_System_String_System_Object_
+  name: Eq
+  nameWithType: QueryHelper.Eq
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.Eq
+- uid: Microsoft.Xrm.Sdk.Query.ConditionExpression
+  commentId: T:Microsoft.Xrm.Sdk.Query.ConditionExpression
+  parent: Microsoft.Xrm.Sdk.Query
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.conditionexpression
+  name: ConditionExpression
+  nameWithType: ConditionExpression
+  fullName: Microsoft.Xrm.Sdk.Query.ConditionExpression
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.In*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.In
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_QueryHelper_In_System_String_System_Object___
+  name: In
+  nameWithType: QueryHelper.In
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.In
+- uid: System.Object[]
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object[]
+  nameWithType: object[]
+  fullName: object[]
+  nameWithType.vb: Object()
+  fullName.vb: Object()
+  name.vb: Object()
+  spec.csharp:
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: (
+  - name: )
+shouldSkipMarkup: true

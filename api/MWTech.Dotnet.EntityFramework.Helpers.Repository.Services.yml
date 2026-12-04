@@ -1,0 +1,88 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  commentId: N:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  id: Services
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository
+  children:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  nameWithType: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+references:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  commentId: T:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository-2.html
+  name: BorrowedContextRepository<TEntity, T>
+  nameWithType: BorrowedContextRepository<TEntity, T>
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T)
+  name.vb: BorrowedContextRepository(Of TEntity, T)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+    name: BorrowedContextRepository
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository-2.html
+  - name: <
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+    name: BorrowedContextRepository
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository-2.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  commentId: T:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html
+  name: Repository<TEntity, T>
+  nameWithType: Repository<TEntity, T>
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>
+  nameWithType.vb: Repository(Of TEntity, T)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T)
+  name.vb: Repository(Of TEntity, T)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+    name: Repository
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html
+  - name: <
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+    name: Repository
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - name: T
+  - name: )
+shouldSkipMarkup: true

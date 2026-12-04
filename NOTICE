@@ -1,0 +1,51 @@
+MWTech.Documentation licensing and attribution
+
+Original site source, tooling and newly authored documentation are offered under
+the scoped root MIT LICENSE. This does not change the licenses of copied content.
+
+Versioned package documentation and generated API documentation:
+- The fourteen published MWTech.Dotnet package versions retain their original
+  scoped owning-code MIT LICENSE.txt and third-party notices.
+- MWTech.Email 0.1.1, MWTech.DataProtection 0.2.0 and
+  MWTech.SecurityMonitoring 0.2.0 retain Apache-2.0, their original LICENSE,
+  NOTICE and applicable third-party obligations.
+- Original published legal files are retained under legal/packages/<id>/<version>/.
+  The versioned package License and Third-party notices pages link these files.
+- Curated prose does not imply production or provider certification, nor amend
+  upstream package terms. Exact package identifiers and API contracts are preserved.
+
+Artwork, logos and trademarks are not licensed under the site-source MIT grant.
+The exported NuGet icons are unmodified approved published assets used for package
+identification. No general right to redesign, sublicense or use a trademark is granted.
+
+DocFX 2.82.0:
+Copyright (c) .NET Foundation and Contributors. MIT.
+The original upstream license is retained at legal/site/docfx-2.82.0-LICENSE.
+Upstream source revision: 313077c44426d596596696a799f0d672bf347920.
+
+The generated site layers DocFX's default and modern templates, followed by
+original MWTech customization. The modern overlay supplies the active Bootstrap
+5.3.8 runtime, Bootstrap Icons 1.13.1, Popper, lit-html, Mermaid and related
+rendering/search dependencies. These are not covered by a blanket site MIT grant.
+
+The complete actual modern bundle inventory, original copyright/license texts,
+chosen licensing alternatives and corresponding public upstream source locations
+are retained at legal/site/modern/NOTICE.txt and component-manifest.json.
+All 58 map-proven components have retained original legal resources. In particular:
+- elkjs 0.9.3 retains EPL-2.0 and covered-source availability obligations.
+- lunr-languages 1.14.0 retains MPL-1.1 and original Snowball/stopwords notices.
+- DOMPurify 3.4.17 uses its explicit Apache-2.0 licensing option.
+- BSD and ISC components retain their original notices and disclaimer conditions.
+
+No changes are made to those covered sources. Exact corresponding upstream source
+archives are publicly linked in the modern notices; deployed source maps retain
+original source content where supplied. Preserve component license comments and
+source maps in distribution, and follow the original terms for future modifications.
+
+The separately retained legal/site licenses for the older default-template
+components describe inherited/tool-package resources, not the modern browser
+runtime. They remain available to preserve original default assets and attribution.
+The original DocFX/default-source licenses and Apache-2.0 conditions remain intact.
+
+Additional NuGet dependencies are not copied into this site. Consumers retain
+responsibility for their own package/runtime redistribution obligations.

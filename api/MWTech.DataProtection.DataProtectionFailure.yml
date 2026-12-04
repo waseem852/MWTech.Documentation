@@ -1,0 +1,147 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.DataProtection.DataProtectionFailure
+  commentId: T:MWTech.DataProtection.DataProtectionFailure
+  id: DataProtectionFailure
+  parent: MWTech.DataProtection
+  children:
+  - MWTech.DataProtection.DataProtectionFailure.Configuration
+  - MWTech.DataProtection.DataProtectionFailure.InvalidPayload
+  - MWTech.DataProtection.DataProtectionFailure.KeyRingUnavailable
+  - MWTech.DataProtection.DataProtectionFailure.UnprotectFailed
+  - MWTech.DataProtection.DataProtectionFailure.UnsupportedFormat
+  langs:
+  - csharp
+  - vb
+  name: DataProtectionFailure
+  nameWithType: DataProtectionFailure
+  fullName: MWTech.DataProtection.DataProtectionFailure
+  type: Enum
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: public enum DataProtectionFailure
+    content.vb: Public Enum DataProtectionFailure
+- uid: MWTech.DataProtection.DataProtectionFailure.Configuration
+  commentId: F:MWTech.DataProtection.DataProtectionFailure.Configuration
+  id: Configuration
+  parent: MWTech.DataProtection.DataProtectionFailure
+  langs:
+  - csharp
+  - vb
+  name: Configuration
+  nameWithType: DataProtectionFailure.Configuration
+  fullName: MWTech.DataProtection.DataProtectionFailure.Configuration
+  type: Field
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: Configuration = 0
+    return:
+      type: MWTech.DataProtection.DataProtectionFailure
+- uid: MWTech.DataProtection.DataProtectionFailure.KeyRingUnavailable
+  commentId: F:MWTech.DataProtection.DataProtectionFailure.KeyRingUnavailable
+  id: KeyRingUnavailable
+  parent: MWTech.DataProtection.DataProtectionFailure
+  langs:
+  - csharp
+  - vb
+  name: KeyRingUnavailable
+  nameWithType: DataProtectionFailure.KeyRingUnavailable
+  fullName: MWTech.DataProtection.DataProtectionFailure.KeyRingUnavailable
+  type: Field
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: KeyRingUnavailable = 1
+    return:
+      type: MWTech.DataProtection.DataProtectionFailure
+- uid: MWTech.DataProtection.DataProtectionFailure.InvalidPayload
+  commentId: F:MWTech.DataProtection.DataProtectionFailure.InvalidPayload
+  id: InvalidPayload
+  parent: MWTech.DataProtection.DataProtectionFailure
+  langs:
+  - csharp
+  - vb
+  name: InvalidPayload
+  nameWithType: DataProtectionFailure.InvalidPayload
+  fullName: MWTech.DataProtection.DataProtectionFailure.InvalidPayload
+  type: Field
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: InvalidPayload = 2
+    return:
+      type: MWTech.DataProtection.DataProtectionFailure
+- uid: MWTech.DataProtection.DataProtectionFailure.UnsupportedFormat
+  commentId: F:MWTech.DataProtection.DataProtectionFailure.UnsupportedFormat
+  id: UnsupportedFormat
+  parent: MWTech.DataProtection.DataProtectionFailure
+  langs:
+  - csharp
+  - vb
+  name: UnsupportedFormat
+  nameWithType: DataProtectionFailure.UnsupportedFormat
+  fullName: MWTech.DataProtection.DataProtectionFailure.UnsupportedFormat
+  type: Field
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: UnsupportedFormat = 3
+    return:
+      type: MWTech.DataProtection.DataProtectionFailure
+- uid: MWTech.DataProtection.DataProtectionFailure.UnprotectFailed
+  commentId: F:MWTech.DataProtection.DataProtectionFailure.UnprotectFailed
+  id: UnprotectFailed
+  parent: MWTech.DataProtection.DataProtectionFailure
+  langs:
+  - csharp
+  - vb
+  name: UnprotectFailed
+  nameWithType: DataProtectionFailure.UnprotectFailed
+  fullName: MWTech.DataProtection.DataProtectionFailure.UnprotectFailed
+  type: Field
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: UnprotectFailed = 4
+    return:
+      type: MWTech.DataProtection.DataProtectionFailure
+references:
+- uid: MWTech.DataProtection
+  commentId: N:MWTech.DataProtection
+  isExternal: true
+  name: MWTech.DataProtection
+  nameWithType: MWTech.DataProtection
+  fullName: MWTech.DataProtection
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.DataProtection
+    name: DataProtection
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.DataProtection
+    name: DataProtection
+    isExternal: true
+- uid: MWTech.DataProtection.DataProtectionFailure
+  commentId: T:MWTech.DataProtection.DataProtectionFailure
+  parent: MWTech.DataProtection
+  isExternal: true
+  href: MWTech.DataProtection.DataProtectionFailure.html
+  name: DataProtectionFailure
+  nameWithType: DataProtectionFailure
+  fullName: MWTech.DataProtection.DataProtectionFailure
+shouldSkipMarkup: true

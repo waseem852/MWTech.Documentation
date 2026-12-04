@@ -1,0 +1,150 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.SecurityOutcome
+  commentId: T:MWTech.SecurityMonitoring.SecurityOutcome
+  id: SecurityOutcome
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.SecurityOutcome.Denied
+  - MWTech.SecurityMonitoring.SecurityOutcome.Failure
+  - MWTech.SecurityMonitoring.SecurityOutcome.Success
+  - MWTech.SecurityMonitoring.SecurityOutcome.Unknown
+  langs:
+  - csharp
+  - vb
+  name: SecurityOutcome
+  nameWithType: SecurityOutcome
+  fullName: MWTech.SecurityMonitoring.SecurityOutcome
+  type: Enum
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Caller-reported outcome, not authorization or delivery evidence.
+  example: []
+  syntax:
+    content: >-
+      [JsonConverter(typeof(JsonStringEnumConverter<SecurityOutcome>))]
+
+      public enum SecurityOutcome
+    content.vb: >-
+      <JsonConverter(GetType(JsonStringEnumConverter(Of SecurityOutcome)))>
+
+      Public Enum SecurityOutcome
+  attributes:
+  - type: System.Text.Json.Serialization.JsonConverterAttribute
+    ctor: System.Text.Json.Serialization.JsonConverterAttribute.#ctor(System.Type)
+    arguments:
+    - type: System.Type
+      value: System.Text.Json.Serialization.JsonStringEnumConverter{MWTech.SecurityMonitoring.SecurityOutcome}
+- uid: MWTech.SecurityMonitoring.SecurityOutcome.Unknown
+  commentId: F:MWTech.SecurityMonitoring.SecurityOutcome.Unknown
+  id: Unknown
+  parent: MWTech.SecurityMonitoring.SecurityOutcome
+  langs:
+  - csharp
+  - vb
+  name: Unknown
+  nameWithType: SecurityOutcome.Unknown
+  fullName: MWTech.SecurityMonitoring.SecurityOutcome.Unknown
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The caller has not classified an outcome.
+  example: []
+  syntax:
+    content: Unknown = 0
+    return:
+      type: MWTech.SecurityMonitoring.SecurityOutcome
+- uid: MWTech.SecurityMonitoring.SecurityOutcome.Success
+  commentId: F:MWTech.SecurityMonitoring.SecurityOutcome.Success
+  id: Success
+  parent: MWTech.SecurityMonitoring.SecurityOutcome
+  langs:
+  - csharp
+  - vb
+  name: Success
+  nameWithType: SecurityOutcome.Success
+  fullName: MWTech.SecurityMonitoring.SecurityOutcome.Success
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The caller reports successful activity.
+  example: []
+  syntax:
+    content: Success = 1
+    return:
+      type: MWTech.SecurityMonitoring.SecurityOutcome
+- uid: MWTech.SecurityMonitoring.SecurityOutcome.Failure
+  commentId: F:MWTech.SecurityMonitoring.SecurityOutcome.Failure
+  id: Failure
+  parent: MWTech.SecurityMonitoring.SecurityOutcome
+  langs:
+  - csharp
+  - vb
+  name: Failure
+  nameWithType: SecurityOutcome.Failure
+  fullName: MWTech.SecurityMonitoring.SecurityOutcome.Failure
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The caller reports failed activity.
+  example: []
+  syntax:
+    content: Failure = 2
+    return:
+      type: MWTech.SecurityMonitoring.SecurityOutcome
+- uid: MWTech.SecurityMonitoring.SecurityOutcome.Denied
+  commentId: F:MWTech.SecurityMonitoring.SecurityOutcome.Denied
+  id: Denied
+  parent: MWTech.SecurityMonitoring.SecurityOutcome
+  langs:
+  - csharp
+  - vb
+  name: Denied
+  nameWithType: SecurityOutcome.Denied
+  fullName: MWTech.SecurityMonitoring.SecurityOutcome.Denied
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The caller reports denied activity.
+  example: []
+  syntax:
+    content: Denied = 3
+    return:
+      type: MWTech.SecurityMonitoring.SecurityOutcome
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: MWTech.SecurityMonitoring.SecurityOutcome
+  commentId: T:MWTech.SecurityMonitoring.SecurityOutcome
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityOutcome.html
+  name: SecurityOutcome
+  nameWithType: SecurityOutcome
+  fullName: MWTech.SecurityMonitoring.SecurityOutcome
+shouldSkipMarkup: true

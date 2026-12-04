@@ -1,0 +1,941 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions
+  commentId: T:MWTech.SecurityMonitoring.SyslogTlsOptions
+  id: SyslogTlsOptions
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.SyslogTlsOptions.#ctor(System.String,System.Int32,System.Int32,System.String)
+  - MWTech.SecurityMonitoring.SyslogTlsOptions.Deconstruct(System.String@,System.Int32@,System.Int32@,System.String@)
+  - MWTech.SecurityMonitoring.SyslogTlsOptions.Equals(MWTech.SecurityMonitoring.SyslogTlsOptions)
+  - MWTech.SecurityMonitoring.SyslogTlsOptions.Equals(System.Object)
+  - MWTech.SecurityMonitoring.SyslogTlsOptions.Facility
+  - MWTech.SecurityMonitoring.SyslogTlsOptions.GetHashCode
+  - MWTech.SecurityMonitoring.SyslogTlsOptions.Host
+  - MWTech.SecurityMonitoring.SyslogTlsOptions.op_Equality(MWTech.SecurityMonitoring.SyslogTlsOptions,MWTech.SecurityMonitoring.SyslogTlsOptions)
+  - MWTech.SecurityMonitoring.SyslogTlsOptions.op_Inequality(MWTech.SecurityMonitoring.SyslogTlsOptions,MWTech.SecurityMonitoring.SyslogTlsOptions)
+  - MWTech.SecurityMonitoring.SyslogTlsOptions.Port
+  - MWTech.SecurityMonitoring.SyslogTlsOptions.RevocationMode
+  - MWTech.SecurityMonitoring.SyslogTlsOptions.ToString
+  - MWTech.SecurityMonitoring.SyslogTlsOptions.TrustRootPath
+  langs:
+  - csharp
+  - vb
+  name: SyslogTlsOptions
+  nameWithType: SyslogTlsOptions
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions
+  type: Class
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Parsed RFC5424/RFC5425 TLS settings; no plaintext fallback or ingestion acknowledgment.
+  example: []
+  syntax:
+    content: 'public sealed record SyslogTlsOptions : IEquatable<SyslogTlsOptions>'
+    content.vb: Public NotInheritable Class SyslogTlsOptions Implements IEquatable(Of SyslogTlsOptions)
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{MWTech.SecurityMonitoring.SyslogTlsOptions}
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.#ctor(System.String,System.Int32,System.Int32,System.String)
+  commentId: M:MWTech.SecurityMonitoring.SyslogTlsOptions.#ctor(System.String,System.Int32,System.Int32,System.String)
+  id: '#ctor(System.String,System.Int32,System.Int32,System.String)'
+  parent: MWTech.SecurityMonitoring.SyslogTlsOptions
+  langs:
+  - csharp
+  - vb
+  name: SyslogTlsOptions(string, int, int, string)
+  nameWithType: SyslogTlsOptions.SyslogTlsOptions(string, int, int, string)
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.SyslogTlsOptions(string, int, int, string)
+  type: Constructor
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Parsed RFC5424/RFC5425 TLS settings; no plaintext fallback or ingestion acknowledgment.
+  example: []
+  syntax:
+    content: public SyslogTlsOptions(string Host, int Port, int Facility, string TrustRootPath)
+    parameters:
+    - id: Host
+      type: System.String
+      description: Configured DNS name or IP address, also used for certificate-name validation.
+    - id: Port
+      type: System.Int32
+      description: TCP port 1-65535, default 6514.
+    - id: Facility
+      type: System.Int32
+      description: Syslog facility 0-23, default 16 (local0).
+    - id: TrustRootPath
+      type: System.String
+      description: Optional absolute public root-certificate path; custom trust is isolated.
+    content.vb: Public Sub New(Host As String, Port As Integer, Facility As Integer, TrustRootPath As String)
+  overload: MWTech.SecurityMonitoring.SyslogTlsOptions.#ctor*
+  nameWithType.vb: SyslogTlsOptions.New(String, Integer, Integer, String)
+  fullName.vb: MWTech.SecurityMonitoring.SyslogTlsOptions.New(String, Integer, Integer, String)
+  name.vb: New(String, Integer, Integer, String)
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.ToString
+  commentId: M:MWTech.SecurityMonitoring.SyslogTlsOptions.ToString
+  id: ToString
+  parent: MWTech.SecurityMonitoring.SyslogTlsOptions
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: SyslogTlsOptions.ToString()
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.ToString()
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.SecurityMonitoring.SyslogTlsOptions.ToString*
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.op_Inequality(MWTech.SecurityMonitoring.SyslogTlsOptions,MWTech.SecurityMonitoring.SyslogTlsOptions)
+  commentId: M:MWTech.SecurityMonitoring.SyslogTlsOptions.op_Inequality(MWTech.SecurityMonitoring.SyslogTlsOptions,MWTech.SecurityMonitoring.SyslogTlsOptions)
+  id: op_Inequality(MWTech.SecurityMonitoring.SyslogTlsOptions,MWTech.SecurityMonitoring.SyslogTlsOptions)
+  parent: MWTech.SecurityMonitoring.SyslogTlsOptions
+  langs:
+  - csharp
+  - vb
+  name: operator !=(SyslogTlsOptions?, SyslogTlsOptions?)
+  nameWithType: SyslogTlsOptions.operator !=(SyslogTlsOptions?, SyslogTlsOptions?)
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.operator !=(MWTech.SecurityMonitoring.SyslogTlsOptions?, MWTech.SecurityMonitoring.SyslogTlsOptions?)
+  type: Operator
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public static bool operator !=(SyslogTlsOptions? left, SyslogTlsOptions? right)
+    parameters:
+    - id: left
+      type: MWTech.SecurityMonitoring.SyslogTlsOptions
+    - id: right
+      type: MWTech.SecurityMonitoring.SyslogTlsOptions
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <>(left As SyslogTlsOptions, right As SyslogTlsOptions) As Boolean
+  overload: MWTech.SecurityMonitoring.SyslogTlsOptions.op_Inequality*
+  nameWithType.vb: SyslogTlsOptions.<>(SyslogTlsOptions, SyslogTlsOptions)
+  fullName.vb: MWTech.SecurityMonitoring.SyslogTlsOptions.<>(MWTech.SecurityMonitoring.SyslogTlsOptions, MWTech.SecurityMonitoring.SyslogTlsOptions)
+  name.vb: <>(SyslogTlsOptions, SyslogTlsOptions)
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.op_Equality(MWTech.SecurityMonitoring.SyslogTlsOptions,MWTech.SecurityMonitoring.SyslogTlsOptions)
+  commentId: M:MWTech.SecurityMonitoring.SyslogTlsOptions.op_Equality(MWTech.SecurityMonitoring.SyslogTlsOptions,MWTech.SecurityMonitoring.SyslogTlsOptions)
+  id: op_Equality(MWTech.SecurityMonitoring.SyslogTlsOptions,MWTech.SecurityMonitoring.SyslogTlsOptions)
+  parent: MWTech.SecurityMonitoring.SyslogTlsOptions
+  langs:
+  - csharp
+  - vb
+  name: operator ==(SyslogTlsOptions?, SyslogTlsOptions?)
+  nameWithType: SyslogTlsOptions.operator ==(SyslogTlsOptions?, SyslogTlsOptions?)
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.operator ==(MWTech.SecurityMonitoring.SyslogTlsOptions?, MWTech.SecurityMonitoring.SyslogTlsOptions?)
+  type: Operator
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public static bool operator ==(SyslogTlsOptions? left, SyslogTlsOptions? right)
+    parameters:
+    - id: left
+      type: MWTech.SecurityMonitoring.SyslogTlsOptions
+    - id: right
+      type: MWTech.SecurityMonitoring.SyslogTlsOptions
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator =(left As SyslogTlsOptions, right As SyslogTlsOptions) As Boolean
+  overload: MWTech.SecurityMonitoring.SyslogTlsOptions.op_Equality*
+  nameWithType.vb: SyslogTlsOptions.=(SyslogTlsOptions, SyslogTlsOptions)
+  fullName.vb: MWTech.SecurityMonitoring.SyslogTlsOptions.=(MWTech.SecurityMonitoring.SyslogTlsOptions, MWTech.SecurityMonitoring.SyslogTlsOptions)
+  name.vb: =(SyslogTlsOptions, SyslogTlsOptions)
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.GetHashCode
+  commentId: M:MWTech.SecurityMonitoring.SyslogTlsOptions.GetHashCode
+  id: GetHashCode
+  parent: MWTech.SecurityMonitoring.SyslogTlsOptions
+  langs:
+  - csharp
+  - vb
+  name: GetHashCode()
+  nameWithType: SyslogTlsOptions.GetHashCode()
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.GetHashCode()
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public override int GetHashCode()
+    return:
+      type: System.Int32
+    content.vb: Public Overrides Function GetHashCode() As Integer
+  overridden: System.Object.GetHashCode
+  overload: MWTech.SecurityMonitoring.SyslogTlsOptions.GetHashCode*
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.Equals(System.Object)
+  commentId: M:MWTech.SecurityMonitoring.SyslogTlsOptions.Equals(System.Object)
+  id: Equals(System.Object)
+  parent: MWTech.SecurityMonitoring.SyslogTlsOptions
+  langs:
+  - csharp
+  - vb
+  name: Equals(object?)
+  nameWithType: SyslogTlsOptions.Equals(object?)
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.Equals(object?)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public override bool Equals(object? obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Equals(obj As Object) As Boolean
+  overridden: System.Object.Equals(System.Object)
+  overload: MWTech.SecurityMonitoring.SyslogTlsOptions.Equals*
+  nameWithType.vb: SyslogTlsOptions.Equals(Object)
+  fullName.vb: MWTech.SecurityMonitoring.SyslogTlsOptions.Equals(Object)
+  name.vb: Equals(Object)
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.Equals(MWTech.SecurityMonitoring.SyslogTlsOptions)
+  commentId: M:MWTech.SecurityMonitoring.SyslogTlsOptions.Equals(MWTech.SecurityMonitoring.SyslogTlsOptions)
+  id: Equals(MWTech.SecurityMonitoring.SyslogTlsOptions)
+  parent: MWTech.SecurityMonitoring.SyslogTlsOptions
+  langs:
+  - csharp
+  - vb
+  name: Equals(SyslogTlsOptions?)
+  nameWithType: SyslogTlsOptions.Equals(SyslogTlsOptions?)
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.Equals(MWTech.SecurityMonitoring.SyslogTlsOptions?)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public bool Equals(SyslogTlsOptions? other)
+    parameters:
+    - id: other
+      type: MWTech.SecurityMonitoring.SyslogTlsOptions
+    return:
+      type: System.Boolean
+    content.vb: Public Function Equals(other As SyslogTlsOptions) As Boolean
+  overload: MWTech.SecurityMonitoring.SyslogTlsOptions.Equals*
+  implements:
+  - System.IEquatable{MWTech.SecurityMonitoring.SyslogTlsOptions}.Equals(MWTech.SecurityMonitoring.SyslogTlsOptions)
+  nameWithType.vb: SyslogTlsOptions.Equals(SyslogTlsOptions)
+  fullName.vb: MWTech.SecurityMonitoring.SyslogTlsOptions.Equals(MWTech.SecurityMonitoring.SyslogTlsOptions)
+  name.vb: Equals(SyslogTlsOptions)
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.Deconstruct(System.String@,System.Int32@,System.Int32@,System.String@)
+  commentId: M:MWTech.SecurityMonitoring.SyslogTlsOptions.Deconstruct(System.String@,System.Int32@,System.Int32@,System.String@)
+  id: Deconstruct(System.String@,System.Int32@,System.Int32@,System.String@)
+  parent: MWTech.SecurityMonitoring.SyslogTlsOptions
+  langs:
+  - csharp
+  - vb
+  name: Deconstruct(out string, out int, out int, out string)
+  nameWithType: SyslogTlsOptions.Deconstruct(out string, out int, out int, out string)
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.Deconstruct(out string, out int, out int, out string)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public void Deconstruct(out string Host, out int Port, out int Facility, out string TrustRootPath)
+    parameters:
+    - id: Host
+      type: System.String
+    - id: Port
+      type: System.Int32
+    - id: Facility
+      type: System.Int32
+    - id: TrustRootPath
+      type: System.String
+    content.vb: Public Sub Deconstruct(Host As String, Port As Integer, Facility As Integer, TrustRootPath As String)
+  overload: MWTech.SecurityMonitoring.SyslogTlsOptions.Deconstruct*
+  nameWithType.vb: SyslogTlsOptions.Deconstruct(String, Integer, Integer, String)
+  fullName.vb: MWTech.SecurityMonitoring.SyslogTlsOptions.Deconstruct(String, Integer, Integer, String)
+  name.vb: Deconstruct(String, Integer, Integer, String)
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.Host
+  commentId: P:MWTech.SecurityMonitoring.SyslogTlsOptions.Host
+  id: Host
+  parent: MWTech.SecurityMonitoring.SyslogTlsOptions
+  langs:
+  - csharp
+  - vb
+  name: Host
+  nameWithType: SyslogTlsOptions.Host
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.Host
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Configured DNS name or IP address, also used for certificate-name validation.
+  example: []
+  syntax:
+    content: public string Host { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Host As String
+  overload: MWTech.SecurityMonitoring.SyslogTlsOptions.Host*
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.Port
+  commentId: P:MWTech.SecurityMonitoring.SyslogTlsOptions.Port
+  id: Port
+  parent: MWTech.SecurityMonitoring.SyslogTlsOptions
+  langs:
+  - csharp
+  - vb
+  name: Port
+  nameWithType: SyslogTlsOptions.Port
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.Port
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: TCP port 1-65535, default 6514.
+  example: []
+  syntax:
+    content: public int Port { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property Port As Integer
+  overload: MWTech.SecurityMonitoring.SyslogTlsOptions.Port*
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.Facility
+  commentId: P:MWTech.SecurityMonitoring.SyslogTlsOptions.Facility
+  id: Facility
+  parent: MWTech.SecurityMonitoring.SyslogTlsOptions
+  langs:
+  - csharp
+  - vb
+  name: Facility
+  nameWithType: SyslogTlsOptions.Facility
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.Facility
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Syslog facility 0-23, default 16 (local0).
+  example: []
+  syntax:
+    content: public int Facility { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property Facility As Integer
+  overload: MWTech.SecurityMonitoring.SyslogTlsOptions.Facility*
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.TrustRootPath
+  commentId: P:MWTech.SecurityMonitoring.SyslogTlsOptions.TrustRootPath
+  id: TrustRootPath
+  parent: MWTech.SecurityMonitoring.SyslogTlsOptions
+  langs:
+  - csharp
+  - vb
+  name: TrustRootPath
+  nameWithType: SyslogTlsOptions.TrustRootPath
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.TrustRootPath
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Optional absolute public root-certificate path; custom trust is isolated.
+  example: []
+  syntax:
+    content: public string TrustRootPath { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property TrustRootPath As String
+  overload: MWTech.SecurityMonitoring.SyslogTlsOptions.TrustRootPath*
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.RevocationMode
+  commentId: P:MWTech.SecurityMonitoring.SyslogTlsOptions.RevocationMode
+  id: RevocationMode
+  parent: MWTech.SecurityMonitoring.SyslogTlsOptions
+  langs:
+  - csharp
+  - vb
+  name: RevocationMode
+  nameWithType: SyslogTlsOptions.RevocationMode
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.RevocationMode
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Online by default. NoCheck configuration requires a safe exception reason; AIA stays disabled and retrieval time is not a total validation deadline.
+  example: []
+  syntax:
+    content: public X509RevocationMode RevocationMode { get; init; }
+    parameters: []
+    return:
+      type: System.Security.Cryptography.X509Certificates.X509RevocationMode
+    content.vb: Public Property RevocationMode As X509RevocationMode
+  overload: MWTech.SecurityMonitoring.SyslogTlsOptions.RevocationMode*
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{MWTech.SecurityMonitoring.SyslogTlsOptions}
+  commentId: T:System.IEquatable{MWTech.SecurityMonitoring.SyslogTlsOptions}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<SyslogTlsOptions>
+  nameWithType: IEquatable<SyslogTlsOptions>
+  fullName: System.IEquatable<MWTech.SecurityMonitoring.SyslogTlsOptions>
+  nameWithType.vb: IEquatable(Of SyslogTlsOptions)
+  fullName.vb: System.IEquatable(Of MWTech.SecurityMonitoring.SyslogTlsOptions)
+  name.vb: IEquatable(Of SyslogTlsOptions)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: MWTech.SecurityMonitoring.SyslogTlsOptions
+    name: SyslogTlsOptions
+    isExternal: true
+    href: MWTech.SecurityMonitoring.SyslogTlsOptions.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.SyslogTlsOptions
+    name: SyslogTlsOptions
+    isExternal: true
+    href: MWTech.SecurityMonitoring.SyslogTlsOptions.html
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.#ctor*
+  commentId: Overload:MWTech.SecurityMonitoring.SyslogTlsOptions.#ctor
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SyslogTlsOptions.html#MWTech_SecurityMonitoring_SyslogTlsOptions__ctor_System_String_System_Int32_System_Int32_System_String_
+  name: SyslogTlsOptions
+  nameWithType: SyslogTlsOptions.SyslogTlsOptions
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.SyslogTlsOptions
+  nameWithType.vb: SyslogTlsOptions.New
+  fullName.vb: MWTech.SecurityMonitoring.SyslogTlsOptions.New
+  name.vb: New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.ToString*
+  commentId: Overload:MWTech.SecurityMonitoring.SyslogTlsOptions.ToString
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SyslogTlsOptions.html#MWTech_SecurityMonitoring_SyslogTlsOptions_ToString
+  name: ToString
+  nameWithType: SyslogTlsOptions.ToString
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.ToString
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.op_Inequality*
+  commentId: Overload:MWTech.SecurityMonitoring.SyslogTlsOptions.op_Inequality
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SyslogTlsOptions.html#MWTech_SecurityMonitoring_SyslogTlsOptions_op_Inequality_MWTech_SecurityMonitoring_SyslogTlsOptions_MWTech_SecurityMonitoring_SyslogTlsOptions_
+  name: operator !=
+  nameWithType: SyslogTlsOptions.operator !=
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.operator !=
+  nameWithType.vb: SyslogTlsOptions.<>
+  fullName.vb: MWTech.SecurityMonitoring.SyslogTlsOptions.<>
+  name.vb: <>
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.SyslogTlsOptions.op_Inequality*
+    name: '!='
+    isExternal: true
+    href: MWTech.SecurityMonitoring.SyslogTlsOptions.html#MWTech_SecurityMonitoring_SyslogTlsOptions_op_Inequality_MWTech_SecurityMonitoring_SyslogTlsOptions_MWTech_SecurityMonitoring_SyslogTlsOptions_
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions
+  commentId: T:MWTech.SecurityMonitoring.SyslogTlsOptions
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SyslogTlsOptions.html
+  name: SyslogTlsOptions
+  nameWithType: SyslogTlsOptions
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.op_Equality*
+  commentId: Overload:MWTech.SecurityMonitoring.SyslogTlsOptions.op_Equality
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SyslogTlsOptions.html#MWTech_SecurityMonitoring_SyslogTlsOptions_op_Equality_MWTech_SecurityMonitoring_SyslogTlsOptions_MWTech_SecurityMonitoring_SyslogTlsOptions_
+  name: operator ==
+  nameWithType: SyslogTlsOptions.operator ==
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.operator ==
+  nameWithType.vb: SyslogTlsOptions.=
+  fullName.vb: MWTech.SecurityMonitoring.SyslogTlsOptions.=
+  name.vb: =
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.SyslogTlsOptions.op_Equality*
+    name: ==
+    isExternal: true
+    href: MWTech.SecurityMonitoring.SyslogTlsOptions.html#MWTech_SecurityMonitoring_SyslogTlsOptions_op_Equality_MWTech_SecurityMonitoring_SyslogTlsOptions_MWTech_SecurityMonitoring_SyslogTlsOptions_
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.GetHashCode*
+  commentId: Overload:MWTech.SecurityMonitoring.SyslogTlsOptions.GetHashCode
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SyslogTlsOptions.html#MWTech_SecurityMonitoring_SyslogTlsOptions_GetHashCode
+  name: GetHashCode
+  nameWithType: SyslogTlsOptions.GetHashCode
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.GetHashCode
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.Equals*
+  commentId: Overload:MWTech.SecurityMonitoring.SyslogTlsOptions.Equals
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SyslogTlsOptions.html#MWTech_SecurityMonitoring_SyslogTlsOptions_Equals_System_Object_
+  name: Equals
+  nameWithType: SyslogTlsOptions.Equals
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.Equals
+- uid: System.IEquatable{MWTech.SecurityMonitoring.SyslogTlsOptions}.Equals(MWTech.SecurityMonitoring.SyslogTlsOptions)
+  commentId: M:System.IEquatable{MWTech.SecurityMonitoring.SyslogTlsOptions}.Equals(MWTech.SecurityMonitoring.SyslogTlsOptions)
+  parent: System.IEquatable{MWTech.SecurityMonitoring.SyslogTlsOptions}
+  definition: System.IEquatable`1.Equals(`0)
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(SyslogTlsOptions)
+  nameWithType: IEquatable<SyslogTlsOptions>.Equals(SyslogTlsOptions)
+  fullName: System.IEquatable<MWTech.SecurityMonitoring.SyslogTlsOptions>.Equals(MWTech.SecurityMonitoring.SyslogTlsOptions)
+  nameWithType.vb: IEquatable(Of SyslogTlsOptions).Equals(SyslogTlsOptions)
+  fullName.vb: System.IEquatable(Of MWTech.SecurityMonitoring.SyslogTlsOptions).Equals(MWTech.SecurityMonitoring.SyslogTlsOptions)
+  spec.csharp:
+  - uid: System.IEquatable{MWTech.SecurityMonitoring.SyslogTlsOptions}.Equals(MWTech.SecurityMonitoring.SyslogTlsOptions)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.SecurityMonitoring.SyslogTlsOptions
+    name: SyslogTlsOptions
+    isExternal: true
+    href: MWTech.SecurityMonitoring.SyslogTlsOptions.html
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable{MWTech.SecurityMonitoring.SyslogTlsOptions}.Equals(MWTech.SecurityMonitoring.SyslogTlsOptions)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.SecurityMonitoring.SyslogTlsOptions
+    name: SyslogTlsOptions
+    isExternal: true
+    href: MWTech.SecurityMonitoring.SyslogTlsOptions.html
+  - name: )
+- uid: System.IEquatable`1.Equals(`0)
+  commentId: M:System.IEquatable`1.Equals(`0)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(T)
+  nameWithType: IEquatable<T>.Equals(T)
+  fullName: System.IEquatable<T>.Equals(T)
+  nameWithType.vb: IEquatable(Of T).Equals(T)
+  fullName.vb: System.IEquatable(Of T).Equals(T)
+  spec.csharp:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.Deconstruct*
+  commentId: Overload:MWTech.SecurityMonitoring.SyslogTlsOptions.Deconstruct
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SyslogTlsOptions.html#MWTech_SecurityMonitoring_SyslogTlsOptions_Deconstruct_System_String__System_Int32__System_Int32__System_String__
+  name: Deconstruct
+  nameWithType: SyslogTlsOptions.Deconstruct
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.Deconstruct
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.Host*
+  commentId: Overload:MWTech.SecurityMonitoring.SyslogTlsOptions.Host
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SyslogTlsOptions.html#MWTech_SecurityMonitoring_SyslogTlsOptions_Host
+  name: Host
+  nameWithType: SyslogTlsOptions.Host
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.Host
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.Port*
+  commentId: Overload:MWTech.SecurityMonitoring.SyslogTlsOptions.Port
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SyslogTlsOptions.html#MWTech_SecurityMonitoring_SyslogTlsOptions_Port
+  name: Port
+  nameWithType: SyslogTlsOptions.Port
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.Port
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.Facility*
+  commentId: Overload:MWTech.SecurityMonitoring.SyslogTlsOptions.Facility
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SyslogTlsOptions.html#MWTech_SecurityMonitoring_SyslogTlsOptions_Facility
+  name: Facility
+  nameWithType: SyslogTlsOptions.Facility
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.Facility
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.TrustRootPath*
+  commentId: Overload:MWTech.SecurityMonitoring.SyslogTlsOptions.TrustRootPath
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SyslogTlsOptions.html#MWTech_SecurityMonitoring_SyslogTlsOptions_TrustRootPath
+  name: TrustRootPath
+  nameWithType: SyslogTlsOptions.TrustRootPath
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.TrustRootPath
+- uid: MWTech.SecurityMonitoring.SyslogTlsOptions.RevocationMode*
+  commentId: Overload:MWTech.SecurityMonitoring.SyslogTlsOptions.RevocationMode
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SyslogTlsOptions.html#MWTech_SecurityMonitoring_SyslogTlsOptions_RevocationMode
+  name: RevocationMode
+  nameWithType: SyslogTlsOptions.RevocationMode
+  fullName: MWTech.SecurityMonitoring.SyslogTlsOptions.RevocationMode
+- uid: System.Security.Cryptography.X509Certificates.X509RevocationMode
+  commentId: T:System.Security.Cryptography.X509Certificates.X509RevocationMode
+  parent: System.Security.Cryptography.X509Certificates
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.security.cryptography.x509certificates.x509revocationmode
+  name: X509RevocationMode
+  nameWithType: X509RevocationMode
+  fullName: System.Security.Cryptography.X509Certificates.X509RevocationMode
+- uid: System.Security.Cryptography.X509Certificates
+  commentId: N:System.Security.Cryptography.X509Certificates
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Security.Cryptography.X509Certificates
+  nameWithType: System.Security.Cryptography.X509Certificates
+  fullName: System.Security.Cryptography.X509Certificates
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Security
+    name: Security
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.security
+  - name: .
+  - uid: System.Security.Cryptography
+    name: Cryptography
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.security.cryptography
+  - name: .
+  - uid: System.Security.Cryptography.X509Certificates
+    name: X509Certificates
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.security.cryptography.x509certificates
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Security
+    name: Security
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.security
+  - name: .
+  - uid: System.Security.Cryptography
+    name: Cryptography
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.security.cryptography
+  - name: .
+  - uid: System.Security.Cryptography.X509Certificates
+    name: X509Certificates
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.security.cryptography.x509certificates
+shouldSkipMarkup: true

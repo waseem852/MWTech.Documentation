@@ -1,0 +1,26 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.WebApp.Helpers.Attributes
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Attributes
+  id: Attributes
+  parent: MWTech.Dotnet.WebApp.Helpers
+  children:
+  - MWTech.Dotnet.WebApp.Helpers.Attributes.AllowAnonymousApiKeyAttribute
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.WebApp.Helpers.Attributes
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Attributes
+  fullName: MWTech.Dotnet.WebApp.Helpers.Attributes
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+references:
+- uid: MWTech.Dotnet.WebApp.Helpers.Attributes.AllowAnonymousApiKeyAttribute
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Attributes.AllowAnonymousApiKeyAttribute
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Attributes.AllowAnonymousApiKeyAttribute.html
+  name: AllowAnonymousApiKeyAttribute
+  nameWithType: AllowAnonymousApiKeyAttribute
+  fullName: MWTech.Dotnet.WebApp.Helpers.Attributes.AllowAnonymousApiKeyAttribute
+shouldSkipMarkup: true

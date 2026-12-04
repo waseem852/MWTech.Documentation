@@ -1,0 +1,348 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  commentId: T:MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  id: RuntimeOperationOutcome
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.RuntimeOperationOutcome.Applied
+  - MWTech.SecurityMonitoring.RuntimeOperationOutcome.Cancelled
+  - MWTech.SecurityMonitoring.RuntimeOperationOutcome.EmergencyRestricted
+  - MWTech.SecurityMonitoring.RuntimeOperationOutcome.FileOwnershipConflict
+  - MWTech.SecurityMonitoring.RuntimeOperationOutcome.PolicyRejected
+  - MWTech.SecurityMonitoring.RuntimeOperationOutcome.PreparationFailed
+  - MWTech.SecurityMonitoring.RuntimeOperationOutcome.ProbeFailed
+  - MWTech.SecurityMonitoring.RuntimeOperationOutcome.ProbeSucceeded
+  - MWTech.SecurityMonitoring.RuntimeOperationOutcome.ResourceLimit
+  - MWTech.SecurityMonitoring.RuntimeOperationOutcome.RevisionConflict
+  - MWTech.SecurityMonitoring.RuntimeOperationOutcome.Shutdown
+  - MWTech.SecurityMonitoring.RuntimeOperationOutcome.Unchanged
+  - MWTech.SecurityMonitoring.RuntimeOperationOutcome.Valid
+  - MWTech.SecurityMonitoring.RuntimeOperationOutcome.ValidationRejected
+  langs:
+  - csharp
+  - vb
+  name: RuntimeOperationOutcome
+  nameWithType: RuntimeOperationOutcome
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  type: Enum
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Fixed outcome of a managed operation.
+  example: []
+  syntax:
+    content: public enum RuntimeOperationOutcome
+    content.vb: Public Enum RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome.Applied
+  commentId: F:MWTech.SecurityMonitoring.RuntimeOperationOutcome.Applied
+  id: Applied
+  parent: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  langs:
+  - csharp
+  - vb
+  name: Applied
+  nameWithType: RuntimeOperationOutcome.Applied
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome.Applied
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: A configuration or emergency transition committed.
+  example: []
+  syntax:
+    content: Applied = 0
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome.Unchanged
+  commentId: F:MWTech.SecurityMonitoring.RuntimeOperationOutcome.Unchanged
+  id: Unchanged
+  parent: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  langs:
+  - csharp
+  - vb
+  name: Unchanged
+  nameWithType: RuntimeOperationOutcome.Unchanged
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome.Unchanged
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The requested effective state was already current.
+  example: []
+  syntax:
+    content: Unchanged = 1
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome.Valid
+  commentId: F:MWTech.SecurityMonitoring.RuntimeOperationOutcome.Valid
+  id: Valid
+  parent: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  langs:
+  - csharp
+  - vb
+  name: Valid
+  nameWithType: RuntimeOperationOutcome.Valid
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome.Valid
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The definition passed offline validation.
+  example: []
+  syntax:
+    content: Valid = 2
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome.ProbeSucceeded
+  commentId: F:MWTech.SecurityMonitoring.RuntimeOperationOutcome.ProbeSucceeded
+  id: ProbeSucceeded
+  parent: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  langs:
+  - csharp
+  - vb
+  name: ProbeSucceeded
+  nameWithType: RuntimeOperationOutcome.ProbeSucceeded
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome.ProbeSucceeded
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The requested probe completed.
+  example: []
+  syntax:
+    content: ProbeSucceeded = 3
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome.ProbeFailed
+  commentId: F:MWTech.SecurityMonitoring.RuntimeOperationOutcome.ProbeFailed
+  id: ProbeFailed
+  parent: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  langs:
+  - csharp
+  - vb
+  name: ProbeFailed
+  nameWithType: RuntimeOperationOutcome.ProbeFailed
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome.ProbeFailed
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The requested probe failed.
+  example: []
+  syntax:
+    content: ProbeFailed = 4
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome.ValidationRejected
+  commentId: F:MWTech.SecurityMonitoring.RuntimeOperationOutcome.ValidationRejected
+  id: ValidationRejected
+  parent: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  langs:
+  - csharp
+  - vb
+  name: ValidationRejected
+  nameWithType: RuntimeOperationOutcome.ValidationRejected
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome.ValidationRejected
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The submitted input was malformed or exceeded definition bounds.
+  example: []
+  syntax:
+    content: ValidationRejected = 5
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome.PolicyRejected
+  commentId: F:MWTech.SecurityMonitoring.RuntimeOperationOutcome.PolicyRejected
+  id: PolicyRejected
+  parent: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  langs:
+  - csharp
+  - vb
+  name: PolicyRejected
+  nameWithType: RuntimeOperationOutcome.PolicyRejected
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome.PolicyRejected
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The requested capability was outside deployment authority.
+  example: []
+  syntax:
+    content: PolicyRejected = 6
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome.RevisionConflict
+  commentId: F:MWTech.SecurityMonitoring.RuntimeOperationOutcome.RevisionConflict
+  id: RevisionConflict
+  parent: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  langs:
+  - csharp
+  - vb
+  name: RevisionConflict
+  nameWithType: RuntimeOperationOutcome.RevisionConflict
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome.RevisionConflict
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The caller's expected epoch or revision was stale.
+  example: []
+  syntax:
+    content: RevisionConflict = 7
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome.ResourceLimit
+  commentId: F:MWTech.SecurityMonitoring.RuntimeOperationOutcome.ResourceLimit
+  id: ResourceLimit
+  parent: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  langs:
+  - csharp
+  - vb
+  name: ResourceLimit
+  nameWithType: RuntimeOperationOutcome.ResourceLimit
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome.ResourceLimit
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: One or more required resources or management slots were unavailable.
+  example: []
+  syntax:
+    content: ResourceLimit = 8
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome.PreparationFailed
+  commentId: F:MWTech.SecurityMonitoring.RuntimeOperationOutcome.PreparationFailed
+  id: PreparationFailed
+  parent: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  langs:
+  - csharp
+  - vb
+  name: PreparationFailed
+  nameWithType: RuntimeOperationOutcome.PreparationFailed
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome.PreparationFailed
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: New owned resources or credentials could not be prepared.
+  example: []
+  syntax:
+    content: PreparationFailed = 9
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome.FileOwnershipConflict
+  commentId: F:MWTech.SecurityMonitoring.RuntimeOperationOutcome.FileOwnershipConflict
+  id: FileOwnershipConflict
+  parent: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  langs:
+  - csharp
+  - vb
+  name: FileOwnershipConflict
+  nameWithType: RuntimeOperationOutcome.FileOwnershipConflict
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome.FileOwnershipConflict
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The exclusive JSONL namespace is still owned. Disable and wait for cleanup before applying.
+  example: []
+  syntax:
+    content: FileOwnershipConflict = 10
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome.EmergencyRestricted
+  commentId: F:MWTech.SecurityMonitoring.RuntimeOperationOutcome.EmergencyRestricted
+  id: EmergencyRestricted
+  parent: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  langs:
+  - csharp
+  - vb
+  name: EmergencyRestricted
+  nameWithType: RuntimeOperationOutcome.EmergencyRestricted
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome.EmergencyRestricted
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The runtime or deployment emergency restriction blocked the operation.
+  example: []
+  syntax:
+    content: EmergencyRestricted = 11
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome.Shutdown
+  commentId: F:MWTech.SecurityMonitoring.RuntimeOperationOutcome.Shutdown
+  id: Shutdown
+  parent: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  langs:
+  - csharp
+  - vb
+  name: Shutdown
+  nameWithType: RuntimeOperationOutcome.Shutdown
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome.Shutdown
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The host is not running or has begun shutdown.
+  example: []
+  syntax:
+    content: Shutdown = 12
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome.Cancelled
+  commentId: F:MWTech.SecurityMonitoring.RuntimeOperationOutcome.Cancelled
+  id: Cancelled
+  parent: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  langs:
+  - csharp
+  - vb
+  name: Cancelled
+  nameWithType: RuntimeOperationOutcome.Cancelled
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome.Cancelled
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Cancellation occurred before configuration activation or ended a probe.
+  example: []
+  syntax:
+    content: Cancelled = 13
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  commentId: T:MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationOutcome.html
+  name: RuntimeOperationOutcome
+  nameWithType: RuntimeOperationOutcome
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+shouldSkipMarkup: true

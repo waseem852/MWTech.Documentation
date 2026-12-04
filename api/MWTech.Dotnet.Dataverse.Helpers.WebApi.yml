@@ -1,0 +1,26 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Dataverse.Helpers.WebApi
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.WebApi
+  id: WebApi
+  parent: MWTech.Dotnet.Dataverse.Helpers
+  children:
+  - MWTech.Dotnet.Dataverse.Helpers.WebApi.DataverseWebApiClient
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Dataverse.Helpers.WebApi
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.WebApi
+  fullName: MWTech.Dotnet.Dataverse.Helpers.WebApi
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+references:
+- uid: MWTech.Dotnet.Dataverse.Helpers.WebApi.DataverseWebApiClient
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.WebApi.DataverseWebApiClient
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.WebApi.DataverseWebApiClient.html
+  name: DataverseWebApiClient
+  nameWithType: DataverseWebApiClient
+  fullName: MWTech.Dotnet.Dataverse.Helpers.WebApi.DataverseWebApiClient
+shouldSkipMarkup: true

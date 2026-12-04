@@ -1,0 +1,16 @@
+- name: Overview
+  href: index.md
+- name: Usage
+  href: README.md
+- name: CONSUMER_GUIDE
+  href: docs/CONSUMER_GUIDE.md
+- name: PROVIDERS_AND_LIMITS
+  href: docs/PROVIDERS_AND_LIMITS.md
+- name: PUBLIC_API
+  href: docs/PUBLIC_API.md
+- name: RELEASE_NOTES
+  href: docs/RELEASE_NOTES.md
+- name: License
+  href: license.md
+- name: Third-party notices
+  href: third-party-notices.md

@@ -1,0 +1,875 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult
+  commentId: T:MWTech.SecurityMonitoring.RuntimeOperationResult
+  id: RuntimeOperationResult
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.RuntimeOperationResult.#ctor(System.Guid,MWTech.SecurityMonitoring.RuntimeOperationOutcome,MWTech.SecurityMonitoring.RuntimeRevision,MWTech.SecurityMonitoring.RuntimeCleanupState)
+  - MWTech.SecurityMonitoring.RuntimeOperationResult.Cleanup
+  - MWTech.SecurityMonitoring.RuntimeOperationResult.Deconstruct(System.Guid@,MWTech.SecurityMonitoring.RuntimeOperationOutcome@,MWTech.SecurityMonitoring.RuntimeRevision@,MWTech.SecurityMonitoring.RuntimeCleanupState@)
+  - MWTech.SecurityMonitoring.RuntimeOperationResult.Equals(MWTech.SecurityMonitoring.RuntimeOperationResult)
+  - MWTech.SecurityMonitoring.RuntimeOperationResult.Equals(System.Object)
+  - MWTech.SecurityMonitoring.RuntimeOperationResult.GetHashCode
+  - MWTech.SecurityMonitoring.RuntimeOperationResult.op_Equality(MWTech.SecurityMonitoring.RuntimeOperationResult,MWTech.SecurityMonitoring.RuntimeOperationResult)
+  - MWTech.SecurityMonitoring.RuntimeOperationResult.op_Inequality(MWTech.SecurityMonitoring.RuntimeOperationResult,MWTech.SecurityMonitoring.RuntimeOperationResult)
+  - MWTech.SecurityMonitoring.RuntimeOperationResult.OperationId
+  - MWTech.SecurityMonitoring.RuntimeOperationResult.Outcome
+  - MWTech.SecurityMonitoring.RuntimeOperationResult.Revision
+  - MWTech.SecurityMonitoring.RuntimeOperationResult.ToString
+  langs:
+  - csharp
+  - vb
+  name: RuntimeOperationResult
+  nameWithType: RuntimeOperationResult
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult
+  type: Class
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Sanitized apply or validation outcome. A committed revision stands independently of later cleanup.
+  example: []
+  syntax:
+    content: 'public sealed record RuntimeOperationResult : IEquatable<RuntimeOperationResult>'
+    content.vb: Public NotInheritable Class RuntimeOperationResult Implements IEquatable(Of RuntimeOperationResult)
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{MWTech.SecurityMonitoring.RuntimeOperationResult}
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.#ctor(System.Guid,MWTech.SecurityMonitoring.RuntimeOperationOutcome,MWTech.SecurityMonitoring.RuntimeRevision,MWTech.SecurityMonitoring.RuntimeCleanupState)
+  commentId: M:MWTech.SecurityMonitoring.RuntimeOperationResult.#ctor(System.Guid,MWTech.SecurityMonitoring.RuntimeOperationOutcome,MWTech.SecurityMonitoring.RuntimeRevision,MWTech.SecurityMonitoring.RuntimeCleanupState)
+  id: '#ctor(System.Guid,MWTech.SecurityMonitoring.RuntimeOperationOutcome,MWTech.SecurityMonitoring.RuntimeRevision,MWTech.SecurityMonitoring.RuntimeCleanupState)'
+  parent: MWTech.SecurityMonitoring.RuntimeOperationResult
+  langs:
+  - csharp
+  - vb
+  name: RuntimeOperationResult(Guid, RuntimeOperationOutcome, RuntimeRevision, RuntimeCleanupState)
+  nameWithType: RuntimeOperationResult.RuntimeOperationResult(Guid, RuntimeOperationOutcome, RuntimeRevision, RuntimeCleanupState)
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.RuntimeOperationResult(System.Guid, MWTech.SecurityMonitoring.RuntimeOperationOutcome, MWTech.SecurityMonitoring.RuntimeRevision, MWTech.SecurityMonitoring.RuntimeCleanupState)
+  type: Constructor
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Sanitized apply or validation outcome. A committed revision stands independently of later cleanup.
+  example: []
+  syntax:
+    content: public RuntimeOperationResult(Guid OperationId, RuntimeOperationOutcome Outcome, RuntimeRevision Revision, RuntimeCleanupState Cleanup = RuntimeCleanupState.Complete)
+    parameters:
+    - id: OperationId
+      type: System.Guid
+    - id: Outcome
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+    - id: Revision
+      type: MWTech.SecurityMonitoring.RuntimeRevision
+    - id: Cleanup
+      type: MWTech.SecurityMonitoring.RuntimeCleanupState
+    content.vb: Public Sub New(OperationId As Guid, Outcome As RuntimeOperationOutcome, Revision As RuntimeRevision, Cleanup As RuntimeCleanupState = RuntimeCleanupState.Complete)
+  overload: MWTech.SecurityMonitoring.RuntimeOperationResult.#ctor*
+  nameWithType.vb: RuntimeOperationResult.New(Guid, RuntimeOperationOutcome, RuntimeRevision, RuntimeCleanupState)
+  fullName.vb: MWTech.SecurityMonitoring.RuntimeOperationResult.New(System.Guid, MWTech.SecurityMonitoring.RuntimeOperationOutcome, MWTech.SecurityMonitoring.RuntimeRevision, MWTech.SecurityMonitoring.RuntimeCleanupState)
+  name.vb: New(Guid, RuntimeOperationOutcome, RuntimeRevision, RuntimeCleanupState)
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.ToString
+  commentId: M:MWTech.SecurityMonitoring.RuntimeOperationResult.ToString
+  id: ToString
+  parent: MWTech.SecurityMonitoring.RuntimeOperationResult
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: RuntimeOperationResult.ToString()
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.ToString()
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.SecurityMonitoring.RuntimeOperationResult.ToString*
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.op_Inequality(MWTech.SecurityMonitoring.RuntimeOperationResult,MWTech.SecurityMonitoring.RuntimeOperationResult)
+  commentId: M:MWTech.SecurityMonitoring.RuntimeOperationResult.op_Inequality(MWTech.SecurityMonitoring.RuntimeOperationResult,MWTech.SecurityMonitoring.RuntimeOperationResult)
+  id: op_Inequality(MWTech.SecurityMonitoring.RuntimeOperationResult,MWTech.SecurityMonitoring.RuntimeOperationResult)
+  parent: MWTech.SecurityMonitoring.RuntimeOperationResult
+  langs:
+  - csharp
+  - vb
+  name: operator !=(RuntimeOperationResult?, RuntimeOperationResult?)
+  nameWithType: RuntimeOperationResult.operator !=(RuntimeOperationResult?, RuntimeOperationResult?)
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.operator !=(MWTech.SecurityMonitoring.RuntimeOperationResult?, MWTech.SecurityMonitoring.RuntimeOperationResult?)
+  type: Operator
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public static bool operator !=(RuntimeOperationResult? left, RuntimeOperationResult? right)
+    parameters:
+    - id: left
+      type: MWTech.SecurityMonitoring.RuntimeOperationResult
+    - id: right
+      type: MWTech.SecurityMonitoring.RuntimeOperationResult
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <>(left As RuntimeOperationResult, right As RuntimeOperationResult) As Boolean
+  overload: MWTech.SecurityMonitoring.RuntimeOperationResult.op_Inequality*
+  nameWithType.vb: RuntimeOperationResult.<>(RuntimeOperationResult, RuntimeOperationResult)
+  fullName.vb: MWTech.SecurityMonitoring.RuntimeOperationResult.<>(MWTech.SecurityMonitoring.RuntimeOperationResult, MWTech.SecurityMonitoring.RuntimeOperationResult)
+  name.vb: <>(RuntimeOperationResult, RuntimeOperationResult)
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.op_Equality(MWTech.SecurityMonitoring.RuntimeOperationResult,MWTech.SecurityMonitoring.RuntimeOperationResult)
+  commentId: M:MWTech.SecurityMonitoring.RuntimeOperationResult.op_Equality(MWTech.SecurityMonitoring.RuntimeOperationResult,MWTech.SecurityMonitoring.RuntimeOperationResult)
+  id: op_Equality(MWTech.SecurityMonitoring.RuntimeOperationResult,MWTech.SecurityMonitoring.RuntimeOperationResult)
+  parent: MWTech.SecurityMonitoring.RuntimeOperationResult
+  langs:
+  - csharp
+  - vb
+  name: operator ==(RuntimeOperationResult?, RuntimeOperationResult?)
+  nameWithType: RuntimeOperationResult.operator ==(RuntimeOperationResult?, RuntimeOperationResult?)
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.operator ==(MWTech.SecurityMonitoring.RuntimeOperationResult?, MWTech.SecurityMonitoring.RuntimeOperationResult?)
+  type: Operator
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public static bool operator ==(RuntimeOperationResult? left, RuntimeOperationResult? right)
+    parameters:
+    - id: left
+      type: MWTech.SecurityMonitoring.RuntimeOperationResult
+    - id: right
+      type: MWTech.SecurityMonitoring.RuntimeOperationResult
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator =(left As RuntimeOperationResult, right As RuntimeOperationResult) As Boolean
+  overload: MWTech.SecurityMonitoring.RuntimeOperationResult.op_Equality*
+  nameWithType.vb: RuntimeOperationResult.=(RuntimeOperationResult, RuntimeOperationResult)
+  fullName.vb: MWTech.SecurityMonitoring.RuntimeOperationResult.=(MWTech.SecurityMonitoring.RuntimeOperationResult, MWTech.SecurityMonitoring.RuntimeOperationResult)
+  name.vb: =(RuntimeOperationResult, RuntimeOperationResult)
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.GetHashCode
+  commentId: M:MWTech.SecurityMonitoring.RuntimeOperationResult.GetHashCode
+  id: GetHashCode
+  parent: MWTech.SecurityMonitoring.RuntimeOperationResult
+  langs:
+  - csharp
+  - vb
+  name: GetHashCode()
+  nameWithType: RuntimeOperationResult.GetHashCode()
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.GetHashCode()
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public override int GetHashCode()
+    return:
+      type: System.Int32
+    content.vb: Public Overrides Function GetHashCode() As Integer
+  overridden: System.Object.GetHashCode
+  overload: MWTech.SecurityMonitoring.RuntimeOperationResult.GetHashCode*
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.Equals(System.Object)
+  commentId: M:MWTech.SecurityMonitoring.RuntimeOperationResult.Equals(System.Object)
+  id: Equals(System.Object)
+  parent: MWTech.SecurityMonitoring.RuntimeOperationResult
+  langs:
+  - csharp
+  - vb
+  name: Equals(object?)
+  nameWithType: RuntimeOperationResult.Equals(object?)
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.Equals(object?)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public override bool Equals(object? obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Equals(obj As Object) As Boolean
+  overridden: System.Object.Equals(System.Object)
+  overload: MWTech.SecurityMonitoring.RuntimeOperationResult.Equals*
+  nameWithType.vb: RuntimeOperationResult.Equals(Object)
+  fullName.vb: MWTech.SecurityMonitoring.RuntimeOperationResult.Equals(Object)
+  name.vb: Equals(Object)
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.Equals(MWTech.SecurityMonitoring.RuntimeOperationResult)
+  commentId: M:MWTech.SecurityMonitoring.RuntimeOperationResult.Equals(MWTech.SecurityMonitoring.RuntimeOperationResult)
+  id: Equals(MWTech.SecurityMonitoring.RuntimeOperationResult)
+  parent: MWTech.SecurityMonitoring.RuntimeOperationResult
+  langs:
+  - csharp
+  - vb
+  name: Equals(RuntimeOperationResult?)
+  nameWithType: RuntimeOperationResult.Equals(RuntimeOperationResult?)
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.Equals(MWTech.SecurityMonitoring.RuntimeOperationResult?)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  example: []
+  syntax:
+    content: public bool Equals(RuntimeOperationResult? other)
+    parameters:
+    - id: other
+      type: MWTech.SecurityMonitoring.RuntimeOperationResult
+    return:
+      type: System.Boolean
+    content.vb: Public Function Equals(other As RuntimeOperationResult) As Boolean
+  overload: MWTech.SecurityMonitoring.RuntimeOperationResult.Equals*
+  implements:
+  - System.IEquatable{MWTech.SecurityMonitoring.RuntimeOperationResult}.Equals(MWTech.SecurityMonitoring.RuntimeOperationResult)
+  nameWithType.vb: RuntimeOperationResult.Equals(RuntimeOperationResult)
+  fullName.vb: MWTech.SecurityMonitoring.RuntimeOperationResult.Equals(MWTech.SecurityMonitoring.RuntimeOperationResult)
+  name.vb: Equals(RuntimeOperationResult)
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.Deconstruct(System.Guid@,MWTech.SecurityMonitoring.RuntimeOperationOutcome@,MWTech.SecurityMonitoring.RuntimeRevision@,MWTech.SecurityMonitoring.RuntimeCleanupState@)
+  commentId: M:MWTech.SecurityMonitoring.RuntimeOperationResult.Deconstruct(System.Guid@,MWTech.SecurityMonitoring.RuntimeOperationOutcome@,MWTech.SecurityMonitoring.RuntimeRevision@,MWTech.SecurityMonitoring.RuntimeCleanupState@)
+  id: Deconstruct(System.Guid@,MWTech.SecurityMonitoring.RuntimeOperationOutcome@,MWTech.SecurityMonitoring.RuntimeRevision@,MWTech.SecurityMonitoring.RuntimeCleanupState@)
+  parent: MWTech.SecurityMonitoring.RuntimeOperationResult
+  langs:
+  - csharp
+  - vb
+  name: Deconstruct(out Guid, out RuntimeOperationOutcome, out RuntimeRevision, out RuntimeCleanupState)
+  nameWithType: RuntimeOperationResult.Deconstruct(out Guid, out RuntimeOperationOutcome, out RuntimeRevision, out RuntimeCleanupState)
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.Deconstruct(out System.Guid, out MWTech.SecurityMonitoring.RuntimeOperationOutcome, out MWTech.SecurityMonitoring.RuntimeRevision, out MWTech.SecurityMonitoring.RuntimeCleanupState)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public void Deconstruct(out Guid OperationId, out RuntimeOperationOutcome Outcome, out RuntimeRevision Revision, out RuntimeCleanupState Cleanup)
+    parameters:
+    - id: OperationId
+      type: System.Guid
+    - id: Outcome
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+    - id: Revision
+      type: MWTech.SecurityMonitoring.RuntimeRevision
+    - id: Cleanup
+      type: MWTech.SecurityMonitoring.RuntimeCleanupState
+    content.vb: Public Sub Deconstruct(OperationId As Guid, Outcome As RuntimeOperationOutcome, Revision As RuntimeRevision, Cleanup As RuntimeCleanupState)
+  overload: MWTech.SecurityMonitoring.RuntimeOperationResult.Deconstruct*
+  nameWithType.vb: RuntimeOperationResult.Deconstruct(Guid, RuntimeOperationOutcome, RuntimeRevision, RuntimeCleanupState)
+  fullName.vb: MWTech.SecurityMonitoring.RuntimeOperationResult.Deconstruct(System.Guid, MWTech.SecurityMonitoring.RuntimeOperationOutcome, MWTech.SecurityMonitoring.RuntimeRevision, MWTech.SecurityMonitoring.RuntimeCleanupState)
+  name.vb: Deconstruct(Guid, RuntimeOperationOutcome, RuntimeRevision, RuntimeCleanupState)
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.OperationId
+  commentId: P:MWTech.SecurityMonitoring.RuntimeOperationResult.OperationId
+  id: OperationId
+  parent: MWTech.SecurityMonitoring.RuntimeOperationResult
+  langs:
+  - csharp
+  - vb
+  name: OperationId
+  nameWithType: RuntimeOperationResult.OperationId
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.OperationId
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public Guid OperationId { get; init; }
+    parameters: []
+    return:
+      type: System.Guid
+    content.vb: Public Property OperationId As Guid
+  overload: MWTech.SecurityMonitoring.RuntimeOperationResult.OperationId*
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.Outcome
+  commentId: P:MWTech.SecurityMonitoring.RuntimeOperationResult.Outcome
+  id: Outcome
+  parent: MWTech.SecurityMonitoring.RuntimeOperationResult
+  langs:
+  - csharp
+  - vb
+  name: Outcome
+  nameWithType: RuntimeOperationResult.Outcome
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.Outcome
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public RuntimeOperationOutcome Outcome { get; init; }
+    parameters: []
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+    content.vb: Public Property Outcome As RuntimeOperationOutcome
+  overload: MWTech.SecurityMonitoring.RuntimeOperationResult.Outcome*
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.Revision
+  commentId: P:MWTech.SecurityMonitoring.RuntimeOperationResult.Revision
+  id: Revision
+  parent: MWTech.SecurityMonitoring.RuntimeOperationResult
+  langs:
+  - csharp
+  - vb
+  name: Revision
+  nameWithType: RuntimeOperationResult.Revision
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.Revision
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public RuntimeRevision Revision { get; init; }
+    parameters: []
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeRevision
+    content.vb: Public Property Revision As RuntimeRevision
+  overload: MWTech.SecurityMonitoring.RuntimeOperationResult.Revision*
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.Cleanup
+  commentId: P:MWTech.SecurityMonitoring.RuntimeOperationResult.Cleanup
+  id: Cleanup
+  parent: MWTech.SecurityMonitoring.RuntimeOperationResult
+  langs:
+  - csharp
+  - vb
+  name: Cleanup
+  nameWithType: RuntimeOperationResult.Cleanup
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.Cleanup
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public RuntimeCleanupState Cleanup { get; init; }
+    parameters: []
+    return:
+      type: MWTech.SecurityMonitoring.RuntimeCleanupState
+    content.vb: Public Property Cleanup As RuntimeCleanupState
+  overload: MWTech.SecurityMonitoring.RuntimeOperationResult.Cleanup*
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{MWTech.SecurityMonitoring.RuntimeOperationResult}
+  commentId: T:System.IEquatable{MWTech.SecurityMonitoring.RuntimeOperationResult}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<RuntimeOperationResult>
+  nameWithType: IEquatable<RuntimeOperationResult>
+  fullName: System.IEquatable<MWTech.SecurityMonitoring.RuntimeOperationResult>
+  nameWithType.vb: IEquatable(Of RuntimeOperationResult)
+  fullName.vb: System.IEquatable(Of MWTech.SecurityMonitoring.RuntimeOperationResult)
+  name.vb: IEquatable(Of RuntimeOperationResult)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: MWTech.SecurityMonitoring.RuntimeOperationResult
+    name: RuntimeOperationResult
+    isExternal: true
+    href: MWTech.SecurityMonitoring.RuntimeOperationResult.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.RuntimeOperationResult
+    name: RuntimeOperationResult
+    isExternal: true
+    href: MWTech.SecurityMonitoring.RuntimeOperationResult.html
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.#ctor*
+  commentId: Overload:MWTech.SecurityMonitoring.RuntimeOperationResult.#ctor
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationResult.html#MWTech_SecurityMonitoring_RuntimeOperationResult__ctor_System_Guid_MWTech_SecurityMonitoring_RuntimeOperationOutcome_MWTech_SecurityMonitoring_RuntimeRevision_MWTech_SecurityMonitoring_RuntimeCleanupState_
+  name: RuntimeOperationResult
+  nameWithType: RuntimeOperationResult.RuntimeOperationResult
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.RuntimeOperationResult
+  nameWithType.vb: RuntimeOperationResult.New
+  fullName.vb: MWTech.SecurityMonitoring.RuntimeOperationResult.New
+  name.vb: New
+- uid: System.Guid
+  commentId: T:System.Guid
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.guid
+  name: Guid
+  nameWithType: Guid
+  fullName: System.Guid
+- uid: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  commentId: T:MWTech.SecurityMonitoring.RuntimeOperationOutcome
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationOutcome.html
+  name: RuntimeOperationOutcome
+  nameWithType: RuntimeOperationOutcome
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationOutcome
+- uid: MWTech.SecurityMonitoring.RuntimeRevision
+  commentId: T:MWTech.SecurityMonitoring.RuntimeRevision
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeRevision.html
+  name: RuntimeRevision
+  nameWithType: RuntimeRevision
+  fullName: MWTech.SecurityMonitoring.RuntimeRevision
+- uid: MWTech.SecurityMonitoring.RuntimeCleanupState
+  commentId: T:MWTech.SecurityMonitoring.RuntimeCleanupState
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeCleanupState.html
+  name: RuntimeCleanupState
+  nameWithType: RuntimeCleanupState
+  fullName: MWTech.SecurityMonitoring.RuntimeCleanupState
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.ToString*
+  commentId: Overload:MWTech.SecurityMonitoring.RuntimeOperationResult.ToString
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationResult.html#MWTech_SecurityMonitoring_RuntimeOperationResult_ToString
+  name: ToString
+  nameWithType: RuntimeOperationResult.ToString
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.ToString
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.op_Inequality*
+  commentId: Overload:MWTech.SecurityMonitoring.RuntimeOperationResult.op_Inequality
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationResult.html#MWTech_SecurityMonitoring_RuntimeOperationResult_op_Inequality_MWTech_SecurityMonitoring_RuntimeOperationResult_MWTech_SecurityMonitoring_RuntimeOperationResult_
+  name: operator !=
+  nameWithType: RuntimeOperationResult.operator !=
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.operator !=
+  nameWithType.vb: RuntimeOperationResult.<>
+  fullName.vb: MWTech.SecurityMonitoring.RuntimeOperationResult.<>
+  name.vb: <>
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.RuntimeOperationResult.op_Inequality*
+    name: '!='
+    isExternal: true
+    href: MWTech.SecurityMonitoring.RuntimeOperationResult.html#MWTech_SecurityMonitoring_RuntimeOperationResult_op_Inequality_MWTech_SecurityMonitoring_RuntimeOperationResult_MWTech_SecurityMonitoring_RuntimeOperationResult_
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult
+  commentId: T:MWTech.SecurityMonitoring.RuntimeOperationResult
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationResult.html
+  name: RuntimeOperationResult
+  nameWithType: RuntimeOperationResult
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.op_Equality*
+  commentId: Overload:MWTech.SecurityMonitoring.RuntimeOperationResult.op_Equality
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationResult.html#MWTech_SecurityMonitoring_RuntimeOperationResult_op_Equality_MWTech_SecurityMonitoring_RuntimeOperationResult_MWTech_SecurityMonitoring_RuntimeOperationResult_
+  name: operator ==
+  nameWithType: RuntimeOperationResult.operator ==
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.operator ==
+  nameWithType.vb: RuntimeOperationResult.=
+  fullName.vb: MWTech.SecurityMonitoring.RuntimeOperationResult.=
+  name.vb: =
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.RuntimeOperationResult.op_Equality*
+    name: ==
+    isExternal: true
+    href: MWTech.SecurityMonitoring.RuntimeOperationResult.html#MWTech_SecurityMonitoring_RuntimeOperationResult_op_Equality_MWTech_SecurityMonitoring_RuntimeOperationResult_MWTech_SecurityMonitoring_RuntimeOperationResult_
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.GetHashCode*
+  commentId: Overload:MWTech.SecurityMonitoring.RuntimeOperationResult.GetHashCode
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationResult.html#MWTech_SecurityMonitoring_RuntimeOperationResult_GetHashCode
+  name: GetHashCode
+  nameWithType: RuntimeOperationResult.GetHashCode
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.GetHashCode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.Equals*
+  commentId: Overload:MWTech.SecurityMonitoring.RuntimeOperationResult.Equals
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationResult.html#MWTech_SecurityMonitoring_RuntimeOperationResult_Equals_System_Object_
+  name: Equals
+  nameWithType: RuntimeOperationResult.Equals
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.Equals
+- uid: System.IEquatable{MWTech.SecurityMonitoring.RuntimeOperationResult}.Equals(MWTech.SecurityMonitoring.RuntimeOperationResult)
+  commentId: M:System.IEquatable{MWTech.SecurityMonitoring.RuntimeOperationResult}.Equals(MWTech.SecurityMonitoring.RuntimeOperationResult)
+  parent: System.IEquatable{MWTech.SecurityMonitoring.RuntimeOperationResult}
+  definition: System.IEquatable`1.Equals(`0)
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(RuntimeOperationResult)
+  nameWithType: IEquatable<RuntimeOperationResult>.Equals(RuntimeOperationResult)
+  fullName: System.IEquatable<MWTech.SecurityMonitoring.RuntimeOperationResult>.Equals(MWTech.SecurityMonitoring.RuntimeOperationResult)
+  nameWithType.vb: IEquatable(Of RuntimeOperationResult).Equals(RuntimeOperationResult)
+  fullName.vb: System.IEquatable(Of MWTech.SecurityMonitoring.RuntimeOperationResult).Equals(MWTech.SecurityMonitoring.RuntimeOperationResult)
+  spec.csharp:
+  - uid: System.IEquatable{MWTech.SecurityMonitoring.RuntimeOperationResult}.Equals(MWTech.SecurityMonitoring.RuntimeOperationResult)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.SecurityMonitoring.RuntimeOperationResult
+    name: RuntimeOperationResult
+    isExternal: true
+    href: MWTech.SecurityMonitoring.RuntimeOperationResult.html
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable{MWTech.SecurityMonitoring.RuntimeOperationResult}.Equals(MWTech.SecurityMonitoring.RuntimeOperationResult)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.SecurityMonitoring.RuntimeOperationResult
+    name: RuntimeOperationResult
+    isExternal: true
+    href: MWTech.SecurityMonitoring.RuntimeOperationResult.html
+  - name: )
+- uid: System.IEquatable`1.Equals(`0)
+  commentId: M:System.IEquatable`1.Equals(`0)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(T)
+  nameWithType: IEquatable<T>.Equals(T)
+  fullName: System.IEquatable<T>.Equals(T)
+  nameWithType.vb: IEquatable(Of T).Equals(T)
+  fullName.vb: System.IEquatable(Of T).Equals(T)
+  spec.csharp:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.Deconstruct*
+  commentId: Overload:MWTech.SecurityMonitoring.RuntimeOperationResult.Deconstruct
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationResult.html#MWTech_SecurityMonitoring_RuntimeOperationResult_Deconstruct_System_Guid__MWTech_SecurityMonitoring_RuntimeOperationOutcome__MWTech_SecurityMonitoring_RuntimeRevision__MWTech_SecurityMonitoring_RuntimeCleanupState__
+  name: Deconstruct
+  nameWithType: RuntimeOperationResult.Deconstruct
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.Deconstruct
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.OperationId*
+  commentId: Overload:MWTech.SecurityMonitoring.RuntimeOperationResult.OperationId
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationResult.html#MWTech_SecurityMonitoring_RuntimeOperationResult_OperationId
+  name: OperationId
+  nameWithType: RuntimeOperationResult.OperationId
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.OperationId
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.Outcome*
+  commentId: Overload:MWTech.SecurityMonitoring.RuntimeOperationResult.Outcome
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationResult.html#MWTech_SecurityMonitoring_RuntimeOperationResult_Outcome
+  name: Outcome
+  nameWithType: RuntimeOperationResult.Outcome
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.Outcome
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.Revision*
+  commentId: Overload:MWTech.SecurityMonitoring.RuntimeOperationResult.Revision
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationResult.html#MWTech_SecurityMonitoring_RuntimeOperationResult_Revision
+  name: Revision
+  nameWithType: RuntimeOperationResult.Revision
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.Revision
+- uid: MWTech.SecurityMonitoring.RuntimeOperationResult.Cleanup*
+  commentId: Overload:MWTech.SecurityMonitoring.RuntimeOperationResult.Cleanup
+  isExternal: true
+  href: MWTech.SecurityMonitoring.RuntimeOperationResult.html#MWTech_SecurityMonitoring_RuntimeOperationResult_Cleanup
+  name: Cleanup
+  nameWithType: RuntimeOperationResult.Cleanup
+  fullName: MWTech.SecurityMonitoring.RuntimeOperationResult.Cleanup
+shouldSkipMarkup: true

@@ -1,0 +1,128 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.EmailRetrySafety
+  commentId: T:MWTech.Email.EmailRetrySafety
+  id: EmailRetrySafety
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.EmailRetrySafety.AcceptedDoNotResubmit
+  - MWTech.Email.EmailRetrySafety.NotApplicable
+  - MWTech.Email.EmailRetrySafety.ProvenNotAccepted
+  - MWTech.Email.EmailRetrySafety.UnknownDoNotResubmit
+  langs:
+  - csharp
+  - vb
+  name: EmailRetrySafety
+  nameWithType: EmailRetrySafety
+  fullName: MWTech.Email.EmailRetrySafety
+  type: Enum
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public enum EmailRetrySafety
+    content.vb: Public Enum EmailRetrySafety
+- uid: MWTech.Email.EmailRetrySafety.NotApplicable
+  commentId: F:MWTech.Email.EmailRetrySafety.NotApplicable
+  id: NotApplicable
+  parent: MWTech.Email.EmailRetrySafety
+  langs:
+  - csharp
+  - vb
+  name: NotApplicable
+  nameWithType: EmailRetrySafety.NotApplicable
+  fullName: MWTech.Email.EmailRetrySafety.NotApplicable
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: NotApplicable = 0
+    return:
+      type: MWTech.Email.EmailRetrySafety
+- uid: MWTech.Email.EmailRetrySafety.ProvenNotAccepted
+  commentId: F:MWTech.Email.EmailRetrySafety.ProvenNotAccepted
+  id: ProvenNotAccepted
+  parent: MWTech.Email.EmailRetrySafety
+  langs:
+  - csharp
+  - vb
+  name: ProvenNotAccepted
+  nameWithType: EmailRetrySafety.ProvenNotAccepted
+  fullName: MWTech.Email.EmailRetrySafety.ProvenNotAccepted
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: ProvenNotAccepted = 1
+    return:
+      type: MWTech.Email.EmailRetrySafety
+- uid: MWTech.Email.EmailRetrySafety.AcceptedDoNotResubmit
+  commentId: F:MWTech.Email.EmailRetrySafety.AcceptedDoNotResubmit
+  id: AcceptedDoNotResubmit
+  parent: MWTech.Email.EmailRetrySafety
+  langs:
+  - csharp
+  - vb
+  name: AcceptedDoNotResubmit
+  nameWithType: EmailRetrySafety.AcceptedDoNotResubmit
+  fullName: MWTech.Email.EmailRetrySafety.AcceptedDoNotResubmit
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: AcceptedDoNotResubmit = 2
+    return:
+      type: MWTech.Email.EmailRetrySafety
+- uid: MWTech.Email.EmailRetrySafety.UnknownDoNotResubmit
+  commentId: F:MWTech.Email.EmailRetrySafety.UnknownDoNotResubmit
+  id: UnknownDoNotResubmit
+  parent: MWTech.Email.EmailRetrySafety
+  langs:
+  - csharp
+  - vb
+  name: UnknownDoNotResubmit
+  nameWithType: EmailRetrySafety.UnknownDoNotResubmit
+  fullName: MWTech.Email.EmailRetrySafety.UnknownDoNotResubmit
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: UnknownDoNotResubmit = 3
+    return:
+      type: MWTech.Email.EmailRetrySafety
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: MWTech.Email.EmailRetrySafety
+  commentId: T:MWTech.Email.EmailRetrySafety
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailRetrySafety.html
+  name: EmailRetrySafety
+  nameWithType: EmailRetrySafety
+  fullName: MWTech.Email.EmailRetrySafety
+shouldSkipMarkup: true

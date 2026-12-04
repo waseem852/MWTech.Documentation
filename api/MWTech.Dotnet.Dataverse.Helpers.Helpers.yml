@@ -1,0 +1,200 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Helpers
+  id: Helpers
+  parent: MWTech.Dotnet.Dataverse.Helpers
+  children:
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.AnnotationHelper
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.BatchHelper
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.ChildEntityAttribute
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.ComplexEntityMapper
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.DateTimeHelper
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.EntityMapper
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder.LinkEntityBuilder
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+references:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.AnnotationHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.AnnotationHelper
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.AnnotationHelper.html
+  name: AnnotationHelper
+  nameWithType: AnnotationHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.AnnotationHelper
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.BatchHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.BatchHelper
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.BatchHelper.html
+  name: BatchHelper
+  nameWithType: BatchHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.BatchHelper
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper.html
+  name: CacheHelper
+  nameWithType: CacheHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.CacheHelper
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.ChildEntityAttribute
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.ChildEntityAttribute
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.ChildEntityAttribute.html
+  name: ChildEntityAttribute
+  nameWithType: ChildEntityAttribute
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.ChildEntityAttribute
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.ComplexEntityMapper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.ComplexEntityMapper
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.ComplexEntityMapper.html
+  name: ComplexEntityMapper
+  nameWithType: ComplexEntityMapper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.ComplexEntityMapper
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.DateTimeHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.DateTimeHelper
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.DateTimeHelper.html
+  name: DateTimeHelper
+  nameWithType: DateTimeHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.DateTimeHelper
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.EntityMapper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.EntityMapper
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.EntityMapper.html
+  name: EntityMapper
+  nameWithType: EntityMapper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.EntityMapper
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder.html
+  name: FetchXmlBuilder
+  nameWithType: FetchXmlBuilder
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder.LinkEntityBuilder
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder.LinkEntityBuilder
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder.html
+  name: FetchXmlBuilder.LinkEntityBuilder
+  nameWithType: FetchXmlBuilder.LinkEntityBuilder
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder.LinkEntityBuilder
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder
+    name: FetchXmlBuilder
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder.html
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder.LinkEntityBuilder
+    name: LinkEntityBuilder
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder.LinkEntityBuilder.html
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder
+    name: FetchXmlBuilder
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder.html
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder.LinkEntityBuilder
+    name: LinkEntityBuilder
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.FetchXmlBuilder.LinkEntityBuilder.html
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html
+  name: LoggingHelper
+  nameWithType: LoggingHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.html
+  name: MetadataHelper
+  nameWithType: MetadataHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper.html
+  name: OptionSetHelper
+  nameWithType: OptionSetHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.OptionSetHelper
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.html
+  name: PagingHelper
+  nameWithType: PagingHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper.html
+  name: QueryHelper
+  nameWithType: QueryHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.QueryHelper
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Helpers
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+shouldSkipMarkup: true

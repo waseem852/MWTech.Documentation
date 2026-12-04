@@ -1,0 +1,1095 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  commentId: T:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  id: BorrowedContextRepository`2
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  children:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.#ctor(`1)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Add(`0)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.AddRange(System.Collections.Generic.IEnumerable{`0})
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.GetByIdAsync(System.Object[],System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Query(System.Boolean)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Remove(`0)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.RemoveRange(System.Collections.Generic.IEnumerable{`0})
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.SaveChangesAsync(System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Update(`0)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.UpdateRange(System.Collections.Generic.IEnumerable{`0})
+  langs:
+  - csharp
+  - vb
+  name: BorrowedContextRepository<TEntity, T>
+  nameWithType: BorrowedContextRepository<TEntity, T>
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Stages work on a caller-owned context. The caller owns its scope, transactions and disposal.
+  example: []
+  syntax:
+    content: 'public sealed class BorrowedContextRepository<TEntity, T> where TEntity : class where T : DbContext'
+    typeParameters:
+    - id: TEntity
+    - id: T
+    content.vb: Public NotInheritable Class BorrowedContextRepository(Of TEntity As Class, T As DbContext)
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T)
+  name.vb: BorrowedContextRepository(Of TEntity, T)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.#ctor(`1)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.#ctor(`1)
+  id: '#ctor(`1)'
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  langs:
+  - csharp
+  - vb
+  name: BorrowedContextRepository(T)
+  nameWithType: BorrowedContextRepository<TEntity, T>.BorrowedContextRepository(T)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.BorrowedContextRepository(T)
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Borrows this exact context; the caller retains its scope, transaction, disposal and concurrency ownership.
+  example: []
+  syntax:
+    content: public BorrowedContextRepository(T context)
+    parameters:
+    - id: context
+      type: '{T}'
+    content.vb: Public Sub New(context As T)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.#ctor*
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).New(T)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).New(T)
+  name.vb: New(T)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Query(System.Boolean)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Query(System.Boolean)
+  id: Query(System.Boolean)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  langs:
+  - csharp
+  - vb
+  name: Query(bool)
+  nameWithType: BorrowedContextRepository<TEntity, T>.Query(bool)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.Query(bool)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Returns a live query; enumerate before the caller disposes the context. Tracking is explicit.
+  example: []
+  syntax:
+    content: public IQueryable<TEntity> Query(bool tracking = true)
+    parameters:
+    - id: tracking
+      type: System.Boolean
+    return:
+      type: System.Linq.IQueryable{{TEntity}}
+    content.vb: Public Function Query(tracking As Boolean = True) As IQueryable(Of TEntity)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Query*
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).Query(Boolean)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).Query(Boolean)
+  name.vb: Query(Boolean)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.GetByIdAsync(System.Object[],System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.GetByIdAsync(System.Object[],System.Threading.CancellationToken)
+  id: GetByIdAsync(System.Object[],System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  langs:
+  - csharp
+  - vb
+  name: GetByIdAsync(object?[], CancellationToken)
+  nameWithType: BorrowedContextRepository<TEntity, T>.GetByIdAsync(object?[], CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.GetByIdAsync(object?[], System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Finds a tracked row using key values in model order, or returns null; never disposes the caller's context.
+  example: []
+  syntax:
+    content: public ValueTask<TEntity?> GetByIdAsync(object?[] keyValues, CancellationToken cancellationToken = default)
+    parameters:
+    - id: keyValues
+      type: System.Object[]
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.ValueTask{{TEntity}}
+    content.vb: Public Function GetByIdAsync(keyValues As Object(), cancellationToken As CancellationToken = Nothing) As ValueTask(Of TEntity)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.GetByIdAsync*
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).GetByIdAsync(Object(), CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).GetByIdAsync(Object(), System.Threading.CancellationToken)
+  name.vb: GetByIdAsync(Object(), CancellationToken)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Add(`0)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Add(`0)
+  id: Add(`0)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  langs:
+  - csharp
+  - vb
+  name: Add(TEntity)
+  nameWithType: BorrowedContextRepository<TEntity, T>.Add(TEntity)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.Add(TEntity)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Stages an addition without saving; native synchronous value-generation behavior is retained.
+  example: []
+  syntax:
+    content: public void Add(TEntity entity)
+    parameters:
+    - id: entity
+      type: '{TEntity}'
+    content.vb: Public Sub Add(entity As TEntity)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Add*
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).Add(TEntity)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).Add(TEntity)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.AddRange(System.Collections.Generic.IEnumerable{`0})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.AddRange(System.Collections.Generic.IEnumerable{`0})
+  id: AddRange(System.Collections.Generic.IEnumerable{`0})
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  langs:
+  - csharp
+  - vb
+  name: AddRange(IEnumerable<TEntity>)
+  nameWithType: BorrowedContextRepository<TEntity, T>.AddRange(IEnumerable<TEntity>)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.AddRange(System.Collections.Generic.IEnumerable<TEntity>)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Stages additions without saving; native synchronous value-generation behavior is retained.
+  example: []
+  syntax:
+    content: public void AddRange(IEnumerable<TEntity> entities)
+    parameters:
+    - id: entities
+      type: System.Collections.Generic.IEnumerable{{TEntity}}
+    content.vb: Public Sub AddRange(entities As IEnumerable(Of TEntity))
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.AddRange*
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).AddRange(IEnumerable(Of TEntity))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).AddRange(System.Collections.Generic.IEnumerable(Of TEntity))
+  name.vb: AddRange(IEnumerable(Of TEntity))
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Update(`0)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Update(`0)
+  id: Update(`0)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  langs:
+  - csharp
+  - vb
+  name: Update(TEntity)
+  nameWithType: BorrowedContextRepository<TEntity, T>.Update(TEntity)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.Update(TEntity)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Stages full scalar replacement without saving; assign authorized tracked fields for partial updates.
+  example: []
+  syntax:
+    content: public void Update(TEntity entity)
+    parameters:
+    - id: entity
+      type: '{TEntity}'
+    content.vb: Public Sub Update(entity As TEntity)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Update*
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).Update(TEntity)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).Update(TEntity)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.UpdateRange(System.Collections.Generic.IEnumerable{`0})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.UpdateRange(System.Collections.Generic.IEnumerable{`0})
+  id: UpdateRange(System.Collections.Generic.IEnumerable{`0})
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  langs:
+  - csharp
+  - vb
+  name: UpdateRange(IEnumerable<TEntity>)
+  nameWithType: BorrowedContextRepository<TEntity, T>.UpdateRange(IEnumerable<TEntity>)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.UpdateRange(System.Collections.Generic.IEnumerable<TEntity>)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Stages updates with native graph semantics without saving; domain validation belongs to the caller.
+  example: []
+  syntax:
+    content: public void UpdateRange(IEnumerable<TEntity> entities)
+    parameters:
+    - id: entities
+      type: System.Collections.Generic.IEnumerable{{TEntity}}
+    content.vb: Public Sub UpdateRange(entities As IEnumerable(Of TEntity))
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.UpdateRange*
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).UpdateRange(IEnumerable(Of TEntity))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).UpdateRange(System.Collections.Generic.IEnumerable(Of TEntity))
+  name.vb: UpdateRange(IEnumerable(Of TEntity))
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Remove(`0)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Remove(`0)
+  id: Remove(`0)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  langs:
+  - csharp
+  - vb
+  name: Remove(TEntity)
+  nameWithType: BorrowedContextRepository<TEntity, T>.Remove(TEntity)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.Remove(TEntity)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Stages removal without saving or changing caller-owned transaction/context lifetimes.
+  example: []
+  syntax:
+    content: public void Remove(TEntity entity)
+    parameters:
+    - id: entity
+      type: '{TEntity}'
+    content.vb: Public Sub Remove(entity As TEntity)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Remove*
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).Remove(TEntity)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).Remove(TEntity)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.RemoveRange(System.Collections.Generic.IEnumerable{`0})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.RemoveRange(System.Collections.Generic.IEnumerable{`0})
+  id: RemoveRange(System.Collections.Generic.IEnumerable{`0})
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  langs:
+  - csharp
+  - vb
+  name: RemoveRange(IEnumerable<TEntity>)
+  nameWithType: BorrowedContextRepository<TEntity, T>.RemoveRange(IEnumerable<TEntity>)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.RemoveRange(System.Collections.Generic.IEnumerable<TEntity>)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Stages removals without saving or changing caller-owned transaction/context lifetimes.
+  example: []
+  syntax:
+    content: public void RemoveRange(IEnumerable<TEntity> entities)
+    parameters:
+    - id: entities
+      type: System.Collections.Generic.IEnumerable{{TEntity}}
+    content.vb: Public Sub RemoveRange(entities As IEnumerable(Of TEntity))
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.RemoveRange*
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).RemoveRange(IEnumerable(Of TEntity))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).RemoveRange(System.Collections.Generic.IEnumerable(Of TEntity))
+  name.vb: RemoveRange(IEnumerable(Of TEntity))
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.SaveChangesAsync(System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.SaveChangesAsync(System.Threading.CancellationToken)
+  id: SaveChangesAsync(System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2
+  langs:
+  - csharp
+  - vb
+  name: SaveChangesAsync(CancellationToken)
+  nameWithType: BorrowedContextRepository<TEntity, T>.SaveChangesAsync(CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.SaveChangesAsync(System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Saves all pending changes in the borrowed context, including changes staged outside this helper.
+  example: []
+  syntax:
+    content: public Task<int> SaveChangesAsync(CancellationToken cancellationToken = default)
+    parameters:
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.Int32}
+    content.vb: Public Function SaveChangesAsync(cancellationToken As CancellationToken = Nothing) As Task(Of Integer)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.SaveChangesAsync*
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).SaveChangesAsync(CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).SaveChangesAsync(System.Threading.CancellationToken)
+references:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  commentId: N:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  isExternal: true
+  name: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  nameWithType: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository
+    name: Repository
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+    name: Services
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository
+    name: Repository
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+    name: Services
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.#ctor*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_BorrowedContextRepository_2__ctor__1_
+  name: BorrowedContextRepository
+  nameWithType: BorrowedContextRepository<TEntity, T>.BorrowedContextRepository
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.BorrowedContextRepository
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).New
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).New
+  name.vb: New
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Query*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Query
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_BorrowedContextRepository_2_Query_System_Boolean_
+  name: Query
+  nameWithType: BorrowedContextRepository<TEntity, T>.Query
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.Query
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).Query
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).Query
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.Linq.IQueryable{{TEntity}}
+  commentId: T:System.Linq.IQueryable{`0}
+  parent: System.Linq
+  definition: System.Linq.IQueryable`1
+  href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  name: IQueryable<TEntity>
+  nameWithType: IQueryable<TEntity>
+  fullName: System.Linq.IQueryable<TEntity>
+  nameWithType.vb: IQueryable(Of TEntity)
+  fullName.vb: System.Linq.IQueryable(Of TEntity)
+  name.vb: IQueryable(Of TEntity)
+  spec.csharp:
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  spec.vb:
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+- uid: System.Linq.IQueryable`1
+  commentId: T:System.Linq.IQueryable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  name: IQueryable<T>
+  nameWithType: IQueryable<T>
+  fullName: System.Linq.IQueryable<T>
+  nameWithType.vb: IQueryable(Of T)
+  fullName.vb: System.Linq.IQueryable(Of T)
+  name.vb: IQueryable(Of T)
+  spec.csharp:
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Linq
+  commentId: N:System.Linq
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Linq
+  nameWithType: System.Linq
+  fullName: System.Linq
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Linq
+    name: Linq
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Linq
+    name: Linq
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.GetByIdAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.GetByIdAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_BorrowedContextRepository_2_GetByIdAsync_System_Object___System_Threading_CancellationToken_
+  name: GetByIdAsync
+  nameWithType: BorrowedContextRepository<TEntity, T>.GetByIdAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.GetByIdAsync
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).GetByIdAsync
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).GetByIdAsync
+- uid: System.Object[]
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object[]
+  nameWithType: object[]
+  fullName: object[]
+  nameWithType.vb: Object()
+  fullName.vb: Object()
+  name.vb: Object()
+  spec.csharp:
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: (
+  - name: )
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading.Tasks.ValueTask{{TEntity}}
+  commentId: T:System.Threading.Tasks.ValueTask{`0}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.ValueTask`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  name: ValueTask<TEntity>
+  nameWithType: ValueTask<TEntity>
+  fullName: System.Threading.Tasks.ValueTask<TEntity>
+  nameWithType.vb: ValueTask(Of TEntity)
+  fullName.vb: System.Threading.Tasks.ValueTask(Of TEntity)
+  name.vb: ValueTask(Of TEntity)
+  spec.csharp:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks.ValueTask`1
+  commentId: T:System.Threading.Tasks.ValueTask`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  name: ValueTask<TResult>
+  nameWithType: ValueTask<TResult>
+  fullName: System.Threading.Tasks.ValueTask<TResult>
+  nameWithType.vb: ValueTask(Of TResult)
+  fullName.vb: System.Threading.Tasks.ValueTask(Of TResult)
+  name.vb: ValueTask(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Add*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Add
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_BorrowedContextRepository_2_Add__0_
+  name: Add
+  nameWithType: BorrowedContextRepository<TEntity, T>.Add
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.Add
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).Add
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).Add
+- uid: '{TEntity}'
+  commentId: '!:TEntity'
+  definition: TEntity
+  name: TEntity
+  nameWithType: TEntity
+  fullName: TEntity
+- uid: TEntity
+  name: TEntity
+  nameWithType: TEntity
+  fullName: TEntity
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.AddRange*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.AddRange
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_BorrowedContextRepository_2_AddRange_System_Collections_Generic_IEnumerable__0__
+  name: AddRange
+  nameWithType: BorrowedContextRepository<TEntity, T>.AddRange
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.AddRange
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).AddRange
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).AddRange
+- uid: System.Collections.Generic.IEnumerable{{TEntity}}
+  commentId: T:System.Collections.Generic.IEnumerable{`0}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<TEntity>
+  nameWithType: IEnumerable<TEntity>
+  fullName: System.Collections.Generic.IEnumerable<TEntity>
+  nameWithType.vb: IEnumerable(Of TEntity)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of TEntity)
+  name.vb: IEnumerable(Of TEntity)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+- uid: System.Collections.Generic.IEnumerable`1
+  commentId: T:System.Collections.Generic.IEnumerable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Update*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Update
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_BorrowedContextRepository_2_Update__0_
+  name: Update
+  nameWithType: BorrowedContextRepository<TEntity, T>.Update
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.Update
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).Update
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).Update
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.UpdateRange*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.UpdateRange
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_BorrowedContextRepository_2_UpdateRange_System_Collections_Generic_IEnumerable__0__
+  name: UpdateRange
+  nameWithType: BorrowedContextRepository<TEntity, T>.UpdateRange
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.UpdateRange
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).UpdateRange
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).UpdateRange
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Remove*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.Remove
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_BorrowedContextRepository_2_Remove__0_
+  name: Remove
+  nameWithType: BorrowedContextRepository<TEntity, T>.Remove
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.Remove
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).Remove
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).Remove
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.RemoveRange*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.RemoveRange
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_BorrowedContextRepository_2_RemoveRange_System_Collections_Generic_IEnumerable__0__
+  name: RemoveRange
+  nameWithType: BorrowedContextRepository<TEntity, T>.RemoveRange
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.RemoveRange
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).RemoveRange
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).RemoveRange
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.SaveChangesAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository`2.SaveChangesAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_BorrowedContextRepository_2_SaveChangesAsync_System_Threading_CancellationToken_
+  name: SaveChangesAsync
+  nameWithType: BorrowedContextRepository<TEntity, T>.SaveChangesAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository<TEntity, T>.SaveChangesAsync
+  nameWithType.vb: BorrowedContextRepository(Of TEntity, T).SaveChangesAsync
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.BorrowedContextRepository(Of TEntity, T).SaveChangesAsync
+- uid: System.Threading.Tasks.Task{System.Int32}
+  commentId: T:System.Threading.Tasks.Task{System.Int32}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<int>
+  nameWithType: Task<int>
+  fullName: System.Threading.Tasks.Task<int>
+  nameWithType.vb: Task(Of Integer)
+  fullName.vb: System.Threading.Tasks.Task(Of Integer)
+  name.vb: Task(Of Integer)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+shouldSkipMarkup: true

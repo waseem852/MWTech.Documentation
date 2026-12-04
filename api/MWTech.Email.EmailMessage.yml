@@ -1,0 +1,861 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.EmailMessage
+  commentId: T:MWTech.Email.EmailMessage
+  id: EmailMessage
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.EmailMessage.#ctor(System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.String,System.String,System.String,System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.Collections.Generic.IEnumerable{MWTech.Email.EmailAttachment},MWTech.Email.EmailAddress)
+  - MWTech.Email.EmailMessage.Attachments
+  - MWTech.Email.EmailMessage.Bcc
+  - MWTech.Email.EmailMessage.Cc
+  - MWTech.Email.EmailMessage.From
+  - MWTech.Email.EmailMessage.HtmlBody
+  - MWTech.Email.EmailMessage.ReplyTo
+  - MWTech.Email.EmailMessage.Subject
+  - MWTech.Email.EmailMessage.TextBody
+  - MWTech.Email.EmailMessage.To
+  - MWTech.Email.EmailMessage.ToString
+  langs:
+  - csharp
+  - vb
+  name: EmailMessage
+  nameWithType: EmailMessage
+  fullName: MWTech.Email.EmailMessage
+  type: Class
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  summary: Captures bounded recipient/attachment metadata and immutable body strings; attachment payloads remain borrowed.
+  example: []
+  syntax:
+    content: public sealed class EmailMessage
+    content.vb: Public NotInheritable Class EmailMessage
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Email.EmailMessage.#ctor(System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.String,System.String,System.String,System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.Collections.Generic.IEnumerable{MWTech.Email.EmailAttachment},MWTech.Email.EmailAddress)
+  commentId: M:MWTech.Email.EmailMessage.#ctor(System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.String,System.String,System.String,System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.Collections.Generic.IEnumerable{MWTech.Email.EmailAttachment},MWTech.Email.EmailAddress)
+  id: '#ctor(System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.String,System.String,System.String,System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress},System.Collections.Generic.IEnumerable{MWTech.Email.EmailAttachment},MWTech.Email.EmailAddress)'
+  parent: MWTech.Email.EmailMessage
+  langs:
+  - csharp
+  - vb
+  name: EmailMessage(IEnumerable<EmailAddress>, string, string?, string?, IEnumerable<EmailAddress>?, IEnumerable<EmailAddress>?, IEnumerable<EmailAddress>?, IEnumerable<EmailAttachment>?, EmailAddress?)
+  nameWithType: EmailMessage.EmailMessage(IEnumerable<EmailAddress>, string, string?, string?, IEnumerable<EmailAddress>?, IEnumerable<EmailAddress>?, IEnumerable<EmailAddress>?, IEnumerable<EmailAttachment>?, EmailAddress?)
+  fullName: MWTech.Email.EmailMessage.EmailMessage(System.Collections.Generic.IEnumerable<MWTech.Email.EmailAddress>, string, string?, string?, System.Collections.Generic.IEnumerable<MWTech.Email.EmailAddress>?, System.Collections.Generic.IEnumerable<MWTech.Email.EmailAddress>?, System.Collections.Generic.IEnumerable<MWTech.Email.EmailAddress>?, System.Collections.Generic.IEnumerable<MWTech.Email.EmailAttachment>?, MWTech.Email.EmailAddress?)
+  type: Constructor
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public EmailMessage(IEnumerable<EmailAddress> to, string subject, string? textBody = null, string? htmlBody = null, IEnumerable<EmailAddress>? cc = null, IEnumerable<EmailAddress>? bcc = null, IEnumerable<EmailAddress>? replyTo = null, IEnumerable<EmailAttachment>? attachments = null, EmailAddress? from = null)
+    parameters:
+    - id: to
+      type: System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress}
+    - id: subject
+      type: System.String
+    - id: textBody
+      type: System.String
+    - id: htmlBody
+      type: System.String
+    - id: cc
+      type: System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress}
+    - id: bcc
+      type: System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress}
+    - id: replyTo
+      type: System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress}
+    - id: attachments
+      type: System.Collections.Generic.IEnumerable{MWTech.Email.EmailAttachment}
+    - id: from
+      type: MWTech.Email.EmailAddress
+    content.vb: Public Sub New([to] As IEnumerable(Of EmailAddress), subject As String, textBody As String = Nothing, htmlBody As String = Nothing, cc As IEnumerable(Of EmailAddress) = Nothing, bcc As IEnumerable(Of EmailAddress) = Nothing, replyTo As IEnumerable(Of EmailAddress) = Nothing, attachments As IEnumerable(Of EmailAttachment) = Nothing, from As EmailAddress = Nothing)
+  overload: MWTech.Email.EmailMessage.#ctor*
+  nameWithType.vb: EmailMessage.New(IEnumerable(Of EmailAddress), String, String, String, IEnumerable(Of EmailAddress), IEnumerable(Of EmailAddress), IEnumerable(Of EmailAddress), IEnumerable(Of EmailAttachment), EmailAddress)
+  fullName.vb: MWTech.Email.EmailMessage.New(System.Collections.Generic.IEnumerable(Of MWTech.Email.EmailAddress), String, String, String, System.Collections.Generic.IEnumerable(Of MWTech.Email.EmailAddress), System.Collections.Generic.IEnumerable(Of MWTech.Email.EmailAddress), System.Collections.Generic.IEnumerable(Of MWTech.Email.EmailAddress), System.Collections.Generic.IEnumerable(Of MWTech.Email.EmailAttachment), MWTech.Email.EmailAddress)
+  name.vb: New(IEnumerable(Of EmailAddress), String, String, String, IEnumerable(Of EmailAddress), IEnumerable(Of EmailAddress), IEnumerable(Of EmailAddress), IEnumerable(Of EmailAttachment), EmailAddress)
+- uid: MWTech.Email.EmailMessage.ToString
+  commentId: M:MWTech.Email.EmailMessage.ToString
+  id: ToString
+  parent: MWTech.Email.EmailMessage
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: EmailMessage.ToString()
+  fullName: MWTech.Email.EmailMessage.ToString()
+  type: Method
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.Email.EmailMessage.ToString*
+- uid: MWTech.Email.EmailMessage.From
+  commentId: P:MWTech.Email.EmailMessage.From
+  id: From
+  parent: MWTech.Email.EmailMessage
+  langs:
+  - csharp
+  - vb
+  name: From
+  nameWithType: EmailMessage.From
+  fullName: MWTech.Email.EmailMessage.From
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public EmailAddress? From { get; }
+    parameters: []
+    return:
+      type: MWTech.Email.EmailAddress
+    content.vb: Public ReadOnly Property From As EmailAddress
+  overload: MWTech.Email.EmailMessage.From*
+- uid: MWTech.Email.EmailMessage.To
+  commentId: P:MWTech.Email.EmailMessage.To
+  id: To
+  parent: MWTech.Email.EmailMessage
+  langs:
+  - csharp
+  - vb
+  name: To
+  nameWithType: EmailMessage.To
+  fullName: MWTech.Email.EmailMessage.To
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public IReadOnlyList<EmailAddress> To { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{MWTech.Email.EmailAddress}
+    content.vb: Public ReadOnly Property [To] As IReadOnlyList(Of EmailAddress)
+  overload: MWTech.Email.EmailMessage.To*
+- uid: MWTech.Email.EmailMessage.Cc
+  commentId: P:MWTech.Email.EmailMessage.Cc
+  id: Cc
+  parent: MWTech.Email.EmailMessage
+  langs:
+  - csharp
+  - vb
+  name: Cc
+  nameWithType: EmailMessage.Cc
+  fullName: MWTech.Email.EmailMessage.Cc
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public IReadOnlyList<EmailAddress> Cc { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{MWTech.Email.EmailAddress}
+    content.vb: Public ReadOnly Property Cc As IReadOnlyList(Of EmailAddress)
+  overload: MWTech.Email.EmailMessage.Cc*
+- uid: MWTech.Email.EmailMessage.Bcc
+  commentId: P:MWTech.Email.EmailMessage.Bcc
+  id: Bcc
+  parent: MWTech.Email.EmailMessage
+  langs:
+  - csharp
+  - vb
+  name: Bcc
+  nameWithType: EmailMessage.Bcc
+  fullName: MWTech.Email.EmailMessage.Bcc
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public IReadOnlyList<EmailAddress> Bcc { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{MWTech.Email.EmailAddress}
+    content.vb: Public ReadOnly Property Bcc As IReadOnlyList(Of EmailAddress)
+  overload: MWTech.Email.EmailMessage.Bcc*
+- uid: MWTech.Email.EmailMessage.ReplyTo
+  commentId: P:MWTech.Email.EmailMessage.ReplyTo
+  id: ReplyTo
+  parent: MWTech.Email.EmailMessage
+  langs:
+  - csharp
+  - vb
+  name: ReplyTo
+  nameWithType: EmailMessage.ReplyTo
+  fullName: MWTech.Email.EmailMessage.ReplyTo
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public IReadOnlyList<EmailAddress> ReplyTo { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{MWTech.Email.EmailAddress}
+    content.vb: Public ReadOnly Property ReplyTo As IReadOnlyList(Of EmailAddress)
+  overload: MWTech.Email.EmailMessage.ReplyTo*
+- uid: MWTech.Email.EmailMessage.Subject
+  commentId: P:MWTech.Email.EmailMessage.Subject
+  id: Subject
+  parent: MWTech.Email.EmailMessage
+  langs:
+  - csharp
+  - vb
+  name: Subject
+  nameWithType: EmailMessage.Subject
+  fullName: MWTech.Email.EmailMessage.Subject
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public string Subject { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property Subject As String
+  overload: MWTech.Email.EmailMessage.Subject*
+- uid: MWTech.Email.EmailMessage.TextBody
+  commentId: P:MWTech.Email.EmailMessage.TextBody
+  id: TextBody
+  parent: MWTech.Email.EmailMessage
+  langs:
+  - csharp
+  - vb
+  name: TextBody
+  nameWithType: EmailMessage.TextBody
+  fullName: MWTech.Email.EmailMessage.TextBody
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public string? TextBody { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property TextBody As String
+  overload: MWTech.Email.EmailMessage.TextBody*
+- uid: MWTech.Email.EmailMessage.HtmlBody
+  commentId: P:MWTech.Email.EmailMessage.HtmlBody
+  id: HtmlBody
+  parent: MWTech.Email.EmailMessage
+  langs:
+  - csharp
+  - vb
+  name: HtmlBody
+  nameWithType: EmailMessage.HtmlBody
+  fullName: MWTech.Email.EmailMessage.HtmlBody
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public string? HtmlBody { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property HtmlBody As String
+  overload: MWTech.Email.EmailMessage.HtmlBody*
+- uid: MWTech.Email.EmailMessage.Attachments
+  commentId: P:MWTech.Email.EmailMessage.Attachments
+  id: Attachments
+  parent: MWTech.Email.EmailMessage
+  langs:
+  - csharp
+  - vb
+  name: Attachments
+  nameWithType: EmailMessage.Attachments
+  fullName: MWTech.Email.EmailMessage.Attachments
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public IReadOnlyList<EmailAttachment> Attachments { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{MWTech.Email.EmailAttachment}
+    content.vb: Public ReadOnly Property Attachments As IReadOnlyList(Of EmailAttachment)
+  overload: MWTech.Email.EmailMessage.Attachments*
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Email.EmailMessage.#ctor*
+  commentId: Overload:MWTech.Email.EmailMessage.#ctor
+  isExternal: true
+  href: MWTech.Email.EmailMessage.html#MWTech_Email_EmailMessage__ctor_System_Collections_Generic_IEnumerable_MWTech_Email_EmailAddress__System_String_System_String_System_String_System_Collections_Generic_IEnumerable_MWTech_Email_EmailAddress__System_Collections_Generic_IEnumerable_MWTech_Email_EmailAddress__System_Collections_Generic_IEnumerable_MWTech_Email_EmailAddress__System_Collections_Generic_IEnumerable_MWTech_Email_EmailAttachment__MWTech_Email_EmailAddress_
+  name: EmailMessage
+  nameWithType: EmailMessage.EmailMessage
+  fullName: MWTech.Email.EmailMessage.EmailMessage
+  nameWithType.vb: EmailMessage.New
+  fullName.vb: MWTech.Email.EmailMessage.New
+  name.vb: New
+- uid: System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress}
+  commentId: T:System.Collections.Generic.IEnumerable{MWTech.Email.EmailAddress}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<EmailAddress>
+  nameWithType: IEnumerable<EmailAddress>
+  fullName: System.Collections.Generic.IEnumerable<MWTech.Email.EmailAddress>
+  nameWithType.vb: IEnumerable(Of EmailAddress)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of MWTech.Email.EmailAddress)
+  name.vb: IEnumerable(Of EmailAddress)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: MWTech.Email.EmailAddress
+    name: EmailAddress
+    isExternal: true
+    href: MWTech.Email.EmailAddress.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Email.EmailAddress
+    name: EmailAddress
+    isExternal: true
+    href: MWTech.Email.EmailAddress.html
+  - name: )
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Collections.Generic.IEnumerable{MWTech.Email.EmailAttachment}
+  commentId: T:System.Collections.Generic.IEnumerable{MWTech.Email.EmailAttachment}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<EmailAttachment>
+  nameWithType: IEnumerable<EmailAttachment>
+  fullName: System.Collections.Generic.IEnumerable<MWTech.Email.EmailAttachment>
+  nameWithType.vb: IEnumerable(Of EmailAttachment)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of MWTech.Email.EmailAttachment)
+  name.vb: IEnumerable(Of EmailAttachment)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: MWTech.Email.EmailAttachment
+    name: EmailAttachment
+    isExternal: true
+    href: MWTech.Email.EmailAttachment.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Email.EmailAttachment
+    name: EmailAttachment
+    isExternal: true
+    href: MWTech.Email.EmailAttachment.html
+  - name: )
+- uid: MWTech.Email.EmailAddress
+  commentId: T:MWTech.Email.EmailAddress
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailAddress.html
+  name: EmailAddress
+  nameWithType: EmailAddress
+  fullName: MWTech.Email.EmailAddress
+- uid: System.Collections.Generic.IEnumerable`1
+  commentId: T:System.Collections.Generic.IEnumerable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.Email.EmailMessage.ToString*
+  commentId: Overload:MWTech.Email.EmailMessage.ToString
+  isExternal: true
+  href: MWTech.Email.EmailMessage.html#MWTech_Email_EmailMessage_ToString
+  name: ToString
+  nameWithType: EmailMessage.ToString
+  fullName: MWTech.Email.EmailMessage.ToString
+- uid: MWTech.Email.EmailMessage.From*
+  commentId: Overload:MWTech.Email.EmailMessage.From
+  isExternal: true
+  href: MWTech.Email.EmailMessage.html#MWTech_Email_EmailMessage_From
+  name: From
+  nameWithType: EmailMessage.From
+  fullName: MWTech.Email.EmailMessage.From
+- uid: MWTech.Email.EmailMessage.To*
+  commentId: Overload:MWTech.Email.EmailMessage.To
+  isExternal: true
+  href: MWTech.Email.EmailMessage.html#MWTech_Email_EmailMessage_To
+  name: To
+  nameWithType: EmailMessage.To
+  fullName: MWTech.Email.EmailMessage.To
+- uid: System.Collections.Generic.IReadOnlyList{MWTech.Email.EmailAddress}
+  commentId: T:System.Collections.Generic.IReadOnlyList{MWTech.Email.EmailAddress}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<EmailAddress>
+  nameWithType: IReadOnlyList<EmailAddress>
+  fullName: System.Collections.Generic.IReadOnlyList<MWTech.Email.EmailAddress>
+  nameWithType.vb: IReadOnlyList(Of EmailAddress)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of MWTech.Email.EmailAddress)
+  name.vb: IReadOnlyList(Of EmailAddress)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - uid: MWTech.Email.EmailAddress
+    name: EmailAddress
+    isExternal: true
+    href: MWTech.Email.EmailAddress.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Email.EmailAddress
+    name: EmailAddress
+    isExternal: true
+    href: MWTech.Email.EmailAddress.html
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Email.EmailMessage.Cc*
+  commentId: Overload:MWTech.Email.EmailMessage.Cc
+  isExternal: true
+  href: MWTech.Email.EmailMessage.html#MWTech_Email_EmailMessage_Cc
+  name: Cc
+  nameWithType: EmailMessage.Cc
+  fullName: MWTech.Email.EmailMessage.Cc
+- uid: MWTech.Email.EmailMessage.Bcc*
+  commentId: Overload:MWTech.Email.EmailMessage.Bcc
+  isExternal: true
+  href: MWTech.Email.EmailMessage.html#MWTech_Email_EmailMessage_Bcc
+  name: Bcc
+  nameWithType: EmailMessage.Bcc
+  fullName: MWTech.Email.EmailMessage.Bcc
+- uid: MWTech.Email.EmailMessage.ReplyTo*
+  commentId: Overload:MWTech.Email.EmailMessage.ReplyTo
+  isExternal: true
+  href: MWTech.Email.EmailMessage.html#MWTech_Email_EmailMessage_ReplyTo
+  name: ReplyTo
+  nameWithType: EmailMessage.ReplyTo
+  fullName: MWTech.Email.EmailMessage.ReplyTo
+- uid: MWTech.Email.EmailMessage.Subject*
+  commentId: Overload:MWTech.Email.EmailMessage.Subject
+  isExternal: true
+  href: MWTech.Email.EmailMessage.html#MWTech_Email_EmailMessage_Subject
+  name: Subject
+  nameWithType: EmailMessage.Subject
+  fullName: MWTech.Email.EmailMessage.Subject
+- uid: MWTech.Email.EmailMessage.TextBody*
+  commentId: Overload:MWTech.Email.EmailMessage.TextBody
+  isExternal: true
+  href: MWTech.Email.EmailMessage.html#MWTech_Email_EmailMessage_TextBody
+  name: TextBody
+  nameWithType: EmailMessage.TextBody
+  fullName: MWTech.Email.EmailMessage.TextBody
+- uid: MWTech.Email.EmailMessage.HtmlBody*
+  commentId: Overload:MWTech.Email.EmailMessage.HtmlBody
+  isExternal: true
+  href: MWTech.Email.EmailMessage.html#MWTech_Email_EmailMessage_HtmlBody
+  name: HtmlBody
+  nameWithType: EmailMessage.HtmlBody
+  fullName: MWTech.Email.EmailMessage.HtmlBody
+- uid: MWTech.Email.EmailMessage.Attachments*
+  commentId: Overload:MWTech.Email.EmailMessage.Attachments
+  isExternal: true
+  href: MWTech.Email.EmailMessage.html#MWTech_Email_EmailMessage_Attachments
+  name: Attachments
+  nameWithType: EmailMessage.Attachments
+  fullName: MWTech.Email.EmailMessage.Attachments
+- uid: System.Collections.Generic.IReadOnlyList{MWTech.Email.EmailAttachment}
+  commentId: T:System.Collections.Generic.IReadOnlyList{MWTech.Email.EmailAttachment}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<EmailAttachment>
+  nameWithType: IReadOnlyList<EmailAttachment>
+  fullName: System.Collections.Generic.IReadOnlyList<MWTech.Email.EmailAttachment>
+  nameWithType.vb: IReadOnlyList(Of EmailAttachment)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of MWTech.Email.EmailAttachment)
+  name.vb: IReadOnlyList(Of EmailAttachment)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - uid: MWTech.Email.EmailAttachment
+    name: EmailAttachment
+    isExternal: true
+    href: MWTech.Email.EmailAttachment.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Email.EmailAttachment
+    name: EmailAttachment
+    isExternal: true
+    href: MWTech.Email.EmailAttachment.html
+  - name: )
+shouldSkipMarkup: true

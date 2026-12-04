@@ -1,0 +1,22 @@
+- name: Home
+  href: index.md
+- name: Getting Started
+  href: docs/getting-started.md
+- name: Packages
+  href: docs/packages/toc.yml
+  topicHref: docs/packages/index.md
+- name: Guides
+  href: docs/guides/index.md
+- name: API
+  href: api/toc.yml
+  topicHref: api/index.md
+- name: Migration
+  href: docs/migration/index.md
+- name: Release
+  href: docs/releases/index.md
+- name: Security
+  href: docs/security.md
+- name: Support
+  href: docs/support.md
+- name: About
+  href: docs/about.md

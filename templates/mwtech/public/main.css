@@ -1,0 +1,76 @@
+/* MWTech documentation styling. Native DocFX modern navigation, search and themes remain in use. */
+:root {
+  --bs-font-sans-serif: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --bs-body-font-family: var(--bs-font-sans-serif);
+  --bs-body-color: #182d42;
+  --bs-body-bg: #ffffff;
+  --bs-link-color: #006d79;
+  --bs-link-color-rgb: 0, 109, 121;
+  --bs-link-hover-color: #004c56;
+  --bs-link-hover-color-rgb: 0, 76, 86;
+  --bs-primary: #006d79;
+  --bs-primary-rgb: 0, 109, 121;
+  --bs-border-color: #d8e1e8;
+  --mwtech-focus: #006d79;
+}
+[data-bs-theme="dark"] {
+  --bs-body-color: #e2eaf2;
+  --bs-body-bg: #101c29;
+  --bs-link-color: #65d6dc;
+  --bs-link-color-rgb: 101, 214, 220;
+  --bs-link-hover-color: #a6edf0;
+  --bs-link-hover-color-rgb: 166, 237, 240;
+  --bs-primary: #65d6dc;
+  --bs-primary-rgb: 101, 214, 220;
+  --bs-border-color: #35495c;
+  --bs-secondary-bg: #1a2b3d;
+  --bs-tertiary-bg: #152537;
+  --mwtech-focus: #65d6dc;
+}
+body { line-height: 1.65; }
+header { border-top: 0.25rem solid #006d79; }
+.navbar-brand { font-weight: 650; letter-spacing: -0.025em; }
+#logo { width: 2.5rem; height: 2.5rem; object-fit: contain; margin-right: 0.5rem; }
+h1, h2, h3 { font-weight: 650; letter-spacing: -0.025em; }
+h1 { margin-bottom: 1.25rem; }
+article > p, article > ul, article > ol { max-width: 78ch; }
+article a { text-underline-offset: 0.2em; }
+article table { font-size: 0.95rem; }
+article th { font-weight: 650; }
+pre, code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; }
+:focus-visible { outline: 0.2rem solid var(--mwtech-focus) !important; outline-offset: 0.2rem; }
+footer { font-size: 0.875rem; }
+@media (max-width: 767.98px) {
+  .navbar-brand { font-size: 1.1rem; }
+  h1 { font-size: 1.9rem; }
+  article table { display: block; overflow-x: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}
+
+.mwtech-hero {
+  background: #10273c;
+  color: #e7eff7;
+  border: 1px solid #315069;
+  border-radius: 0.75rem;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  margin: 1.5rem 0 2.5rem;
+}
+.mwtech-eyebrow { color: #65d6dc; font-weight: 650; letter-spacing: 0.04em; }
+.mwtech-lead { font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 650; line-height: 1.3; max-width: 30ch; }
+.mwtech-actions { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; margin-top: 1.5rem; }
+.mwtech-actions a { color: #a6edf0; font-weight: 650; }
+.mwtech-actions a:first-child { background: #65d6dc; color: #10273c; border-radius: 0.35rem; padding: 0.45rem 0.85rem; text-decoration: none; }
+.mwtech-actions a:not(:first-child) { padding: 0.45rem 0; }
+.mwtech-hero :focus-visible { outline-color: #a6edf0 !important; }
+
+footer { color: var(--bs-body-color) !important; }
+.mwtech-affix-label { font-size: 0.875rem; font-weight: 650; margin: 0 0 0.5rem; padding-bottom: 0.5rem; }
+.mwtech-skip { position: fixed; left: 1rem; top: -5rem; z-index: 2000; background: var(--bs-body-bg); padding: 0.75rem 1rem; border: 2px solid var(--mwtech-focus); }
+.mwtech-skip:focus { top: 1rem; }
+
+#search-results > .sr-items { min-width: 0; }
+#search-results .sr-item { overflow-wrap: anywhere; }
+#search-results > .search-list { color: var(--bs-body-color); }
+#search-results > .sr-items .sr-item > .item-href { color: var(--bs-link-color); }

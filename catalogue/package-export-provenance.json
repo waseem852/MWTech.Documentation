@@ -1,0 +1,1585 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "public_path": "legal/packages/MWTech.DataProtection/0.2.0/LICENSE",
+      "output_sha256": "5C9817C129B98E7BB966BCA028C43C19107102EF8E03FE799BFFB4354F4EF015",
+      "package_id": "MWTech.DataProtection",
+      "version": "0.2.0",
+      "path_in_package": "LICENSE",
+      "input_entry_sha256": "5C9817C129B98E7BB966BCA028C43C19107102EF8E03FE799BFFB4354F4EF015",
+      "input_archive_sha256": "7A9E8C4DFD79526BB32FEB3951E389C9A4E42077532C230E2C0ECDA5560931A4",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.DataProtection/0.2.0/README.md",
+      "output_sha256": "8078C73835F72A145F18BDAC205C1E9E6069CFF969CEEBF79A5A29B08670E8AD",
+      "package_id": "MWTech.DataProtection",
+      "version": "0.2.0",
+      "path_in_package": "README.md",
+      "input_entry_sha256": "FF659A769919B5D191E71AD8E0BA15058683516184F37ECC3FE8A664676676CE",
+      "input_archive_sha256": "7A9E8C4DFD79526BB32FEB3951E389C9A4E42077532C230E2C0ECDA5560931A4",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.DataProtection/0.2.0/icon.png",
+      "output_sha256": "81349EF073B7BC53F18212A0B109208A6BB3D404B1F89BA9EB26D1EB974AC0C2",
+      "package_id": "MWTech.DataProtection",
+      "version": "0.2.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "81349EF073B7BC53F18212A0B109208A6BB3D404B1F89BA9EB26D1EB974AC0C2",
+      "input_archive_sha256": "7A9E8C4DFD79526BB32FEB3951E389C9A4E42077532C230E2C0ECDA5560931A4",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.DataProtection/0.2.0/license.md",
+      "output_sha256": "38E60CE114B08D309612CB03723AC2E21D21FCC34EA174CEFC4A88278AC6519A",
+      "package_id": "MWTech.DataProtection",
+      "version": "0.2.0",
+      "path_in_package": "Apache-2.0",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "7A9E8C4DFD79526BB32FEB3951E389C9A4E42077532C230E2C0ECDA5560931A4",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.DataProtection/0.2.0/third-party-notices.md",
+      "output_sha256": "1525E4205A5A0FFA1D36D1EC3330D935A9E94AB3FBAB4FE77E20C8C0304AA9BA",
+      "package_id": "MWTech.DataProtection",
+      "version": "0.2.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "7A9E8C4DFD79526BB32FEB3951E389C9A4E42077532C230E2C0ECDA5560931A4",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.DataProtection/0.2.0/index.md",
+      "output_sha256": "EAE07DCDE8FDB61E4AD4DD37132C1658172F1944221CD62A1F1D9F6B3DB9989A",
+      "package_id": "MWTech.DataProtection",
+      "version": "0.2.0",
+      "path_in_package": "MWTech.DataProtection.nuspec",
+      "input_entry_sha256": "AA24F7EC836A1168EC228382C078BAC670EC7D237C555C43D667177B45C7F0E9",
+      "input_archive_sha256": "7A9E8C4DFD79526BB32FEB3951E389C9A4E42077532C230E2C0ECDA5560931A4",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.DataProtection/0.2.0/toc.yml",
+      "output_sha256": "EE3DA4F7EBD5BD8328D64FF0ADD4BF69AB0DC75AED2537CE800849629A047D2D",
+      "package_id": "MWTech.DataProtection",
+      "version": "0.2.0",
+      "path_in_package": "MWTech.DataProtection.nuspec",
+      "input_entry_sha256": "AA24F7EC836A1168EC228382C078BAC670EC7D237C555C43D667177B45C7F0E9",
+      "input_archive_sha256": "7A9E8C4DFD79526BB32FEB3951E389C9A4E42077532C230E2C0ECDA5560931A4",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/LICENSE.txt",
+      "output_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "package_id": "MWTech.Dotnet.Azure.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "input_archive_sha256": "F5E32CF334E490D606B9813B6026AD9344F1593883F0480B2D73076FDD144885",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/THIRD-PARTY-NOTICES.txt",
+      "output_sha256": "318371740B0AFE72BC424666708B08A8FE58BFDCD3F8D2B3719466CC02271E03",
+      "package_id": "MWTech.Dotnet.Azure.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "THIRD-PARTY-NOTICES.txt",
+      "input_entry_sha256": "318371740B0AFE72BC424666708B08A8FE58BFDCD3F8D2B3719466CC02271E03",
+      "input_archive_sha256": "F5E32CF334E490D606B9813B6026AD9344F1593883F0480B2D73076FDD144885",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/docs/migration-v2.md",
+      "output_sha256": "75B07B0F206B31A792468488A757DDE13D18F970A154F96F50EB881CD87D45AF",
+      "package_id": "MWTech.Dotnet.Azure.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "docs/migration-v2.md",
+      "input_entry_sha256": "46CF321022370B6436F0D0692EDFF9974919693BD93400F20F8FDA41D6C3A8EB",
+      "input_archive_sha256": "F5E32CF334E490D606B9813B6026AD9344F1593883F0480B2D73076FDD144885",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/readme.md",
+      "output_sha256": "DF136CF1FDE6578B359F01C82BC56C2890E41ACC578162EB5ADA0A6529797673",
+      "package_id": "MWTech.Dotnet.Azure.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "readme.md",
+      "input_entry_sha256": "722EF8540AA36857745158B69F13AFC890D873C56CB7EBF5EEBE63740797D6EF",
+      "input_archive_sha256": "F5E32CF334E490D606B9813B6026AD9344F1593883F0480B2D73076FDD144885",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/icon.png",
+      "output_sha256": "9A763A363B7E70032AFD9F9659E166B1EB4182C9CC3236EF7A0544923DA4F2F2",
+      "package_id": "MWTech.Dotnet.Azure.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "9A763A363B7E70032AFD9F9659E166B1EB4182C9CC3236EF7A0544923DA4F2F2",
+      "input_archive_sha256": "F5E32CF334E490D606B9813B6026AD9344F1593883F0480B2D73076FDD144885",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/license.md",
+      "output_sha256": "A20FB5FF37CD2B30FA78C70E3F1757B5F8CFBFFBF431AC8620E48A45453C8492",
+      "package_id": "MWTech.Dotnet.Azure.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "F5E32CF334E490D606B9813B6026AD9344F1593883F0480B2D73076FDD144885",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/third-party-notices.md",
+      "output_sha256": "85956B4013D2F5E071920C01381A2C6682A2F7EE77A84A432DBDF76CC82E4E3D",
+      "package_id": "MWTech.Dotnet.Azure.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "F5E32CF334E490D606B9813B6026AD9344F1593883F0480B2D73076FDD144885",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/index.md",
+      "output_sha256": "F8A3F4B2AC865A1A9882D15509B81776E852CD6AFB7337D1084D2463FF171E61",
+      "package_id": "MWTech.Dotnet.Azure.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.Azure.Helpers.nuspec",
+      "input_entry_sha256": "5ED53C9A13C8F1518C8CBF66ECDDCFBA0CF604C43B88F5D60041ABACEA4BD28A",
+      "input_archive_sha256": "F5E32CF334E490D606B9813B6026AD9344F1593883F0480B2D73076FDD144885",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/toc.yml",
+      "output_sha256": "20E61C7F2F2191183B8399FAC9849AA2419037F73B8786AF851D5C728240E81F",
+      "package_id": "MWTech.Dotnet.Azure.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.Azure.Helpers.nuspec",
+      "input_entry_sha256": "5ED53C9A13C8F1518C8CBF66ECDDCFBA0CF604C43B88F5D60041ABACEA4BD28A",
+      "input_archive_sha256": "F5E32CF334E490D606B9813B6026AD9344F1593883F0480B2D73076FDD144885",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/LICENSE.txt",
+      "output_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "package_id": "MWTech.Dotnet.AzureStorage.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "input_archive_sha256": "599262D9458BF06FED7735D8003AC9372B976C51D6E0543D4D3C26C1E51BC6D9",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/THIRD-PARTY-NOTICES.txt",
+      "output_sha256": "05BF029B406F1EF3B76E17EB4FA284018A3DD24C66E4F4AF8A57858C4E357100",
+      "package_id": "MWTech.Dotnet.AzureStorage.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "THIRD-PARTY-NOTICES.txt",
+      "input_entry_sha256": "05BF029B406F1EF3B76E17EB4FA284018A3DD24C66E4F4AF8A57858C4E357100",
+      "input_archive_sha256": "599262D9458BF06FED7735D8003AC9372B976C51D6E0543D4D3C26C1E51BC6D9",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/docs/migration-v2.md",
+      "output_sha256": "7E6AA7C4354C0C785570B33E1CFB924557FCF7C34834863C6660CB5768213E72",
+      "package_id": "MWTech.Dotnet.AzureStorage.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "docs/migration-v2.md",
+      "input_entry_sha256": "EF626A800A7F535382673BA7C9A897297493CAB9F3F192475375845CDBE97164",
+      "input_archive_sha256": "599262D9458BF06FED7735D8003AC9372B976C51D6E0543D4D3C26C1E51BC6D9",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/readme.md",
+      "output_sha256": "3D8F01AA323281B2B878239435E88A8F088734E103D7DBB5E5FA289AF07CD005",
+      "package_id": "MWTech.Dotnet.AzureStorage.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "readme.md",
+      "input_entry_sha256": "5696D8A5253B6588AEE93BA707FF4225DE0C24AD0168EF4F491641817469F85E",
+      "input_archive_sha256": "599262D9458BF06FED7735D8003AC9372B976C51D6E0543D4D3C26C1E51BC6D9",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/icon.png",
+      "output_sha256": "011DCA27E7BCAD953969E947FA4176B7FE6AEFC456ABC17CB769005CD42B7E84",
+      "package_id": "MWTech.Dotnet.AzureStorage.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "011DCA27E7BCAD953969E947FA4176B7FE6AEFC456ABC17CB769005CD42B7E84",
+      "input_archive_sha256": "599262D9458BF06FED7735D8003AC9372B976C51D6E0543D4D3C26C1E51BC6D9",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/license.md",
+      "output_sha256": "63CA1501FE508A2A60BC663EC3AD5A11B54D2FB827CD9E65FDAE66A566F1C6B0",
+      "package_id": "MWTech.Dotnet.AzureStorage.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "599262D9458BF06FED7735D8003AC9372B976C51D6E0543D4D3C26C1E51BC6D9",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/third-party-notices.md",
+      "output_sha256": "9BE87A4551A12196C49A1C6A429A503317C13C10B9281C3CE9114E2757CE03C8",
+      "package_id": "MWTech.Dotnet.AzureStorage.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "599262D9458BF06FED7735D8003AC9372B976C51D6E0543D4D3C26C1E51BC6D9",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/index.md",
+      "output_sha256": "29D38236D0111A4141EFBA2F53ABC249687DF3C8458DCE18C9349CADF06FCB3D",
+      "package_id": "MWTech.Dotnet.AzureStorage.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.AzureStorage.Helpers.nuspec",
+      "input_entry_sha256": "82CF247C2B8841DA7B7127242BB5E308870316EF03451C1F2FB27382A5215AF1",
+      "input_archive_sha256": "599262D9458BF06FED7735D8003AC9372B976C51D6E0543D4D3C26C1E51BC6D9",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/toc.yml",
+      "output_sha256": "20E61C7F2F2191183B8399FAC9849AA2419037F73B8786AF851D5C728240E81F",
+      "package_id": "MWTech.Dotnet.AzureStorage.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.AzureStorage.Helpers.nuspec",
+      "input_entry_sha256": "82CF247C2B8841DA7B7127242BB5E308870316EF03451C1F2FB27382A5215AF1",
+      "input_archive_sha256": "599262D9458BF06FED7735D8003AC9372B976C51D6E0543D4D3C26C1E51BC6D9",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/LICENSE.txt",
+      "output_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "package_id": "MWTech.Dotnet.Blazor.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "input_archive_sha256": "F6576FA6EE36173070376888DB9D28727B5E153C83A92B135EC0A7CD5BB4A2DB",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/THIRD-PARTY-NOTICES.txt",
+      "output_sha256": "DCE2D3A464E18164D860C3A866B278DF0806F79C3E6D87027BACADA104E5C8AD",
+      "package_id": "MWTech.Dotnet.Blazor.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "THIRD-PARTY-NOTICES.txt",
+      "input_entry_sha256": "DCE2D3A464E18164D860C3A866B278DF0806F79C3E6D87027BACADA104E5C8AD",
+      "input_archive_sha256": "F6576FA6EE36173070376888DB9D28727B5E153C83A92B135EC0A7CD5BB4A2DB",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/docs/migration.md",
+      "output_sha256": "03D8A9376D0DE746117172D7BDA3C11DBB8A7D4B188C515A4C7CA699577D14F6",
+      "package_id": "MWTech.Dotnet.Blazor.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "docs/migration.md",
+      "input_entry_sha256": "BE67B177C65BE8535BD34297F325B8A1981B47F10D8DAEE88CBC9B2A78E87877",
+      "input_archive_sha256": "F6576FA6EE36173070376888DB9D28727B5E153C83A92B135EC0A7CD5BB4A2DB",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/readme.md",
+      "output_sha256": "779BDC11B25E1AFC0F50AC2F75450D143DF47B192A06EFCF5C4A266BF6F675AC",
+      "package_id": "MWTech.Dotnet.Blazor.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "readme.md",
+      "input_entry_sha256": "F6DA3AB93114927BDA0FBA5C93F5B85D9E06A23F9B58AD90F7BE684BADDFF743",
+      "input_archive_sha256": "F6576FA6EE36173070376888DB9D28727B5E153C83A92B135EC0A7CD5BB4A2DB",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/icon.png",
+      "output_sha256": "F401D33600B4B1C583EF91851B4CD32CAB6DC6294F4BD05A9A6A7123308DB3E5",
+      "package_id": "MWTech.Dotnet.Blazor.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "F401D33600B4B1C583EF91851B4CD32CAB6DC6294F4BD05A9A6A7123308DB3E5",
+      "input_archive_sha256": "F6576FA6EE36173070376888DB9D28727B5E153C83A92B135EC0A7CD5BB4A2DB",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/license.md",
+      "output_sha256": "CB2C4D6D76C85E60E6110B7F4B98B659B9754673D86E804367181E7DF6172F86",
+      "package_id": "MWTech.Dotnet.Blazor.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "F6576FA6EE36173070376888DB9D28727B5E153C83A92B135EC0A7CD5BB4A2DB",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/third-party-notices.md",
+      "output_sha256": "20C865E80218C86BF50BBEEDE3F443337FA70201D6DB392975076B85AD4D6AE0",
+      "package_id": "MWTech.Dotnet.Blazor.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "F6576FA6EE36173070376888DB9D28727B5E153C83A92B135EC0A7CD5BB4A2DB",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/index.md",
+      "output_sha256": "27046934B8558495907DB54384D71682B8BFC69803C49062E5CA98C096305FA6",
+      "package_id": "MWTech.Dotnet.Blazor.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.Blazor.Helpers.nuspec",
+      "input_entry_sha256": "C0BDC068BA5F3579C66F548B992B9F0EB94A9113C89C53C6481AE7CA3E8348B6",
+      "input_archive_sha256": "F6576FA6EE36173070376888DB9D28727B5E153C83A92B135EC0A7CD5BB4A2DB",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/toc.yml",
+      "output_sha256": "1F4B36CA45F7186391C311CF4F4E2086077D90669F023F551DBEADCFE09EC4F3",
+      "package_id": "MWTech.Dotnet.Blazor.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.Blazor.Helpers.nuspec",
+      "input_entry_sha256": "C0BDC068BA5F3579C66F548B992B9F0EB94A9113C89C53C6481AE7CA3E8348B6",
+      "input_archive_sha256": "F6576FA6EE36173070376888DB9D28727B5E153C83A92B135EC0A7CD5BB4A2DB",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.Common.Helpers/2.0.0/LICENSE.txt",
+      "output_sha256": "01E5036FA2AA5AAF243D52E75D540000C73EFA13C511555EC41A8CC5775D7FF3",
+      "package_id": "MWTech.Dotnet.Common.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "01E5036FA2AA5AAF243D52E75D540000C73EFA13C511555EC41A8CC5775D7FF3",
+      "input_archive_sha256": "C93B5DE218F38BE3DDB6407E888363D0FAD009FA65917561BE6F1AB76517ED67",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.Common.Helpers/2.0.0/THIRD-PARTY-NOTICES.txt",
+      "output_sha256": "29CD2F9729EF53B71B0D66190C6DFD93F6B21815121F11C96184720B0F3749E7",
+      "package_id": "MWTech.Dotnet.Common.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "THIRD-PARTY-NOTICES.txt",
+      "input_entry_sha256": "29CD2F9729EF53B71B0D66190C6DFD93F6B21815121F11C96184720B0F3749E7",
+      "input_archive_sha256": "C93B5DE218F38BE3DDB6407E888363D0FAD009FA65917561BE6F1AB76517ED67",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/docs/MIGRATION-2.0.md",
+      "output_sha256": "8BCB6BF665D1D66EDEC317824A1FCFB2DCCB9782E7A32573052B5F72A59BE7EC",
+      "package_id": "MWTech.Dotnet.Common.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "docs/MIGRATION-2.0.md",
+      "input_entry_sha256": "7005F26F0A1B3728FE00E2B020BB70E849EA831FDD4A65A9576340720AB3850D",
+      "input_archive_sha256": "C93B5DE218F38BE3DDB6407E888363D0FAD009FA65917561BE6F1AB76517ED67",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/docs/readme.md",
+      "output_sha256": "8D1044D155C7A2E73CD2BC12B21BD7788230CB981A03146F75AA36F2DBD6317C",
+      "package_id": "MWTech.Dotnet.Common.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "docs/readme.md",
+      "input_entry_sha256": "BAE43CC04CDE9B2C8658971465ADE247822A03403754B987F06F552EA53B585B",
+      "input_archive_sha256": "C93B5DE218F38BE3DDB6407E888363D0FAD009FA65917561BE6F1AB76517ED67",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/docs/RELEASE-NOTES-2.0.md",
+      "output_sha256": "530B07D6DD6D1090CC96585464DAD0C162FC5A1AC3605CCA23F7C6968C62D607",
+      "package_id": "MWTech.Dotnet.Common.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "docs/RELEASE-NOTES-2.0.md",
+      "input_entry_sha256": "400C87E617DEA13B0FBF1DA42C01CC7552C8AF53EF6F8DCAA85043FD3B45D12E",
+      "input_archive_sha256": "C93B5DE218F38BE3DDB6407E888363D0FAD009FA65917561BE6F1AB76517ED67",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Dotnet.Common.Helpers/2.0.0/icon.png",
+      "output_sha256": "1474E61D2B4EF662CACD7BA624571C6D2FDB258807AC8FAC69E1ACAA7AFB72A5",
+      "package_id": "MWTech.Dotnet.Common.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "1474E61D2B4EF662CACD7BA624571C6D2FDB258807AC8FAC69E1ACAA7AFB72A5",
+      "input_archive_sha256": "C93B5DE218F38BE3DDB6407E888363D0FAD009FA65917561BE6F1AB76517ED67",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/license.md",
+      "output_sha256": "16207F08E478AF33465ABC79BA5DA5E993093ACC559B81C448E394DAFD2EDD17",
+      "package_id": "MWTech.Dotnet.Common.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "C93B5DE218F38BE3DDB6407E888363D0FAD009FA65917561BE6F1AB76517ED67",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/third-party-notices.md",
+      "output_sha256": "F6C39890CAD0AD4E86252C71F12155CB32EFC9F3F6D0CD91EA686A9CBB0351B9",
+      "package_id": "MWTech.Dotnet.Common.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "C93B5DE218F38BE3DDB6407E888363D0FAD009FA65917561BE6F1AB76517ED67",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/index.md",
+      "output_sha256": "BA9F826CC6707348749737D24D36BDA2D2077F2C35247BC0D491D53BC8660BB5",
+      "package_id": "MWTech.Dotnet.Common.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.Common.Helpers.nuspec",
+      "input_entry_sha256": "1519E6C40834125A229579CA659DBE6CE875238605A7FE7D9785E53C4460D1E1",
+      "input_archive_sha256": "C93B5DE218F38BE3DDB6407E888363D0FAD009FA65917561BE6F1AB76517ED67",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/toc.yml",
+      "output_sha256": "2B289D3912670760330D479FA270F63320CF89D53E111BB337942A6680414442",
+      "package_id": "MWTech.Dotnet.Common.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.Common.Helpers.nuspec",
+      "input_entry_sha256": "1519E6C40834125A229579CA659DBE6CE875238605A7FE7D9785E53C4460D1E1",
+      "input_archive_sha256": "C93B5DE218F38BE3DDB6407E888363D0FAD009FA65917561BE6F1AB76517ED67",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.DataImportExport/0.1.0/LICENSE.txt",
+      "output_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "package_id": "MWTech.Dotnet.DataImportExport",
+      "version": "0.1.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "input_archive_sha256": "ACB4C11A00C551E928FEC049854CA7AFA6414F8C985A0AC802CCEB519272E83E",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.DataImportExport/0.1.0/THIRD-PARTY-NOTICES.txt",
+      "output_sha256": "6565431C19D1CCD41A602BF64B220984F6A1B429CA47912ED384A828B01F85CD",
+      "package_id": "MWTech.Dotnet.DataImportExport",
+      "version": "0.1.0",
+      "path_in_package": "THIRD-PARTY-NOTICES.txt",
+      "input_entry_sha256": "6565431C19D1CCD41A602BF64B220984F6A1B429CA47912ED384A828B01F85CD",
+      "input_archive_sha256": "ACB4C11A00C551E928FEC049854CA7AFA6414F8C985A0AC802CCEB519272E83E",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.DataImportExport/0.1.0/README.md",
+      "output_sha256": "4C183C5F584A7EC39BEA896ABE1AE05A36215909CEAA8E80F746E8273B6ABA38",
+      "package_id": "MWTech.Dotnet.DataImportExport",
+      "version": "0.1.0",
+      "path_in_package": "README.md",
+      "input_entry_sha256": "2B5FCA0F4A8D1487EBD36DC77384B029D8C4744C77B8146CD9FE0823B3357797",
+      "input_archive_sha256": "ACB4C11A00C551E928FEC049854CA7AFA6414F8C985A0AC802CCEB519272E83E",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Dotnet.DataImportExport/0.1.0/icon.png",
+      "output_sha256": "CE9DCC8C5212F968659643E27B779E14485470E41A5777DCBF26AE4F989BB526",
+      "package_id": "MWTech.Dotnet.DataImportExport",
+      "version": "0.1.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "CE9DCC8C5212F968659643E27B779E14485470E41A5777DCBF26AE4F989BB526",
+      "input_archive_sha256": "ACB4C11A00C551E928FEC049854CA7AFA6414F8C985A0AC802CCEB519272E83E",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.DataImportExport/0.1.0/license.md",
+      "output_sha256": "EDFB2E473464236863538462FB07004630D602B0751B0E262F1CB1067195504B",
+      "package_id": "MWTech.Dotnet.DataImportExport",
+      "version": "0.1.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "ACB4C11A00C551E928FEC049854CA7AFA6414F8C985A0AC802CCEB519272E83E",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.DataImportExport/0.1.0/third-party-notices.md",
+      "output_sha256": "D93BEE26126CD0913EB9E85995871C241D8DFD79142E1F70A5CC90327FC9F584",
+      "package_id": "MWTech.Dotnet.DataImportExport",
+      "version": "0.1.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "ACB4C11A00C551E928FEC049854CA7AFA6414F8C985A0AC802CCEB519272E83E",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.DataImportExport/0.1.0/index.md",
+      "output_sha256": "8956B92F3E1547B1ED6FE560C63421728A162F5FC37796A3DA4EA0850A738223",
+      "package_id": "MWTech.Dotnet.DataImportExport",
+      "version": "0.1.0",
+      "path_in_package": "MWTech.Dotnet.DataImportExport.nuspec",
+      "input_entry_sha256": "B4911417F454E1CAAD9E03D6670EFA764543C057713DEBE10493DA94DD7BD1A2",
+      "input_archive_sha256": "ACB4C11A00C551E928FEC049854CA7AFA6414F8C985A0AC802CCEB519272E83E",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.DataImportExport/0.1.0/toc.yml",
+      "output_sha256": "EE3DA4F7EBD5BD8328D64FF0ADD4BF69AB0DC75AED2537CE800849629A047D2D",
+      "package_id": "MWTech.Dotnet.DataImportExport",
+      "version": "0.1.0",
+      "path_in_package": "MWTech.Dotnet.DataImportExport.nuspec",
+      "input_entry_sha256": "B4911417F454E1CAAD9E03D6670EFA764543C057713DEBE10493DA94DD7BD1A2",
+      "input_archive_sha256": "ACB4C11A00C551E928FEC049854CA7AFA6414F8C985A0AC802CCEB519272E83E",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/LICENSE.txt",
+      "output_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "package_id": "MWTech.Dotnet.Dataverse.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "input_archive_sha256": "055F7F2D29273E2D1B101D0DE0E2252219C252101FE9B18AB43486501ECEDA75",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/THIRD-PARTY-NOTICES.txt",
+      "output_sha256": "2B822ADABF50A3F6DE0D278AF1B77E9A73364568FE5E6625275C99559E1997A0",
+      "package_id": "MWTech.Dotnet.Dataverse.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "THIRD-PARTY-NOTICES.txt",
+      "input_entry_sha256": "2B822ADABF50A3F6DE0D278AF1B77E9A73364568FE5E6625275C99559E1997A0",
+      "input_archive_sha256": "055F7F2D29273E2D1B101D0DE0E2252219C252101FE9B18AB43486501ECEDA75",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/docs/migration.md",
+      "output_sha256": "7E4A78A2A741F2A66D7B942B176BDC70A012996FA5C9B0F3D7465403A725F99C",
+      "package_id": "MWTech.Dotnet.Dataverse.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "docs/migration.md",
+      "input_entry_sha256": "A3C516404933C177FCC02F37AF1C6429FCBCA14E9FF2D1D8D13D9FD76A42C5E1",
+      "input_archive_sha256": "055F7F2D29273E2D1B101D0DE0E2252219C252101FE9B18AB43486501ECEDA75",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/docs/release-gates.md",
+      "output_sha256": "032B30BA1B00A33C7C6E8176BB15CF2A26768365886DC075280AD5C583E5533B",
+      "package_id": "MWTech.Dotnet.Dataverse.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "docs/release-gates.md",
+      "input_entry_sha256": "2D4EFC4BE8EBE1DA37A87F879623EEABEE62C5B169C3A3AFCCF963CB185AEFD6",
+      "input_archive_sha256": "055F7F2D29273E2D1B101D0DE0E2252219C252101FE9B18AB43486501ECEDA75",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/README.md",
+      "output_sha256": "C701BCC193703C4080F7D5F813CE35BC6BC934E455D4F97C2E8A5B28A9826C44",
+      "package_id": "MWTech.Dotnet.Dataverse.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "README.md",
+      "input_entry_sha256": "2C9D9D9799C04779550C2EF7B71D0DDFFD28D027B62E3777706B85A02FE1B2F1",
+      "input_archive_sha256": "055F7F2D29273E2D1B101D0DE0E2252219C252101FE9B18AB43486501ECEDA75",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/icon.png",
+      "output_sha256": "093F4308878A53CB79549930810C8C6F58D87C444B5C89CEFCE3748D264E228C",
+      "package_id": "MWTech.Dotnet.Dataverse.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "093F4308878A53CB79549930810C8C6F58D87C444B5C89CEFCE3748D264E228C",
+      "input_archive_sha256": "055F7F2D29273E2D1B101D0DE0E2252219C252101FE9B18AB43486501ECEDA75",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/license.md",
+      "output_sha256": "687E4C41CB7CC34AF43A59C09FF96D9957EF56BCD2B4EBEEAB209A970092B0CF",
+      "package_id": "MWTech.Dotnet.Dataverse.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "055F7F2D29273E2D1B101D0DE0E2252219C252101FE9B18AB43486501ECEDA75",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/third-party-notices.md",
+      "output_sha256": "49A46D9C05AE61B1B7B68E5F72ACCA245FC41743BC8FB0B7E96CDCE20A2059D4",
+      "package_id": "MWTech.Dotnet.Dataverse.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "055F7F2D29273E2D1B101D0DE0E2252219C252101FE9B18AB43486501ECEDA75",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/index.md",
+      "output_sha256": "DB36177CF42F29BF6A0F9F3D3FD3964B393CF19CB666B75E44DFDFFBF2C67626",
+      "package_id": "MWTech.Dotnet.Dataverse.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.Dataverse.Helpers.nuspec",
+      "input_entry_sha256": "F89B0450BBB6959EB13DDAC99B1EBA6585582A7863A2C045CC9E63135448AD3F",
+      "input_archive_sha256": "055F7F2D29273E2D1B101D0DE0E2252219C252101FE9B18AB43486501ECEDA75",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/toc.yml",
+      "output_sha256": "6B6374885569153100D07E5C38A412C84B187A3158AA895805CB5DC0CCEA4ED5",
+      "package_id": "MWTech.Dotnet.Dataverse.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.Dataverse.Helpers.nuspec",
+      "input_entry_sha256": "F89B0450BBB6959EB13DDAC99B1EBA6585582A7863A2C045CC9E63135448AD3F",
+      "input_archive_sha256": "055F7F2D29273E2D1B101D0DE0E2252219C252101FE9B18AB43486501ECEDA75",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.EmailSender.General/2.0.0/LICENSE.txt",
+      "output_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "package_id": "MWTech.Dotnet.EmailSender.General",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "input_archive_sha256": "ACA16EDA24BDD23E0A525DA4FE62A1C6B9131263C56B9A704DDCF2AECB709DEB",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.EmailSender.General/2.0.0/THIRD-PARTY-NOTICES.txt",
+      "output_sha256": "93677E5DD3D65C92ADCCAB9F7B3DDF046A85E5B57CFA359E9D9532318AC23C4E",
+      "package_id": "MWTech.Dotnet.EmailSender.General",
+      "version": "2.0.0",
+      "path_in_package": "THIRD-PARTY-NOTICES.txt",
+      "input_entry_sha256": "93677E5DD3D65C92ADCCAB9F7B3DDF046A85E5B57CFA359E9D9532318AC23C4E",
+      "input_archive_sha256": "ACA16EDA24BDD23E0A525DA4FE62A1C6B9131263C56B9A704DDCF2AECB709DEB",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.EmailSender.General/2.0.0/docs/migration.md",
+      "output_sha256": "110EC3F26956FE662E9CF974FE590B4AE6DF745868BEC54628423B0D3325602C",
+      "package_id": "MWTech.Dotnet.EmailSender.General",
+      "version": "2.0.0",
+      "path_in_package": "docs/migration.md",
+      "input_entry_sha256": "1935FC26523797888F96848207C80C0F109C1E20A05F38B66D72252943B5DFD7",
+      "input_archive_sha256": "ACA16EDA24BDD23E0A525DA4FE62A1C6B9131263C56B9A704DDCF2AECB709DEB",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.EmailSender.General/2.0.0/README.md",
+      "output_sha256": "49B8706D14704CF1E878DA98524D626C2C25F16396A9F5E254629B1E8C70B209",
+      "package_id": "MWTech.Dotnet.EmailSender.General",
+      "version": "2.0.0",
+      "path_in_package": "README.md",
+      "input_entry_sha256": "D258885BCFE809186A108BF9696A344DCECC05B2F0119036D787D2088AE8DF4C",
+      "input_archive_sha256": "ACA16EDA24BDD23E0A525DA4FE62A1C6B9131263C56B9A704DDCF2AECB709DEB",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Dotnet.EmailSender.General/2.0.0/icon.png",
+      "output_sha256": "6A048F25F8A8A3FFC3110A1B691993540734CE81724559059E940D67FCE144EC",
+      "package_id": "MWTech.Dotnet.EmailSender.General",
+      "version": "2.0.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "6A048F25F8A8A3FFC3110A1B691993540734CE81724559059E940D67FCE144EC",
+      "input_archive_sha256": "ACA16EDA24BDD23E0A525DA4FE62A1C6B9131263C56B9A704DDCF2AECB709DEB",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.EmailSender.General/2.0.0/license.md",
+      "output_sha256": "FC8A324CF634710AFF509941CF7DCDB25471D6EF8B3EC1909E3B02F7C4B6CB1D",
+      "package_id": "MWTech.Dotnet.EmailSender.General",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "ACA16EDA24BDD23E0A525DA4FE62A1C6B9131263C56B9A704DDCF2AECB709DEB",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.EmailSender.General/2.0.0/third-party-notices.md",
+      "output_sha256": "5E186660F9BA8E96D442AF1452C6B8CDF995F31C04EA31CCB157AF82681FB010",
+      "package_id": "MWTech.Dotnet.EmailSender.General",
+      "version": "2.0.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "ACA16EDA24BDD23E0A525DA4FE62A1C6B9131263C56B9A704DDCF2AECB709DEB",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.EmailSender.General/2.0.0/index.md",
+      "output_sha256": "51A1A87FFB7FC1C259AD3B8DB7F36F6E788D1436B24DA386974723D02EFA51A7",
+      "package_id": "MWTech.Dotnet.EmailSender.General",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.EmailSender.General.nuspec",
+      "input_entry_sha256": "D18DC1F339D40595FC0B99FAD560DE35E4400FD41ACB01724F56D47BD735716C",
+      "input_archive_sha256": "ACA16EDA24BDD23E0A525DA4FE62A1C6B9131263C56B9A704DDCF2AECB709DEB",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.EmailSender.General/2.0.0/toc.yml",
+      "output_sha256": "E9ACC57839F504B6B7DFF2081BD8D7E258D5AC4337C9D2C57EAF6F357852494D",
+      "package_id": "MWTech.Dotnet.EmailSender.General",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.EmailSender.General.nuspec",
+      "input_entry_sha256": "D18DC1F339D40595FC0B99FAD560DE35E4400FD41ACB01724F56D47BD735716C",
+      "input_archive_sha256": "ACA16EDA24BDD23E0A525DA4FE62A1C6B9131263C56B9A704DDCF2AECB709DEB",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/LICENSE.txt",
+      "output_sha256": "01E5036FA2AA5AAF243D52E75D540000C73EFA13C511555EC41A8CC5775D7FF3",
+      "package_id": "MWTech.Dotnet.EntityFramework.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "01E5036FA2AA5AAF243D52E75D540000C73EFA13C511555EC41A8CC5775D7FF3",
+      "input_archive_sha256": "9996306B6D3A9807780A9BC19B1EC2654B898F42DD56A736A32335693DADD37B",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/THIRD-PARTY-NOTICES.txt",
+      "output_sha256": "9EDE5D02DC299E9B11CFB6DA60361311CAB658033F3A68D3FD201D666F376D19",
+      "package_id": "MWTech.Dotnet.EntityFramework.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "THIRD-PARTY-NOTICES.txt",
+      "input_entry_sha256": "9EDE5D02DC299E9B11CFB6DA60361311CAB658033F3A68D3FD201D666F376D19",
+      "input_archive_sha256": "9996306B6D3A9807780A9BC19B1EC2654B898F42DD56A736A32335693DADD37B",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/docs/migration-v2.md",
+      "output_sha256": "95871DC8338D206C346AD88A4F6B744E8800B3D7BB31E6AD7DB9FD3B07D5D22A",
+      "package_id": "MWTech.Dotnet.EntityFramework.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "docs/migration-v2.md",
+      "input_entry_sha256": "F24458AAB38150DBEF15B590EF9D7673674BAD3697D79B97FF62B0BC2358C5BC",
+      "input_archive_sha256": "9996306B6D3A9807780A9BC19B1EC2654B898F42DD56A736A32335693DADD37B",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/docs/readme.md",
+      "output_sha256": "D78B991A577835ADE3A8FE3E955E3443F3302F8775D8764F340185EBF1FB8548",
+      "package_id": "MWTech.Dotnet.EntityFramework.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "docs/readme.md",
+      "input_entry_sha256": "010140FE1099B64BE354F71F29FDF55A9A020A2026F12FB7498E494A9EC60C72",
+      "input_archive_sha256": "9996306B6D3A9807780A9BC19B1EC2654B898F42DD56A736A32335693DADD37B",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/docs/release-notes-v2.md",
+      "output_sha256": "9E538209A2B33E631B093B44814AD62B77C69E4679B042695F7404BFEE1DAE5D",
+      "package_id": "MWTech.Dotnet.EntityFramework.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "docs/release-notes-v2.md",
+      "input_entry_sha256": "6C1845816CF135D028DA0205537ACD9B937DF9B1BBC3736499CA3427FEDE6294",
+      "input_archive_sha256": "9996306B6D3A9807780A9BC19B1EC2654B898F42DD56A736A32335693DADD37B",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/icon.png",
+      "output_sha256": "8AC9EBDF8A52B538BA23630022A7F9B138D91B8A2E8D6F4F610310C193F37E7D",
+      "package_id": "MWTech.Dotnet.EntityFramework.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "8AC9EBDF8A52B538BA23630022A7F9B138D91B8A2E8D6F4F610310C193F37E7D",
+      "input_archive_sha256": "9996306B6D3A9807780A9BC19B1EC2654B898F42DD56A736A32335693DADD37B",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/license.md",
+      "output_sha256": "3E090AA854FBDCA8338962C982339200039D557F03CADECFAC6C537C10ED862B",
+      "package_id": "MWTech.Dotnet.EntityFramework.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "9996306B6D3A9807780A9BC19B1EC2654B898F42DD56A736A32335693DADD37B",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/third-party-notices.md",
+      "output_sha256": "A16F8AA34400D25291B3BE3EBF584FC41169AC223D681C058D5533DCD549407F",
+      "package_id": "MWTech.Dotnet.EntityFramework.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "9996306B6D3A9807780A9BC19B1EC2654B898F42DD56A736A32335693DADD37B",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/index.md",
+      "output_sha256": "FAD58C5B28CEF8BADB972E3A9BDAC5A25E75056BAE299DFF93F2DD9953158361",
+      "package_id": "MWTech.Dotnet.EntityFramework.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.EntityFramework.Helpers.nuspec",
+      "input_entry_sha256": "C0A7B18012F524E0CF03C79979CF2A5745EFFD8D8AA7CEF886A45CFDAE9EEE8D",
+      "input_archive_sha256": "9996306B6D3A9807780A9BC19B1EC2654B898F42DD56A736A32335693DADD37B",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/toc.yml",
+      "output_sha256": "129EC527D70418293B1CEA047359C36BE03835044AFBCBD1C4AAC86E99CDF00D",
+      "package_id": "MWTech.Dotnet.EntityFramework.Helpers",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.EntityFramework.Helpers.nuspec",
+      "input_entry_sha256": "C0A7B18012F524E0CF03C79979CF2A5745EFFD8D8AA7CEF886A45CFDAE9EEE8D",
+      "input_archive_sha256": "9996306B6D3A9807780A9BC19B1EC2654B898F42DD56A736A32335693DADD37B",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.FileStorage/0.1.0/LICENSE.txt",
+      "output_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "package_id": "MWTech.Dotnet.FileStorage",
+      "version": "0.1.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "input_archive_sha256": "BB97E29B510D2464B2BCCAA4E6B227EB520CD7C11E8D03E7785ECBC28FEFA7A7",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.FileStorage/0.1.0/THIRD-PARTY-NOTICES.txt",
+      "output_sha256": "7A1B16E2200FCB7966993C7AC529A2A59A92DBB54F5669CBDA500DE491F6B387",
+      "package_id": "MWTech.Dotnet.FileStorage",
+      "version": "0.1.0",
+      "path_in_package": "THIRD-PARTY-NOTICES.txt",
+      "input_entry_sha256": "7A1B16E2200FCB7966993C7AC529A2A59A92DBB54F5669CBDA500DE491F6B387",
+      "input_archive_sha256": "BB97E29B510D2464B2BCCAA4E6B227EB520CD7C11E8D03E7785ECBC28FEFA7A7",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.FileStorage/0.1.0/README.md",
+      "output_sha256": "F8490B6E318AD547062F22CC3F8541F71632E62EDBBB513CFCBF53371DF1D596",
+      "package_id": "MWTech.Dotnet.FileStorage",
+      "version": "0.1.0",
+      "path_in_package": "README.md",
+      "input_entry_sha256": "9C5034DFC38FC7809B348936B40A40828F788CA58E20FD599416519460E46E57",
+      "input_archive_sha256": "BB97E29B510D2464B2BCCAA4E6B227EB520CD7C11E8D03E7785ECBC28FEFA7A7",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Dotnet.FileStorage/0.1.0/icon.png",
+      "output_sha256": "DCBD1CCCE806AF1957EC12A6D402492362EA674C502C7391C69570C9BFB242B8",
+      "package_id": "MWTech.Dotnet.FileStorage",
+      "version": "0.1.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "DCBD1CCCE806AF1957EC12A6D402492362EA674C502C7391C69570C9BFB242B8",
+      "input_archive_sha256": "BB97E29B510D2464B2BCCAA4E6B227EB520CD7C11E8D03E7785ECBC28FEFA7A7",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.FileStorage/0.1.0/license.md",
+      "output_sha256": "FFD48D029446B3FEA02607AEC58DC06CAC83C3C5BEC154188148BE447EE3FA61",
+      "package_id": "MWTech.Dotnet.FileStorage",
+      "version": "0.1.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "BB97E29B510D2464B2BCCAA4E6B227EB520CD7C11E8D03E7785ECBC28FEFA7A7",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.FileStorage/0.1.0/third-party-notices.md",
+      "output_sha256": "3DF23FA2D2384F1160C3FF092AF2DF2DA7AB671FC0A6630B04A0452D381975AC",
+      "package_id": "MWTech.Dotnet.FileStorage",
+      "version": "0.1.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "BB97E29B510D2464B2BCCAA4E6B227EB520CD7C11E8D03E7785ECBC28FEFA7A7",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.FileStorage/0.1.0/index.md",
+      "output_sha256": "ABCD21F42DCDE6D8AC594F6E0715F2809BF5F3D3447D93CAF3EB635CDF5E3A6C",
+      "package_id": "MWTech.Dotnet.FileStorage",
+      "version": "0.1.0",
+      "path_in_package": "MWTech.Dotnet.FileStorage.nuspec",
+      "input_entry_sha256": "68E05A100FF84F5574B91F72796EAFDEFD13E78B5B3D16577D9E97F7C1E8E33D",
+      "input_archive_sha256": "BB97E29B510D2464B2BCCAA4E6B227EB520CD7C11E8D03E7785ECBC28FEFA7A7",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.FileStorage/0.1.0/toc.yml",
+      "output_sha256": "EE3DA4F7EBD5BD8328D64FF0ADD4BF69AB0DC75AED2537CE800849629A047D2D",
+      "package_id": "MWTech.Dotnet.FileStorage",
+      "version": "0.1.0",
+      "path_in_package": "MWTech.Dotnet.FileStorage.nuspec",
+      "input_entry_sha256": "68E05A100FF84F5574B91F72796EAFDEFD13E78B5B3D16577D9E97F7C1E8E33D",
+      "input_archive_sha256": "BB97E29B510D2464B2BCCAA4E6B227EB520CD7C11E8D03E7785ECBC28FEFA7A7",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/LICENSE.txt",
+      "output_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "package_id": "MWTech.Dotnet.FileStorage.AzureBlob",
+      "version": "0.1.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "input_archive_sha256": "573B5740A5FB4E484825B1001021461113ED84FFBA25EA8F136CB0C48D6671AB",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/THIRD-PARTY-NOTICES.txt",
+      "output_sha256": "5AEF66EDD1C9275E4CD8D5D7574CCD84998075908D527F0AB888ACAD59185FA7",
+      "package_id": "MWTech.Dotnet.FileStorage.AzureBlob",
+      "version": "0.1.0",
+      "path_in_package": "THIRD-PARTY-NOTICES.txt",
+      "input_entry_sha256": "5AEF66EDD1C9275E4CD8D5D7574CCD84998075908D527F0AB888ACAD59185FA7",
+      "input_archive_sha256": "573B5740A5FB4E484825B1001021461113ED84FFBA25EA8F136CB0C48D6671AB",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/README.md",
+      "output_sha256": "7B20DDC955A928759E8F98719A6421395B0A20A6E1FD0B18245BA2691EF086AD",
+      "package_id": "MWTech.Dotnet.FileStorage.AzureBlob",
+      "version": "0.1.0",
+      "path_in_package": "README.md",
+      "input_entry_sha256": "155F339D8C7FAF618C1EDD383CAF91D2E054945751E2A1F4B7EFBF1C4E07F6B3",
+      "input_archive_sha256": "573B5740A5FB4E484825B1001021461113ED84FFBA25EA8F136CB0C48D6671AB",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/icon.png",
+      "output_sha256": "851D62D04207F2A26CCEEFC3E8F0884C69D83D048DCE9903382C18378D56780C",
+      "package_id": "MWTech.Dotnet.FileStorage.AzureBlob",
+      "version": "0.1.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "851D62D04207F2A26CCEEFC3E8F0884C69D83D048DCE9903382C18378D56780C",
+      "input_archive_sha256": "573B5740A5FB4E484825B1001021461113ED84FFBA25EA8F136CB0C48D6671AB",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/license.md",
+      "output_sha256": "5225C23691075299AC8B0A746B98984C23E0AE8CB44E9E1AB13678482483F66E",
+      "package_id": "MWTech.Dotnet.FileStorage.AzureBlob",
+      "version": "0.1.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "573B5740A5FB4E484825B1001021461113ED84FFBA25EA8F136CB0C48D6671AB",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/third-party-notices.md",
+      "output_sha256": "73B15D2D3FFF1C99458E00FFE172A0E8C47B7F4314A2C5016F43F67726C62CA8",
+      "package_id": "MWTech.Dotnet.FileStorage.AzureBlob",
+      "version": "0.1.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "573B5740A5FB4E484825B1001021461113ED84FFBA25EA8F136CB0C48D6671AB",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/index.md",
+      "output_sha256": "9F0924DFA93891EBE1A3388BFFF543C45B2D744BE7AD23F5365F9EC5A454D0F6",
+      "package_id": "MWTech.Dotnet.FileStorage.AzureBlob",
+      "version": "0.1.0",
+      "path_in_package": "MWTech.Dotnet.FileStorage.AzureBlob.nuspec",
+      "input_entry_sha256": "29D173E3251311497FB708351CD03CCE1DFE55072BFA5E43BEDEAEB179A7500A",
+      "input_archive_sha256": "573B5740A5FB4E484825B1001021461113ED84FFBA25EA8F136CB0C48D6671AB",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/toc.yml",
+      "output_sha256": "EE3DA4F7EBD5BD8328D64FF0ADD4BF69AB0DC75AED2537CE800849629A047D2D",
+      "package_id": "MWTech.Dotnet.FileStorage.AzureBlob",
+      "version": "0.1.0",
+      "path_in_package": "MWTech.Dotnet.FileStorage.AzureBlob.nuspec",
+      "input_entry_sha256": "29D173E3251311497FB708351CD03CCE1DFE55072BFA5E43BEDEAEB179A7500A",
+      "input_archive_sha256": "573B5740A5FB4E484825B1001021461113ED84FFBA25EA8F136CB0C48D6671AB",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.Idempotency/0.1.0/LICENSE.txt",
+      "output_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "package_id": "MWTech.Dotnet.Idempotency",
+      "version": "0.1.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "input_archive_sha256": "6A54D0C3BFE6E599E402FB8D20C41FC19E5469F1D4C7647C38C92001613CE444",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.Idempotency/0.1.0/THIRD-PARTY-NOTICES.txt",
+      "output_sha256": "9D461A51C84B89FF5C228E8C94534A7941546122643B50A71C5C64872D26F936",
+      "package_id": "MWTech.Dotnet.Idempotency",
+      "version": "0.1.0",
+      "path_in_package": "THIRD-PARTY-NOTICES.txt",
+      "input_entry_sha256": "9D461A51C84B89FF5C228E8C94534A7941546122643B50A71C5C64872D26F936",
+      "input_archive_sha256": "6A54D0C3BFE6E599E402FB8D20C41FC19E5469F1D4C7647C38C92001613CE444",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Idempotency/0.1.0/README.md",
+      "output_sha256": "C6BC48171E08EC49E384B573D64F60483239CBF8F306B78465DA7A41D346445F",
+      "package_id": "MWTech.Dotnet.Idempotency",
+      "version": "0.1.0",
+      "path_in_package": "README.md",
+      "input_entry_sha256": "6E3CB8FF92FA20B3BE50A2ED7CDE3C71FA9B1562DC1A281A6DD8EDB0612D83AE",
+      "input_archive_sha256": "6A54D0C3BFE6E599E402FB8D20C41FC19E5469F1D4C7647C38C92001613CE444",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Dotnet.Idempotency/0.1.0/icon.png",
+      "output_sha256": "6D9D04F809CE583062E62AE585449701B6170C013DC06A8BA5518B41E0202757",
+      "package_id": "MWTech.Dotnet.Idempotency",
+      "version": "0.1.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "6D9D04F809CE583062E62AE585449701B6170C013DC06A8BA5518B41E0202757",
+      "input_archive_sha256": "6A54D0C3BFE6E599E402FB8D20C41FC19E5469F1D4C7647C38C92001613CE444",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Idempotency/0.1.0/license.md",
+      "output_sha256": "A4C2140729E99B649D84DDD7B97DACB945F8D4A163933EB3D5D97D15D52BC546",
+      "package_id": "MWTech.Dotnet.Idempotency",
+      "version": "0.1.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "6A54D0C3BFE6E599E402FB8D20C41FC19E5469F1D4C7647C38C92001613CE444",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Idempotency/0.1.0/third-party-notices.md",
+      "output_sha256": "EFA672D8F943D3069B03B31A011EC09F29FB5945E375894A212B0FAB3E2304C9",
+      "package_id": "MWTech.Dotnet.Idempotency",
+      "version": "0.1.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "6A54D0C3BFE6E599E402FB8D20C41FC19E5469F1D4C7647C38C92001613CE444",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Idempotency/0.1.0/index.md",
+      "output_sha256": "BBA840254FE4FD26BB9FC483E37ECB97FCCE8AAEE52C19D2C4365E7DCA737F25",
+      "package_id": "MWTech.Dotnet.Idempotency",
+      "version": "0.1.0",
+      "path_in_package": "MWTech.Dotnet.Idempotency.nuspec",
+      "input_entry_sha256": "5562D5B36F224AF4BE7759233515CA7DB3D1AFA2490071D3A5DE59CD4CCC2BD2",
+      "input_archive_sha256": "6A54D0C3BFE6E599E402FB8D20C41FC19E5469F1D4C7647C38C92001613CE444",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Idempotency/0.1.0/toc.yml",
+      "output_sha256": "EE3DA4F7EBD5BD8328D64FF0ADD4BF69AB0DC75AED2537CE800849629A047D2D",
+      "package_id": "MWTech.Dotnet.Idempotency",
+      "version": "0.1.0",
+      "path_in_package": "MWTech.Dotnet.Idempotency.nuspec",
+      "input_entry_sha256": "5562D5B36F224AF4BE7759233515CA7DB3D1AFA2490071D3A5DE59CD4CCC2BD2",
+      "input_archive_sha256": "6A54D0C3BFE6E599E402FB8D20C41FC19E5469F1D4C7647C38C92001613CE444",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/LICENSE.txt",
+      "output_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "package_id": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
+      "version": "0.1.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "input_archive_sha256": "2C3D26EEDAF8EB4CB608654BFB48FF0DE8CF170784301F314F6EA1898AE4021B",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/THIRD-PARTY-NOTICES.txt",
+      "output_sha256": "876C3DB357B19B9DB830EF6CC8C14829F6F08045757E4FAABC81FF3FF1011225",
+      "package_id": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
+      "version": "0.1.0",
+      "path_in_package": "THIRD-PARTY-NOTICES.txt",
+      "input_entry_sha256": "876C3DB357B19B9DB830EF6CC8C14829F6F08045757E4FAABC81FF3FF1011225",
+      "input_archive_sha256": "2C3D26EEDAF8EB4CB608654BFB48FF0DE8CF170784301F314F6EA1898AE4021B",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/docs/migration.md",
+      "output_sha256": "516BD98A0D86E67F3A4358BB363448A4CC3D2A264A7876F23049F86D24F86995",
+      "package_id": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
+      "version": "0.1.0",
+      "path_in_package": "docs/migration.md",
+      "input_entry_sha256": "516BD98A0D86E67F3A4358BB363448A4CC3D2A264A7876F23049F86D24F86995",
+      "input_archive_sha256": "2C3D26EEDAF8EB4CB608654BFB48FF0DE8CF170784301F314F6EA1898AE4021B",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/README.md",
+      "output_sha256": "0EE9365AF5B805D739396375AE2D7236C142F1E878136A36B2D7CFF350A005F9",
+      "package_id": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
+      "version": "0.1.0",
+      "path_in_package": "README.md",
+      "input_entry_sha256": "81E2A98E12ADCE46664A87E15772BE10D3866E3F66B37861E5A6B17559E0E769",
+      "input_archive_sha256": "2C3D26EEDAF8EB4CB608654BFB48FF0DE8CF170784301F314F6EA1898AE4021B",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/icon.png",
+      "output_sha256": "43F3AA8963C814017359406607627FC2CE6C4360C570FDA9B1C3246442431446",
+      "package_id": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
+      "version": "0.1.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "43F3AA8963C814017359406607627FC2CE6C4360C570FDA9B1C3246442431446",
+      "input_archive_sha256": "2C3D26EEDAF8EB4CB608654BFB48FF0DE8CF170784301F314F6EA1898AE4021B",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/license.md",
+      "output_sha256": "D61996BC889C914F43DD726EFD3607C84C4E4FEC149010D7B91ED509B29DB80C",
+      "package_id": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
+      "version": "0.1.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "2C3D26EEDAF8EB4CB608654BFB48FF0DE8CF170784301F314F6EA1898AE4021B",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/third-party-notices.md",
+      "output_sha256": "EC881003F29A1E30AD29D6D4FD395EC94AF4B11CD8145831ABFC1FF16FFCB2FA",
+      "package_id": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
+      "version": "0.1.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "2C3D26EEDAF8EB4CB608654BFB48FF0DE8CF170784301F314F6EA1898AE4021B",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/index.md",
+      "output_sha256": "F6AB6FA3933FE1D5DC01DCAFF430E26329DF16146AC41D80BFA0AD78C3669625",
+      "package_id": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
+      "version": "0.1.0",
+      "path_in_package": "MWTech.Dotnet.Idempotency.EntityFrameworkCore.nuspec",
+      "input_entry_sha256": "23D34CE923B19568B0148AA02347D217F56342028573F8B795481E82CBE48389",
+      "input_archive_sha256": "2C3D26EEDAF8EB4CB608654BFB48FF0DE8CF170784301F314F6EA1898AE4021B",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/toc.yml",
+      "output_sha256": "E9ACC57839F504B6B7DFF2081BD8D7E258D5AC4337C9D2C57EAF6F357852494D",
+      "package_id": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
+      "version": "0.1.0",
+      "path_in_package": "MWTech.Dotnet.Idempotency.EntityFrameworkCore.nuspec",
+      "input_entry_sha256": "23D34CE923B19568B0148AA02347D217F56342028573F8B795481E82CBE48389",
+      "input_archive_sha256": "2C3D26EEDAF8EB4CB608654BFB48FF0DE8CF170784301F314F6EA1898AE4021B",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/LICENSE.txt",
+      "output_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "package_id": "MWTech.Dotnet.PushNotification.OneSignal",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "D98756F5F4EF22F2F5D90983A2722DB06FE48D372687957ACA03EF7BB0A7C251",
+      "input_archive_sha256": "5A9B4F1AC476AC9B151CEEBDF3A08B974C7DA943A8D4B798EF1FB754A75B5A3B",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/THIRD-PARTY-NOTICES.txt",
+      "output_sha256": "13903ED00BCFD154544C37A3E87606EA17C5C21859C7D5B0B317D1BD7B09C2F4",
+      "package_id": "MWTech.Dotnet.PushNotification.OneSignal",
+      "version": "2.0.0",
+      "path_in_package": "THIRD-PARTY-NOTICES.txt",
+      "input_entry_sha256": "13903ED00BCFD154544C37A3E87606EA17C5C21859C7D5B0B317D1BD7B09C2F4",
+      "input_archive_sha256": "5A9B4F1AC476AC9B151CEEBDF3A08B974C7DA943A8D4B798EF1FB754A75B5A3B",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/docs/migration.md",
+      "output_sha256": "3BA96BDD9817FE3366B7E2AE70FF421093C8DE0196B9D7B30060170803D9ECFF",
+      "package_id": "MWTech.Dotnet.PushNotification.OneSignal",
+      "version": "2.0.0",
+      "path_in_package": "docs/migration.md",
+      "input_entry_sha256": "0954EA3B837459D36E4221EF7B9F353A36EBD7655FB1A167191B65DFCD701537",
+      "input_archive_sha256": "5A9B4F1AC476AC9B151CEEBDF3A08B974C7DA943A8D4B798EF1FB754A75B5A3B",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/README.md",
+      "output_sha256": "6F0C4EE269FBAF9052521B0CD3C297D5F16F8EACD9500EB641BE3043A6A270E7",
+      "package_id": "MWTech.Dotnet.PushNotification.OneSignal",
+      "version": "2.0.0",
+      "path_in_package": "README.md",
+      "input_entry_sha256": "141824BD744A0DD0B2D766B65BADB0DB6A29B6A65E285D702A174CFD9DF65463",
+      "input_archive_sha256": "5A9B4F1AC476AC9B151CEEBDF3A08B974C7DA943A8D4B798EF1FB754A75B5A3B",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/icon.png",
+      "output_sha256": "117EFA091ABED629C3670FC7F91A4F35D4363FDD9B6379AB64C7931C5C9C447A",
+      "package_id": "MWTech.Dotnet.PushNotification.OneSignal",
+      "version": "2.0.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "117EFA091ABED629C3670FC7F91A4F35D4363FDD9B6379AB64C7931C5C9C447A",
+      "input_archive_sha256": "5A9B4F1AC476AC9B151CEEBDF3A08B974C7DA943A8D4B798EF1FB754A75B5A3B",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/license.md",
+      "output_sha256": "795E5419C37F68F6C50705760387CF5FF406459C09CFD126C1D1FE285C221116",
+      "package_id": "MWTech.Dotnet.PushNotification.OneSignal",
+      "version": "2.0.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "5A9B4F1AC476AC9B151CEEBDF3A08B974C7DA943A8D4B798EF1FB754A75B5A3B",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/third-party-notices.md",
+      "output_sha256": "DCDF226B8354520E074ED6B25463EA8850D0C600DA5176E22A55DCB67FEAA970",
+      "package_id": "MWTech.Dotnet.PushNotification.OneSignal",
+      "version": "2.0.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "5A9B4F1AC476AC9B151CEEBDF3A08B974C7DA943A8D4B798EF1FB754A75B5A3B",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/index.md",
+      "output_sha256": "33B958218BCBAA94812441B7A37EB80097E8FDEECD2F92F536CBB5213F9FE431",
+      "package_id": "MWTech.Dotnet.PushNotification.OneSignal",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.PushNotification.OneSignal.nuspec",
+      "input_entry_sha256": "17EE490025AE682FCC816741317F985A85AE76B07C3030388C3D8694129497BC",
+      "input_archive_sha256": "5A9B4F1AC476AC9B151CEEBDF3A08B974C7DA943A8D4B798EF1FB754A75B5A3B",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/toc.yml",
+      "output_sha256": "E9ACC57839F504B6B7DFF2081BD8D7E258D5AC4337C9D2C57EAF6F357852494D",
+      "package_id": "MWTech.Dotnet.PushNotification.OneSignal",
+      "version": "2.0.0",
+      "path_in_package": "MWTech.Dotnet.PushNotification.OneSignal.nuspec",
+      "input_entry_sha256": "17EE490025AE682FCC816741317F985A85AE76B07C3030388C3D8694129497BC",
+      "input_archive_sha256": "5A9B4F1AC476AC9B151CEEBDF3A08B974C7DA943A8D4B798EF1FB754A75B5A3B",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/LICENSE.txt",
+      "output_sha256": "01E5036FA2AA5AAF243D52E75D540000C73EFA13C511555EC41A8CC5775D7FF3",
+      "package_id": "MWTech.Dotnet.WebApp.Helpers",
+      "version": "1.1.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "01E5036FA2AA5AAF243D52E75D540000C73EFA13C511555EC41A8CC5775D7FF3",
+      "input_archive_sha256": "DA359CAE37AAEB977B46647854EB9CE71FBCC937F2873229F726899F0040A4A8",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/THIRD-PARTY-NOTICES.txt",
+      "output_sha256": "B4BC3B76DAE33F46397AA9229003876A8815B7A1CA36BE4D63914E7BAE894CE7",
+      "package_id": "MWTech.Dotnet.WebApp.Helpers",
+      "version": "1.1.0",
+      "path_in_package": "THIRD-PARTY-NOTICES.txt",
+      "input_entry_sha256": "B4BC3B76DAE33F46397AA9229003876A8815B7A1CA36BE4D63914E7BAE894CE7",
+      "input_archive_sha256": "DA359CAE37AAEB977B46647854EB9CE71FBCC937F2873229F726899F0040A4A8",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/docs/migration-v1.1.md",
+      "output_sha256": "C1A3A03619B1F9E1A9F5F9C9CC3EE3DA54BD8B025DCBF674C6C5FD6EEE41E682",
+      "package_id": "MWTech.Dotnet.WebApp.Helpers",
+      "version": "1.1.0",
+      "path_in_package": "docs/migration-v1.1.md",
+      "input_entry_sha256": "8E16BF2C9D82D208876F11EBF947E0F40915547ACBC8B52449F35F5722911258",
+      "input_archive_sha256": "DA359CAE37AAEB977B46647854EB9CE71FBCC937F2873229F726899F0040A4A8",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/docs/readme.md",
+      "output_sha256": "84B224D63E4B1F80259412656FDE7166697CBAA454E735784E467E06FBC1C62E",
+      "package_id": "MWTech.Dotnet.WebApp.Helpers",
+      "version": "1.1.0",
+      "path_in_package": "docs/readme.md",
+      "input_entry_sha256": "09A7C729C9C96371191C24A19C701F118C40D8800524E91C44C2FACE3FF59BA7",
+      "input_archive_sha256": "DA359CAE37AAEB977B46647854EB9CE71FBCC937F2873229F726899F0040A4A8",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/docs/release-notes-v1.1.md",
+      "output_sha256": "2610FC9B6750C36E42EF0D5364B6CED3EBD8BCBA96CDA3121931CBE7B195C0A4",
+      "package_id": "MWTech.Dotnet.WebApp.Helpers",
+      "version": "1.1.0",
+      "path_in_package": "docs/release-notes-v1.1.md",
+      "input_entry_sha256": "F4A2AEFC596A15C6D16B5F29966ADFC4C622E55C1FA1D51976A342A37E266F14",
+      "input_archive_sha256": "DA359CAE37AAEB977B46647854EB9CE71FBCC937F2873229F726899F0040A4A8",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/icon.png",
+      "output_sha256": "4D9FBFD8C5A80986B42A4CCBE7A70BCBAE42081BD011BD823C65D96239E621FD",
+      "package_id": "MWTech.Dotnet.WebApp.Helpers",
+      "version": "1.1.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "4D9FBFD8C5A80986B42A4CCBE7A70BCBAE42081BD011BD823C65D96239E621FD",
+      "input_archive_sha256": "DA359CAE37AAEB977B46647854EB9CE71FBCC937F2873229F726899F0040A4A8",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/license.md",
+      "output_sha256": "D969D108D48A31B83C0B5639583DBDA43CB98C0CF0D2AE4BBC2DC7D2F7AFF8BE",
+      "package_id": "MWTech.Dotnet.WebApp.Helpers",
+      "version": "1.1.0",
+      "path_in_package": "LICENSE.txt",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "DA359CAE37AAEB977B46647854EB9CE71FBCC937F2873229F726899F0040A4A8",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/third-party-notices.md",
+      "output_sha256": "B95BD823376F6203E1DDA7A1C225DD22CE3F960792DF69A0355D982251318C85",
+      "package_id": "MWTech.Dotnet.WebApp.Helpers",
+      "version": "1.1.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "DA359CAE37AAEB977B46647854EB9CE71FBCC937F2873229F726899F0040A4A8",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/index.md",
+      "output_sha256": "A12FCC660002B3A98037B40B34A2A65A2C859F87584B36D61A2AEE6893970459",
+      "package_id": "MWTech.Dotnet.WebApp.Helpers",
+      "version": "1.1.0",
+      "path_in_package": "MWTech.Dotnet.WebApp.Helpers.nuspec",
+      "input_entry_sha256": "13D8D1A02C649C0B5062BE098DC388AF665AE403526D41484C21E360AA42E65E",
+      "input_archive_sha256": "DA359CAE37AAEB977B46647854EB9CE71FBCC937F2873229F726899F0040A4A8",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/toc.yml",
+      "output_sha256": "F1192FAB68DA720FFBC3AF946F17537A683292DEB0358B3E2A6EE8967039F948",
+      "package_id": "MWTech.Dotnet.WebApp.Helpers",
+      "version": "1.1.0",
+      "path_in_package": "MWTech.Dotnet.WebApp.Helpers.nuspec",
+      "input_entry_sha256": "13D8D1A02C649C0B5062BE098DC388AF665AE403526D41484C21E360AA42E65E",
+      "input_archive_sha256": "DA359CAE37AAEB977B46647854EB9CE71FBCC937F2873229F726899F0040A4A8",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Email/0.1.1/LICENSE",
+      "output_sha256": "5C9817C129B98E7BB966BCA028C43C19107102EF8E03FE799BFFB4354F4EF015",
+      "package_id": "MWTech.Email",
+      "version": "0.1.1",
+      "path_in_package": "LICENSE",
+      "input_entry_sha256": "5C9817C129B98E7BB966BCA028C43C19107102EF8E03FE799BFFB4354F4EF015",
+      "input_archive_sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Email/0.1.1/NOTICE",
+      "output_sha256": "1833DE0717385BB56B89685256526EA69E33069A4086B48263074B58C945B4F0",
+      "package_id": "MWTech.Email",
+      "version": "0.1.1",
+      "path_in_package": "NOTICE",
+      "input_entry_sha256": "1833DE0717385BB56B89685256526EA69E33069A4086B48263074B58C945B4F0",
+      "input_archive_sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.Email/0.1.1/THIRD_PARTY_NOTICES.md",
+      "output_sha256": "A6FEB10BFF7EBF0FE33087609FE178A8853C3792CECBBDE0B0174B2AE7CEE7E1",
+      "package_id": "MWTech.Email",
+      "version": "0.1.1",
+      "path_in_package": "THIRD_PARTY_NOTICES.md",
+      "input_entry_sha256": "A6FEB10BFF7EBF0FE33087609FE178A8853C3792CECBBDE0B0174B2AE7CEE7E1",
+      "input_archive_sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Email/0.1.1/docs/CONSUMER_GUIDE.md",
+      "output_sha256": "B93B72F7C2B2AD69E907CF9DD72BE1EE5672CC66D9BADF2DC8322E57F5D8E7A5",
+      "package_id": "MWTech.Email",
+      "version": "0.1.1",
+      "path_in_package": "docs/CONSUMER_GUIDE.md",
+      "input_entry_sha256": "429116886D1DDB6F9F9C0AC4D906E904C3C374544A01C17936699B44127D3030",
+      "input_archive_sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Email/0.1.1/docs/PROVIDERS_AND_LIMITS.md",
+      "output_sha256": "664C26CD15021B05D9E90F83E0E83AFDCA8E6CD2B686A3037130F94E4AA23DA2",
+      "package_id": "MWTech.Email",
+      "version": "0.1.1",
+      "path_in_package": "docs/PROVIDERS_AND_LIMITS.md",
+      "input_entry_sha256": "664C26CD15021B05D9E90F83E0E83AFDCA8E6CD2B686A3037130F94E4AA23DA2",
+      "input_archive_sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Email/0.1.1/docs/PUBLIC_API.md",
+      "output_sha256": "E64154F030DC3367156DEA50D63D6259FA8289A50086A4D23E5C644957BC2BEC",
+      "package_id": "MWTech.Email",
+      "version": "0.1.1",
+      "path_in_package": "docs/PUBLIC_API.md",
+      "input_entry_sha256": "6E118516ED112C3AAB01C585BD0DA656BA3484D5E7236BEB3A3F34FD0F7CCC97",
+      "input_archive_sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Email/0.1.1/docs/RELEASE_NOTES.md",
+      "output_sha256": "7D01F37E40583A75A2D94B51670441BDFEB3D05D1FFDB5E67B695E678EE200D5",
+      "package_id": "MWTech.Email",
+      "version": "0.1.1",
+      "path_in_package": "docs/RELEASE_NOTES.md",
+      "input_entry_sha256": "E7364E4E0F2D55589ADEC48C051EC60452A1465412D19D4994CC6ED3D3D9526F",
+      "input_archive_sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Email/0.1.1/README.md",
+      "output_sha256": "74011D9A846049BD4D7450AB8BB44D1DB08E00D437D48DC24824B0382AB08258",
+      "package_id": "MWTech.Email",
+      "version": "0.1.1",
+      "path_in_package": "README.md",
+      "input_entry_sha256": "D785ADDE4F8AB25B42400536BC236257C14A6701FAD1CF50A958F1D0D7ED2AB8",
+      "input_archive_sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.Email/0.1.1/icon.png",
+      "output_sha256": "7597937A99F90FBD89602C1D5950642867673799B8841F05FCA2F0E45E140507",
+      "package_id": "MWTech.Email",
+      "version": "0.1.1",
+      "path_in_package": "email-icon.png",
+      "input_entry_sha256": "7597937A99F90FBD89602C1D5950642867673799B8841F05FCA2F0E45E140507",
+      "input_archive_sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Email/0.1.1/license.md",
+      "output_sha256": "C8A00C91AC5C9AA220FFE0D9A3765DD0411B5DAEDB1ABE570BD033F3B3F7F53C",
+      "package_id": "MWTech.Email",
+      "version": "0.1.1",
+      "path_in_package": "Apache-2.0",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Email/0.1.1/third-party-notices.md",
+      "output_sha256": "08217457D091C49815B62A65D10BC7E9BE984A3B47C8D6235BDD033C5F52AC2A",
+      "package_id": "MWTech.Email",
+      "version": "0.1.1",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Email/0.1.1/index.md",
+      "output_sha256": "540727CD9282FDAF7163F84E7A67AB0A9E1DE947ED77BFAB31A704F10766E707",
+      "package_id": "MWTech.Email",
+      "version": "0.1.1",
+      "path_in_package": "MWTech.Email.nuspec",
+      "input_entry_sha256": "A98188DC33258D5C7D35E011D6A542A54B4FA1C83231D0D52BDB8D8A5894EAA7",
+      "input_archive_sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.Email/0.1.1/toc.yml",
+      "output_sha256": "78B867BEEF8BF64225CA61B2E1DB03C397CEDB77B6F98620FBF5B779A7AC9DB4",
+      "package_id": "MWTech.Email",
+      "version": "0.1.1",
+      "path_in_package": "MWTech.Email.nuspec",
+      "input_entry_sha256": "A98188DC33258D5C7D35E011D6A542A54B4FA1C83231D0D52BDB8D8A5894EAA7",
+      "input_archive_sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "legal/packages/MWTech.SecurityMonitoring/0.2.0/LICENSE",
+      "output_sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30",
+      "package_id": "MWTech.SecurityMonitoring",
+      "version": "0.2.0",
+      "path_in_package": "LICENSE",
+      "input_entry_sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30",
+      "input_archive_sha256": "8BC5EE43D09037644C82B99711A3F71D9698F67CF916015DC86A1803C00D2F6C",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "legal/packages/MWTech.SecurityMonitoring/0.2.0/NOTICE",
+      "output_sha256": "0B62529608E9197AEEDD6276FA70BED3EE6789B050460306C1F523A1A7804D85",
+      "package_id": "MWTech.SecurityMonitoring",
+      "version": "0.2.0",
+      "path_in_package": "NOTICE",
+      "input_entry_sha256": "0B62529608E9197AEEDD6276FA70BED3EE6789B050460306C1F523A1A7804D85",
+      "input_archive_sha256": "8BC5EE43D09037644C82B99711A3F71D9698F67CF916015DC86A1803C00D2F6C",
+      "transformation": "Exact original published legal bytes; separate upstream/copyright/artwork terms preserved."
+    },
+    {
+      "public_path": "docs/packages/MWTech.SecurityMonitoring/0.2.0/README.md",
+      "output_sha256": "7E594EB229CB4B914543DE01D84650258F0FB3E55346C3741D838F6DDBD04DB2",
+      "package_id": "MWTech.SecurityMonitoring",
+      "version": "0.2.0",
+      "path_in_package": "README.md",
+      "input_entry_sha256": "180FB031C7EA0B0EA40DE1C9AB84209AD4E339083F8093F235F1E9D144A4027F",
+      "input_archive_sha256": "8BC5EE43D09037644C82B99711A3F71D9698F67CF916015DC86A1803C00D2F6C",
+      "transformation": "Reviewed published Markdown; stale/private prose curated and relative targets rewritten to versioned absolute Pages URLs. Code APIs preserved."
+    },
+    {
+      "public_path": "assets/packages/MWTech.SecurityMonitoring/0.2.0/icon.png",
+      "output_sha256": "6FA26C9FA2733D490C074FAEFC1AB5DAFCDA6F6E6459EAE5C7E05B908ACEA594",
+      "package_id": "MWTech.SecurityMonitoring",
+      "version": "0.2.0",
+      "path_in_package": "icon.png",
+      "input_entry_sha256": "6FA26C9FA2733D490C074FAEFC1AB5DAFCDA6F6E6459EAE5C7E05B908ACEA594",
+      "input_archive_sha256": "8BC5EE43D09037644C82B99711A3F71D9698F67CF916015DC86A1803C00D2F6C",
+      "transformation": "Exact approved published NuGet icon bytes; no artwork redesign or source-code relicensing."
+    },
+    {
+      "public_path": "docs/packages/MWTech.SecurityMonitoring/0.2.0/license.md",
+      "output_sha256": "E547717B329BA499F9AD1B0AC717D55AD2A1DED9EAE3B70192F57525564B0CDC",
+      "package_id": "MWTech.SecurityMonitoring",
+      "version": "0.2.0",
+      "path_in_package": "Apache-2.0",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "8BC5EE43D09037644C82B99711A3F71D9698F67CF916015DC86A1803C00D2F6C",
+      "transformation": "Generated license navigation; original published license bytes remain separately linked."
+    },
+    {
+      "public_path": "docs/packages/MWTech.SecurityMonitoring/0.2.0/third-party-notices.md",
+      "output_sha256": "094E7A748D65B9FCF04AADC3AD97707D20D59F8FEAEA9387BFB8D4A26CFBAD53",
+      "package_id": "MWTech.SecurityMonitoring",
+      "version": "0.2.0",
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": "8BC5EE43D09037644C82B99711A3F71D9698F67CF916015DC86A1803C00D2F6C",
+      "transformation": "Generated notice navigation; does not replace or relicense original notices."
+    },
+    {
+      "public_path": "docs/packages/MWTech.SecurityMonitoring/0.2.0/index.md",
+      "output_sha256": "5AA905F2447C2EBC9F467D851619AADFBFC6881819A5A6EFF21C0C232374C647",
+      "package_id": "MWTech.SecurityMonitoring",
+      "version": "0.2.0",
+      "path_in_package": "MWTech.SecurityMonitoring.nuspec",
+      "input_entry_sha256": "282C67AA4AB4ED09F5874B5D3AC6E53E4EF528774301AA956A11DBC0EF8707FB",
+      "input_archive_sha256": "8BC5EE43D09037644C82B99711A3F71D9698F67CF916015DC86A1803C00D2F6C",
+      "transformation": "Generated versioned package overview from exact public NuGet metadata."
+    },
+    {
+      "public_path": "docs/packages/MWTech.SecurityMonitoring/0.2.0/toc.yml",
+      "output_sha256": "EE3DA4F7EBD5BD8328D64FF0ADD4BF69AB0DC75AED2537CE800849629A047D2D",
+      "package_id": "MWTech.SecurityMonitoring",
+      "version": "0.2.0",
+      "path_in_package": "MWTech.SecurityMonitoring.nuspec",
+      "input_entry_sha256": "282C67AA4AB4ED09F5874B5D3AC6E53E4EF528774301AA956A11DBC0EF8707FB",
+      "input_archive_sha256": "8BC5EE43D09037644C82B99711A3F71D9698F67CF916015DC86A1803C00D2F6C",
+      "transformation": "Generated navigation limited to allowlisted versioned package pages."
+    },
+    {
+      "public_path": "catalogue/packages.json",
+      "output_sha256": "F3E31E03991CFF75813CABE9B8BEF87BBE11A61359DB76157C0B92F641C58354",
+      "package_id": null,
+      "version": null,
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": null,
+      "transformation": "Generated catalogue from seventeen reviewed published package manifests."
+    },
+    {
+      "public_path": "catalogue/r02-g01-documentation-map.json",
+      "output_sha256": "3FA21A396612EA643040BFB21C6678D43595FA802CEDA87FB496C0F8AA00A59F",
+      "package_id": null,
+      "version": null,
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": null,
+      "transformation": "Exact source-label/href occurrence mapping; no private paths or evidence contents."
+    },
+    {
+      "public_path": "docs/packages/index.md",
+      "output_sha256": "C8A15A201A0623E74E55F526FC93A8477B941637DC78396823B31760DBF0B674",
+      "package_id": null,
+      "version": null,
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": null,
+      "transformation": "Generated public package landing page; unpublished/held packages are excluded."
+    },
+    {
+      "public_path": "docs/packages/toc.yml",
+      "output_sha256": "45B30E95455CC1BCE48B289067BC0EDA21C6A699BD930304F6140A2106926E43",
+      "package_id": null,
+      "version": null,
+      "path_in_package": "",
+      "input_entry_sha256": "",
+      "input_archive_sha256": null,
+      "transformation": "Generated navigation for the seventeen versioned sections only."
+    }
+  ]
+}

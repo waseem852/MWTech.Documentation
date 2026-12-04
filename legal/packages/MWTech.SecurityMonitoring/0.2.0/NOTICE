@@ -1,0 +1,12 @@
+MWTech.SecurityMonitoring
+Copyright © 2026 MWTech
+
+This package declares Microsoft.Extensions.Hosting.Abstractions and
+Microsoft.Extensions.Options.ConfigurationExtensions dependencies, version
+10.0.15 minimums. The resolved Microsoft.Extensions dependency packages
+identify Microsoft as author and MIT as their license expression.
+
+Dependency license and third-party notice files are provided by their
+upstream NuGet packages. Dependency binaries are not bundled in this package.
+This informational attribution notice does not modify the Apache License
+2.0 terms. Upstream dependency license and notice terms remain separate.

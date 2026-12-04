@@ -1,0 +1,26 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.WebApp.Helpers.Middleware
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Middleware
+  id: Middleware
+  parent: MWTech.Dotnet.WebApp.Helpers
+  children:
+  - MWTech.Dotnet.WebApp.Helpers.Middleware.ExceptionMiddleware
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.WebApp.Helpers.Middleware
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Middleware
+  fullName: MWTech.Dotnet.WebApp.Helpers.Middleware
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+references:
+- uid: MWTech.Dotnet.WebApp.Helpers.Middleware.ExceptionMiddleware
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Middleware.ExceptionMiddleware
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Middleware.ExceptionMiddleware.html
+  name: ExceptionMiddleware
+  nameWithType: ExceptionMiddleware
+  fullName: MWTech.Dotnet.WebApp.Helpers.Middleware.ExceptionMiddleware
+shouldSkipMarkup: true

@@ -1,0 +1,3512 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  commentId: T:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  id: Repository`2
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  children:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.#ctor(Microsoft.EntityFrameworkCore.IDbContextFactory{`1})
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddAndSaveAsync(`0)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddAndSaveAsync(`0,System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync(`0)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync(`0,System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync(System.Object)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync(System.Object,System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String,System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String,System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String,System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetByIdAsync(System.Object)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetByIdAsync(System.Object,System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString,System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetFromSqlQueryAsync``1(System.FormattableString)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetFromSqlQueryAsync``1(System.FormattableString,System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateAndSaveAsync(`0)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateAndSaveAsync(`0,System.Threading.CancellationToken)
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken)
+  langs:
+  - csharp
+  - vb
+  name: Repository<TEntity, T>
+  nameWithType: Repository<TEntity, T>
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Factory-per-operation reads and independent saved writes; staged workflows require a caller-owned context.
+  example: []
+  syntax:
+    content: 'public class Repository<TEntity, T> : IRepository<TEntity, T> where TEntity : class where T : DbContext'
+    typeParameters:
+    - id: TEntity
+    - id: T
+    content.vb: Public Class Repository(Of TEntity As Class, T As DbContext) Implements IRepository(Of TEntity, T)
+  inheritance:
+  - System.Object
+  implements:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  nameWithType.vb: Repository(Of TEntity, T)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T)
+  name.vb: Repository(Of TEntity, T)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.#ctor(Microsoft.EntityFrameworkCore.IDbContextFactory{`1})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.#ctor(Microsoft.EntityFrameworkCore.IDbContextFactory{`1})
+  id: '#ctor(Microsoft.EntityFrameworkCore.IDbContextFactory{`1})'
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: Repository(IDbContextFactory<T>)
+  nameWithType: Repository<TEntity, T>.Repository(IDbContextFactory<T>)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.Repository(Microsoft.EntityFrameworkCore.IDbContextFactory<T>)
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Creates a stateless repository. Each operation owns and disposes a context created by the supplied factory.
+  example: []
+  syntax:
+    content: public Repository(IDbContextFactory<T> dbContextFactory)
+    parameters:
+    - id: dbContextFactory
+      type: Microsoft.EntityFrameworkCore.IDbContextFactory{{T}}
+    content.vb: Public Sub New(dbContextFactory As IDbContextFactory(Of T))
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.#ctor*
+  nameWithType.vb: Repository(Of TEntity, T).New(IDbContextFactory(Of T))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).New(Microsoft.EntityFrameworkCore.IDbContextFactory(Of T))
+  name.vb: New(IDbContextFactory(Of T))
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  id: GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: GetAllAsync(Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>?, string)
+  nameWithType: Repository<TEntity, T>.GetAllAsync(Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>?, string)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetAllAsync(System.Func<System.Linq.IQueryable<TEntity>, System.Linq.IOrderedQueryable<TEntity>>?, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Materializes all rows in an owned factory context, which is disposed before return; results are unbounded.
+  example: []
+  syntax:
+    content: public Task<IEnumerable<TEntity>> GetAllAsync(Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>? orderBy = null, string includeProperties = "")
+    parameters:
+    - id: orderBy
+      type: System.Func{System.Linq.IQueryable{{TEntity}},System.Linq.IOrderedQueryable{{TEntity}}}
+    - id: includeProperties
+      type: System.String
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{{TEntity}}}
+    content.vb: Public Function GetAllAsync(orderBy As Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)) = Nothing, includeProperties As String = "") As Task(Of IEnumerable(Of TEntity))
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAllAsync*
+  implements:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.GetAllAsync(System.Func{System.Linq.IQueryable{{TEntity}},System.Linq.IOrderedQueryable{{TEntity}}},System.String)
+  nameWithType.vb: Repository(Of TEntity, T).GetAllAsync(Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetAllAsync(System.Func(Of System.Linq.IQueryable(Of TEntity), System.Linq.IOrderedQueryable(Of TEntity)), String)
+  name.vb: GetAllAsync(Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String,System.Threading.CancellationToken)
+  id: GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: GetAllAsync(Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>?, string, CancellationToken)
+  nameWithType: Repository<TEntity, T>.GetAllAsync(Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>?, string, CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetAllAsync(System.Func<System.Linq.IQueryable<TEntity>, System.Linq.IOrderedQueryable<TEntity>>?, string, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Materializes all rows in an owned factory context, which is disposed before return; results are unbounded. Cancellation is checked before context creation and forwarded to EF.
+  example: []
+  syntax:
+    content: public Task<IEnumerable<TEntity>> GetAllAsync(Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>? orderBy, string includeProperties, CancellationToken cancellationToken)
+    parameters:
+    - id: orderBy
+      type: System.Func{System.Linq.IQueryable{{TEntity}},System.Linq.IOrderedQueryable{{TEntity}}}
+    - id: includeProperties
+      type: System.String
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{{TEntity}}}
+    content.vb: Public Function GetAllAsync(orderBy As Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), includeProperties As String, cancellationToken As CancellationToken) As Task(Of IEnumerable(Of TEntity))
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAllAsync*
+  nameWithType.vb: Repository(Of TEntity, T).GetAllAsync(Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String, CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetAllAsync(System.Func(Of System.Linq.IQueryable(Of TEntity), System.Linq.IOrderedQueryable(Of TEntity)), String, System.Threading.CancellationToken)
+  name.vb: GetAllAsync(Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String, CancellationToken)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  id: GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: GetAsync(Expression<Func<TEntity, bool>>?, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>?, string)
+  nameWithType: Repository<TEntity, T>.GetAsync(Expression<Func<TEntity, bool>>?, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>?, string)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetAsync(System.Linq.Expressions.Expression<System.Func<TEntity, bool>>?, System.Func<System.Linq.IQueryable<TEntity>, System.Linq.IOrderedQueryable<TEntity>>?, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Materializes filtered rows in an owned factory context, which is disposed before return.
+  example: []
+  syntax:
+    content: public Task<IEnumerable<TEntity>> GetAsync(Expression<Func<TEntity, bool>>? filter = null, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>? orderBy = null, string includeProperties = "")
+    parameters:
+    - id: filter
+      type: System.Linq.Expressions.Expression{System.Func{{TEntity},System.Boolean}}
+    - id: orderBy
+      type: System.Func{System.Linq.IQueryable{{TEntity}},System.Linq.IOrderedQueryable{{TEntity}}}
+    - id: includeProperties
+      type: System.String
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{{TEntity}}}
+    content.vb: Public Function GetAsync(filter As Expression(Of Func(Of TEntity, Boolean)) = Nothing, orderBy As Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)) = Nothing, includeProperties As String = "") As Task(Of IEnumerable(Of TEntity))
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAsync*
+  implements:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.GetAsync(System.Linq.Expressions.Expression{System.Func{{TEntity},System.Boolean}},System.Func{System.Linq.IQueryable{{TEntity}},System.Linq.IOrderedQueryable{{TEntity}}},System.String)
+  nameWithType.vb: Repository(Of TEntity, T).GetAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetAsync(System.Linq.Expressions.Expression(Of System.Func(Of TEntity, Boolean)), System.Func(Of System.Linq.IQueryable(Of TEntity), System.Linq.IOrderedQueryable(Of TEntity)), String)
+  name.vb: GetAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String,System.Threading.CancellationToken)
+  id: GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: GetAsync(Expression<Func<TEntity, bool>>?, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>?, string, CancellationToken)
+  nameWithType: Repository<TEntity, T>.GetAsync(Expression<Func<TEntity, bool>>?, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>?, string, CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetAsync(System.Linq.Expressions.Expression<System.Func<TEntity, bool>>?, System.Func<System.Linq.IQueryable<TEntity>, System.Linq.IOrderedQueryable<TEntity>>?, string, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Materializes filtered rows in an owned factory context, which is disposed before return.
+  example: []
+  syntax:
+    content: public Task<IEnumerable<TEntity>> GetAsync(Expression<Func<TEntity, bool>>? filter, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>? orderBy, string includeProperties, CancellationToken cancellationToken)
+    parameters:
+    - id: filter
+      type: System.Linq.Expressions.Expression{System.Func{{TEntity},System.Boolean}}
+    - id: orderBy
+      type: System.Func{System.Linq.IQueryable{{TEntity}},System.Linq.IOrderedQueryable{{TEntity}}}
+    - id: includeProperties
+      type: System.String
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{{TEntity}}}
+    content.vb: Public Function GetAsync(filter As Expression(Of Func(Of TEntity, Boolean)), orderBy As Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), includeProperties As String, cancellationToken As CancellationToken) As Task(Of IEnumerable(Of TEntity))
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAsync*
+  nameWithType.vb: Repository(Of TEntity, T).GetAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String, CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetAsync(System.Linq.Expressions.Expression(Of System.Func(Of TEntity, Boolean)), System.Func(Of System.Linq.IQueryable(Of TEntity), System.Linq.IOrderedQueryable(Of TEntity)), String, System.Threading.CancellationToken)
+  name.vb: GetAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String, CancellationToken)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetByIdAsync(System.Object)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetByIdAsync(System.Object)
+  id: GetByIdAsync(System.Object)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: GetByIdAsync(object)
+  nameWithType: Repository<TEntity, T>.GetByIdAsync(object)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetByIdAsync(object)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Finds one row in an owned factory context; returns null when missing and disposes the context before return.
+  example: []
+  syntax:
+    content: public Task<TEntity?> GetByIdAsync(object id)
+    parameters:
+    - id: id
+      type: System.Object
+    return:
+      type: System.Threading.Tasks.Task{{TEntity}}
+    content.vb: Public Function GetByIdAsync(id As Object) As Task(Of TEntity)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetByIdAsync*
+  implements:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.GetByIdAsync(System.Object)
+  nameWithType.vb: Repository(Of TEntity, T).GetByIdAsync(Object)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetByIdAsync(Object)
+  name.vb: GetByIdAsync(Object)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetByIdAsync(System.Object,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetByIdAsync(System.Object,System.Threading.CancellationToken)
+  id: GetByIdAsync(System.Object,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: GetByIdAsync(object, CancellationToken)
+  nameWithType: Repository<TEntity, T>.GetByIdAsync(object, CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetByIdAsync(object, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Finds one row in an owned factory context; returns null when missing and disposes the context before return. Cancellation is checked before context creation and forwarded to EF.
+  example: []
+  syntax:
+    content: public Task<TEntity?> GetByIdAsync(object id, CancellationToken cancellationToken)
+    parameters:
+    - id: id
+      type: System.Object
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{{TEntity}}
+    content.vb: Public Function GetByIdAsync(id As Object, cancellationToken As CancellationToken) As Task(Of TEntity)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetByIdAsync*
+  nameWithType.vb: Repository(Of TEntity, T).GetByIdAsync(Object, CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetByIdAsync(Object, System.Threading.CancellationToken)
+  name.vb: GetByIdAsync(Object, CancellationToken)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  id: FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: FirstOrDefaultAsync(Expression<Func<TEntity, bool>>?, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>?, string)
+  nameWithType: Repository<TEntity, T>.FirstOrDefaultAsync(Expression<Func<TEntity, bool>>?, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>?, string)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.FirstOrDefaultAsync(System.Linq.Expressions.Expression<System.Func<TEntity, bool>>?, System.Func<System.Linq.IQueryable<TEntity>, System.Linq.IOrderedQueryable<TEntity>>?, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Materializes the first matching row, or null, then disposes the owned factory context.
+  example: []
+  syntax:
+    content: public Task<TEntity?> FirstOrDefaultAsync(Expression<Func<TEntity, bool>>? filter = null, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>? orderBy = null, string includeProperties = "")
+    parameters:
+    - id: filter
+      type: System.Linq.Expressions.Expression{System.Func{{TEntity},System.Boolean}}
+    - id: orderBy
+      type: System.Func{System.Linq.IQueryable{{TEntity}},System.Linq.IOrderedQueryable{{TEntity}}}
+    - id: includeProperties
+      type: System.String
+    return:
+      type: System.Threading.Tasks.Task{{TEntity}}
+    content.vb: Public Function FirstOrDefaultAsync(filter As Expression(Of Func(Of TEntity, Boolean)) = Nothing, orderBy As Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)) = Nothing, includeProperties As String = "") As Task(Of TEntity)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.FirstOrDefaultAsync*
+  implements:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{{TEntity},System.Boolean}},System.Func{System.Linq.IQueryable{{TEntity}},System.Linq.IOrderedQueryable{{TEntity}}},System.String)
+  nameWithType.vb: Repository(Of TEntity, T).FirstOrDefaultAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).FirstOrDefaultAsync(System.Linq.Expressions.Expression(Of System.Func(Of TEntity, Boolean)), System.Func(Of System.Linq.IQueryable(Of TEntity), System.Linq.IOrderedQueryable(Of TEntity)), String)
+  name.vb: FirstOrDefaultAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String,System.Threading.CancellationToken)
+  id: FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: FirstOrDefaultAsync(Expression<Func<TEntity, bool>>?, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>?, string, CancellationToken)
+  nameWithType: Repository<TEntity, T>.FirstOrDefaultAsync(Expression<Func<TEntity, bool>>?, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>?, string, CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.FirstOrDefaultAsync(System.Linq.Expressions.Expression<System.Func<TEntity, bool>>?, System.Func<System.Linq.IQueryable<TEntity>, System.Linq.IOrderedQueryable<TEntity>>?, string, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Materializes the first matching row, or null, then disposes the owned factory context.
+  example: []
+  syntax:
+    content: public Task<TEntity?> FirstOrDefaultAsync(Expression<Func<TEntity, bool>>? filter, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>? orderBy, string includeProperties, CancellationToken cancellationToken)
+    parameters:
+    - id: filter
+      type: System.Linq.Expressions.Expression{System.Func{{TEntity},System.Boolean}}
+    - id: orderBy
+      type: System.Func{System.Linq.IQueryable{{TEntity}},System.Linq.IOrderedQueryable{{TEntity}}}
+    - id: includeProperties
+      type: System.String
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{{TEntity}}
+    content.vb: Public Function FirstOrDefaultAsync(filter As Expression(Of Func(Of TEntity, Boolean)), orderBy As Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), includeProperties As String, cancellationToken As CancellationToken) As Task(Of TEntity)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.FirstOrDefaultAsync*
+  nameWithType.vb: Repository(Of TEntity, T).FirstOrDefaultAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String, CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).FirstOrDefaultAsync(System.Linq.Expressions.Expression(Of System.Func(Of TEntity, Boolean)), System.Func(Of System.Linq.IQueryable(Of TEntity), System.Linq.IOrderedQueryable(Of TEntity)), String, System.Threading.CancellationToken)
+  name.vb: FirstOrDefaultAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String, CancellationToken)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetFromSqlQueryAsync``1(System.FormattableString)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetFromSqlQueryAsync``1(System.FormattableString)
+  id: GetFromSqlQueryAsync``1(System.FormattableString)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: GetFromSqlQueryAsync<TU>(FormattableString)
+  nameWithType: Repository<TEntity, T>.GetFromSqlQueryAsync<TU>(FormattableString)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetFromSqlQueryAsync<TU>(System.FormattableString)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Executes parameterized typed SQL asynchronously and materializes results before disposing the owned context.
+  example: []
+  syntax:
+    content: 'public Task<IEnumerable<TU>> GetFromSqlQueryAsync<TU>(FormattableString sql) where TU : class'
+    parameters:
+    - id: sql
+      type: System.FormattableString
+    typeParameters:
+    - id: TU
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{{TU}}}
+    content.vb: Public Function GetFromSqlQueryAsync(Of TU As Class)(sql As FormattableString) As Task(Of IEnumerable(Of TU))
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetFromSqlQueryAsync*
+  implements:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.GetFromSqlQueryAsync``1(System.FormattableString)
+  nameWithType.vb: Repository(Of TEntity, T).GetFromSqlQueryAsync(Of TU)(FormattableString)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetFromSqlQueryAsync(Of TU)(System.FormattableString)
+  name.vb: GetFromSqlQueryAsync(Of TU)(FormattableString)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetFromSqlQueryAsync``1(System.FormattableString,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetFromSqlQueryAsync``1(System.FormattableString,System.Threading.CancellationToken)
+  id: GetFromSqlQueryAsync``1(System.FormattableString,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: GetFromSqlQueryAsync<TU>(FormattableString, CancellationToken)
+  nameWithType: Repository<TEntity, T>.GetFromSqlQueryAsync<TU>(FormattableString, CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetFromSqlQueryAsync<TU>(System.FormattableString, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Executes parameterized typed SQL asynchronously and materializes results before disposing the owned context. Cancellation is checked before context creation and forwarded to EF.
+  example: []
+  syntax:
+    content: 'public Task<IEnumerable<TU>> GetFromSqlQueryAsync<TU>(FormattableString sql, CancellationToken cancellationToken) where TU : class'
+    parameters:
+    - id: sql
+      type: System.FormattableString
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    typeParameters:
+    - id: TU
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{{TU}}}
+    content.vb: Public Function GetFromSqlQueryAsync(Of TU As Class)(sql As FormattableString, cancellationToken As CancellationToken) As Task(Of IEnumerable(Of TU))
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetFromSqlQueryAsync*
+  nameWithType.vb: Repository(Of TEntity, T).GetFromSqlQueryAsync(Of TU)(FormattableString, CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetFromSqlQueryAsync(Of TU)(System.FormattableString, System.Threading.CancellationToken)
+  name.vb: GetFromSqlQueryAsync(Of TU)(FormattableString, CancellationToken)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString)
+  id: GetDynamicResultFromSqlQueryAsync``1(System.FormattableString)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: GetDynamicResultFromSqlQueryAsync<TU>(FormattableString)
+  nameWithType: Repository<TEntity, T>.GetDynamicResultFromSqlQueryAsync<TU>(FormattableString)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetDynamicResultFromSqlQueryAsync<TU>(System.FormattableString)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Materializes typed SQL objects through the historical dynamic return shape before disposing the owned context.
+  example: []
+  syntax:
+    content: 'public Task<IEnumerable<dynamic>> GetDynamicResultFromSqlQueryAsync<TU>(FormattableString sql) where TU : class'
+    parameters:
+    - id: sql
+      type: System.FormattableString
+    typeParameters:
+    - id: TU
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{System.Object}}
+    content.vb: Public Function GetDynamicResultFromSqlQueryAsync(Of TU As Class)(sql As FormattableString) As Task(Of IEnumerable(Of Object))
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetDynamicResultFromSqlQueryAsync*
+  implements:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString)
+  nameWithType.vb: Repository(Of TEntity, T).GetDynamicResultFromSqlQueryAsync(Of TU)(FormattableString)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetDynamicResultFromSqlQueryAsync(Of TU)(System.FormattableString)
+  name.vb: GetDynamicResultFromSqlQueryAsync(Of TU)(FormattableString)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString,System.Threading.CancellationToken)
+  id: GetDynamicResultFromSqlQueryAsync``1(System.FormattableString,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: GetDynamicResultFromSqlQueryAsync<TU>(FormattableString, CancellationToken)
+  nameWithType: Repository<TEntity, T>.GetDynamicResultFromSqlQueryAsync<TU>(FormattableString, CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetDynamicResultFromSqlQueryAsync<TU>(System.FormattableString, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Materializes typed SQL objects through the historical dynamic return shape before disposing the owned context. Cancellation is checked before context creation and forwarded to EF.
+  example: []
+  syntax:
+    content: 'public Task<IEnumerable<dynamic>> GetDynamicResultFromSqlQueryAsync<TU>(FormattableString sql, CancellationToken cancellationToken) where TU : class'
+    parameters:
+    - id: sql
+      type: System.FormattableString
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    typeParameters:
+    - id: TU
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{System.Object}}
+    content.vb: Public Function GetDynamicResultFromSqlQueryAsync(Of TU As Class)(sql As FormattableString, cancellationToken As CancellationToken) As Task(Of IEnumerable(Of Object))
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetDynamicResultFromSqlQueryAsync*
+  nameWithType.vb: Repository(Of TEntity, T).GetDynamicResultFromSqlQueryAsync(Of TU)(FormattableString, CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetDynamicResultFromSqlQueryAsync(Of TU)(System.FormattableString, System.Threading.CancellationToken)
+  name.vb: GetDynamicResultFromSqlQueryAsync(Of TU)(FormattableString, CancellationToken)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddAndSaveAsync(`0)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddAndSaveAsync(`0)
+  id: AddAndSaveAsync(`0)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: AddAndSaveAsync(TEntity)
+  nameWithType: Repository<TEntity, T>.AddAndSaveAsync(TEntity)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.AddAndSaveAsync(TEntity)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Adds and saves an entity in one owned context, then disposes the context; failures propagate.
+  example: []
+  syntax:
+    content: public Task<TEntity> AddAndSaveAsync(TEntity entity)
+    parameters:
+    - id: entity
+      type: '{TEntity}'
+    return:
+      type: System.Threading.Tasks.Task{{TEntity}}
+    content.vb: Public Function AddAndSaveAsync(entity As TEntity) As Task(Of TEntity)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddAndSaveAsync*
+  implements:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.AddAndSaveAsync({TEntity})
+  nameWithType.vb: Repository(Of TEntity, T).AddAndSaveAsync(TEntity)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).AddAndSaveAsync(TEntity)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddAndSaveAsync(`0,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddAndSaveAsync(`0,System.Threading.CancellationToken)
+  id: AddAndSaveAsync(`0,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: AddAndSaveAsync(TEntity, CancellationToken)
+  nameWithType: Repository<TEntity, T>.AddAndSaveAsync(TEntity, CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.AddAndSaveAsync(TEntity, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Adds and saves an entity in one owned context, then disposes the context; failures propagate. Cancellation is checked before context creation and forwarded to EF.
+  example: []
+  syntax:
+    content: public Task<TEntity> AddAndSaveAsync(TEntity entity, CancellationToken cancellationToken)
+    parameters:
+    - id: entity
+      type: '{TEntity}'
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{{TEntity}}
+    content.vb: Public Function AddAndSaveAsync(entity As TEntity, cancellationToken As CancellationToken) As Task(Of TEntity)
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddAndSaveAsync*
+  nameWithType.vb: Repository(Of TEntity, T).AddAndSaveAsync(TEntity, CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).AddAndSaveAsync(TEntity, System.Threading.CancellationToken)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  id: AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: AddRangeAndSaveAsync(IEnumerable<TEntity>)
+  nameWithType: Repository<TEntity, T>.AddRangeAndSaveAsync(IEnumerable<TEntity>)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable<TEntity>)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Adds and saves entities in one owned context, then disposes the context; failures propagate.
+  example: []
+  syntax:
+    content: public Task AddRangeAndSaveAsync(IEnumerable<TEntity> entities)
+    parameters:
+    - id: entities
+      type: System.Collections.Generic.IEnumerable{{TEntity}}
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function AddRangeAndSaveAsync(entities As IEnumerable(Of TEntity)) As Task
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddRangeAndSaveAsync*
+  implements:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{{TEntity}})
+  nameWithType.vb: Repository(Of TEntity, T).AddRangeAndSaveAsync(IEnumerable(Of TEntity))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable(Of TEntity))
+  name.vb: AddRangeAndSaveAsync(IEnumerable(Of TEntity))
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken)
+  id: AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: AddRangeAndSaveAsync(IEnumerable<TEntity>, CancellationToken)
+  nameWithType: Repository<TEntity, T>.AddRangeAndSaveAsync(IEnumerable<TEntity>, CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable<TEntity>, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Adds and saves entities in one owned context, then disposes the context; failures propagate. Cancellation is checked before context creation and forwarded to EF.
+  example: []
+  syntax:
+    content: public Task AddRangeAndSaveAsync(IEnumerable<TEntity> entities, CancellationToken cancellationToken)
+    parameters:
+    - id: entities
+      type: System.Collections.Generic.IEnumerable{{TEntity}}
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function AddRangeAndSaveAsync(entities As IEnumerable(Of TEntity), cancellationToken As CancellationToken) As Task
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddRangeAndSaveAsync*
+  nameWithType.vb: Repository(Of TEntity, T).AddRangeAndSaveAsync(IEnumerable(Of TEntity), CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable(Of TEntity), System.Threading.CancellationToken)
+  name.vb: AddRangeAndSaveAsync(IEnumerable(Of TEntity), CancellationToken)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateAndSaveAsync(`0)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateAndSaveAsync(`0)
+  id: UpdateAndSaveAsync(`0)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: UpdateAndSaveAsync(TEntity)
+  nameWithType: Repository<TEntity, T>.UpdateAndSaveAsync(TEntity)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.UpdateAndSaveAsync(TEntity)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Marks all mapped scalar fields modified and saves in one owned context; this is not a partial patch.
+  example: []
+  syntax:
+    content: public Task UpdateAndSaveAsync(TEntity entity)
+    parameters:
+    - id: entity
+      type: '{TEntity}'
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function UpdateAndSaveAsync(entity As TEntity) As Task
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateAndSaveAsync*
+  implements:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.UpdateAndSaveAsync({TEntity})
+  nameWithType.vb: Repository(Of TEntity, T).UpdateAndSaveAsync(TEntity)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).UpdateAndSaveAsync(TEntity)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateAndSaveAsync(`0,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateAndSaveAsync(`0,System.Threading.CancellationToken)
+  id: UpdateAndSaveAsync(`0,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: UpdateAndSaveAsync(TEntity, CancellationToken)
+  nameWithType: Repository<TEntity, T>.UpdateAndSaveAsync(TEntity, CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.UpdateAndSaveAsync(TEntity, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Marks all mapped scalar fields modified and saves in one owned context; this is not a partial patch. Cancellation is checked before context creation and forwarded to EF.
+  example: []
+  syntax:
+    content: public Task UpdateAndSaveAsync(TEntity entity, CancellationToken cancellationToken)
+    parameters:
+    - id: entity
+      type: '{TEntity}'
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function UpdateAndSaveAsync(entity As TEntity, cancellationToken As CancellationToken) As Task
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateAndSaveAsync*
+  nameWithType.vb: Repository(Of TEntity, T).UpdateAndSaveAsync(TEntity, CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).UpdateAndSaveAsync(TEntity, System.Threading.CancellationToken)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  id: UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: UpdateRangeAndSaveAsync(IEnumerable<TEntity>)
+  nameWithType: Repository<TEntity, T>.UpdateRangeAndSaveAsync(IEnumerable<TEntity>)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable<TEntity>)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Applies native graph update semantics and saves in one owned context; failures propagate.
+  example: []
+  syntax:
+    content: public Task UpdateRangeAndSaveAsync(IEnumerable<TEntity> entities)
+    parameters:
+    - id: entities
+      type: System.Collections.Generic.IEnumerable{{TEntity}}
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function UpdateRangeAndSaveAsync(entities As IEnumerable(Of TEntity)) As Task
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateRangeAndSaveAsync*
+  implements:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{{TEntity}})
+  nameWithType.vb: Repository(Of TEntity, T).UpdateRangeAndSaveAsync(IEnumerable(Of TEntity))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable(Of TEntity))
+  name.vb: UpdateRangeAndSaveAsync(IEnumerable(Of TEntity))
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken)
+  id: UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: UpdateRangeAndSaveAsync(IEnumerable<TEntity>, CancellationToken)
+  nameWithType: Repository<TEntity, T>.UpdateRangeAndSaveAsync(IEnumerable<TEntity>, CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable<TEntity>, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Applies native graph update semantics and saves in one owned context; failures propagate. Cancellation is checked before context creation and forwarded to EF.
+  example: []
+  syntax:
+    content: public Task UpdateRangeAndSaveAsync(IEnumerable<TEntity> entities, CancellationToken cancellationToken)
+    parameters:
+    - id: entities
+      type: System.Collections.Generic.IEnumerable{{TEntity}}
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function UpdateRangeAndSaveAsync(entities As IEnumerable(Of TEntity), cancellationToken As CancellationToken) As Task
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateRangeAndSaveAsync*
+  nameWithType.vb: Repository(Of TEntity, T).UpdateRangeAndSaveAsync(IEnumerable(Of TEntity), CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable(Of TEntity), System.Threading.CancellationToken)
+  name.vb: UpdateRangeAndSaveAsync(IEnumerable(Of TEntity), CancellationToken)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync(System.Object)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync(System.Object)
+  id: DeleteAndSaveAsync(System.Object)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: DeleteAndSaveAsync(object)
+  nameWithType: Repository<TEntity, T>.DeleteAndSaveAsync(object)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.DeleteAndSaveAsync(object)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Removes and saves in one owned context; missing id retains ArgumentNullException and failures propagate.
+  example: []
+  syntax:
+    content: public Task DeleteAndSaveAsync(object id)
+    parameters:
+    - id: id
+      type: System.Object
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function DeleteAndSaveAsync(id As Object) As Task
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync*
+  implements:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.DeleteAndSaveAsync(System.Object)
+  nameWithType.vb: Repository(Of TEntity, T).DeleteAndSaveAsync(Object)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).DeleteAndSaveAsync(Object)
+  name.vb: DeleteAndSaveAsync(Object)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync(System.Object,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync(System.Object,System.Threading.CancellationToken)
+  id: DeleteAndSaveAsync(System.Object,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: DeleteAndSaveAsync(object, CancellationToken)
+  nameWithType: Repository<TEntity, T>.DeleteAndSaveAsync(object, CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.DeleteAndSaveAsync(object, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Removes and saves in one owned context; missing id retains ArgumentNullException and failures propagate. Cancellation is checked before context creation and forwarded to EF.
+  example: []
+  syntax:
+    content: public Task DeleteAndSaveAsync(object id, CancellationToken cancellationToken)
+    parameters:
+    - id: id
+      type: System.Object
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function DeleteAndSaveAsync(id As Object, cancellationToken As CancellationToken) As Task
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync*
+  nameWithType.vb: Repository(Of TEntity, T).DeleteAndSaveAsync(Object, CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).DeleteAndSaveAsync(Object, System.Threading.CancellationToken)
+  name.vb: DeleteAndSaveAsync(Object, CancellationToken)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync(`0)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync(`0)
+  id: DeleteAndSaveAsync(`0)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: DeleteAndSaveAsync(TEntity)
+  nameWithType: Repository<TEntity, T>.DeleteAndSaveAsync(TEntity)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.DeleteAndSaveAsync(TEntity)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Removes and saves in one owned context; missing id retains ArgumentNullException and failures propagate.
+  example: []
+  syntax:
+    content: public Task DeleteAndSaveAsync(TEntity entity)
+    parameters:
+    - id: entity
+      type: '{TEntity}'
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function DeleteAndSaveAsync(entity As TEntity) As Task
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync*
+  implements:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.DeleteAndSaveAsync({TEntity})
+  nameWithType.vb: Repository(Of TEntity, T).DeleteAndSaveAsync(TEntity)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).DeleteAndSaveAsync(TEntity)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync(`0,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync(`0,System.Threading.CancellationToken)
+  id: DeleteAndSaveAsync(`0,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: DeleteAndSaveAsync(TEntity, CancellationToken)
+  nameWithType: Repository<TEntity, T>.DeleteAndSaveAsync(TEntity, CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.DeleteAndSaveAsync(TEntity, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Removes and saves in one owned context; missing id retains ArgumentNullException and failures propagate. Cancellation is checked before context creation and forwarded to EF.
+  example: []
+  syntax:
+    content: public Task DeleteAndSaveAsync(TEntity entity, CancellationToken cancellationToken)
+    parameters:
+    - id: entity
+      type: '{TEntity}'
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function DeleteAndSaveAsync(entity As TEntity, cancellationToken As CancellationToken) As Task
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync*
+  nameWithType.vb: Repository(Of TEntity, T).DeleteAndSaveAsync(TEntity, CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).DeleteAndSaveAsync(TEntity, System.Threading.CancellationToken)
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  id: DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: DeleteRangeAndSaveAsync(IEnumerable<TEntity>)
+  nameWithType: Repository<TEntity, T>.DeleteRangeAndSaveAsync(IEnumerable<TEntity>)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable<TEntity>)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Removes and saves entities in one owned context, which is disposed on completion or failure.
+  example: []
+  syntax:
+    content: public Task DeleteRangeAndSaveAsync(IEnumerable<TEntity> entities)
+    parameters:
+    - id: entities
+      type: System.Collections.Generic.IEnumerable{{TEntity}}
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function DeleteRangeAndSaveAsync(entities As IEnumerable(Of TEntity)) As Task
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteRangeAndSaveAsync*
+  implements:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{{TEntity}})
+  nameWithType.vb: Repository(Of TEntity, T).DeleteRangeAndSaveAsync(IEnumerable(Of TEntity))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable(Of TEntity))
+  name.vb: DeleteRangeAndSaveAsync(IEnumerable(Of TEntity))
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken)
+  id: DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2
+  langs:
+  - csharp
+  - vb
+  name: DeleteRangeAndSaveAsync(IEnumerable<TEntity>, CancellationToken)
+  nameWithType: Repository<TEntity, T>.DeleteRangeAndSaveAsync(IEnumerable<TEntity>, CancellationToken)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable<TEntity>, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.EntityFramework.Helpers
+  namespace: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  summary: Removes and saves entities in one owned context, which is disposed on completion or failure. Cancellation is checked before context creation and forwarded to EF.
+  example: []
+  syntax:
+    content: public Task DeleteRangeAndSaveAsync(IEnumerable<TEntity> entities, CancellationToken cancellationToken)
+    parameters:
+    - id: entities
+      type: System.Collections.Generic.IEnumerable{{TEntity}}
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function DeleteRangeAndSaveAsync(entities As IEnumerable(Of TEntity), cancellationToken As CancellationToken) As Task
+  overload: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteRangeAndSaveAsync*
+  nameWithType.vb: Repository(Of TEntity, T).DeleteRangeAndSaveAsync(IEnumerable(Of TEntity), CancellationToken)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable(Of TEntity), System.Threading.CancellationToken)
+  name.vb: DeleteRangeAndSaveAsync(IEnumerable(Of TEntity), CancellationToken)
+references:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  commentId: N:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  isExternal: true
+  name: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  nameWithType: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository
+    name: Repository
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+    name: Services
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository
+    name: Repository
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+    name: Services
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  commentId: T:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  definition: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html
+  name: IRepository<TEntity, T>
+  nameWithType: IRepository<TEntity, T>
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>
+  nameWithType.vb: IRepository(Of TEntity, T)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T)
+  name.vb: IRepository(Of TEntity, T)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2
+    name: IRepository
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html
+  - name: <
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2
+    name: IRepository
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2
+  commentId: T:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html
+  name: IRepository<TEntity, T>
+  nameWithType: IRepository<TEntity, T>
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>
+  nameWithType.vb: IRepository(Of TEntity, T)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T)
+  name.vb: IRepository(Of TEntity, T)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2
+    name: IRepository
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html
+  - name: <
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2
+    name: IRepository
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  commentId: N:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  isExternal: true
+  name: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  nameWithType: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository
+    name: Repository
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+    name: IServices
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository
+    name: Repository
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+    name: IServices
+    isExternal: true
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.#ctor*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_Repository_2__ctor_Microsoft_EntityFrameworkCore_IDbContextFactory__1__
+  name: Repository
+  nameWithType: Repository<TEntity, T>.Repository
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.Repository
+  nameWithType.vb: Repository(Of TEntity, T).New
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).New
+  name.vb: New
+- uid: Microsoft.EntityFrameworkCore.IDbContextFactory{{T}}
+  commentId: T:Microsoft.EntityFrameworkCore.IDbContextFactory{`1}
+  parent: Microsoft.EntityFrameworkCore
+  definition: Microsoft.EntityFrameworkCore.IDbContextFactory`1
+  href: https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore.idbcontextfactory-1
+  name: IDbContextFactory<T>
+  nameWithType: IDbContextFactory<T>
+  fullName: Microsoft.EntityFrameworkCore.IDbContextFactory<T>
+  nameWithType.vb: IDbContextFactory(Of T)
+  fullName.vb: Microsoft.EntityFrameworkCore.IDbContextFactory(Of T)
+  name.vb: IDbContextFactory(Of T)
+  spec.csharp:
+  - uid: Microsoft.EntityFrameworkCore.IDbContextFactory`1
+    name: IDbContextFactory
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore.idbcontextfactory-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Microsoft.EntityFrameworkCore.IDbContextFactory`1
+    name: IDbContextFactory
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore.idbcontextfactory-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Microsoft.EntityFrameworkCore.IDbContextFactory`1
+  commentId: T:Microsoft.EntityFrameworkCore.IDbContextFactory`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore.idbcontextfactory-1
+  name: IDbContextFactory<TContext>
+  nameWithType: IDbContextFactory<TContext>
+  fullName: Microsoft.EntityFrameworkCore.IDbContextFactory<TContext>
+  nameWithType.vb: IDbContextFactory(Of TContext)
+  fullName.vb: Microsoft.EntityFrameworkCore.IDbContextFactory(Of TContext)
+  name.vb: IDbContextFactory(Of TContext)
+  spec.csharp:
+  - uid: Microsoft.EntityFrameworkCore.IDbContextFactory`1
+    name: IDbContextFactory
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore.idbcontextfactory-1
+  - name: <
+  - name: TContext
+  - name: '>'
+  spec.vb:
+  - uid: Microsoft.EntityFrameworkCore.IDbContextFactory`1
+    name: IDbContextFactory
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore.idbcontextfactory-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TContext
+  - name: )
+- uid: Microsoft.EntityFrameworkCore
+  commentId: N:Microsoft.EntityFrameworkCore
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.EntityFrameworkCore
+  nameWithType: Microsoft.EntityFrameworkCore
+  fullName: Microsoft.EntityFrameworkCore
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.EntityFrameworkCore
+    name: EntityFrameworkCore
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.EntityFrameworkCore
+    name: EntityFrameworkCore
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAllAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAllAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_Repository_2_GetAllAsync_System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  name: GetAllAsync
+  nameWithType: Repository<TEntity, T>.GetAllAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetAllAsync
+  nameWithType.vb: Repository(Of TEntity, T).GetAllAsync
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetAllAsync
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.GetAllAsync(System.Func{System.Linq.IQueryable{{TEntity}},System.Linq.IOrderedQueryable{{TEntity}}},System.String)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  definition: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetAllAsync_System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  name: GetAllAsync(Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>, string)
+  nameWithType: IRepository<TEntity, T>.GetAllAsync(Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>, string)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.GetAllAsync(System.Func<System.Linq.IQueryable<TEntity>, System.Linq.IOrderedQueryable<TEntity>>, string)
+  nameWithType.vb: IRepository(Of TEntity, T).GetAllAsync(Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).GetAllAsync(System.Func(Of System.Linq.IQueryable(Of TEntity), System.Linq.IOrderedQueryable(Of TEntity)), String)
+  name.vb: GetAllAsync(Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+    name: GetAllAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetAllAsync_System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Linq.IOrderedQueryable`1
+    name: IOrderedQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iorderedqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+    name: GetAllAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetAllAsync_System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Linq.IOrderedQueryable`1
+    name: IOrderedQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iorderedqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Func{System.Linq.IQueryable{{TEntity}},System.Linq.IOrderedQueryable{{TEntity}}}
+  commentId: T:System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}}
+  parent: System
+  definition: System.Func`2
+  href: https://learn.microsoft.com/dotnet/api/system.func-2
+  name: Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>
+  nameWithType: Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>
+  fullName: System.Func<System.Linq.IQueryable<TEntity>, System.Linq.IOrderedQueryable<TEntity>>
+  nameWithType.vb: Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity))
+  fullName.vb: System.Func(Of System.Linq.IQueryable(Of TEntity), System.Linq.IOrderedQueryable(Of TEntity))
+  name.vb: Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity))
+  spec.csharp:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Linq.IOrderedQueryable`1
+    name: IOrderedQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iorderedqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Linq.IOrderedQueryable`1
+    name: IOrderedQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iorderedqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: )
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{{TEntity}}}
+  commentId: T:System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{`0}}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<IEnumerable<TEntity>>
+  nameWithType: Task<IEnumerable<TEntity>>
+  fullName: System.Threading.Tasks.Task<System.Collections.Generic.IEnumerable<TEntity>>
+  nameWithType.vb: Task(Of IEnumerable(Of TEntity))
+  fullName.vb: System.Threading.Tasks.Task(Of System.Collections.Generic.IEnumerable(Of TEntity))
+  name.vb: Task(Of IEnumerable(Of TEntity))
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetAllAsync_System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  name: GetAllAsync(Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>, string)
+  nameWithType: IRepository<TEntity, T>.GetAllAsync(Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>, string)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.GetAllAsync(System.Func<System.Linq.IQueryable<TEntity>, System.Linq.IOrderedQueryable<TEntity>>, string)
+  nameWithType.vb: IRepository(Of TEntity, T).GetAllAsync(Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).GetAllAsync(System.Func(Of System.Linq.IQueryable(Of TEntity), System.Linq.IOrderedQueryable(Of TEntity)), String)
+  name.vb: GetAllAsync(Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+    name: GetAllAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetAllAsync_System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Linq.IOrderedQueryable`1
+    name: IOrderedQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iorderedqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetAllAsync(System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+    name: GetAllAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetAllAsync_System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  - name: (
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Linq.IOrderedQueryable`1
+    name: IOrderedQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iorderedqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Func`2
+  commentId: T:System.Func`2
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.func-2
+  name: Func<T, TResult>
+  nameWithType: Func<T, TResult>
+  fullName: System.Func<T, TResult>
+  nameWithType.vb: Func(Of T, TResult)
+  fullName.vb: System.Func(Of T, TResult)
+  name.vb: Func(Of T, TResult)
+  spec.csharp:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - name: T
+  - name: ','
+  - name: " "
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_Repository_2_GetAsync_System_Linq_Expressions_Expression_System_Func__0_System_Boolean___System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  name: GetAsync
+  nameWithType: Repository<TEntity, T>.GetAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetAsync
+  nameWithType.vb: Repository(Of TEntity, T).GetAsync
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetAsync
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.GetAsync(System.Linq.Expressions.Expression{System.Func{{TEntity},System.Boolean}},System.Func{System.Linq.IQueryable{{TEntity}},System.Linq.IOrderedQueryable{{TEntity}}},System.String)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  definition: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetAsync_System_Linq_Expressions_Expression_System_Func__0_System_Boolean___System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  name: GetAsync(Expression<Func<TEntity, bool>>, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>, string)
+  nameWithType: IRepository<TEntity, T>.GetAsync(Expression<Func<TEntity, bool>>, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>, string)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.GetAsync(System.Linq.Expressions.Expression<System.Func<TEntity, bool>>, System.Func<System.Linq.IQueryable<TEntity>, System.Linq.IOrderedQueryable<TEntity>>, string)
+  nameWithType.vb: IRepository(Of TEntity, T).GetAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).GetAsync(System.Linq.Expressions.Expression(Of System.Func(Of TEntity, Boolean)), System.Func(Of System.Linq.IQueryable(Of TEntity), System.Linq.IOrderedQueryable(Of TEntity)), String)
+  name.vb: GetAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+    name: GetAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetAsync_System_Linq_Expressions_Expression_System_Func__0_System_Boolean___System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: <
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Linq.IOrderedQueryable`1
+    name: IOrderedQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iorderedqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+    name: GetAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetAsync_System_Linq_Expressions_Expression_System_Func__0_System_Boolean___System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Linq.IOrderedQueryable`1
+    name: IOrderedQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iorderedqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Linq.Expressions.Expression{System.Func{{TEntity},System.Boolean}}
+  commentId: T:System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}}
+  parent: System.Linq.Expressions
+  definition: System.Linq.Expressions.Expression`1
+  href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  name: Expression<Func<TEntity, bool>>
+  nameWithType: Expression<Func<TEntity, bool>>
+  fullName: System.Linq.Expressions.Expression<System.Func<TEntity, bool>>
+  nameWithType.vb: Expression(Of Func(Of TEntity, Boolean))
+  fullName.vb: System.Linq.Expressions.Expression(Of System.Func(Of TEntity, Boolean))
+  name.vb: Expression(Of Func(Of TEntity, Boolean))
+  spec.csharp:
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: <
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetAsync_System_Linq_Expressions_Expression_System_Func__0_System_Boolean___System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  name: GetAsync(Expression<Func<TEntity, bool>>, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>, string)
+  nameWithType: IRepository<TEntity, T>.GetAsync(Expression<Func<TEntity, bool>>, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>, string)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.GetAsync(System.Linq.Expressions.Expression<System.Func<TEntity, bool>>, System.Func<System.Linq.IQueryable<TEntity>, System.Linq.IOrderedQueryable<TEntity>>, string)
+  nameWithType.vb: IRepository(Of TEntity, T).GetAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).GetAsync(System.Linq.Expressions.Expression(Of System.Func(Of TEntity, Boolean)), System.Func(Of System.Linq.IQueryable(Of TEntity), System.Linq.IOrderedQueryable(Of TEntity)), String)
+  name.vb: GetAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+    name: GetAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetAsync_System_Linq_Expressions_Expression_System_Func__0_System_Boolean___System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: <
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Linq.IOrderedQueryable`1
+    name: IOrderedQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iorderedqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+    name: GetAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetAsync_System_Linq_Expressions_Expression_System_Func__0_System_Boolean___System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Linq.IOrderedQueryable`1
+    name: IOrderedQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iorderedqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Linq.Expressions.Expression`1
+  commentId: T:System.Linq.Expressions.Expression`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  name: Expression<TDelegate>
+  nameWithType: Expression<TDelegate>
+  fullName: System.Linq.Expressions.Expression<TDelegate>
+  nameWithType.vb: Expression(Of TDelegate)
+  fullName.vb: System.Linq.Expressions.Expression(Of TDelegate)
+  name.vb: Expression(Of TDelegate)
+  spec.csharp:
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: <
+  - name: TDelegate
+  - name: '>'
+  spec.vb:
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TDelegate
+  - name: )
+- uid: System.Linq.Expressions
+  commentId: N:System.Linq.Expressions
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Linq.Expressions
+  nameWithType: System.Linq.Expressions
+  fullName: System.Linq.Expressions
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Linq
+    name: Linq
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq
+  - name: .
+  - uid: System.Linq.Expressions
+    name: Expressions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Linq
+    name: Linq
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq
+  - name: .
+  - uid: System.Linq.Expressions
+    name: Expressions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetByIdAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetByIdAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_Repository_2_GetByIdAsync_System_Object_
+  name: GetByIdAsync
+  nameWithType: Repository<TEntity, T>.GetByIdAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetByIdAsync
+  nameWithType.vb: Repository(Of TEntity, T).GetByIdAsync
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetByIdAsync
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.GetByIdAsync(System.Object)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetByIdAsync(System.Object)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  definition: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetByIdAsync(System.Object)
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetByIdAsync_System_Object_
+  name: GetByIdAsync(object)
+  nameWithType: IRepository<TEntity, T>.GetByIdAsync(object)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.GetByIdAsync(object)
+  nameWithType.vb: IRepository(Of TEntity, T).GetByIdAsync(Object)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).GetByIdAsync(Object)
+  name.vb: GetByIdAsync(Object)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetByIdAsync(System.Object)
+    name: GetByIdAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetByIdAsync_System_Object_
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetByIdAsync(System.Object)
+    name: GetByIdAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetByIdAsync_System_Object_
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Threading.Tasks.Task{{TEntity}}
+  commentId: T:System.Threading.Tasks.Task{`0}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TEntity>
+  nameWithType: Task<TEntity>
+  fullName: System.Threading.Tasks.Task<TEntity>
+  nameWithType.vb: Task(Of TEntity)
+  fullName.vb: System.Threading.Tasks.Task(Of TEntity)
+  name.vb: Task(Of TEntity)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetByIdAsync(System.Object)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetByIdAsync(System.Object)
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetByIdAsync_System_Object_
+  name: GetByIdAsync(object)
+  nameWithType: IRepository<TEntity, T>.GetByIdAsync(object)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.GetByIdAsync(object)
+  nameWithType.vb: IRepository(Of TEntity, T).GetByIdAsync(Object)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).GetByIdAsync(Object)
+  name.vb: GetByIdAsync(Object)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetByIdAsync(System.Object)
+    name: GetByIdAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetByIdAsync_System_Object_
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetByIdAsync(System.Object)
+    name: GetByIdAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetByIdAsync_System_Object_
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.FirstOrDefaultAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.FirstOrDefaultAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_Repository_2_FirstOrDefaultAsync_System_Linq_Expressions_Expression_System_Func__0_System_Boolean___System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  name: FirstOrDefaultAsync
+  nameWithType: Repository<TEntity, T>.FirstOrDefaultAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.FirstOrDefaultAsync
+  nameWithType.vb: Repository(Of TEntity, T).FirstOrDefaultAsync
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).FirstOrDefaultAsync
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{{TEntity},System.Boolean}},System.Func{System.Linq.IQueryable{{TEntity}},System.Linq.IOrderedQueryable{{TEntity}}},System.String)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  definition: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_FirstOrDefaultAsync_System_Linq_Expressions_Expression_System_Func__0_System_Boolean___System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  name: FirstOrDefaultAsync(Expression<Func<TEntity, bool>>, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>, string)
+  nameWithType: IRepository<TEntity, T>.FirstOrDefaultAsync(Expression<Func<TEntity, bool>>, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>, string)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.FirstOrDefaultAsync(System.Linq.Expressions.Expression<System.Func<TEntity, bool>>, System.Func<System.Linq.IQueryable<TEntity>, System.Linq.IOrderedQueryable<TEntity>>, string)
+  nameWithType.vb: IRepository(Of TEntity, T).FirstOrDefaultAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).FirstOrDefaultAsync(System.Linq.Expressions.Expression(Of System.Func(Of TEntity, Boolean)), System.Func(Of System.Linq.IQueryable(Of TEntity), System.Linq.IOrderedQueryable(Of TEntity)), String)
+  name.vb: FirstOrDefaultAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+    name: FirstOrDefaultAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_FirstOrDefaultAsync_System_Linq_Expressions_Expression_System_Func__0_System_Boolean___System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: <
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Linq.IOrderedQueryable`1
+    name: IOrderedQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iorderedqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+    name: FirstOrDefaultAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_FirstOrDefaultAsync_System_Linq_Expressions_Expression_System_Func__0_System_Boolean___System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Linq.IOrderedQueryable`1
+    name: IOrderedQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iorderedqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_FirstOrDefaultAsync_System_Linq_Expressions_Expression_System_Func__0_System_Boolean___System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  name: FirstOrDefaultAsync(Expression<Func<TEntity, bool>>, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>, string)
+  nameWithType: IRepository<TEntity, T>.FirstOrDefaultAsync(Expression<Func<TEntity, bool>>, Func<IQueryable<TEntity>, IOrderedQueryable<TEntity>>, string)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.FirstOrDefaultAsync(System.Linq.Expressions.Expression<System.Func<TEntity, bool>>, System.Func<System.Linq.IQueryable<TEntity>, System.Linq.IOrderedQueryable<TEntity>>, string)
+  nameWithType.vb: IRepository(Of TEntity, T).FirstOrDefaultAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).FirstOrDefaultAsync(System.Linq.Expressions.Expression(Of System.Func(Of TEntity, Boolean)), System.Func(Of System.Linq.IQueryable(Of TEntity), System.Linq.IOrderedQueryable(Of TEntity)), String)
+  name.vb: FirstOrDefaultAsync(Expression(Of Func(Of TEntity, Boolean)), Func(Of IQueryable(Of TEntity), IOrderedQueryable(Of TEntity)), String)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+    name: FirstOrDefaultAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_FirstOrDefaultAsync_System_Linq_Expressions_Expression_System_Func__0_System_Boolean___System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: <
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: <
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.Linq.IOrderedQueryable`1
+    name: IOrderedQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iorderedqueryable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.FirstOrDefaultAsync(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Func{System.Linq.IQueryable{`0},System.Linq.IOrderedQueryable{`0}},System.String)
+    name: FirstOrDefaultAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_FirstOrDefaultAsync_System_Linq_Expressions_Expression_System_Func__0_System_Boolean___System_Func_System_Linq_IQueryable__0__System_Linq_IOrderedQueryable__0___System_String_
+  - name: (
+  - uid: System.Linq.Expressions.Expression`1
+    name: Expression
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.expressions.expression-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: ','
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Func`2
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Linq.IQueryable`1
+    name: IQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.Linq.IOrderedQueryable`1
+    name: IOrderedQueryable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.linq.iorderedqueryable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetFromSqlQueryAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetFromSqlQueryAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_Repository_2_GetFromSqlQueryAsync__1_System_FormattableString_
+  name: GetFromSqlQueryAsync
+  nameWithType: Repository<TEntity, T>.GetFromSqlQueryAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetFromSqlQueryAsync
+  nameWithType.vb: Repository(Of TEntity, T).GetFromSqlQueryAsync
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetFromSqlQueryAsync
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.GetFromSqlQueryAsync``1(System.FormattableString)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetFromSqlQueryAsync``1(System.FormattableString)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  definition: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetFromSqlQueryAsync``1(System.FormattableString)
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetFromSqlQueryAsync__1_System_FormattableString_
+  name: GetFromSqlQueryAsync<TU>(FormattableString)
+  nameWithType: IRepository<TEntity, T>.GetFromSqlQueryAsync<TU>(FormattableString)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.GetFromSqlQueryAsync<TU>(System.FormattableString)
+  nameWithType.vb: IRepository(Of TEntity, T).GetFromSqlQueryAsync(Of TU)(FormattableString)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).GetFromSqlQueryAsync(Of TU)(System.FormattableString)
+  name.vb: GetFromSqlQueryAsync(Of TU)(FormattableString)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetFromSqlQueryAsync``1(System.FormattableString)
+    name: GetFromSqlQueryAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetFromSqlQueryAsync__1_System_FormattableString_
+  - name: <
+  - name: TU
+  - name: '>'
+  - name: (
+  - uid: System.FormattableString
+    name: FormattableString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.formattablestring
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetFromSqlQueryAsync``1(System.FormattableString)
+    name: GetFromSqlQueryAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetFromSqlQueryAsync__1_System_FormattableString_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TU
+  - name: )
+  - name: (
+  - uid: System.FormattableString
+    name: FormattableString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.formattablestring
+  - name: )
+- uid: System.FormattableString
+  commentId: T:System.FormattableString
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.formattablestring
+  name: FormattableString
+  nameWithType: FormattableString
+  fullName: System.FormattableString
+- uid: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{{TU}}}
+  commentId: T:System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{``0}}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<IEnumerable<TU>>
+  nameWithType: Task<IEnumerable<TU>>
+  fullName: System.Threading.Tasks.Task<System.Collections.Generic.IEnumerable<TU>>
+  nameWithType.vb: Task(Of IEnumerable(Of TU))
+  fullName.vb: System.Threading.Tasks.Task(Of System.Collections.Generic.IEnumerable(Of TU))
+  name.vb: Task(Of IEnumerable(Of TU))
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: TU
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TU
+  - name: )
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetFromSqlQueryAsync``1(System.FormattableString)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetFromSqlQueryAsync``1(System.FormattableString)
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetFromSqlQueryAsync__1_System_FormattableString_
+  name: GetFromSqlQueryAsync<TU>(FormattableString)
+  nameWithType: IRepository<TEntity, T>.GetFromSqlQueryAsync<TU>(FormattableString)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.GetFromSqlQueryAsync<TU>(System.FormattableString)
+  nameWithType.vb: IRepository(Of TEntity, T).GetFromSqlQueryAsync(Of TU)(FormattableString)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).GetFromSqlQueryAsync(Of TU)(System.FormattableString)
+  name.vb: GetFromSqlQueryAsync(Of TU)(FormattableString)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetFromSqlQueryAsync``1(System.FormattableString)
+    name: GetFromSqlQueryAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetFromSqlQueryAsync__1_System_FormattableString_
+  - name: <
+  - name: TU
+  - name: '>'
+  - name: (
+  - uid: System.FormattableString
+    name: FormattableString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.formattablestring
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetFromSqlQueryAsync``1(System.FormattableString)
+    name: GetFromSqlQueryAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetFromSqlQueryAsync__1_System_FormattableString_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TU
+  - name: )
+  - name: (
+  - uid: System.FormattableString
+    name: FormattableString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.formattablestring
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetDynamicResultFromSqlQueryAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.GetDynamicResultFromSqlQueryAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_Repository_2_GetDynamicResultFromSqlQueryAsync__1_System_FormattableString_
+  name: GetDynamicResultFromSqlQueryAsync
+  nameWithType: Repository<TEntity, T>.GetDynamicResultFromSqlQueryAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.GetDynamicResultFromSqlQueryAsync
+  nameWithType.vb: Repository(Of TEntity, T).GetDynamicResultFromSqlQueryAsync
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).GetDynamicResultFromSqlQueryAsync
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  definition: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString)
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetDynamicResultFromSqlQueryAsync__1_System_FormattableString_
+  name: GetDynamicResultFromSqlQueryAsync<TU>(FormattableString)
+  nameWithType: IRepository<TEntity, T>.GetDynamicResultFromSqlQueryAsync<TU>(FormattableString)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.GetDynamicResultFromSqlQueryAsync<TU>(System.FormattableString)
+  nameWithType.vb: IRepository(Of TEntity, T).GetDynamicResultFromSqlQueryAsync(Of TU)(FormattableString)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).GetDynamicResultFromSqlQueryAsync(Of TU)(System.FormattableString)
+  name.vb: GetDynamicResultFromSqlQueryAsync(Of TU)(FormattableString)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString)
+    name: GetDynamicResultFromSqlQueryAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetDynamicResultFromSqlQueryAsync__1_System_FormattableString_
+  - name: <
+  - name: TU
+  - name: '>'
+  - name: (
+  - uid: System.FormattableString
+    name: FormattableString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.formattablestring
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString)
+    name: GetDynamicResultFromSqlQueryAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetDynamicResultFromSqlQueryAsync__1_System_FormattableString_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TU
+  - name: )
+  - name: (
+  - uid: System.FormattableString
+    name: FormattableString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.formattablestring
+  - name: )
+- uid: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{System.Object}}
+  commentId: T:System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{System.Object}}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<IEnumerable<dynamic>>
+  nameWithType: Task<IEnumerable<dynamic>>
+  fullName: System.Threading.Tasks.Task<System.Collections.Generic.IEnumerable<dynamic>>
+  nameWithType.vb: Task(Of IEnumerable(Of Object))
+  fullName.vb: System.Threading.Tasks.Task(Of System.Collections.Generic.IEnumerable(Of Object))
+  name.vb: Task(Of IEnumerable(Of Object))
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: dynamic
+    name: dynamic
+    isExternal: true
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: Object
+  - name: )
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString)
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetDynamicResultFromSqlQueryAsync__1_System_FormattableString_
+  name: GetDynamicResultFromSqlQueryAsync<TU>(FormattableString)
+  nameWithType: IRepository<TEntity, T>.GetDynamicResultFromSqlQueryAsync<TU>(FormattableString)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.GetDynamicResultFromSqlQueryAsync<TU>(System.FormattableString)
+  nameWithType.vb: IRepository(Of TEntity, T).GetDynamicResultFromSqlQueryAsync(Of TU)(FormattableString)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).GetDynamicResultFromSqlQueryAsync(Of TU)(System.FormattableString)
+  name.vb: GetDynamicResultFromSqlQueryAsync(Of TU)(FormattableString)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString)
+    name: GetDynamicResultFromSqlQueryAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetDynamicResultFromSqlQueryAsync__1_System_FormattableString_
+  - name: <
+  - name: TU
+  - name: '>'
+  - name: (
+  - uid: System.FormattableString
+    name: FormattableString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.formattablestring
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.GetDynamicResultFromSqlQueryAsync``1(System.FormattableString)
+    name: GetDynamicResultFromSqlQueryAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_GetDynamicResultFromSqlQueryAsync__1_System_FormattableString_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TU
+  - name: )
+  - name: (
+  - uid: System.FormattableString
+    name: FormattableString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.formattablestring
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddAndSaveAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddAndSaveAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_Repository_2_AddAndSaveAsync__0_
+  name: AddAndSaveAsync
+  nameWithType: Repository<TEntity, T>.AddAndSaveAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.AddAndSaveAsync
+  nameWithType.vb: Repository(Of TEntity, T).AddAndSaveAsync
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).AddAndSaveAsync
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.AddAndSaveAsync({TEntity})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.AddAndSaveAsync(`0)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  definition: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.AddAndSaveAsync(`0)
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_AddAndSaveAsync__0_
+  name: AddAndSaveAsync(TEntity)
+  nameWithType: IRepository<TEntity, T>.AddAndSaveAsync(TEntity)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.AddAndSaveAsync(TEntity)
+  nameWithType.vb: IRepository(Of TEntity, T).AddAndSaveAsync(TEntity)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).AddAndSaveAsync(TEntity)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.AddAndSaveAsync(`0)
+    name: AddAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_AddAndSaveAsync__0_
+  - name: (
+  - name: TEntity
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.AddAndSaveAsync(`0)
+    name: AddAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_AddAndSaveAsync__0_
+  - name: (
+  - name: TEntity
+  - name: )
+- uid: '{TEntity}'
+  commentId: '!:TEntity'
+  definition: TEntity
+  name: TEntity
+  nameWithType: TEntity
+  fullName: TEntity
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.AddAndSaveAsync(`0)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.AddAndSaveAsync(`0)
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_AddAndSaveAsync__0_
+  name: AddAndSaveAsync(TEntity)
+  nameWithType: IRepository<TEntity, T>.AddAndSaveAsync(TEntity)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.AddAndSaveAsync(TEntity)
+  nameWithType.vb: IRepository(Of TEntity, T).AddAndSaveAsync(TEntity)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).AddAndSaveAsync(TEntity)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.AddAndSaveAsync(`0)
+    name: AddAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_AddAndSaveAsync__0_
+  - name: (
+  - name: TEntity
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.AddAndSaveAsync(`0)
+    name: AddAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_AddAndSaveAsync__0_
+  - name: (
+  - name: TEntity
+  - name: )
+- uid: TEntity
+  name: TEntity
+  nameWithType: TEntity
+  fullName: TEntity
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddRangeAndSaveAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.AddRangeAndSaveAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_Repository_2_AddRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  name: AddRangeAndSaveAsync
+  nameWithType: Repository<TEntity, T>.AddRangeAndSaveAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.AddRangeAndSaveAsync
+  nameWithType.vb: Repository(Of TEntity, T).AddRangeAndSaveAsync
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).AddRangeAndSaveAsync
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{{TEntity}})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  definition: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_AddRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  name: AddRangeAndSaveAsync(IEnumerable<TEntity>)
+  nameWithType: IRepository<TEntity, T>.AddRangeAndSaveAsync(IEnumerable<TEntity>)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable<TEntity>)
+  nameWithType.vb: IRepository(Of TEntity, T).AddRangeAndSaveAsync(IEnumerable(Of TEntity))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable(Of TEntity))
+  name.vb: AddRangeAndSaveAsync(IEnumerable(Of TEntity))
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+    name: AddRangeAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_AddRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  - name: (
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+    name: AddRangeAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_AddRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  - name: (
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: )
+- uid: System.Collections.Generic.IEnumerable{{TEntity}}
+  commentId: T:System.Collections.Generic.IEnumerable{`0}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<TEntity>
+  nameWithType: IEnumerable<TEntity>
+  fullName: System.Collections.Generic.IEnumerable<TEntity>
+  nameWithType.vb: IEnumerable(Of TEntity)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of TEntity)
+  name.vb: IEnumerable(Of TEntity)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+- uid: System.Threading.Tasks.Task
+  commentId: T:System.Threading.Tasks.Task
+  parent: System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task
+  name: Task
+  nameWithType: Task
+  fullName: System.Threading.Tasks.Task
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_AddRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  name: AddRangeAndSaveAsync(IEnumerable<TEntity>)
+  nameWithType: IRepository<TEntity, T>.AddRangeAndSaveAsync(IEnumerable<TEntity>)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable<TEntity>)
+  nameWithType.vb: IRepository(Of TEntity, T).AddRangeAndSaveAsync(IEnumerable(Of TEntity))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable(Of TEntity))
+  name.vb: AddRangeAndSaveAsync(IEnumerable(Of TEntity))
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+    name: AddRangeAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_AddRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  - name: (
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.AddRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+    name: AddRangeAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_AddRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  - name: (
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: )
+- uid: System.Collections.Generic.IEnumerable`1
+  commentId: T:System.Collections.Generic.IEnumerable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateAndSaveAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateAndSaveAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_Repository_2_UpdateAndSaveAsync__0_
+  name: UpdateAndSaveAsync
+  nameWithType: Repository<TEntity, T>.UpdateAndSaveAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.UpdateAndSaveAsync
+  nameWithType.vb: Repository(Of TEntity, T).UpdateAndSaveAsync
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).UpdateAndSaveAsync
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.UpdateAndSaveAsync({TEntity})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.UpdateAndSaveAsync(`0)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  definition: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.UpdateAndSaveAsync(`0)
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_UpdateAndSaveAsync__0_
+  name: UpdateAndSaveAsync(TEntity)
+  nameWithType: IRepository<TEntity, T>.UpdateAndSaveAsync(TEntity)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.UpdateAndSaveAsync(TEntity)
+  nameWithType.vb: IRepository(Of TEntity, T).UpdateAndSaveAsync(TEntity)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).UpdateAndSaveAsync(TEntity)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.UpdateAndSaveAsync(`0)
+    name: UpdateAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_UpdateAndSaveAsync__0_
+  - name: (
+  - name: TEntity
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.UpdateAndSaveAsync(`0)
+    name: UpdateAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_UpdateAndSaveAsync__0_
+  - name: (
+  - name: TEntity
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.UpdateAndSaveAsync(`0)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.UpdateAndSaveAsync(`0)
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_UpdateAndSaveAsync__0_
+  name: UpdateAndSaveAsync(TEntity)
+  nameWithType: IRepository<TEntity, T>.UpdateAndSaveAsync(TEntity)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.UpdateAndSaveAsync(TEntity)
+  nameWithType.vb: IRepository(Of TEntity, T).UpdateAndSaveAsync(TEntity)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).UpdateAndSaveAsync(TEntity)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.UpdateAndSaveAsync(`0)
+    name: UpdateAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_UpdateAndSaveAsync__0_
+  - name: (
+  - name: TEntity
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.UpdateAndSaveAsync(`0)
+    name: UpdateAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_UpdateAndSaveAsync__0_
+  - name: (
+  - name: TEntity
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateRangeAndSaveAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.UpdateRangeAndSaveAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_Repository_2_UpdateRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  name: UpdateRangeAndSaveAsync
+  nameWithType: Repository<TEntity, T>.UpdateRangeAndSaveAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.UpdateRangeAndSaveAsync
+  nameWithType.vb: Repository(Of TEntity, T).UpdateRangeAndSaveAsync
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).UpdateRangeAndSaveAsync
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{{TEntity}})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  definition: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_UpdateRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  name: UpdateRangeAndSaveAsync(IEnumerable<TEntity>)
+  nameWithType: IRepository<TEntity, T>.UpdateRangeAndSaveAsync(IEnumerable<TEntity>)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable<TEntity>)
+  nameWithType.vb: IRepository(Of TEntity, T).UpdateRangeAndSaveAsync(IEnumerable(Of TEntity))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable(Of TEntity))
+  name.vb: UpdateRangeAndSaveAsync(IEnumerable(Of TEntity))
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+    name: UpdateRangeAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_UpdateRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  - name: (
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+    name: UpdateRangeAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_UpdateRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  - name: (
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_UpdateRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  name: UpdateRangeAndSaveAsync(IEnumerable<TEntity>)
+  nameWithType: IRepository<TEntity, T>.UpdateRangeAndSaveAsync(IEnumerable<TEntity>)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable<TEntity>)
+  nameWithType.vb: IRepository(Of TEntity, T).UpdateRangeAndSaveAsync(IEnumerable(Of TEntity))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable(Of TEntity))
+  name.vb: UpdateRangeAndSaveAsync(IEnumerable(Of TEntity))
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+    name: UpdateRangeAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_UpdateRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  - name: (
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.UpdateRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+    name: UpdateRangeAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_UpdateRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  - name: (
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteAndSaveAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_Repository_2_DeleteAndSaveAsync_System_Object_
+  name: DeleteAndSaveAsync
+  nameWithType: Repository<TEntity, T>.DeleteAndSaveAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.DeleteAndSaveAsync
+  nameWithType.vb: Repository(Of TEntity, T).DeleteAndSaveAsync
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).DeleteAndSaveAsync
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.DeleteAndSaveAsync(System.Object)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.DeleteAndSaveAsync(System.Object)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  definition: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteAndSaveAsync(System.Object)
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteAndSaveAsync_System_Object_
+  name: DeleteAndSaveAsync(object)
+  nameWithType: IRepository<TEntity, T>.DeleteAndSaveAsync(object)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.DeleteAndSaveAsync(object)
+  nameWithType.vb: IRepository(Of TEntity, T).DeleteAndSaveAsync(Object)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).DeleteAndSaveAsync(Object)
+  name.vb: DeleteAndSaveAsync(Object)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.DeleteAndSaveAsync(System.Object)
+    name: DeleteAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteAndSaveAsync_System_Object_
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.DeleteAndSaveAsync(System.Object)
+    name: DeleteAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteAndSaveAsync_System_Object_
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteAndSaveAsync(System.Object)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteAndSaveAsync(System.Object)
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteAndSaveAsync_System_Object_
+  name: DeleteAndSaveAsync(object)
+  nameWithType: IRepository<TEntity, T>.DeleteAndSaveAsync(object)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.DeleteAndSaveAsync(object)
+  nameWithType.vb: IRepository(Of TEntity, T).DeleteAndSaveAsync(Object)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).DeleteAndSaveAsync(Object)
+  name.vb: DeleteAndSaveAsync(Object)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteAndSaveAsync(System.Object)
+    name: DeleteAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteAndSaveAsync_System_Object_
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteAndSaveAsync(System.Object)
+    name: DeleteAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteAndSaveAsync_System_Object_
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.DeleteAndSaveAsync({TEntity})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.DeleteAndSaveAsync(`0)
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  definition: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteAndSaveAsync(`0)
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteAndSaveAsync__0_
+  name: DeleteAndSaveAsync(TEntity)
+  nameWithType: IRepository<TEntity, T>.DeleteAndSaveAsync(TEntity)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.DeleteAndSaveAsync(TEntity)
+  nameWithType.vb: IRepository(Of TEntity, T).DeleteAndSaveAsync(TEntity)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).DeleteAndSaveAsync(TEntity)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.DeleteAndSaveAsync(`0)
+    name: DeleteAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteAndSaveAsync__0_
+  - name: (
+  - name: TEntity
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.DeleteAndSaveAsync(`0)
+    name: DeleteAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteAndSaveAsync__0_
+  - name: (
+  - name: TEntity
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteAndSaveAsync(`0)
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteAndSaveAsync(`0)
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteAndSaveAsync__0_
+  name: DeleteAndSaveAsync(TEntity)
+  nameWithType: IRepository<TEntity, T>.DeleteAndSaveAsync(TEntity)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.DeleteAndSaveAsync(TEntity)
+  nameWithType.vb: IRepository(Of TEntity, T).DeleteAndSaveAsync(TEntity)
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).DeleteAndSaveAsync(TEntity)
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteAndSaveAsync(`0)
+    name: DeleteAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteAndSaveAsync__0_
+  - name: (
+  - name: TEntity
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteAndSaveAsync(`0)
+    name: DeleteAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteAndSaveAsync__0_
+  - name: (
+  - name: TEntity
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteRangeAndSaveAsync*
+  commentId: Overload:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository`2.DeleteRangeAndSaveAsync
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_Services_Repository_2_DeleteRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  name: DeleteRangeAndSaveAsync
+  nameWithType: Repository<TEntity, T>.DeleteRangeAndSaveAsync
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository<TEntity, T>.DeleteRangeAndSaveAsync
+  nameWithType.vb: Repository(Of TEntity, T).DeleteRangeAndSaveAsync
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services.Repository(Of TEntity, T).DeleteRangeAndSaveAsync
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{{TEntity}})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  parent: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{{TEntity},{T}}
+  definition: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  name: DeleteRangeAndSaveAsync(IEnumerable<TEntity>)
+  nameWithType: IRepository<TEntity, T>.DeleteRangeAndSaveAsync(IEnumerable<TEntity>)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable<TEntity>)
+  nameWithType.vb: IRepository(Of TEntity, T).DeleteRangeAndSaveAsync(IEnumerable(Of TEntity))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable(Of TEntity))
+  name.vb: DeleteRangeAndSaveAsync(IEnumerable(Of TEntity))
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+    name: DeleteRangeAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  - name: (
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository{`0,`1}.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+    name: DeleteRangeAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  - name: (
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: )
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  commentId: M:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+  isExternal: true
+  href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  name: DeleteRangeAndSaveAsync(IEnumerable<TEntity>)
+  nameWithType: IRepository<TEntity, T>.DeleteRangeAndSaveAsync(IEnumerable<TEntity>)
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository<TEntity, T>.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable<TEntity>)
+  nameWithType.vb: IRepository(Of TEntity, T).DeleteRangeAndSaveAsync(IEnumerable(Of TEntity))
+  fullName.vb: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository(Of TEntity, T).DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable(Of TEntity))
+  name.vb: DeleteRangeAndSaveAsync(IEnumerable(Of TEntity))
+  spec.csharp:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+    name: DeleteRangeAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  - name: (
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: TEntity
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository`2.DeleteRangeAndSaveAsync(System.Collections.Generic.IEnumerable{`0})
+    name: DeleteRangeAndSaveAsync
+    isExternal: true
+    href: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices.IRepository-2.html#MWTech_Dotnet_EntityFramework_Helpers_Repository_IServices_IRepository_2_DeleteRangeAndSaveAsync_System_Collections_Generic_IEnumerable__0__
+  - name: (
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TEntity
+  - name: )
+  - name: )
+shouldSkipMarkup: true

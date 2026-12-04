@@ -1,0 +1,835 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxCellError
+  id: XlsxCellError
+  parent: MWTech.Dotnet.DataImportExport
+  children:
+  - MWTech.Dotnet.DataImportExport.XlsxCellError.#ctor(System.String,MWTech.Dotnet.DataImportExport.XlsxCellKind,System.String)
+  - MWTech.Dotnet.DataImportExport.XlsxCellError.Column
+  - MWTech.Dotnet.DataImportExport.XlsxCellError.Deconstruct(System.String@,MWTech.Dotnet.DataImportExport.XlsxCellKind@,System.String@)
+  - MWTech.Dotnet.DataImportExport.XlsxCellError.Equals(MWTech.Dotnet.DataImportExport.XlsxCellError)
+  - MWTech.Dotnet.DataImportExport.XlsxCellError.Equals(System.Object)
+  - MWTech.Dotnet.DataImportExport.XlsxCellError.GetHashCode
+  - MWTech.Dotnet.DataImportExport.XlsxCellError.Kind
+  - MWTech.Dotnet.DataImportExport.XlsxCellError.Message
+  - MWTech.Dotnet.DataImportExport.XlsxCellError.op_Equality(MWTech.Dotnet.DataImportExport.XlsxCellError,MWTech.Dotnet.DataImportExport.XlsxCellError)
+  - MWTech.Dotnet.DataImportExport.XlsxCellError.op_Inequality(MWTech.Dotnet.DataImportExport.XlsxCellError,MWTech.Dotnet.DataImportExport.XlsxCellError)
+  - MWTech.Dotnet.DataImportExport.XlsxCellError.ToString
+  langs:
+  - csharp
+  - vb
+  name: XlsxCellError
+  nameWithType: XlsxCellError
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: A redacted cell error containing no workbook value.
+  example: []
+  syntax:
+    content: 'public sealed record XlsxCellError : IEquatable<XlsxCellError>'
+    content.vb: Public NotInheritable Class XlsxCellError Implements IEquatable(Of XlsxCellError)
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxCellError}
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.#ctor(System.String,MWTech.Dotnet.DataImportExport.XlsxCellKind,System.String)
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxCellError.#ctor(System.String,MWTech.Dotnet.DataImportExport.XlsxCellKind,System.String)
+  id: '#ctor(System.String,MWTech.Dotnet.DataImportExport.XlsxCellKind,System.String)'
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellError
+  langs:
+  - csharp
+  - vb
+  name: XlsxCellError(string, XlsxCellKind, string)
+  nameWithType: XlsxCellError.XlsxCellError(string, XlsxCellKind, string)
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.XlsxCellError(string, MWTech.Dotnet.DataImportExport.XlsxCellKind, string)
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: A redacted cell error containing no workbook value.
+  example: []
+  syntax:
+    content: public XlsxCellError(string Column, XlsxCellKind Kind, string Message)
+    parameters:
+    - id: Column
+      type: System.String
+      description: Declared header or physical coordinate; empty for a mapper/validator failure.
+    - id: Kind
+      type: MWTech.Dotnet.DataImportExport.XlsxCellKind
+      description: Observed failure state.
+    - id: Message
+      type: System.String
+      description: Redacted diagnostic.
+    content.vb: Public Sub New(Column As String, Kind As XlsxCellKind, Message As String)
+  overload: MWTech.Dotnet.DataImportExport.XlsxCellError.#ctor*
+  nameWithType.vb: XlsxCellError.New(String, XlsxCellKind, String)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxCellError.New(String, MWTech.Dotnet.DataImportExport.XlsxCellKind, String)
+  name.vb: New(String, XlsxCellKind, String)
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.ToString
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxCellError.ToString
+  id: ToString
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellError
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: XlsxCellError.ToString()
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.ToString()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.Dotnet.DataImportExport.XlsxCellError.ToString*
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.op_Inequality(MWTech.Dotnet.DataImportExport.XlsxCellError,MWTech.Dotnet.DataImportExport.XlsxCellError)
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxCellError.op_Inequality(MWTech.Dotnet.DataImportExport.XlsxCellError,MWTech.Dotnet.DataImportExport.XlsxCellError)
+  id: op_Inequality(MWTech.Dotnet.DataImportExport.XlsxCellError,MWTech.Dotnet.DataImportExport.XlsxCellError)
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellError
+  langs:
+  - csharp
+  - vb
+  name: operator !=(XlsxCellError?, XlsxCellError?)
+  nameWithType: XlsxCellError.operator !=(XlsxCellError?, XlsxCellError?)
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.operator !=(MWTech.Dotnet.DataImportExport.XlsxCellError?, MWTech.Dotnet.DataImportExport.XlsxCellError?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public static bool operator !=(XlsxCellError? left, XlsxCellError? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.DataImportExport.XlsxCellError
+    - id: right
+      type: MWTech.Dotnet.DataImportExport.XlsxCellError
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <>(left As XlsxCellError, right As XlsxCellError) As Boolean
+  overload: MWTech.Dotnet.DataImportExport.XlsxCellError.op_Inequality*
+  nameWithType.vb: XlsxCellError.<>(XlsxCellError, XlsxCellError)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxCellError.<>(MWTech.Dotnet.DataImportExport.XlsxCellError, MWTech.Dotnet.DataImportExport.XlsxCellError)
+  name.vb: <>(XlsxCellError, XlsxCellError)
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.op_Equality(MWTech.Dotnet.DataImportExport.XlsxCellError,MWTech.Dotnet.DataImportExport.XlsxCellError)
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxCellError.op_Equality(MWTech.Dotnet.DataImportExport.XlsxCellError,MWTech.Dotnet.DataImportExport.XlsxCellError)
+  id: op_Equality(MWTech.Dotnet.DataImportExport.XlsxCellError,MWTech.Dotnet.DataImportExport.XlsxCellError)
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellError
+  langs:
+  - csharp
+  - vb
+  name: operator ==(XlsxCellError?, XlsxCellError?)
+  nameWithType: XlsxCellError.operator ==(XlsxCellError?, XlsxCellError?)
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.operator ==(MWTech.Dotnet.DataImportExport.XlsxCellError?, MWTech.Dotnet.DataImportExport.XlsxCellError?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public static bool operator ==(XlsxCellError? left, XlsxCellError? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.DataImportExport.XlsxCellError
+    - id: right
+      type: MWTech.Dotnet.DataImportExport.XlsxCellError
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator =(left As XlsxCellError, right As XlsxCellError) As Boolean
+  overload: MWTech.Dotnet.DataImportExport.XlsxCellError.op_Equality*
+  nameWithType.vb: XlsxCellError.=(XlsxCellError, XlsxCellError)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxCellError.=(MWTech.Dotnet.DataImportExport.XlsxCellError, MWTech.Dotnet.DataImportExport.XlsxCellError)
+  name.vb: =(XlsxCellError, XlsxCellError)
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.GetHashCode
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxCellError.GetHashCode
+  id: GetHashCode
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellError
+  langs:
+  - csharp
+  - vb
+  name: GetHashCode()
+  nameWithType: XlsxCellError.GetHashCode()
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.GetHashCode()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public override int GetHashCode()
+    return:
+      type: System.Int32
+    content.vb: Public Overrides Function GetHashCode() As Integer
+  overridden: System.Object.GetHashCode
+  overload: MWTech.Dotnet.DataImportExport.XlsxCellError.GetHashCode*
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.Equals(System.Object)
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxCellError.Equals(System.Object)
+  id: Equals(System.Object)
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellError
+  langs:
+  - csharp
+  - vb
+  name: Equals(object?)
+  nameWithType: XlsxCellError.Equals(object?)
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.Equals(object?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public override bool Equals(object? obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Equals(obj As Object) As Boolean
+  overridden: System.Object.Equals(System.Object)
+  overload: MWTech.Dotnet.DataImportExport.XlsxCellError.Equals*
+  nameWithType.vb: XlsxCellError.Equals(Object)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxCellError.Equals(Object)
+  name.vb: Equals(Object)
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.Equals(MWTech.Dotnet.DataImportExport.XlsxCellError)
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxCellError.Equals(MWTech.Dotnet.DataImportExport.XlsxCellError)
+  id: Equals(MWTech.Dotnet.DataImportExport.XlsxCellError)
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellError
+  langs:
+  - csharp
+  - vb
+  name: Equals(XlsxCellError?)
+  nameWithType: XlsxCellError.Equals(XlsxCellError?)
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.Equals(MWTech.Dotnet.DataImportExport.XlsxCellError?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public bool Equals(XlsxCellError? other)
+    parameters:
+    - id: other
+      type: MWTech.Dotnet.DataImportExport.XlsxCellError
+    return:
+      type: System.Boolean
+    content.vb: Public Function Equals(other As XlsxCellError) As Boolean
+  overload: MWTech.Dotnet.DataImportExport.XlsxCellError.Equals*
+  implements:
+  - System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxCellError}.Equals(MWTech.Dotnet.DataImportExport.XlsxCellError)
+  nameWithType.vb: XlsxCellError.Equals(XlsxCellError)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxCellError.Equals(MWTech.Dotnet.DataImportExport.XlsxCellError)
+  name.vb: Equals(XlsxCellError)
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.Deconstruct(System.String@,MWTech.Dotnet.DataImportExport.XlsxCellKind@,System.String@)
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxCellError.Deconstruct(System.String@,MWTech.Dotnet.DataImportExport.XlsxCellKind@,System.String@)
+  id: Deconstruct(System.String@,MWTech.Dotnet.DataImportExport.XlsxCellKind@,System.String@)
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellError
+  langs:
+  - csharp
+  - vb
+  name: Deconstruct(out string, out XlsxCellKind, out string)
+  nameWithType: XlsxCellError.Deconstruct(out string, out XlsxCellKind, out string)
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.Deconstruct(out string, out MWTech.Dotnet.DataImportExport.XlsxCellKind, out string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public void Deconstruct(out string Column, out XlsxCellKind Kind, out string Message)
+    parameters:
+    - id: Column
+      type: System.String
+    - id: Kind
+      type: MWTech.Dotnet.DataImportExport.XlsxCellKind
+    - id: Message
+      type: System.String
+    content.vb: Public Sub Deconstruct(Column As String, Kind As XlsxCellKind, Message As String)
+  overload: MWTech.Dotnet.DataImportExport.XlsxCellError.Deconstruct*
+  nameWithType.vb: XlsxCellError.Deconstruct(String, XlsxCellKind, String)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxCellError.Deconstruct(String, MWTech.Dotnet.DataImportExport.XlsxCellKind, String)
+  name.vb: Deconstruct(String, XlsxCellKind, String)
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.Column
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxCellError.Column
+  id: Column
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellError
+  langs:
+  - csharp
+  - vb
+  name: Column
+  nameWithType: XlsxCellError.Column
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.Column
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Declared header or physical coordinate; empty for a mapper/validator failure.
+  example: []
+  syntax:
+    content: public string Column { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Column As String
+  overload: MWTech.Dotnet.DataImportExport.XlsxCellError.Column*
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.Kind
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxCellError.Kind
+  id: Kind
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellError
+  langs:
+  - csharp
+  - vb
+  name: Kind
+  nameWithType: XlsxCellError.Kind
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.Kind
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Observed failure state.
+  example: []
+  syntax:
+    content: public XlsxCellKind Kind { get; init; }
+    parameters: []
+    return:
+      type: MWTech.Dotnet.DataImportExport.XlsxCellKind
+    content.vb: Public Property Kind As XlsxCellKind
+  overload: MWTech.Dotnet.DataImportExport.XlsxCellError.Kind*
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.Message
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxCellError.Message
+  id: Message
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellError
+  langs:
+  - csharp
+  - vb
+  name: Message
+  nameWithType: XlsxCellError.Message
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.Message
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Redacted diagnostic.
+  example: []
+  syntax:
+    content: public string Message { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Message As String
+  overload: MWTech.Dotnet.DataImportExport.XlsxCellError.Message*
+references:
+- uid: MWTech.Dotnet.DataImportExport
+  commentId: N:MWTech.Dotnet.DataImportExport
+  isExternal: true
+  name: MWTech.Dotnet.DataImportExport
+  nameWithType: MWTech.Dotnet.DataImportExport
+  fullName: MWTech.Dotnet.DataImportExport
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxCellError}
+  commentId: T:System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxCellError}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<XlsxCellError>
+  nameWithType: IEquatable<XlsxCellError>
+  fullName: System.IEquatable<MWTech.Dotnet.DataImportExport.XlsxCellError>
+  nameWithType.vb: IEquatable(Of XlsxCellError)
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.DataImportExport.XlsxCellError)
+  name.vb: IEquatable(Of XlsxCellError)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: MWTech.Dotnet.DataImportExport.XlsxCellError
+    name: XlsxCellError
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxCellError.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Dotnet.DataImportExport.XlsxCellError
+    name: XlsxCellError
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxCellError.html
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.#ctor*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxCellError.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellError.html#MWTech_Dotnet_DataImportExport_XlsxCellError__ctor_System_String_MWTech_Dotnet_DataImportExport_XlsxCellKind_System_String_
+  name: XlsxCellError
+  nameWithType: XlsxCellError.XlsxCellError
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.XlsxCellError
+  nameWithType.vb: XlsxCellError.New
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxCellError.New
+  name.vb: New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellKind
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxCellKind
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellKind.html
+  name: XlsxCellKind
+  nameWithType: XlsxCellKind
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellKind
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.ToString*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxCellError.ToString
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellError.html#MWTech_Dotnet_DataImportExport_XlsxCellError_ToString
+  name: ToString
+  nameWithType: XlsxCellError.ToString
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.ToString
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.op_Inequality*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxCellError.op_Inequality
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellError.html#MWTech_Dotnet_DataImportExport_XlsxCellError_op_Inequality_MWTech_Dotnet_DataImportExport_XlsxCellError_MWTech_Dotnet_DataImportExport_XlsxCellError_
+  name: operator !=
+  nameWithType: XlsxCellError.operator !=
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.operator !=
+  nameWithType.vb: XlsxCellError.<>
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxCellError.<>
+  name.vb: <>
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.DataImportExport.XlsxCellError.op_Inequality*
+    name: '!='
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxCellError.html#MWTech_Dotnet_DataImportExport_XlsxCellError_op_Inequality_MWTech_Dotnet_DataImportExport_XlsxCellError_MWTech_Dotnet_DataImportExport_XlsxCellError_
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxCellError
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellError.html
+  name: XlsxCellError
+  nameWithType: XlsxCellError
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.op_Equality*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxCellError.op_Equality
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellError.html#MWTech_Dotnet_DataImportExport_XlsxCellError_op_Equality_MWTech_Dotnet_DataImportExport_XlsxCellError_MWTech_Dotnet_DataImportExport_XlsxCellError_
+  name: operator ==
+  nameWithType: XlsxCellError.operator ==
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.operator ==
+  nameWithType.vb: XlsxCellError.=
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxCellError.=
+  name.vb: =
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.DataImportExport.XlsxCellError.op_Equality*
+    name: ==
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxCellError.html#MWTech_Dotnet_DataImportExport_XlsxCellError_op_Equality_MWTech_Dotnet_DataImportExport_XlsxCellError_MWTech_Dotnet_DataImportExport_XlsxCellError_
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.GetHashCode*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxCellError.GetHashCode
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellError.html#MWTech_Dotnet_DataImportExport_XlsxCellError_GetHashCode
+  name: GetHashCode
+  nameWithType: XlsxCellError.GetHashCode
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.GetHashCode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.Equals*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxCellError.Equals
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellError.html#MWTech_Dotnet_DataImportExport_XlsxCellError_Equals_System_Object_
+  name: Equals
+  nameWithType: XlsxCellError.Equals
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.Equals
+- uid: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxCellError}.Equals(MWTech.Dotnet.DataImportExport.XlsxCellError)
+  commentId: M:System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxCellError}.Equals(MWTech.Dotnet.DataImportExport.XlsxCellError)
+  parent: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxCellError}
+  definition: System.IEquatable`1.Equals(`0)
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(XlsxCellError)
+  nameWithType: IEquatable<XlsxCellError>.Equals(XlsxCellError)
+  fullName: System.IEquatable<MWTech.Dotnet.DataImportExport.XlsxCellError>.Equals(MWTech.Dotnet.DataImportExport.XlsxCellError)
+  nameWithType.vb: IEquatable(Of XlsxCellError).Equals(XlsxCellError)
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.DataImportExport.XlsxCellError).Equals(MWTech.Dotnet.DataImportExport.XlsxCellError)
+  spec.csharp:
+  - uid: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxCellError}.Equals(MWTech.Dotnet.DataImportExport.XlsxCellError)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.DataImportExport.XlsxCellError
+    name: XlsxCellError
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxCellError.html
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxCellError}.Equals(MWTech.Dotnet.DataImportExport.XlsxCellError)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.DataImportExport.XlsxCellError
+    name: XlsxCellError
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxCellError.html
+  - name: )
+- uid: System.IEquatable`1.Equals(`0)
+  commentId: M:System.IEquatable`1.Equals(`0)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(T)
+  nameWithType: IEquatable<T>.Equals(T)
+  fullName: System.IEquatable<T>.Equals(T)
+  nameWithType.vb: IEquatable(Of T).Equals(T)
+  fullName.vb: System.IEquatable(Of T).Equals(T)
+  spec.csharp:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.Deconstruct*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxCellError.Deconstruct
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellError.html#MWTech_Dotnet_DataImportExport_XlsxCellError_Deconstruct_System_String__MWTech_Dotnet_DataImportExport_XlsxCellKind__System_String__
+  name: Deconstruct
+  nameWithType: XlsxCellError.Deconstruct
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.Deconstruct
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.Column*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxCellError.Column
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellError.html#MWTech_Dotnet_DataImportExport_XlsxCellError_Column
+  name: Column
+  nameWithType: XlsxCellError.Column
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.Column
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.Kind*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxCellError.Kind
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellError.html#MWTech_Dotnet_DataImportExport_XlsxCellError_Kind
+  name: Kind
+  nameWithType: XlsxCellError.Kind
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.Kind
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellError.Message*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxCellError.Message
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellError.html#MWTech_Dotnet_DataImportExport_XlsxCellError_Message
+  name: Message
+  nameWithType: XlsxCellError.Message
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellError.Message
+shouldSkipMarkup: true

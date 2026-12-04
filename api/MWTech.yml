@@ -1,0 +1,123 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech
+  id: MWTech
+  children:
+  - MWTech.DataProtection
+  - MWTech.Dataverse.Helpers.Core
+  - MWTech.Dotnet
+  - MWTech.Email
+  - MWTech.SecurityMonitoring
+  langs:
+  - csharp
+  - vb
+  name: MWTech
+  type: Namespace
+references:
+- uid: MWTech.DataProtection
+  commentId: N:MWTech.DataProtection
+  isExternal: true
+  name: MWTech.DataProtection
+  nameWithType: MWTech.DataProtection
+  fullName: MWTech.DataProtection
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.DataProtection
+    name: DataProtection
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.DataProtection
+    name: DataProtection
+    isExternal: true
+- uid: MWTech.Dotnet
+  isExternal: true
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: MWTech.Dataverse.Helpers.Core
+  commentId: N:MWTech.Dataverse.Helpers.Core
+  isExternal: true
+  name: MWTech.Dataverse.Helpers.Core
+  nameWithType: MWTech.Dataverse.Helpers.Core
+  fullName: MWTech.Dataverse.Helpers.Core
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dataverse.Helpers.Core
+    name: Core
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dataverse.Helpers.Core
+    name: Core
+    isExternal: true
+shouldSkipMarkup: true

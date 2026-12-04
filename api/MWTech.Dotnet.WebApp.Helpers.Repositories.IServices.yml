@@ -1,0 +1,81 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  id: Repositories.IServices
+  parent: MWTech.Dotnet.WebApp.Helpers
+  children:
+  - MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+references:
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService
+  parent: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService.html
+  name: ILoggerManagerService
+  nameWithType: ILoggerManagerService
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices.ILoggerManagerService
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  isExternal: true
+  name: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+    name: IServices
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+    name: IServices
+    isExternal: true
+shouldSkipMarkup: true

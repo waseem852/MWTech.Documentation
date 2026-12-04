@@ -1,0 +1,22 @@
+- name: Scenarios
+  href: index.md
+- name: Data import/export
+  href: data-import-export.md
+- name: Blazor downloads
+  href: blazor-downloads.md
+- name: File storage
+  href: file-storage.md
+- name: Idempotency
+  href: idempotency.md
+- name: Web and EF setup
+  href: web-ef.md
+- name: Dataverse mapping
+  href: dataverse.md
+- name: Email
+  href: email.md
+- name: Push notifications
+  href: push.md
+- name: Common and Azure helpers
+  href: common-azure.md
+- name: Protection and monitoring
+  href: protection-monitoring.md

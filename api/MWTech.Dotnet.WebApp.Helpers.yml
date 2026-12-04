@@ -1,0 +1,397 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.WebApp.Helpers
+  id: WebApp.Helpers
+  parent: MWTech.Dotnet
+  children:
+  - MWTech.Dotnet.WebApp.Helpers.Attributes
+  - MWTech.Dotnet.WebApp.Helpers.Authentication
+  - MWTech.Dotnet.WebApp.Helpers.Extensions
+  - MWTech.Dotnet.WebApp.Helpers.Filters
+  - MWTech.Dotnet.WebApp.Helpers.Middleware
+  - MWTech.Dotnet.WebApp.Helpers.Models
+  - MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  - MWTech.Dotnet.WebApp.Helpers.Transformers
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.WebApp.Helpers
+  type: Namespace
+references:
+- uid: MWTech.Dotnet.WebApp.Helpers.Attributes
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Attributes
+  isExternal: true
+  name: MWTech.Dotnet.WebApp.Helpers.Attributes
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Attributes
+  fullName: MWTech.Dotnet.WebApp.Helpers.Attributes
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Attributes
+    name: Attributes
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Attributes
+    name: Attributes
+    isExternal: true
+- uid: MWTech.Dotnet.WebApp.Helpers.Authentication
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Authentication
+  isExternal: true
+  name: MWTech.Dotnet.WebApp.Helpers.Authentication
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Authentication
+  fullName: MWTech.Dotnet.WebApp.Helpers.Authentication
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Authentication
+    name: Authentication
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Authentication
+    name: Authentication
+    isExternal: true
+- uid: MWTech.Dotnet.WebApp.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.WebApp.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Extensions
+  fullName: MWTech.Dotnet.WebApp.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+- uid: MWTech.Dotnet.WebApp.Helpers.Filters
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Filters
+  isExternal: true
+  name: MWTech.Dotnet.WebApp.Helpers.Filters
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Filters
+  fullName: MWTech.Dotnet.WebApp.Helpers.Filters
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Filters
+    name: Filters
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Filters
+    name: Filters
+    isExternal: true
+- uid: MWTech.Dotnet.WebApp.Helpers.Middleware
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Middleware
+  isExternal: true
+  name: MWTech.Dotnet.WebApp.Helpers.Middleware
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Middleware
+  fullName: MWTech.Dotnet.WebApp.Helpers.Middleware
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Middleware
+    name: Middleware
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Middleware
+    name: Middleware
+    isExternal: true
+- uid: MWTech.Dotnet.WebApp.Helpers.Models
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Models
+  isExternal: true
+  name: MWTech.Dotnet.WebApp.Helpers.Models
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Models
+  fullName: MWTech.Dotnet.WebApp.Helpers.Models
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Models
+    name: Models
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Models
+    name: Models
+    isExternal: true
+- uid: MWTech.Dotnet.WebApp.Helpers.Transformers
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Transformers
+  isExternal: true
+  name: MWTech.Dotnet.WebApp.Helpers.Transformers
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Transformers
+  fullName: MWTech.Dotnet.WebApp.Helpers.Transformers
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Transformers
+    name: Transformers
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Transformers
+    name: Transformers
+    isExternal: true
+- uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  isExternal: true
+  name: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  fullName: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+    name: IServices
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp
+    name: WebApp
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.WebApp.Helpers.Repositories.IServices
+    name: IServices
+    isExternal: true
+shouldSkipMarkup: true

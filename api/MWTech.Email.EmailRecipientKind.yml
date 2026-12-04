@@ -1,0 +1,109 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.EmailRecipientKind
+  commentId: T:MWTech.Email.EmailRecipientKind
+  id: EmailRecipientKind
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.EmailRecipientKind.Bcc
+  - MWTech.Email.EmailRecipientKind.Cc
+  - MWTech.Email.EmailRecipientKind.To
+  langs:
+  - csharp
+  - vb
+  name: EmailRecipientKind
+  nameWithType: EmailRecipientKind
+  fullName: MWTech.Email.EmailRecipientKind
+  type: Enum
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public enum EmailRecipientKind
+    content.vb: Public Enum EmailRecipientKind
+- uid: MWTech.Email.EmailRecipientKind.To
+  commentId: F:MWTech.Email.EmailRecipientKind.To
+  id: To
+  parent: MWTech.Email.EmailRecipientKind
+  langs:
+  - csharp
+  - vb
+  name: To
+  nameWithType: EmailRecipientKind.To
+  fullName: MWTech.Email.EmailRecipientKind.To
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: To = 0
+    return:
+      type: MWTech.Email.EmailRecipientKind
+- uid: MWTech.Email.EmailRecipientKind.Cc
+  commentId: F:MWTech.Email.EmailRecipientKind.Cc
+  id: Cc
+  parent: MWTech.Email.EmailRecipientKind
+  langs:
+  - csharp
+  - vb
+  name: Cc
+  nameWithType: EmailRecipientKind.Cc
+  fullName: MWTech.Email.EmailRecipientKind.Cc
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Cc = 1
+    return:
+      type: MWTech.Email.EmailRecipientKind
+- uid: MWTech.Email.EmailRecipientKind.Bcc
+  commentId: F:MWTech.Email.EmailRecipientKind.Bcc
+  id: Bcc
+  parent: MWTech.Email.EmailRecipientKind
+  langs:
+  - csharp
+  - vb
+  name: Bcc
+  nameWithType: EmailRecipientKind.Bcc
+  fullName: MWTech.Email.EmailRecipientKind.Bcc
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Bcc = 2
+    return:
+      type: MWTech.Email.EmailRecipientKind
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: MWTech.Email.EmailRecipientKind
+  commentId: T:MWTech.Email.EmailRecipientKind
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailRecipientKind.html
+  name: EmailRecipientKind
+  nameWithType: EmailRecipientKind
+  fullName: MWTech.Email.EmailRecipientKind
+shouldSkipMarkup: true

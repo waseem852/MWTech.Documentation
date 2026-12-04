@@ -1,0 +1,398 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.ISecurityEventDestination
+  commentId: T:MWTech.SecurityMonitoring.ISecurityEventDestination
+  id: ISecurityEventDestination
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.ISecurityEventDestination.GetHealth(MWTech.SecurityMonitoring.DestinationConfiguration)
+  - MWTech.SecurityMonitoring.ISecurityEventDestination.Provider
+  - MWTech.SecurityMonitoring.ISecurityEventDestination.SendAsync(MWTech.SecurityMonitoring.SecurityEvent,MWTech.SecurityMonitoring.DestinationConfiguration,System.Threading.CancellationToken)
+  - MWTech.SecurityMonitoring.ISecurityEventDestination.ValidateConfiguration(MWTech.SecurityMonitoring.DestinationConfiguration)
+  langs:
+  - csharp
+  - vb
+  name: ISecurityEventDestination
+  nameWithType: ISecurityEventDestination
+  fullName: MWTech.SecurityMonitoring.ISecurityEventDestination
+  type: Interface
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: A trusted, thread-safe singleton transport extension with bounded I/O and cooperative cancellation.
+  remarks: Constructors must not perform external work. Workers join active calls before disposal; ignoring cancellation can delay host shutdown.
+  example: []
+  syntax:
+    content: public interface ISecurityEventDestination
+    content.vb: Public Interface ISecurityEventDestination
+- uid: MWTech.SecurityMonitoring.ISecurityEventDestination.ValidateConfiguration(MWTech.SecurityMonitoring.DestinationConfiguration)
+  commentId: M:MWTech.SecurityMonitoring.ISecurityEventDestination.ValidateConfiguration(MWTech.SecurityMonitoring.DestinationConfiguration)
+  id: ValidateConfiguration(MWTech.SecurityMonitoring.DestinationConfiguration)
+  parent: MWTech.SecurityMonitoring.ISecurityEventDestination
+  langs:
+  - csharp
+  - vb
+  name: ValidateConfiguration(DestinationConfiguration)
+  nameWithType: ISecurityEventDestination.ValidateConfiguration(DestinationConfiguration)
+  fullName: MWTech.SecurityMonitoring.ISecurityEventDestination.ValidateConfiguration(MWTech.SecurityMonitoring.DestinationConfiguration)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Checks provider options at startup without exposing secrets or performing transport work.
+  example: []
+  syntax:
+    content: bool ValidateConfiguration(DestinationConfiguration configuration)
+    parameters:
+    - id: configuration
+      type: MWTech.SecurityMonitoring.DestinationConfiguration
+      description: Immutable provider option and secret-reference snapshot.
+    return:
+      type: System.Boolean
+      description: Whether this provider accepts the configuration.
+    content.vb: Function ValidateConfiguration(configuration As DestinationConfiguration) As Boolean
+  overload: MWTech.SecurityMonitoring.ISecurityEventDestination.ValidateConfiguration*
+- uid: MWTech.SecurityMonitoring.ISecurityEventDestination.GetHealth(MWTech.SecurityMonitoring.DestinationConfiguration)
+  commentId: M:MWTech.SecurityMonitoring.ISecurityEventDestination.GetHealth(MWTech.SecurityMonitoring.DestinationConfiguration)
+  id: GetHealth(MWTech.SecurityMonitoring.DestinationConfiguration)
+  parent: MWTech.SecurityMonitoring.ISecurityEventDestination
+  langs:
+  - csharp
+  - vb
+  name: GetHealth(DestinationConfiguration)
+  nameWithType: ISecurityEventDestination.GetHealth(DestinationConfiguration)
+  fullName: MWTech.SecurityMonitoring.ISecurityEventDestination.GetHealth(MWTech.SecurityMonitoring.DestinationConfiguration)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Returns caller-invoked advisory health; the publisher does not poll or merge this result.
+  example: []
+  syntax:
+    content: DestinationHealth GetHealth(DestinationConfiguration configuration)
+    parameters:
+    - id: configuration
+      type: MWTech.SecurityMonitoring.DestinationConfiguration
+      description: Configuration whose advisory health is requested.
+    return:
+      type: MWTech.SecurityMonitoring.DestinationHealth
+      description: Provider-specific advisory health, not proof of ingestion.
+    content.vb: Function GetHealth(configuration As DestinationConfiguration) As DestinationHealth
+  overload: MWTech.SecurityMonitoring.ISecurityEventDestination.GetHealth*
+- uid: MWTech.SecurityMonitoring.ISecurityEventDestination.SendAsync(MWTech.SecurityMonitoring.SecurityEvent,MWTech.SecurityMonitoring.DestinationConfiguration,System.Threading.CancellationToken)
+  commentId: M:MWTech.SecurityMonitoring.ISecurityEventDestination.SendAsync(MWTech.SecurityMonitoring.SecurityEvent,MWTech.SecurityMonitoring.DestinationConfiguration,System.Threading.CancellationToken)
+  id: SendAsync(MWTech.SecurityMonitoring.SecurityEvent,MWTech.SecurityMonitoring.DestinationConfiguration,System.Threading.CancellationToken)
+  parent: MWTech.SecurityMonitoring.ISecurityEventDestination
+  langs:
+  - csharp
+  - vb
+  name: SendAsync(SecurityEvent, DestinationConfiguration, CancellationToken)
+  nameWithType: ISecurityEventDestination.SendAsync(SecurityEvent, DestinationConfiguration, CancellationToken)
+  fullName: MWTech.SecurityMonitoring.ISecurityEventDestination.SendAsync(MWTech.SecurityMonitoring.SecurityEvent, MWTech.SecurityMonitoring.DestinationConfiguration, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Performs one attempt; return only the stage actually established.
+  example: []
+  syntax:
+    content: ValueTask<DeliveryStage> SendAsync(SecurityEvent securityEvent, DestinationConfiguration configuration, CancellationToken cancellationToken)
+    parameters:
+    - id: securityEvent
+      type: MWTech.SecurityMonitoring.SecurityEvent
+      description: Validated event snapshot with immutable attributes and stable identity.
+    - id: configuration
+      type: MWTech.SecurityMonitoring.DestinationConfiguration
+      description: Immutable route configuration; references are identifiers, not secret values.
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+      description: Operation, delivery and shutdown cancellation; honor it promptly.
+    return:
+      type: System.Threading.Tasks.ValueTask{MWTech.SecurityMonitoring.DeliveryStage}
+      description: A successful operation stage; no built-in stage confirms SIEM ingestion.
+    content.vb: Function SendAsync(securityEvent As SecurityEvent, configuration As DestinationConfiguration, cancellationToken As CancellationToken) As ValueTask(Of DeliveryStage)
+  overload: MWTech.SecurityMonitoring.ISecurityEventDestination.SendAsync*
+  exceptions:
+  - type: MWTech.SecurityMonitoring.DestinationOperationException
+    commentId: T:MWTech.SecurityMonitoring.DestinationOperationException
+    description: A safe fixed failure; use its transient flag for existing bounded retries.
+  - type: System.OperationCanceledException
+    commentId: T:System.OperationCanceledException
+    description: The operation observes cancellation.
+- uid: MWTech.SecurityMonitoring.ISecurityEventDestination.Provider
+  commentId: P:MWTech.SecurityMonitoring.ISecurityEventDestination.Provider
+  id: Provider
+  parent: MWTech.SecurityMonitoring.ISecurityEventDestination
+  langs:
+  - csharp
+  - vb
+  name: Provider
+  nameWithType: ISecurityEventDestination.Provider
+  fullName: MWTech.SecurityMonitoring.ISecurityEventDestination.Provider
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Unique ordinal provider name used by configuration.
+  example: []
+  syntax:
+    content: string Provider { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: ReadOnly Property Provider As String
+  overload: MWTech.SecurityMonitoring.ISecurityEventDestination.Provider*
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: MWTech.SecurityMonitoring.ISecurityEventDestination.ValidateConfiguration*
+  commentId: Overload:MWTech.SecurityMonitoring.ISecurityEventDestination.ValidateConfiguration
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ISecurityEventDestination.html#MWTech_SecurityMonitoring_ISecurityEventDestination_ValidateConfiguration_MWTech_SecurityMonitoring_DestinationConfiguration_
+  name: ValidateConfiguration
+  nameWithType: ISecurityEventDestination.ValidateConfiguration
+  fullName: MWTech.SecurityMonitoring.ISecurityEventDestination.ValidateConfiguration
+- uid: MWTech.SecurityMonitoring.DestinationConfiguration
+  commentId: T:MWTech.SecurityMonitoring.DestinationConfiguration
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.DestinationConfiguration.html
+  name: DestinationConfiguration
+  nameWithType: DestinationConfiguration
+  fullName: MWTech.SecurityMonitoring.DestinationConfiguration
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.SecurityMonitoring.ISecurityEventDestination.GetHealth*
+  commentId: Overload:MWTech.SecurityMonitoring.ISecurityEventDestination.GetHealth
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ISecurityEventDestination.html#MWTech_SecurityMonitoring_ISecurityEventDestination_GetHealth_MWTech_SecurityMonitoring_DestinationConfiguration_
+  name: GetHealth
+  nameWithType: ISecurityEventDestination.GetHealth
+  fullName: MWTech.SecurityMonitoring.ISecurityEventDestination.GetHealth
+- uid: MWTech.SecurityMonitoring.DestinationHealth
+  commentId: T:MWTech.SecurityMonitoring.DestinationHealth
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.DestinationHealth.html
+  name: DestinationHealth
+  nameWithType: DestinationHealth
+  fullName: MWTech.SecurityMonitoring.DestinationHealth
+- uid: MWTech.SecurityMonitoring.DestinationOperationException
+  commentId: T:MWTech.SecurityMonitoring.DestinationOperationException
+  isExternal: true
+  href: MWTech.SecurityMonitoring.DestinationOperationException.html
+  name: DestinationOperationException
+  nameWithType: DestinationOperationException
+  fullName: MWTech.SecurityMonitoring.DestinationOperationException
+- uid: System.OperationCanceledException
+  commentId: T:System.OperationCanceledException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.operationcanceledexception
+  name: OperationCanceledException
+  nameWithType: OperationCanceledException
+  fullName: System.OperationCanceledException
+- uid: MWTech.SecurityMonitoring.ISecurityEventDestination.SendAsync*
+  commentId: Overload:MWTech.SecurityMonitoring.ISecurityEventDestination.SendAsync
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ISecurityEventDestination.html#MWTech_SecurityMonitoring_ISecurityEventDestination_SendAsync_MWTech_SecurityMonitoring_SecurityEvent_MWTech_SecurityMonitoring_DestinationConfiguration_System_Threading_CancellationToken_
+  name: SendAsync
+  nameWithType: ISecurityEventDestination.SendAsync
+  fullName: MWTech.SecurityMonitoring.ISecurityEventDestination.SendAsync
+- uid: MWTech.SecurityMonitoring.SecurityEvent
+  commentId: T:MWTech.SecurityMonitoring.SecurityEvent
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityEvent.html
+  name: SecurityEvent
+  nameWithType: SecurityEvent
+  fullName: MWTech.SecurityMonitoring.SecurityEvent
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading.Tasks.ValueTask{MWTech.SecurityMonitoring.DeliveryStage}
+  commentId: T:System.Threading.Tasks.ValueTask{MWTech.SecurityMonitoring.DeliveryStage}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.ValueTask`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  name: ValueTask<DeliveryStage>
+  nameWithType: ValueTask<DeliveryStage>
+  fullName: System.Threading.Tasks.ValueTask<MWTech.SecurityMonitoring.DeliveryStage>
+  nameWithType.vb: ValueTask(Of DeliveryStage)
+  fullName.vb: System.Threading.Tasks.ValueTask(Of MWTech.SecurityMonitoring.DeliveryStage)
+  name.vb: ValueTask(Of DeliveryStage)
+  spec.csharp:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: <
+  - uid: MWTech.SecurityMonitoring.DeliveryStage
+    name: DeliveryStage
+    isExternal: true
+    href: MWTech.SecurityMonitoring.DeliveryStage.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.SecurityMonitoring.DeliveryStage
+    name: DeliveryStage
+    isExternal: true
+    href: MWTech.SecurityMonitoring.DeliveryStage.html
+  - name: )
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks.ValueTask`1
+  commentId: T:System.Threading.Tasks.ValueTask`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  name: ValueTask<TResult>
+  nameWithType: ValueTask<TResult>
+  fullName: System.Threading.Tasks.ValueTask<TResult>
+  nameWithType.vb: ValueTask(Of TResult)
+  fullName.vb: System.Threading.Tasks.ValueTask(Of TResult)
+  name.vb: ValueTask(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.ValueTask`1
+    name: ValueTask
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: MWTech.SecurityMonitoring.ISecurityEventDestination.Provider*
+  commentId: Overload:MWTech.SecurityMonitoring.ISecurityEventDestination.Provider
+  isExternal: true
+  href: MWTech.SecurityMonitoring.ISecurityEventDestination.html#MWTech_SecurityMonitoring_ISecurityEventDestination_Provider
+  name: Provider
+  nameWithType: ISecurityEventDestination.Provider
+  fullName: MWTech.SecurityMonitoring.ISecurityEventDestination.Provider
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+shouldSkipMarkup: true

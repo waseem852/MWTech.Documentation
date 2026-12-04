@@ -1,0 +1,772 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper
+  id: PagingHelper
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  children:
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAll(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryBase,System.Int32)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAll(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryExpression)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAllAsync(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryBase,System.Int32,System.Threading.CancellationToken)
+  - MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAllAsync(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryExpression)
+  langs:
+  - csharp
+  - vb
+  name: PagingHelper
+  nameWithType: PagingHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Forward-only paging with per-enumeration query state. Caller must provide a deterministic order.
+  example: []
+  syntax:
+    content: public static class PagingHelper
+    content.vb: Public Module PagingHelper
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAll(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryExpression)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAll(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryExpression)
+  id: RetrieveAll(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryExpression)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper
+  langs:
+  - csharp
+  - vb
+  name: RetrieveAll(IOrganizationService, QueryExpression)
+  nameWithType: PagingHelper.RetrieveAll(IOrganizationService, QueryExpression)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAll(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.Query.QueryExpression)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Enumerates ordered QueryExpression pages using isolated per-enumeration state; no automatic retry or snapshot consistency is promised.
+  example: []
+  syntax:
+    content: public static IEnumerable<Entity> RetrieveAll(IOrganizationService service, QueryExpression query)
+    parameters:
+    - id: service
+      type: Microsoft.Xrm.Sdk.IOrganizationService
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    return:
+      type: System.Collections.Generic.IEnumerable{Microsoft.Xrm.Sdk.Entity}
+    content.vb: Public Shared Function RetrieveAll(service As IOrganizationService, query As QueryExpression) As IEnumerable(Of Entity)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAll*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAll(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryBase,System.Int32)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAll(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryBase,System.Int32)
+  id: RetrieveAll(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryBase,System.Int32)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper
+  langs:
+  - csharp
+  - vb
+  name: RetrieveAll(IOrganizationService, QueryBase, int)
+  nameWithType: PagingHelper.RetrieveAll(IOrganizationService, QueryBase, int)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAll(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.Query.QueryBase, int)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Retrieves query or FetchXML pages without modifying caller input. No automatic retries.
+  example: []
+  syntax:
+    content: public static IEnumerable<Entity> RetrieveAll(IOrganizationService service, QueryBase query, int maxRecords = 2147483647)
+    parameters:
+    - id: service
+      type: Microsoft.Xrm.Sdk.IOrganizationService
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryBase
+    - id: maxRecords
+      type: System.Int32
+    return:
+      type: System.Collections.Generic.IEnumerable{Microsoft.Xrm.Sdk.Entity}
+    content.vb: Public Shared Function RetrieveAll(service As IOrganizationService, query As QueryBase, maxRecords As Integer = 2147483647) As IEnumerable(Of Entity)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAll*
+  nameWithType.vb: PagingHelper.RetrieveAll(IOrganizationService, QueryBase, Integer)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAll(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.Query.QueryBase, Integer)
+  name.vb: RetrieveAll(IOrganizationService, QueryBase, Integer)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAllAsync(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryExpression)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAllAsync(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryExpression)
+  id: RetrieveAllAsync(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryExpression)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper
+  langs:
+  - csharp
+  - vb
+  name: RetrieveAllAsync(IOrganizationService, QueryExpression)
+  nameWithType: PagingHelper.RetrieveAllAsync(IOrganizationService, QueryExpression)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAllAsync(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.Query.QueryExpression)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Enumerates ordered QueryExpression pages with native asynchronous SDK operations and isolated per-enumeration state.
+  example: []
+  syntax:
+    content: public static IAsyncEnumerable<Entity> RetrieveAllAsync(IOrganizationService service, QueryExpression query)
+    parameters:
+    - id: service
+      type: Microsoft.Xrm.Sdk.IOrganizationService
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    return:
+      type: System.Collections.Generic.IAsyncEnumerable{Microsoft.Xrm.Sdk.Entity}
+    content.vb: Public Shared Function RetrieveAllAsync(service As IOrganizationService, query As QueryExpression) As IAsyncEnumerable(Of Entity)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAllAsync*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAllAsync(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryBase,System.Int32,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAllAsync(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryBase,System.Int32,System.Threading.CancellationToken)
+  id: RetrieveAllAsync(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Query.QueryBase,System.Int32,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper
+  langs:
+  - csharp
+  - vb
+  name: RetrieveAllAsync(IOrganizationService, QueryBase, int, CancellationToken)
+  nameWithType: PagingHelper.RetrieveAllAsync(IOrganizationService, QueryBase, int, CancellationToken)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAllAsync(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.Query.QueryBase, int, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  summary: Requires a cancellable SDK service; each page is awaited before yielding records.
+  example: []
+  syntax:
+    content: public static IAsyncEnumerable<Entity> RetrieveAllAsync(IOrganizationService service, QueryBase query, int maxRecords = 2147483647, CancellationToken cancellationToken = default)
+    parameters:
+    - id: service
+      type: Microsoft.Xrm.Sdk.IOrganizationService
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryBase
+    - id: maxRecords
+      type: System.Int32
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Collections.Generic.IAsyncEnumerable{Microsoft.Xrm.Sdk.Entity}
+    content.vb: Public Shared Function RetrieveAllAsync(service As IOrganizationService, query As QueryBase, maxRecords As Integer = 2147483647, cancellationToken As CancellationToken = Nothing) As IAsyncEnumerable(Of Entity)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAllAsync*
+  nameWithType.vb: PagingHelper.RetrieveAllAsync(IOrganizationService, QueryBase, Integer, CancellationToken)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAllAsync(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.Query.QueryBase, Integer, System.Threading.CancellationToken)
+  name.vb: RetrieveAllAsync(IOrganizationService, QueryBase, Integer, CancellationToken)
+references:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Helpers
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAll*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAll
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_PagingHelper_RetrieveAll_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_Query_QueryExpression_
+  name: RetrieveAll
+  nameWithType: PagingHelper.RetrieveAll
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAll
+- uid: Microsoft.Xrm.Sdk.IOrganizationService
+  commentId: T:Microsoft.Xrm.Sdk.IOrganizationService
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  name: IOrganizationService
+  nameWithType: IOrganizationService
+  fullName: Microsoft.Xrm.Sdk.IOrganizationService
+- uid: Microsoft.Xrm.Sdk.Query.QueryExpression
+  commentId: T:Microsoft.Xrm.Sdk.Query.QueryExpression
+  parent: Microsoft.Xrm.Sdk.Query
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.queryexpression
+  name: QueryExpression
+  nameWithType: QueryExpression
+  fullName: Microsoft.Xrm.Sdk.Query.QueryExpression
+- uid: System.Collections.Generic.IEnumerable{Microsoft.Xrm.Sdk.Entity}
+  commentId: T:System.Collections.Generic.IEnumerable{Microsoft.Xrm.Sdk.Entity}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<Entity>
+  nameWithType: IEnumerable<Entity>
+  fullName: System.Collections.Generic.IEnumerable<Microsoft.Xrm.Sdk.Entity>
+  nameWithType.vb: IEnumerable(Of Entity)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of Microsoft.Xrm.Sdk.Entity)
+  name.vb: IEnumerable(Of Entity)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: )
+- uid: Microsoft.Xrm.Sdk
+  commentId: N:Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Xrm.Sdk
+  nameWithType: Microsoft.Xrm.Sdk
+  fullName: Microsoft.Xrm.Sdk
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+- uid: Microsoft.Xrm.Sdk.Query
+  commentId: N:Microsoft.Xrm.Sdk.Query
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Xrm.Sdk.Query
+  nameWithType: Microsoft.Xrm.Sdk.Query
+  fullName: Microsoft.Xrm.Sdk.Query
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+  - name: .
+  - uid: Microsoft.Xrm.Sdk.Query
+    name: Query
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+  - name: .
+  - uid: Microsoft.Xrm.Sdk.Query
+    name: Query
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query
+- uid: System.Collections.Generic.IEnumerable`1
+  commentId: T:System.Collections.Generic.IEnumerable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: Microsoft.Xrm.Sdk.Query.QueryBase
+  commentId: T:Microsoft.Xrm.Sdk.Query.QueryBase
+  parent: Microsoft.Xrm.Sdk.Query
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.querybase
+  name: QueryBase
+  nameWithType: QueryBase
+  fullName: Microsoft.Xrm.Sdk.Query.QueryBase
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAllAsync*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAllAsync
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_PagingHelper_RetrieveAllAsync_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_Query_QueryExpression_
+  name: RetrieveAllAsync
+  nameWithType: PagingHelper.RetrieveAllAsync
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.PagingHelper.RetrieveAllAsync
+- uid: System.Collections.Generic.IAsyncEnumerable{Microsoft.Xrm.Sdk.Entity}
+  commentId: T:System.Collections.Generic.IAsyncEnumerable{Microsoft.Xrm.Sdk.Entity}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IAsyncEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1
+  name: IAsyncEnumerable<Entity>
+  nameWithType: IAsyncEnumerable<Entity>
+  fullName: System.Collections.Generic.IAsyncEnumerable<Microsoft.Xrm.Sdk.Entity>
+  nameWithType.vb: IAsyncEnumerable(Of Entity)
+  fullName.vb: System.Collections.Generic.IAsyncEnumerable(Of Microsoft.Xrm.Sdk.Entity)
+  name.vb: IAsyncEnumerable(Of Entity)
+  spec.csharp:
+  - uid: System.Collections.Generic.IAsyncEnumerable`1
+    name: IAsyncEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1
+  - name: <
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IAsyncEnumerable`1
+    name: IAsyncEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: )
+- uid: System.Collections.Generic.IAsyncEnumerable`1
+  commentId: T:System.Collections.Generic.IAsyncEnumerable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1
+  name: IAsyncEnumerable<T>
+  nameWithType: IAsyncEnumerable<T>
+  fullName: System.Collections.Generic.IAsyncEnumerable<T>
+  nameWithType.vb: IAsyncEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IAsyncEnumerable(Of T)
+  name.vb: IAsyncEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IAsyncEnumerable`1
+    name: IAsyncEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IAsyncEnumerable`1
+    name: IAsyncEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+shouldSkipMarkup: true

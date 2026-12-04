@@ -1,0 +1,557 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.EmailConfigurationSnapshot
+  commentId: T:MWTech.Email.EmailConfigurationSnapshot
+  id: EmailConfigurationSnapshot
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.EmailConfigurationSnapshot.ConfigurationId
+  - MWTech.Email.EmailConfigurationSnapshot.Enabled
+  - MWTech.Email.EmailConfigurationSnapshot.Limits
+  - MWTech.Email.EmailConfigurationSnapshot.Provider
+  - MWTech.Email.EmailConfigurationSnapshot.Sender
+  - MWTech.Email.EmailConfigurationSnapshot.ToString
+  - MWTech.Email.EmailConfigurationSnapshot.Version
+  langs:
+  - csharp
+  - vb
+  name: EmailConfigurationSnapshot
+  nameWithType: EmailConfigurationSnapshot
+  fullName: MWTech.Email.EmailConfigurationSnapshot
+  type: Class
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  summary: Immutable operation identity, sender and limits. Rotation affects subsequent captures, never an active snapshot.
+  example: []
+  syntax:
+    content: public abstract class EmailConfigurationSnapshot
+    content.vb: Public MustInherit Class EmailConfigurationSnapshot
+  inheritance:
+  - System.Object
+  derivedClasses:
+  - MWTech.Email.GraphConfiguration
+  - MWTech.Email.SendGridConfiguration
+  - MWTech.Email.SmtpConfiguration
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Email.EmailConfigurationSnapshot.ToString
+  commentId: M:MWTech.Email.EmailConfigurationSnapshot.ToString
+  id: ToString
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: EmailConfigurationSnapshot.ToString()
+  fullName: MWTech.Email.EmailConfigurationSnapshot.ToString()
+  type: Method
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  example: []
+  syntax:
+    content: public override sealed string ToString()
+    return:
+      type: System.String
+    content.vb: Public NotOverridable Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.Email.EmailConfigurationSnapshot.ToString*
+- uid: MWTech.Email.EmailConfigurationSnapshot.ConfigurationId
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.ConfigurationId
+  id: ConfigurationId
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  langs:
+  - csharp
+  - vb
+  name: ConfigurationId
+  nameWithType: EmailConfigurationSnapshot.ConfigurationId
+  fullName: MWTech.Email.EmailConfigurationSnapshot.ConfigurationId
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public string ConfigurationId { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property ConfigurationId As String
+  overload: MWTech.Email.EmailConfigurationSnapshot.ConfigurationId*
+- uid: MWTech.Email.EmailConfigurationSnapshot.Version
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Version
+  id: Version
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  langs:
+  - csharp
+  - vb
+  name: Version
+  nameWithType: EmailConfigurationSnapshot.Version
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Version
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public long Version { get; }
+    parameters: []
+    return:
+      type: System.Int64
+    content.vb: Public ReadOnly Property Version As Long
+  overload: MWTech.Email.EmailConfigurationSnapshot.Version*
+- uid: MWTech.Email.EmailConfigurationSnapshot.Sender
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Sender
+  id: Sender
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  langs:
+  - csharp
+  - vb
+  name: Sender
+  nameWithType: EmailConfigurationSnapshot.Sender
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Sender
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public EmailAddress Sender { get; }
+    parameters: []
+    return:
+      type: MWTech.Email.EmailAddress
+    content.vb: Public ReadOnly Property Sender As EmailAddress
+  overload: MWTech.Email.EmailConfigurationSnapshot.Sender*
+- uid: MWTech.Email.EmailConfigurationSnapshot.Enabled
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Enabled
+  id: Enabled
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  langs:
+  - csharp
+  - vb
+  name: Enabled
+  nameWithType: EmailConfigurationSnapshot.Enabled
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Enabled
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public bool Enabled { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property Enabled As Boolean
+  overload: MWTech.Email.EmailConfigurationSnapshot.Enabled*
+- uid: MWTech.Email.EmailConfigurationSnapshot.Limits
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Limits
+  id: Limits
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  langs:
+  - csharp
+  - vb
+  name: Limits
+  nameWithType: EmailConfigurationSnapshot.Limits
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Limits
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public EmailOperationLimits? Limits { get; }
+    parameters: []
+    return:
+      type: MWTech.Email.EmailOperationLimits
+    content.vb: Public ReadOnly Property Limits As EmailOperationLimits
+  overload: MWTech.Email.EmailConfigurationSnapshot.Limits*
+- uid: MWTech.Email.EmailConfigurationSnapshot.Provider
+  commentId: P:MWTech.Email.EmailConfigurationSnapshot.Provider
+  id: Provider
+  parent: MWTech.Email.EmailConfigurationSnapshot
+  langs:
+  - csharp
+  - vb
+  name: Provider
+  nameWithType: EmailConfigurationSnapshot.Provider
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Provider
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public abstract EmailProvider Provider { get; }
+    parameters: []
+    return:
+      type: MWTech.Email.EmailProvider
+    content.vb: Public MustOverride ReadOnly Property Provider As EmailProvider
+  overload: MWTech.Email.EmailConfigurationSnapshot.Provider*
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.Email.EmailConfigurationSnapshot.ToString*
+  commentId: Overload:MWTech.Email.EmailConfigurationSnapshot.ToString
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_ToString
+  name: ToString
+  nameWithType: EmailConfigurationSnapshot.ToString
+  fullName: MWTech.Email.EmailConfigurationSnapshot.ToString
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.Email.EmailConfigurationSnapshot.ConfigurationId*
+  commentId: Overload:MWTech.Email.EmailConfigurationSnapshot.ConfigurationId
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_ConfigurationId
+  name: ConfigurationId
+  nameWithType: EmailConfigurationSnapshot.ConfigurationId
+  fullName: MWTech.Email.EmailConfigurationSnapshot.ConfigurationId
+- uid: MWTech.Email.EmailConfigurationSnapshot.Version*
+  commentId: Overload:MWTech.Email.EmailConfigurationSnapshot.Version
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Version
+  name: Version
+  nameWithType: EmailConfigurationSnapshot.Version
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Version
+- uid: System.Int64
+  commentId: T:System.Int64
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int64
+  name: long
+  nameWithType: long
+  fullName: long
+  nameWithType.vb: Long
+  fullName.vb: Long
+  name.vb: Long
+- uid: MWTech.Email.EmailConfigurationSnapshot.Sender*
+  commentId: Overload:MWTech.Email.EmailConfigurationSnapshot.Sender
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Sender
+  name: Sender
+  nameWithType: EmailConfigurationSnapshot.Sender
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Sender
+- uid: MWTech.Email.EmailAddress
+  commentId: T:MWTech.Email.EmailAddress
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailAddress.html
+  name: EmailAddress
+  nameWithType: EmailAddress
+  fullName: MWTech.Email.EmailAddress
+- uid: MWTech.Email.EmailConfigurationSnapshot.Enabled*
+  commentId: Overload:MWTech.Email.EmailConfigurationSnapshot.Enabled
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Enabled
+  name: Enabled
+  nameWithType: EmailConfigurationSnapshot.Enabled
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Enabled
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Email.EmailConfigurationSnapshot.Limits*
+  commentId: Overload:MWTech.Email.EmailConfigurationSnapshot.Limits
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Limits
+  name: Limits
+  nameWithType: EmailConfigurationSnapshot.Limits
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Limits
+- uid: MWTech.Email.EmailOperationLimits
+  commentId: T:MWTech.Email.EmailOperationLimits
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailOperationLimits.html
+  name: EmailOperationLimits
+  nameWithType: EmailOperationLimits
+  fullName: MWTech.Email.EmailOperationLimits
+- uid: MWTech.Email.EmailConfigurationSnapshot.Provider*
+  commentId: Overload:MWTech.Email.EmailConfigurationSnapshot.Provider
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html#MWTech_Email_EmailConfigurationSnapshot_Provider
+  name: Provider
+  nameWithType: EmailConfigurationSnapshot.Provider
+  fullName: MWTech.Email.EmailConfigurationSnapshot.Provider
+- uid: MWTech.Email.EmailProvider
+  commentId: T:MWTech.Email.EmailProvider
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailProvider.html
+  name: EmailProvider
+  nameWithType: EmailProvider
+  fullName: MWTech.Email.EmailProvider
+shouldSkipMarkup: true

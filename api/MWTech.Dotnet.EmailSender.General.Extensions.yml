@@ -1,0 +1,26 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.EmailSender.General.Extensions
+  commentId: N:MWTech.Dotnet.EmailSender.General.Extensions
+  id: Extensions
+  parent: MWTech.Dotnet.EmailSender.General
+  children:
+  - MWTech.Dotnet.EmailSender.General.Extensions.ResultsExtensions
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.EmailSender.General.Extensions
+  nameWithType: MWTech.Dotnet.EmailSender.General.Extensions
+  fullName: MWTech.Dotnet.EmailSender.General.Extensions
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.EmailSender.General
+references:
+- uid: MWTech.Dotnet.EmailSender.General.Extensions.ResultsExtensions
+  commentId: T:MWTech.Dotnet.EmailSender.General.Extensions.ResultsExtensions
+  isExternal: true
+  href: MWTech.Dotnet.EmailSender.General.Extensions.ResultsExtensions.html
+  name: ResultsExtensions
+  nameWithType: ResultsExtensions
+  fullName: MWTech.Dotnet.EmailSender.General.Extensions.ResultsExtensions
+shouldSkipMarkup: true

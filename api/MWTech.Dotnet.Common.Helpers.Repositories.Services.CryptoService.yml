@@ -1,0 +1,633 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService
+  commentId: T:MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService
+  id: CryptoService
+  parent: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  children:
+  - MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.#ctor(MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration)
+  - MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.ComputeSha256Hash(System.String)
+  - MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.Decrypt(System.String)
+  langs:
+  - csharp
+  - vb
+  name: CryptoService
+  nameWithType: CryptoService
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  summary: Historical AES-CBC reader and SHA-256 digest operations; no encryption writer.
+  example: []
+  syntax:
+    content: 'public class CryptoService : ICryptoService'
+    content.vb: Public Class CryptoService Implements ICryptoService
+  inheritance:
+  - System.Object
+  implements:
+  - MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.#ctor(MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.#ctor(MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration)
+  id: '#ctor(MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration)'
+  parent: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService
+  langs:
+  - csharp
+  - vb
+  name: CryptoService(SecurityConfiguration)
+  nameWithType: CryptoService.CryptoService(SecurityConfiguration)
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.CryptoService(MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration)
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  summary: Copies a legacy raw UTF-8 key requiring both 32 characters and 32 encoded bytes.
+  example: []
+  syntax:
+    content: public CryptoService(SecurityConfiguration securityConfiguration)
+    parameters:
+    - id: securityConfiguration
+      type: MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration
+    content.vb: Public Sub New(securityConfiguration As SecurityConfiguration)
+  overload: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.#ctor*
+  nameWithType.vb: CryptoService.New(SecurityConfiguration)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.New(MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration)
+  name.vb: New(SecurityConfiguration)
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.Decrypt(System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.Decrypt(System.String)
+  id: Decrypt(System.String)
+  parent: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService
+  langs:
+  - csharp
+  - vb
+  name: Decrypt(string)
+  nameWithType: CryptoService.Decrypt(string)
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.Decrypt(string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  summary: Reads legacy ciphertext without authenticity guarantees; null/empty passes through.
+  example: []
+  syntax:
+    content: public string Decrypt(string encryptedText)
+    parameters:
+    - id: encryptedText
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Function Decrypt(encryptedText As String) As String
+  overload: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.Decrypt*
+  implements:
+  - MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt(System.String)
+  nameWithType.vb: CryptoService.Decrypt(String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.Decrypt(String)
+  name.vb: Decrypt(String)
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.ComputeSha256Hash(System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.ComputeSha256Hash(System.String)
+  id: ComputeSha256Hash(System.String)
+  parent: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService
+  langs:
+  - csharp
+  - vb
+  name: ComputeSha256Hash(string)
+  nameWithType: CryptoService.ComputeSha256Hash(string)
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.ComputeSha256Hash(string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  summary: Returns the UTF-8 SHA-256 digest as Base64; null/empty passes through.
+  example: []
+  syntax:
+    content: public string ComputeSha256Hash(string rawData)
+    parameters:
+    - id: rawData
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Function ComputeSha256Hash(rawData As String) As String
+  overload: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.ComputeSha256Hash*
+  implements:
+  - MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash(System.String)
+  nameWithType.vb: CryptoService.ComputeSha256Hash(String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.ComputeSha256Hash(String)
+  name.vb: ComputeSha256Hash(String)
+references:
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  commentId: N:MWTech.Dotnet.Common.Helpers.Repositories.Services
+  isExternal: true
+  name: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  nameWithType: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.Services
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories.Services
+    name: Services
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories.Services
+    name: Services
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService
+  commentId: T:MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService
+  parent: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.html
+  name: ICryptoService
+  nameWithType: ICryptoService
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  commentId: N:MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  isExternal: true
+  name: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  nameWithType: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+    name: IServices
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+    name: IServices
+    isExternal: true
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.#ctor*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.html#MWTech_Dotnet_Common_Helpers_Repositories_Services_CryptoService__ctor_MWTech_Dotnet_Common_Helpers_Configs_SecurityConfiguration_
+  name: CryptoService
+  nameWithType: CryptoService.CryptoService
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.CryptoService
+  nameWithType.vb: CryptoService.New
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.New
+  name.vb: New
+- uid: MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration
+  commentId: T:MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration
+  parent: MWTech.Dotnet.Common.Helpers.Configs
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration.html
+  name: SecurityConfiguration
+  nameWithType: SecurityConfiguration
+  fullName: MWTech.Dotnet.Common.Helpers.Configs.SecurityConfiguration
+- uid: MWTech.Dotnet.Common.Helpers.Configs
+  commentId: N:MWTech.Dotnet.Common.Helpers.Configs
+  isExternal: true
+  name: MWTech.Dotnet.Common.Helpers.Configs
+  nameWithType: MWTech.Dotnet.Common.Helpers.Configs
+  fullName: MWTech.Dotnet.Common.Helpers.Configs
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Configs
+    name: Configs
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Configs
+    name: Configs
+    isExternal: true
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.Decrypt*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.Decrypt
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.html#MWTech_Dotnet_Common_Helpers_Repositories_Services_CryptoService_Decrypt_System_String_
+  name: Decrypt
+  nameWithType: CryptoService.Decrypt
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.Decrypt
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt(System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt(System.String)
+  parent: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.html#MWTech_Dotnet_Common_Helpers_Repositories_IServices_ICryptoService_Decrypt_System_String_
+  name: Decrypt(string)
+  nameWithType: ICryptoService.Decrypt(string)
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt(string)
+  nameWithType.vb: ICryptoService.Decrypt(String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt(String)
+  name.vb: Decrypt(String)
+  spec.csharp:
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt(System.String)
+    name: Decrypt
+    isExternal: true
+    href: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.html#MWTech_Dotnet_Common_Helpers_Repositories_IServices_ICryptoService_Decrypt_System_String_
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt(System.String)
+    name: Decrypt
+    isExternal: true
+    href: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.html#MWTech_Dotnet_Common_Helpers_Repositories_IServices_ICryptoService_Decrypt_System_String_
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.ComputeSha256Hash*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.ComputeSha256Hash
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.html#MWTech_Dotnet_Common_Helpers_Repositories_Services_CryptoService_ComputeSha256Hash_System_String_
+  name: ComputeSha256Hash
+  nameWithType: CryptoService.ComputeSha256Hash
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService.ComputeSha256Hash
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash(System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash(System.String)
+  parent: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.html#MWTech_Dotnet_Common_Helpers_Repositories_IServices_ICryptoService_ComputeSha256Hash_System_String_
+  name: ComputeSha256Hash(string)
+  nameWithType: ICryptoService.ComputeSha256Hash(string)
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash(string)
+  nameWithType.vb: ICryptoService.ComputeSha256Hash(String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash(String)
+  name.vb: ComputeSha256Hash(String)
+  spec.csharp:
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash(System.String)
+    name: ComputeSha256Hash
+    isExternal: true
+    href: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.html#MWTech_Dotnet_Common_Helpers_Repositories_IServices_ICryptoService_ComputeSha256Hash_System_String_
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash(System.String)
+    name: ComputeSha256Hash
+    isExternal: true
+    href: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.html#MWTech_Dotnet_Common_Helpers_Repositories_IServices_ICryptoService_ComputeSha256Hash_System_String_
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+shouldSkipMarkup: true

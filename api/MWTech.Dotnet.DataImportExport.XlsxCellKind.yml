@@ -1,0 +1,251 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellKind
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxCellKind
+  id: XlsxCellKind
+  parent: MWTech.Dotnet.DataImportExport
+  children:
+  - MWTech.Dotnet.DataImportExport.XlsxCellKind.Absent
+  - MWTech.Dotnet.DataImportExport.XlsxCellKind.Blank
+  - MWTech.Dotnet.DataImportExport.XlsxCellKind.Boolean
+  - MWTech.Dotnet.DataImportExport.XlsxCellKind.Date
+  - MWTech.Dotnet.DataImportExport.XlsxCellKind.Error
+  - MWTech.Dotnet.DataImportExport.XlsxCellKind.Formula
+  - MWTech.Dotnet.DataImportExport.XlsxCellKind.Invalid
+  - MWTech.Dotnet.DataImportExport.XlsxCellKind.Number
+  - MWTech.Dotnet.DataImportExport.XlsxCellKind.Text
+  langs:
+  - csharp
+  - vb
+  name: XlsxCellKind
+  nameWithType: XlsxCellKind
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellKind
+  type: Enum
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: The observed cell state; absent, blank and invalid are deliberately distinct.
+  example: []
+  syntax:
+    content: public enum XlsxCellKind
+    content.vb: Public Enum XlsxCellKind
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellKind.Absent
+  commentId: F:MWTech.Dotnet.DataImportExport.XlsxCellKind.Absent
+  id: Absent
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellKind
+  langs:
+  - csharp
+  - vb
+  name: Absent
+  nameWithType: XlsxCellKind.Absent
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellKind.Absent
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: The optional header or physical cell is absent.
+  example: []
+  syntax:
+    content: Absent = 0
+    return:
+      type: MWTech.Dotnet.DataImportExport.XlsxCellKind
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellKind.Blank
+  commentId: F:MWTech.Dotnet.DataImportExport.XlsxCellKind.Blank
+  id: Blank
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellKind
+  langs:
+  - csharp
+  - vb
+  name: Blank
+  nameWithType: XlsxCellKind.Blank
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellKind.Blank
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: A present cell has no value.
+  example: []
+  syntax:
+    content: Blank = 1
+    return:
+      type: MWTech.Dotnet.DataImportExport.XlsxCellKind
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellKind.Text
+  commentId: F:MWTech.Dotnet.DataImportExport.XlsxCellKind.Text
+  id: Text
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellKind
+  langs:
+  - csharp
+  - vb
+  name: Text
+  nameWithType: XlsxCellKind.Text
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellKind.Text
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: A literal text cell.
+  example: []
+  syntax:
+    content: Text = 2
+    return:
+      type: MWTech.Dotnet.DataImportExport.XlsxCellKind
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellKind.Number
+  commentId: F:MWTech.Dotnet.DataImportExport.XlsxCellKind.Number
+  id: Number
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellKind
+  langs:
+  - csharp
+  - vb
+  name: Number
+  nameWithType: XlsxCellKind.Number
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellKind.Number
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: A native numeric cell.
+  example: []
+  syntax:
+    content: Number = 3
+    return:
+      type: MWTech.Dotnet.DataImportExport.XlsxCellKind
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellKind.Boolean
+  commentId: F:MWTech.Dotnet.DataImportExport.XlsxCellKind.Boolean
+  id: Boolean
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellKind
+  langs:
+  - csharp
+  - vb
+  name: Boolean
+  nameWithType: XlsxCellKind.Boolean
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellKind.Boolean
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: A native Boolean cell.
+  example: []
+  syntax:
+    content: Boolean = 4
+    return:
+      type: MWTech.Dotnet.DataImportExport.XlsxCellKind
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellKind.Date
+  commentId: F:MWTech.Dotnet.DataImportExport.XlsxCellKind.Date
+  id: Date
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellKind
+  langs:
+  - csharp
+  - vb
+  name: Date
+  nameWithType: XlsxCellKind.Date
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellKind.Date
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: A native ISO date cell.
+  example: []
+  syntax:
+    content: Date = 5
+    return:
+      type: MWTech.Dotnet.DataImportExport.XlsxCellKind
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellKind.Formula
+  commentId: F:MWTech.Dotnet.DataImportExport.XlsxCellKind.Formula
+  id: Formula
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellKind
+  langs:
+  - csharp
+  - vb
+  name: Formula
+  nameWithType: XlsxCellKind.Formula
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellKind.Formula
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: An unevaluated formula.
+  example: []
+  syntax:
+    content: Formula = 6
+    return:
+      type: MWTech.Dotnet.DataImportExport.XlsxCellKind
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellKind.Error
+  commentId: F:MWTech.Dotnet.DataImportExport.XlsxCellKind.Error
+  id: Error
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellKind
+  langs:
+  - csharp
+  - vb
+  name: Error
+  nameWithType: XlsxCellKind.Error
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellKind.Error
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: A native spreadsheet error.
+  example: []
+  syntax:
+    content: Error = 7
+    return:
+      type: MWTech.Dotnet.DataImportExport.XlsxCellKind
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellKind.Invalid
+  commentId: F:MWTech.Dotnet.DataImportExport.XlsxCellKind.Invalid
+  id: Invalid
+  parent: MWTech.Dotnet.DataImportExport.XlsxCellKind
+  langs:
+  - csharp
+  - vb
+  name: Invalid
+  nameWithType: XlsxCellKind.Invalid
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellKind.Invalid
+  type: Field
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: A cell could not be converted according to its explicit schema.
+  example: []
+  syntax:
+    content: Invalid = 8
+    return:
+      type: MWTech.Dotnet.DataImportExport.XlsxCellKind
+references:
+- uid: MWTech.Dotnet.DataImportExport
+  commentId: N:MWTech.Dotnet.DataImportExport
+  isExternal: true
+  name: MWTech.Dotnet.DataImportExport
+  nameWithType: MWTech.Dotnet.DataImportExport
+  fullName: MWTech.Dotnet.DataImportExport
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+- uid: MWTech.Dotnet.DataImportExport.XlsxCellKind
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxCellKind
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxCellKind.html
+  name: XlsxCellKind
+  nameWithType: XlsxCellKind
+  fullName: MWTech.Dotnet.DataImportExport.XlsxCellKind
+shouldSkipMarkup: true

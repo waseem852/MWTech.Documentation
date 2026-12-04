@@ -1,0 +1,594 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.EmailOperationLimits
+  commentId: T:MWTech.Email.EmailOperationLimits
+  id: EmailOperationLimits
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.EmailOperationLimits.#ctor(System.Int32,System.Int32,System.Int64,System.Int64,System.Int32,System.Int32,System.Nullable{System.TimeSpan})
+  - MWTech.Email.EmailOperationLimits.MaxAttachmentBytes
+  - MWTech.Email.EmailOperationLimits.MaxAttachments
+  - MWTech.Email.EmailOperationLimits.MaxBodyUtf8Bytes
+  - MWTech.Email.EmailOperationLimits.MaxRecipients
+  - MWTech.Email.EmailOperationLimits.MaxSubjectUtf8Bytes
+  - MWTech.Email.EmailOperationLimits.MaxTotalAttachmentBytes
+  - MWTech.Email.EmailOperationLimits.OperationTimeout
+  langs:
+  - csharp
+  - vb
+  name: EmailOperationLimits
+  nameWithType: EmailOperationLimits
+  fullName: MWTech.Email.EmailOperationLimits
+  type: Class
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public sealed class EmailOperationLimits
+    content.vb: Public NotInheritable Class EmailOperationLimits
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Email.EmailOperationLimits.#ctor(System.Int32,System.Int32,System.Int64,System.Int64,System.Int32,System.Int32,System.Nullable{System.TimeSpan})
+  commentId: M:MWTech.Email.EmailOperationLimits.#ctor(System.Int32,System.Int32,System.Int64,System.Int64,System.Int32,System.Int32,System.Nullable{System.TimeSpan})
+  id: '#ctor(System.Int32,System.Int32,System.Int64,System.Int64,System.Int32,System.Int32,System.Nullable{System.TimeSpan})'
+  parent: MWTech.Email.EmailOperationLimits
+  langs:
+  - csharp
+  - vb
+  name: EmailOperationLimits(int, int, long, long, int, int, TimeSpan?)
+  nameWithType: EmailOperationLimits.EmailOperationLimits(int, int, long, long, int, int, TimeSpan?)
+  fullName: MWTech.Email.EmailOperationLimits.EmailOperationLimits(int, int, long, long, int, int, System.TimeSpan?)
+  type: Constructor
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public EmailOperationLimits(int maxRecipients = 100, int maxAttachments = 10, long maxAttachmentBytes = 5242880, long maxTotalAttachmentBytes = 10485760, int maxBodyUtf8Bytes = 1048576, int maxSubjectUtf8Bytes = 1024, TimeSpan? operationTimeout = null)
+    parameters:
+    - id: maxRecipients
+      type: System.Int32
+    - id: maxAttachments
+      type: System.Int32
+    - id: maxAttachmentBytes
+      type: System.Int64
+    - id: maxTotalAttachmentBytes
+      type: System.Int64
+    - id: maxBodyUtf8Bytes
+      type: System.Int32
+    - id: maxSubjectUtf8Bytes
+      type: System.Int32
+    - id: operationTimeout
+      type: System.Nullable{System.TimeSpan}
+    content.vb: Public Sub New(maxRecipients As Integer = 100, maxAttachments As Integer = 10, maxAttachmentBytes As Long = 5242880, maxTotalAttachmentBytes As Long = 10485760, maxBodyUtf8Bytes As Integer = 1048576, maxSubjectUtf8Bytes As Integer = 1024, operationTimeout As TimeSpan? = Nothing)
+  overload: MWTech.Email.EmailOperationLimits.#ctor*
+  nameWithType.vb: EmailOperationLimits.New(Integer, Integer, Long, Long, Integer, Integer, TimeSpan?)
+  fullName.vb: MWTech.Email.EmailOperationLimits.New(Integer, Integer, Long, Long, Integer, Integer, System.TimeSpan?)
+  name.vb: New(Integer, Integer, Long, Long, Integer, Integer, TimeSpan?)
+- uid: MWTech.Email.EmailOperationLimits.MaxRecipients
+  commentId: P:MWTech.Email.EmailOperationLimits.MaxRecipients
+  id: MaxRecipients
+  parent: MWTech.Email.EmailOperationLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxRecipients
+  nameWithType: EmailOperationLimits.MaxRecipients
+  fullName: MWTech.Email.EmailOperationLimits.MaxRecipients
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public int MaxRecipients { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property MaxRecipients As Integer
+  overload: MWTech.Email.EmailOperationLimits.MaxRecipients*
+- uid: MWTech.Email.EmailOperationLimits.MaxAttachments
+  commentId: P:MWTech.Email.EmailOperationLimits.MaxAttachments
+  id: MaxAttachments
+  parent: MWTech.Email.EmailOperationLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxAttachments
+  nameWithType: EmailOperationLimits.MaxAttachments
+  fullName: MWTech.Email.EmailOperationLimits.MaxAttachments
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public int MaxAttachments { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property MaxAttachments As Integer
+  overload: MWTech.Email.EmailOperationLimits.MaxAttachments*
+- uid: MWTech.Email.EmailOperationLimits.MaxAttachmentBytes
+  commentId: P:MWTech.Email.EmailOperationLimits.MaxAttachmentBytes
+  id: MaxAttachmentBytes
+  parent: MWTech.Email.EmailOperationLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxAttachmentBytes
+  nameWithType: EmailOperationLimits.MaxAttachmentBytes
+  fullName: MWTech.Email.EmailOperationLimits.MaxAttachmentBytes
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public long MaxAttachmentBytes { get; }
+    parameters: []
+    return:
+      type: System.Int64
+    content.vb: Public ReadOnly Property MaxAttachmentBytes As Long
+  overload: MWTech.Email.EmailOperationLimits.MaxAttachmentBytes*
+- uid: MWTech.Email.EmailOperationLimits.MaxTotalAttachmentBytes
+  commentId: P:MWTech.Email.EmailOperationLimits.MaxTotalAttachmentBytes
+  id: MaxTotalAttachmentBytes
+  parent: MWTech.Email.EmailOperationLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxTotalAttachmentBytes
+  nameWithType: EmailOperationLimits.MaxTotalAttachmentBytes
+  fullName: MWTech.Email.EmailOperationLimits.MaxTotalAttachmentBytes
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public long MaxTotalAttachmentBytes { get; }
+    parameters: []
+    return:
+      type: System.Int64
+    content.vb: Public ReadOnly Property MaxTotalAttachmentBytes As Long
+  overload: MWTech.Email.EmailOperationLimits.MaxTotalAttachmentBytes*
+- uid: MWTech.Email.EmailOperationLimits.MaxBodyUtf8Bytes
+  commentId: P:MWTech.Email.EmailOperationLimits.MaxBodyUtf8Bytes
+  id: MaxBodyUtf8Bytes
+  parent: MWTech.Email.EmailOperationLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxBodyUtf8Bytes
+  nameWithType: EmailOperationLimits.MaxBodyUtf8Bytes
+  fullName: MWTech.Email.EmailOperationLimits.MaxBodyUtf8Bytes
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public int MaxBodyUtf8Bytes { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property MaxBodyUtf8Bytes As Integer
+  overload: MWTech.Email.EmailOperationLimits.MaxBodyUtf8Bytes*
+- uid: MWTech.Email.EmailOperationLimits.MaxSubjectUtf8Bytes
+  commentId: P:MWTech.Email.EmailOperationLimits.MaxSubjectUtf8Bytes
+  id: MaxSubjectUtf8Bytes
+  parent: MWTech.Email.EmailOperationLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxSubjectUtf8Bytes
+  nameWithType: EmailOperationLimits.MaxSubjectUtf8Bytes
+  fullName: MWTech.Email.EmailOperationLimits.MaxSubjectUtf8Bytes
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public int MaxSubjectUtf8Bytes { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property MaxSubjectUtf8Bytes As Integer
+  overload: MWTech.Email.EmailOperationLimits.MaxSubjectUtf8Bytes*
+- uid: MWTech.Email.EmailOperationLimits.OperationTimeout
+  commentId: P:MWTech.Email.EmailOperationLimits.OperationTimeout
+  id: OperationTimeout
+  parent: MWTech.Email.EmailOperationLimits
+  langs:
+  - csharp
+  - vb
+  name: OperationTimeout
+  nameWithType: EmailOperationLimits.OperationTimeout
+  fullName: MWTech.Email.EmailOperationLimits.OperationTimeout
+  type: Property
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public TimeSpan OperationTimeout { get; }
+    parameters: []
+    return:
+      type: System.TimeSpan
+    content.vb: Public ReadOnly Property OperationTimeout As TimeSpan
+  overload: MWTech.Email.EmailOperationLimits.OperationTimeout*
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Email.EmailOperationLimits.#ctor*
+  commentId: Overload:MWTech.Email.EmailOperationLimits.#ctor
+  isExternal: true
+  href: MWTech.Email.EmailOperationLimits.html#MWTech_Email_EmailOperationLimits__ctor_System_Int32_System_Int32_System_Int64_System_Int64_System_Int32_System_Int32_System_Nullable_System_TimeSpan__
+  name: EmailOperationLimits
+  nameWithType: EmailOperationLimits.EmailOperationLimits
+  fullName: MWTech.Email.EmailOperationLimits.EmailOperationLimits
+  nameWithType.vb: EmailOperationLimits.New
+  fullName.vb: MWTech.Email.EmailOperationLimits.New
+  name.vb: New
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Int64
+  commentId: T:System.Int64
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int64
+  name: long
+  nameWithType: long
+  fullName: long
+  nameWithType.vb: Long
+  fullName.vb: Long
+  name.vb: Long
+- uid: System.Nullable{System.TimeSpan}
+  commentId: T:System.Nullable{System.TimeSpan}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.timespan
+  name: TimeSpan?
+  nameWithType: TimeSpan?
+  fullName: System.TimeSpan?
+  spec.csharp:
+  - uid: System.TimeSpan
+    name: TimeSpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.timespan
+  - name: '?'
+  spec.vb:
+  - uid: System.TimeSpan
+    name: TimeSpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.timespan
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Email.EmailOperationLimits.MaxRecipients*
+  commentId: Overload:MWTech.Email.EmailOperationLimits.MaxRecipients
+  isExternal: true
+  href: MWTech.Email.EmailOperationLimits.html#MWTech_Email_EmailOperationLimits_MaxRecipients
+  name: MaxRecipients
+  nameWithType: EmailOperationLimits.MaxRecipients
+  fullName: MWTech.Email.EmailOperationLimits.MaxRecipients
+- uid: MWTech.Email.EmailOperationLimits.MaxAttachments*
+  commentId: Overload:MWTech.Email.EmailOperationLimits.MaxAttachments
+  isExternal: true
+  href: MWTech.Email.EmailOperationLimits.html#MWTech_Email_EmailOperationLimits_MaxAttachments
+  name: MaxAttachments
+  nameWithType: EmailOperationLimits.MaxAttachments
+  fullName: MWTech.Email.EmailOperationLimits.MaxAttachments
+- uid: MWTech.Email.EmailOperationLimits.MaxAttachmentBytes*
+  commentId: Overload:MWTech.Email.EmailOperationLimits.MaxAttachmentBytes
+  isExternal: true
+  href: MWTech.Email.EmailOperationLimits.html#MWTech_Email_EmailOperationLimits_MaxAttachmentBytes
+  name: MaxAttachmentBytes
+  nameWithType: EmailOperationLimits.MaxAttachmentBytes
+  fullName: MWTech.Email.EmailOperationLimits.MaxAttachmentBytes
+- uid: MWTech.Email.EmailOperationLimits.MaxTotalAttachmentBytes*
+  commentId: Overload:MWTech.Email.EmailOperationLimits.MaxTotalAttachmentBytes
+  isExternal: true
+  href: MWTech.Email.EmailOperationLimits.html#MWTech_Email_EmailOperationLimits_MaxTotalAttachmentBytes
+  name: MaxTotalAttachmentBytes
+  nameWithType: EmailOperationLimits.MaxTotalAttachmentBytes
+  fullName: MWTech.Email.EmailOperationLimits.MaxTotalAttachmentBytes
+- uid: MWTech.Email.EmailOperationLimits.MaxBodyUtf8Bytes*
+  commentId: Overload:MWTech.Email.EmailOperationLimits.MaxBodyUtf8Bytes
+  isExternal: true
+  href: MWTech.Email.EmailOperationLimits.html#MWTech_Email_EmailOperationLimits_MaxBodyUtf8Bytes
+  name: MaxBodyUtf8Bytes
+  nameWithType: EmailOperationLimits.MaxBodyUtf8Bytes
+  fullName: MWTech.Email.EmailOperationLimits.MaxBodyUtf8Bytes
+- uid: MWTech.Email.EmailOperationLimits.MaxSubjectUtf8Bytes*
+  commentId: Overload:MWTech.Email.EmailOperationLimits.MaxSubjectUtf8Bytes
+  isExternal: true
+  href: MWTech.Email.EmailOperationLimits.html#MWTech_Email_EmailOperationLimits_MaxSubjectUtf8Bytes
+  name: MaxSubjectUtf8Bytes
+  nameWithType: EmailOperationLimits.MaxSubjectUtf8Bytes
+  fullName: MWTech.Email.EmailOperationLimits.MaxSubjectUtf8Bytes
+- uid: MWTech.Email.EmailOperationLimits.OperationTimeout*
+  commentId: Overload:MWTech.Email.EmailOperationLimits.OperationTimeout
+  isExternal: true
+  href: MWTech.Email.EmailOperationLimits.html#MWTech_Email_EmailOperationLimits_OperationTimeout
+  name: OperationTimeout
+  nameWithType: EmailOperationLimits.OperationTimeout
+  fullName: MWTech.Email.EmailOperationLimits.OperationTimeout
+- uid: System.TimeSpan
+  commentId: T:System.TimeSpan
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.timespan
+  name: TimeSpan
+  nameWithType: TimeSpan
+  fullName: System.TimeSpan
+shouldSkipMarkup: true

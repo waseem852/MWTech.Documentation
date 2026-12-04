@@ -1,0 +1,1177 @@
+{
+  "schema_version": 1,
+  "packages": [
+    {
+      "id": "MWTech.DataProtection",
+      "version": "0.2.0",
+      "title": "MWTech.DataProtection",
+      "summary": "Bounded persistent data protection with isolated certificate-protected native key rings.",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.DataProtection/0.2.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.DataProtection/0.2.0/index.html",
+      "readme_path": "docs/packages/MWTech.DataProtection/0.2.0/README.md",
+      "icon_path": "assets/packages/MWTech.DataProtection/0.2.0/icon.png",
+      "icon_sha256": "81349EF073B7BC53F18212A0B109208A6BB3D404B1F89BA9EB26D1EB974AC0C2",
+      "artwork_url": "https://waseem852.github.io/MWTech.Documentation/assets/packages/MWTech.DataProtection/0.2.0/icon.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.DataProtection/0.2.0",
+      "install_commands": [
+        "dotnet add package MWTech.DataProtection --version 0.2.0"
+      ],
+      "dependencies": [
+        {
+          "id": "Microsoft.AspNetCore.DataProtection",
+          "version_range": "10.0.15",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.Extensions.DependencyInjection",
+          "version_range": "10.0.15",
+          "target_framework": "net10.0"
+        }
+      ],
+      "framework_references": [],
+      "license": {
+        "type": "expression",
+        "value": "Apache-2.0",
+        "identifier": "Apache-2.0",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.DataProtection/0.2.0/LICENSE"
+        ],
+        "original_notice_urls": [],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.DataProtection",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.DataProtection.dll",
+            "sha256": "8BDAA81809545D1DF1BF99796025DECAFF2FE8BB1915A42598D28E506F58D519",
+            "xml_path_in_package": null,
+            "xml_sha256": null,
+            "xml_documentation_available": false
+          }
+        ],
+        "xml_documentation_available": false
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "7A9E8C4DFD79526BB32FEB3951E389C9A4E42077532C230E2C0ECDA5560931A4",
+        "input_size": 54026,
+        "readme_path_in_package": "README.md",
+        "readme_sha256": "FF659A769919B5D191E71AD8E0BA15058683516184F37ECC3FE8A664676676CE"
+      }
+    },
+    {
+      "id": "MWTech.Dotnet.Azure.Helpers",
+      "version": "2.0.0",
+      "title": "MWTech.Dotnet.Azure.Helpers",
+      "summary": "Explicit Azure Identity credentials and safe token acquisition adapters.",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/index.html",
+      "readme_path": "docs/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/readme.md",
+      "icon_path": "assets/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/icon.png",
+      "icon_sha256": "9A763A363B7E70032AFD9F9659E166B1EB4182C9CC3236EF7A0544923DA4F2F2",
+      "artwork_url": "https://raw.githubusercontent.com/waseem852/MWTech.Branding/dbeaeb97366f062c53e6972a1b6186c044ff79c0/assets/nuget/MWTech.Dotnet.Azure.Helpers/icon-512.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Dotnet.Azure.Helpers/2.0.0",
+      "install_commands": [
+        "dotnet add package MWTech.Dotnet.Azure.Helpers --version 2.0.0"
+      ],
+      "dependencies": [
+        {
+          "id": "Azure.Identity",
+          "version_range": "1.17.2",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.Extensions.Configuration.Abstractions",
+          "version_range": "10.0.7",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.Extensions.Configuration.Binder",
+          "version_range": "10.0.7",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+          "version_range": "10.0.7",
+          "target_framework": "net10.0"
+        }
+      ],
+      "framework_references": [],
+      "license": {
+        "type": "file",
+        "value": "LICENSE.txt",
+        "identifier": "MIT",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/LICENSE.txt"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.Azure.Helpers/2.0.0/THIRD-PARTY-NOTICES.txt"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Dotnet.Azure.Helpers",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Dotnet.Azure.Helpers.dll",
+            "sha256": "FD8E33F26785CAF55802110555CC6BD92519D03D3A0AFE5B218BEA59DE32FDAB",
+            "xml_path_in_package": "lib/net10.0/MWTech.Dotnet.Azure.Helpers.xml",
+            "xml_sha256": "8BD5A90743AB8B2BF1C848123E3BB221717686AE2B635A8BA946648A2954C794",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "F5E32CF334E490D606B9813B6026AD9344F1593883F0480B2D73076FDD144885",
+        "input_size": 145581,
+        "readme_path_in_package": "readme.md",
+        "readme_sha256": "722EF8540AA36857745158B69F13AFC890D873C56CB7EBF5EEBE63740797D6EF"
+      }
+    },
+    {
+      "id": "MWTech.Dotnet.AzureStorage.Helpers",
+      "version": "2.0.0",
+      "title": "MWTech.Dotnet.AzureStorage.Helpers",
+      "summary": "Private-by-default Azure Blob conveniences with streaming and conditional writes.",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/index.html",
+      "readme_path": "docs/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/readme.md",
+      "icon_path": "assets/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/icon.png",
+      "icon_sha256": "011DCA27E7BCAD953969E947FA4176B7FE6AEFC456ABC17CB769005CD42B7E84",
+      "artwork_url": "https://raw.githubusercontent.com/waseem852/MWTech.Branding/dbeaeb97366f062c53e6972a1b6186c044ff79c0/assets/nuget/MWTech.Dotnet.AzureStorage.Helpers/icon-512.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0",
+      "install_commands": [
+        "dotnet add package MWTech.Dotnet.AzureStorage.Helpers --version 2.0.0"
+      ],
+      "dependencies": [
+        {
+          "id": "Azure.Storage.Blobs",
+          "version_range": "12.27.0",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.Extensions.Configuration.Abstractions",
+          "version_range": "10.0.7",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.Extensions.Configuration.Binder",
+          "version_range": "10.0.7",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+          "version_range": "10.0.7",
+          "target_framework": "net10.0"
+        }
+      ],
+      "framework_references": [],
+      "license": {
+        "type": "file",
+        "value": "LICENSE.txt",
+        "identifier": "MIT",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/LICENSE.txt"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.AzureStorage.Helpers/2.0.0/THIRD-PARTY-NOTICES.txt"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Dotnet.AzureStorage.Helpers",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Dotnet.AzureStorage.Helpers.dll",
+            "sha256": "22E2AE778820D3C79D4638125A2D224D2173A7D2337339DE4B25C7AF7EF76374",
+            "xml_path_in_package": "lib/net10.0/MWTech.Dotnet.AzureStorage.Helpers.xml",
+            "xml_sha256": "E13B2681513C7C50D2806C7D305AEAE2CCE9088608ABD2A66EB2BAEB49A2705D",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "599262D9458BF06FED7735D8003AC9372B976C51D6E0543D4D3C26C1E51BC6D9",
+        "input_size": 166172,
+        "readme_path_in_package": "readme.md",
+        "readme_sha256": "5696D8A5253B6588AEE93BA707FF4225DE0C24AD0168EF4F491641817469F85E"
+      }
+    },
+    {
+      "id": "MWTech.Dotnet.Blazor.Helpers",
+      "version": "2.0.0",
+      "title": "MWTech Blazor Helpers",
+      "summary": "Interactive Blazor browser prompts and bounded native byte/stream downloads. Spreadsheet generation is an optional consumer responsibility.",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/index.html",
+      "readme_path": "docs/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/readme.md",
+      "icon_path": "assets/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/icon.png",
+      "icon_sha256": "F401D33600B4B1C583EF91851B4CD32CAB6DC6294F4BD05A9A6A7123308DB3E5",
+      "artwork_url": "https://raw.githubusercontent.com/waseem852/MWTech.Branding/dbeaeb97366f062c53e6972a1b6186c044ff79c0/assets/nuget/MWTech.Dotnet.Blazor.Helpers/icon-512.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0",
+      "install_commands": [
+        "dotnet add package MWTech.Dotnet.Blazor.Helpers --version 2.0.0"
+      ],
+      "dependencies": [
+        {
+          "id": "Microsoft.AspNetCore.Components.Web",
+          "version_range": "10.0.7",
+          "target_framework": "net10.0"
+        }
+      ],
+      "framework_references": [],
+      "license": {
+        "type": "file",
+        "value": "LICENSE.txt",
+        "identifier": "MIT",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/LICENSE.txt"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.Blazor.Helpers/2.0.0/THIRD-PARTY-NOTICES.txt"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Dotnet.Blazor.Helpers",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Dotnet.Blazor.Helpers.dll",
+            "sha256": "FFB98B1F418FFD5FB99A63C9545C35A9AECC594B991D0AF584A91B423DEE0D48",
+            "xml_path_in_package": "lib/net10.0/MWTech.Dotnet.Blazor.Helpers.xml",
+            "xml_sha256": "C3347B93AC3EEE96DA76DB3950FF9F5FC519DFC305707C7EA214BC02FB2F04D2",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "F6576FA6EE36173070376888DB9D28727B5E153C83A92B135EC0A7CD5BB4A2DB",
+        "input_size": 239505,
+        "readme_path_in_package": "readme.md",
+        "readme_sha256": "F6DA3AB93114927BDA0FBA5C93F5B85D9E06A23F9B58AD90F7BE684BADDFF743"
+      }
+    },
+    {
+      "id": "MWTech.Dotnet.Common.Helpers",
+      "version": "2.0.0",
+      "title": "MWTech Dotnet General Helpers",
+      "summary": "MWTech Dotnet General Helpers",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/index.html",
+      "readme_path": "docs/packages/MWTech.Dotnet.Common.Helpers/2.0.0/docs/readme.md",
+      "icon_path": "assets/packages/MWTech.Dotnet.Common.Helpers/2.0.0/icon.png",
+      "icon_sha256": "1474E61D2B4EF662CACD7BA624571C6D2FDB258807AC8FAC69E1ACAA7AFB72A5",
+      "artwork_url": "https://raw.githubusercontent.com/waseem852/MWTech.Branding/dbeaeb97366f062c53e6972a1b6186c044ff79c0/assets/nuget/MWTech.Dotnet.Common.Helpers/icon-512.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Dotnet.Common.Helpers/2.0.0",
+      "install_commands": [
+        "dotnet add package MWTech.Dotnet.Common.Helpers --version 2.0.0"
+      ],
+      "dependencies": [],
+      "framework_references": [],
+      "license": {
+        "type": "file",
+        "value": "LICENSE.txt",
+        "identifier": "MIT",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.Common.Helpers/2.0.0/LICENSE.txt"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.Common.Helpers/2.0.0/THIRD-PARTY-NOTICES.txt"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Dotnet.Common.Helpers",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Dotnet.Common.Helpers.dll",
+            "sha256": "786E384B2AC75F383BB8E498CF1CB649F537E1E4927C94DE09EFD6C65602321E",
+            "xml_path_in_package": "lib/net10.0/MWTech.Dotnet.Common.Helpers.xml",
+            "xml_sha256": "A11332AC1ACF02F6ACF40C8157982E89F0ABE9DC0856C39B50352F3B20F07792",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "C93B5DE218F38BE3DDB6407E888363D0FAD009FA65917561BE6F1AB76517ED67",
+        "input_size": 65358,
+        "readme_path_in_package": "docs/readme.md",
+        "readme_sha256": "BAE43CC04CDE9B2C8658971465ADE247822A03403754B987F06F552EA53B585B"
+      }
+    },
+    {
+      "id": "MWTech.Dotnet.DataImportExport",
+      "version": "0.1.0",
+      "title": "MWTech.Dotnet.DataImportExport",
+      "summary": "Bounded typed CSV and XLSX import/export, row validation and safe literal spreadsheet text using CsvHelper and the official Open XML SDK.",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Dotnet.DataImportExport/0.1.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.DataImportExport/0.1.0/index.html",
+      "readme_path": "docs/packages/MWTech.Dotnet.DataImportExport/0.1.0/README.md",
+      "icon_path": "assets/packages/MWTech.Dotnet.DataImportExport/0.1.0/icon.png",
+      "icon_sha256": "CE9DCC8C5212F968659643E27B779E14485470E41A5777DCBF26AE4F989BB526",
+      "artwork_url": "https://raw.githubusercontent.com/waseem852/MWTech.Branding/c8ba1ddf915320e8f810fc12e1bb774130e1e38c/assets/nuget/MWTech.Dotnet.DataImportExport/icon-512.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Dotnet.DataImportExport/0.1.0",
+      "install_commands": [
+        "dotnet add package MWTech.Dotnet.DataImportExport --version 0.1.0"
+      ],
+      "dependencies": [
+        {
+          "id": "CsvHelper",
+          "version_range": "33.1.0",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "DocumentFormat.OpenXml",
+          "version_range": "3.5.1",
+          "target_framework": "net10.0"
+        }
+      ],
+      "framework_references": [],
+      "license": {
+        "type": "file",
+        "value": "LICENSE.txt",
+        "identifier": "MIT",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.DataImportExport/0.1.0/LICENSE.txt"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.DataImportExport/0.1.0/THIRD-PARTY-NOTICES.txt"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Dotnet.DataImportExport",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Dotnet.DataImportExport.dll",
+            "sha256": "5C06987D0598E025E951AB2985FBBA9B8173FE0E7E7965C4F7232FDE89745EB8",
+            "xml_path_in_package": "lib/net10.0/MWTech.Dotnet.DataImportExport.xml",
+            "xml_sha256": "67A5E8FFFF731635563E3CBFC30309388E90B970DDE4D3A8BC6254CAA4DD94DD",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "ACB4C11A00C551E928FEC049854CA7AFA6414F8C985A0AC802CCEB519272E83E",
+        "input_size": 107331,
+        "readme_path_in_package": "README.md",
+        "readme_sha256": "2B5FCA0F4A8D1487EBD36DC77384B029D8C4744C77B8146CD9FE0823B3357797"
+      }
+    },
+    {
+      "id": "MWTech.Dotnet.Dataverse.Helpers",
+      "version": "2.0.0",
+      "title": "MWTech Dataverse Helpers",
+      "summary": "SDK-preserving mapping, cancellable Dataverse operations and bounded forward paging helpers.",
+      "target_frameworks": [
+        "net10.0",
+        "net8.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/index.html",
+      "readme_path": "docs/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/README.md",
+      "icon_path": "assets/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/icon.png",
+      "icon_sha256": "093F4308878A53CB79549930810C8C6F58D87C444B5C89CEFCE3748D264E228C",
+      "artwork_url": "https://raw.githubusercontent.com/waseem852/MWTech.Branding/dbeaeb97366f062c53e6972a1b6186c044ff79c0/assets/nuget/MWTech.Dotnet.Dataverse.Helpers/icon-512.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0",
+      "install_commands": [
+        "dotnet add package MWTech.Dotnet.Dataverse.Helpers --version 2.0.0"
+      ],
+      "dependencies": [
+        {
+          "id": "Microsoft.PowerPlatform.Dataverse.Client",
+          "version_range": "1.2.27",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "System.Security.Cryptography.Pkcs",
+          "version_range": "10.0.15",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "System.Security.Cryptography.Xml",
+          "version_range": "10.0.15",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.PowerPlatform.Dataverse.Client",
+          "version_range": "1.2.27",
+          "target_framework": "net8.0"
+        },
+        {
+          "id": "System.Formats.Asn1",
+          "version_range": "10.0.15",
+          "target_framework": "net8.0"
+        },
+        {
+          "id": "System.Security.Cryptography.Pkcs",
+          "version_range": "10.0.15",
+          "target_framework": "net8.0"
+        },
+        {
+          "id": "System.Security.Cryptography.Xml",
+          "version_range": "10.0.15",
+          "target_framework": "net8.0"
+        }
+      ],
+      "framework_references": [],
+      "license": {
+        "type": "file",
+        "value": "LICENSE.txt",
+        "identifier": "MIT",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/LICENSE.txt"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.Dataverse.Helpers/2.0.0/THIRD-PARTY-NOTICES.txt"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Dotnet.Dataverse.Helpers",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Dotnet.Dataverse.Helpers.dll",
+            "sha256": "5266F69E6788337EC61A450FDAFA92B432CA5CE8AA29020D3DC732B425A8D10E",
+            "xml_path_in_package": "lib/net10.0/MWTech.Dotnet.Dataverse.Helpers.xml",
+            "xml_sha256": "60F98B7A788AAE556B3513E59E2E1111A0E10CE971F3B1B8CB37627EE0AF0CC0",
+            "xml_documentation_available": true
+          },
+          {
+            "name": "MWTech.Dotnet.Dataverse.Helpers",
+            "target_framework": "net8.0",
+            "path_in_package": "lib/net8.0/MWTech.Dotnet.Dataverse.Helpers.dll",
+            "sha256": "70BF8A589CB08257399629AF740AB512607A90DD04B3FC9E4E1620229FBF195F",
+            "xml_path_in_package": "lib/net8.0/MWTech.Dotnet.Dataverse.Helpers.xml",
+            "xml_sha256": "60F98B7A788AAE556B3513E59E2E1111A0E10CE971F3B1B8CB37627EE0AF0CC0",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "055F7F2D29273E2D1B101D0DE0E2252219C252101FE9B18AB43486501ECEDA75",
+        "input_size": 326280,
+        "readme_path_in_package": "README.md",
+        "readme_sha256": "2C9D9D9799C04779550C2EF7B71D0DDFFD28D027B62E3777706B85A02FE1B2F1"
+      }
+    },
+    {
+      "id": "MWTech.Dotnet.EmailSender.General",
+      "version": "2.0.0",
+      "title": "MWTech.Dotnet.EmailSender.General",
+      "summary": "Bounded messaging adapter with explicit submission ownership and cancellation.",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Dotnet.EmailSender.General/2.0.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.EmailSender.General/2.0.0/index.html",
+      "readme_path": "docs/packages/MWTech.Dotnet.EmailSender.General/2.0.0/README.md",
+      "icon_path": "assets/packages/MWTech.Dotnet.EmailSender.General/2.0.0/icon.png",
+      "icon_sha256": "6A048F25F8A8A3FFC3110A1B691993540734CE81724559059E940D67FCE144EC",
+      "artwork_url": "https://raw.githubusercontent.com/waseem852/MWTech.Branding/dbeaeb97366f062c53e6972a1b6186c044ff79c0/assets/nuget/MWTech.Dotnet.EmailSender.General/icon-512.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Dotnet.EmailSender.General/2.0.0",
+      "install_commands": [
+        "dotnet add package MWTech.Dotnet.EmailSender.General --version 2.0.0"
+      ],
+      "dependencies": [
+        {
+          "id": "MWTech.Email",
+          "version_range": "0.1.1",
+          "target_framework": "net10.0"
+        }
+      ],
+      "framework_references": [
+        {
+          "name": "Microsoft.AspNetCore.App",
+          "target_framework": "net10.0"
+        }
+      ],
+      "license": {
+        "type": "file",
+        "value": "LICENSE.txt",
+        "identifier": "MIT",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.EmailSender.General/2.0.0/LICENSE.txt"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.EmailSender.General/2.0.0/THIRD-PARTY-NOTICES.txt"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Dotnet.EmailSender.General",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Dotnet.EmailSender.General.dll",
+            "sha256": "8D050428EFA6FA01D1B828974E959F0835B8B67AA4ECA7E6BB2D63B89E727D69",
+            "xml_path_in_package": "lib/net10.0/MWTech.Dotnet.EmailSender.General.xml",
+            "xml_sha256": "8339265988CB99C2D4DEE194395A63F8827ACE336D32363DCCCD02A1F44CCDCA",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "ACA16EDA24BDD23E0A525DA4FE62A1C6B9131263C56B9A704DDCF2AECB709DEB",
+        "input_size": 55323,
+        "readme_path_in_package": "README.md",
+        "readme_sha256": "D258885BCFE809186A108BF9696A344DCECC05B2F0119036D787D2088AE8DF4C"
+      }
+    },
+    {
+      "id": "MWTech.Dotnet.EntityFramework.Helpers",
+      "version": "2.0.0",
+      "title": "MWTech Entity Framework Helper",
+      "summary": "MWTech Entity Framework Helper",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/index.html",
+      "readme_path": "docs/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/docs/readme.md",
+      "icon_path": "assets/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/icon.png",
+      "icon_sha256": "8AC9EBDF8A52B538BA23630022A7F9B138D91B8A2E8D6F4F610310C193F37E7D",
+      "artwork_url": "https://raw.githubusercontent.com/waseem852/MWTech.Branding/dbeaeb97366f062c53e6972a1b6186c044ff79c0/assets/nuget/MWTech.Dotnet.EntityFramework.Helpers/icon-512.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0",
+      "install_commands": [
+        "dotnet add package MWTech.Dotnet.EntityFramework.Helpers --version 2.0.0"
+      ],
+      "dependencies": [
+        {
+          "id": "Microsoft.EntityFrameworkCore",
+          "version_range": "10.0.7",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.EntityFrameworkCore.SqlServer",
+          "version_range": "10.0.7",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "System.Security.Cryptography.Pkcs",
+          "version_range": "9.0.21",
+          "target_framework": "net10.0"
+        }
+      ],
+      "framework_references": [
+        {
+          "name": "Microsoft.AspNetCore.App",
+          "target_framework": "net10.0"
+        }
+      ],
+      "license": {
+        "type": "file",
+        "value": "LICENSE.txt",
+        "identifier": "MIT",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/LICENSE.txt"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.EntityFramework.Helpers/2.0.0/THIRD-PARTY-NOTICES.txt"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Dotnet.EntityFramework.Helpers",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Dotnet.EntityFramework.Helpers.dll",
+            "sha256": "BDC05C31CFAC783C285F15518BADC046898066C969C9F8669BDB508F4B5A8EB3",
+            "xml_path_in_package": "lib/net10.0/MWTech.Dotnet.EntityFramework.Helpers.xml",
+            "xml_sha256": "E107973A5CF2EBA60EB946DE3D703FB92CFF9D89F89B034E37E5063D5E6F05D4",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "9996306B6D3A9807780A9BC19B1EC2654B898F42DD56A736A32335693DADD37B",
+        "input_size": 143287,
+        "readme_path_in_package": "docs/readme.md",
+        "readme_sha256": "010140FE1099B64BE354F71F29FDF55A9A020A2026F12FB7498E494A9EC60C72"
+      }
+    },
+    {
+      "id": "MWTech.Dotnet.FileStorage",
+      "version": "0.1.0",
+      "title": "MWTech.Dotnet.FileStorage",
+      "summary": "Provider-neutral streaming file contract with an operator-owned local filesystem implementation.",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Dotnet.FileStorage/0.1.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.FileStorage/0.1.0/index.html",
+      "readme_path": "docs/packages/MWTech.Dotnet.FileStorage/0.1.0/README.md",
+      "icon_path": "assets/packages/MWTech.Dotnet.FileStorage/0.1.0/icon.png",
+      "icon_sha256": "DCBD1CCCE806AF1957EC12A6D402492362EA674C502C7391C69570C9BFB242B8",
+      "artwork_url": "https://raw.githubusercontent.com/waseem852/MWTech.Branding/c8ba1ddf915320e8f810fc12e1bb774130e1e38c/assets/nuget/MWTech.Dotnet.FileStorage/icon-512.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Dotnet.FileStorage/0.1.0",
+      "install_commands": [
+        "dotnet add package MWTech.Dotnet.FileStorage --version 0.1.0"
+      ],
+      "dependencies": [],
+      "framework_references": [],
+      "license": {
+        "type": "file",
+        "value": "LICENSE.txt",
+        "identifier": "MIT",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.FileStorage/0.1.0/LICENSE.txt"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.FileStorage/0.1.0/THIRD-PARTY-NOTICES.txt"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Dotnet.FileStorage",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Dotnet.FileStorage.dll",
+            "sha256": "63DBF835AAA92BB31B236CC2C1B0830BA1A12CE23B1B8A8DFD728208BE8FDAB2",
+            "xml_path_in_package": "lib/net10.0/MWTech.Dotnet.FileStorage.xml",
+            "xml_sha256": "D4A369362F50330CD4E752FCDE9185B09211E1EC2CBB4400C46D991016C038AF",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "BB97E29B510D2464B2BCCAA4E6B227EB520CD7C11E8D03E7785ECBC28FEFA7A7",
+        "input_size": 46719,
+        "readme_path_in_package": "README.md",
+        "readme_sha256": "9C5034DFC38FC7809B348936B40A40828F788CA58E20FD599416519460E46E57"
+      }
+    },
+    {
+      "id": "MWTech.Dotnet.FileStorage.AzureBlob",
+      "version": "0.1.0",
+      "title": "MWTech.Dotnet.FileStorage.AzureBlob",
+      "summary": "Optional streaming Azure Blob FileStorage provider with explicit client ownership and conditional writes.",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/index.html",
+      "readme_path": "docs/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/README.md",
+      "icon_path": "assets/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/icon.png",
+      "icon_sha256": "851D62D04207F2A26CCEEFC3E8F0884C69D83D048DCE9903382C18378D56780C",
+      "artwork_url": "https://raw.githubusercontent.com/waseem852/MWTech.Branding/c8ba1ddf915320e8f810fc12e1bb774130e1e38c/assets/nuget/MWTech.Dotnet.FileStorage.AzureBlob/icon-512.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0",
+      "install_commands": [
+        "dotnet add package MWTech.Dotnet.FileStorage.AzureBlob --version 0.1.0"
+      ],
+      "dependencies": [
+        {
+          "id": "MWTech.Dotnet.FileStorage",
+          "version_range": "0.1.0",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Azure.Storage.Blobs",
+          "version_range": "12.27.0",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+          "version_range": "10.0.7",
+          "target_framework": "net10.0"
+        }
+      ],
+      "framework_references": [],
+      "license": {
+        "type": "file",
+        "value": "LICENSE.txt",
+        "identifier": "MIT",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/LICENSE.txt"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.FileStorage.AzureBlob/0.1.0/THIRD-PARTY-NOTICES.txt"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Dotnet.FileStorage.AzureBlob",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Dotnet.FileStorage.AzureBlob.dll",
+            "sha256": "12C365BD409BCFF293531F0AC0422C0D38EE7313B95EC82815CA9E058B228876",
+            "xml_path_in_package": "lib/net10.0/MWTech.Dotnet.FileStorage.AzureBlob.xml",
+            "xml_sha256": "F9957F7485DBA5DB64E543158FA61FBAE0B919E4C8212728D63F4984821B4E18",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "573B5740A5FB4E484825B1001021461113ED84FFBA25EA8F136CB0C48D6671AB",
+        "input_size": 121711,
+        "readme_path_in_package": "README.md",
+        "readme_sha256": "155F339D8C7FAF618C1EDD383CAF91D2E054945751E2A1F4B7EFBF1C4E07F6B3"
+      }
+    },
+    {
+      "id": "MWTech.Dotnet.Idempotency",
+      "version": "0.1.0",
+      "title": "MWTech.Dotnet.Idempotency",
+      "summary": "Bounded atomic process-local request claims and response snapshots; not distributed or durable idempotency.",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Dotnet.Idempotency/0.1.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Idempotency/0.1.0/index.html",
+      "readme_path": "docs/packages/MWTech.Dotnet.Idempotency/0.1.0/README.md",
+      "icon_path": "assets/packages/MWTech.Dotnet.Idempotency/0.1.0/icon.png",
+      "icon_sha256": "6D9D04F809CE583062E62AE585449701B6170C013DC06A8BA5518B41E0202757",
+      "artwork_url": "https://raw.githubusercontent.com/waseem852/MWTech.Branding/c8ba1ddf915320e8f810fc12e1bb774130e1e38c/assets/nuget/MWTech.Dotnet.Idempotency/icon-512.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Dotnet.Idempotency/0.1.0",
+      "install_commands": [
+        "dotnet add package MWTech.Dotnet.Idempotency --version 0.1.0"
+      ],
+      "dependencies": [],
+      "framework_references": [],
+      "license": {
+        "type": "file",
+        "value": "LICENSE.txt",
+        "identifier": "MIT",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.Idempotency/0.1.0/LICENSE.txt"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.Idempotency/0.1.0/THIRD-PARTY-NOTICES.txt"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Dotnet.Idempotency",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Dotnet.Idempotency.dll",
+            "sha256": "FE894BE54AA38858B2EB5711DAB987B96AEFD4119B8AD79B5BD1E7EE4B6438E6",
+            "xml_path_in_package": "lib/net10.0/MWTech.Dotnet.Idempotency.xml",
+            "xml_sha256": "08923713493C50368340FDA33A095E308FA2069A939D1FECAFBBFC6E79861B99",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "6A54D0C3BFE6E599E402FB8D20C41FC19E5469F1D4C7647C38C92001613CE444",
+        "input_size": 47555,
+        "readme_path_in_package": "README.md",
+        "readme_sha256": "6E3CB8FF92FA20B3BE50A2ED7CDE3C71FA9B1562DC1A281A6DD8EDB0612D83AE"
+      }
+    },
+    {
+      "id": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
+      "version": "0.1.0",
+      "title": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
+      "summary": "Optional SQL Server EF Core idempotency claims with caller-owned transactions, bounded response replay and explicit retention.",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/index.html",
+      "readme_path": "docs/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/README.md",
+      "icon_path": "assets/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/icon.png",
+      "icon_sha256": "43F3AA8963C814017359406607627FC2CE6C4360C570FDA9B1C3246442431446",
+      "artwork_url": "https://raw.githubusercontent.com/waseem852/MWTech.Branding/c8ba1ddf915320e8f810fc12e1bb774130e1e38c/assets/nuget/MWTech.Dotnet.Idempotency.EntityFrameworkCore/icon-512.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0",
+      "install_commands": [
+        "dotnet add package MWTech.Dotnet.Idempotency.EntityFrameworkCore --version 0.1.0"
+      ],
+      "dependencies": [
+        {
+          "id": "MWTech.Dotnet.Idempotency",
+          "version_range": "0.1.0",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.EntityFrameworkCore.SqlServer",
+          "version_range": "10.0.7",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "System.Security.Cryptography.Pkcs",
+          "version_range": "9.0.21",
+          "target_framework": "net10.0"
+        }
+      ],
+      "framework_references": [],
+      "license": {
+        "type": "file",
+        "value": "LICENSE.txt",
+        "identifier": "MIT",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/LICENSE.txt"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore/0.1.0/THIRD-PARTY-NOTICES.txt"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Dotnet.Idempotency.EntityFrameworkCore.dll",
+            "sha256": "4368BAF2BE3C7915FD81098F194715F2EFED0E5B7D82A38203ED5B11E50F6703",
+            "xml_path_in_package": "lib/net10.0/MWTech.Dotnet.Idempotency.EntityFrameworkCore.xml",
+            "xml_sha256": "51652F9CA3C6ED6D626184ECD71CAB19101E82F79CA2141E63FB7A629DF71BE6",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "2C3D26EEDAF8EB4CB608654BFB48FF0DE8CF170784301F314F6EA1898AE4021B",
+        "input_size": 252209,
+        "readme_path_in_package": "README.md",
+        "readme_sha256": "81E2A98E12ADCE46664A87E15772BE10D3866E3F66B37861E5A6B17559E0E769"
+      }
+    },
+    {
+      "id": "MWTech.Dotnet.PushNotification.OneSignal",
+      "version": "2.0.0",
+      "title": "MWTech.Dotnet.PushNotification.OneSignal",
+      "summary": "Bounded messaging adapter with explicit submission ownership and cancellation.",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/index.html",
+      "readme_path": "docs/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/README.md",
+      "icon_path": "assets/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/icon.png",
+      "icon_sha256": "117EFA091ABED629C3670FC7F91A4F35D4363FDD9B6379AB64C7931C5C9C447A",
+      "artwork_url": "https://raw.githubusercontent.com/waseem852/MWTech.Branding/dbeaeb97366f062c53e6972a1b6186c044ff79c0/assets/nuget/MWTech.Dotnet.PushNotification.OneSignal/icon-512.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0",
+      "install_commands": [
+        "dotnet add package MWTech.Dotnet.PushNotification.OneSignal --version 2.0.0"
+      ],
+      "dependencies": [],
+      "framework_references": [],
+      "license": {
+        "type": "file",
+        "value": "LICENSE.txt",
+        "identifier": "MIT",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/LICENSE.txt"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.PushNotification.OneSignal/2.0.0/THIRD-PARTY-NOTICES.txt"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Dotnet.PushNotification.OneSignal",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Dotnet.PushNotification.OneSignal.dll",
+            "sha256": "0D8BEF9F871C84538DE3DB2F5AED2A19863A159612970DC6708D5290A71E45B7",
+            "xml_path_in_package": "lib/net10.0/MWTech.Dotnet.PushNotification.OneSignal.xml",
+            "xml_sha256": "7F202FDE8AA1FF5F80CA190475347DEC5944894D0C79BA232781DC715F053507",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "5A9B4F1AC476AC9B151CEEBDF3A08B974C7DA943A8D4B798EF1FB754A75B5A3B",
+        "input_size": 54920,
+        "readme_path_in_package": "README.md",
+        "readme_sha256": "141824BD744A0DD0B2D766B65BADB0DB6A29B6A65E285D702A174CFD9DF65463"
+      }
+    },
+    {
+      "id": "MWTech.Dotnet.WebApp.Helpers",
+      "version": "1.1.0",
+      "title": "MWTech Dotnet Web App Helpers",
+      "summary": "MWTech Dotnet Web App Helpers",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/index.html",
+      "readme_path": "docs/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/docs/readme.md",
+      "icon_path": "assets/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/icon.png",
+      "icon_sha256": "4D9FBFD8C5A80986B42A4CCBE7A70BCBAE42081BD011BD823C65D96239E621FD",
+      "artwork_url": "https://raw.githubusercontent.com/waseem852/MWTech.Branding/dbeaeb97366f062c53e6972a1b6186c044ff79c0/assets/nuget/MWTech.Dotnet.WebApp.Helpers/icon-512.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0",
+      "install_commands": [
+        "dotnet add package MWTech.Dotnet.WebApp.Helpers --version 1.1.0"
+      ],
+      "dependencies": [
+        {
+          "id": "Microsoft.AspNetCore.OpenApi",
+          "version_range": "10.0.7",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.OpenApi",
+          "version_range": "2.7.5",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Newtonsoft.Json",
+          "version_range": "13.0.4",
+          "target_framework": "net10.0"
+        }
+      ],
+      "framework_references": [
+        {
+          "name": "Microsoft.AspNetCore.App",
+          "target_framework": "net10.0"
+        }
+      ],
+      "license": {
+        "type": "file",
+        "value": "LICENSE.txt",
+        "identifier": "MIT",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/LICENSE.txt"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Dotnet.WebApp.Helpers/1.1.0/THIRD-PARTY-NOTICES.txt"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Dotnet.WebApp.Helpers",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Dotnet.WebApp.Helpers.dll",
+            "sha256": "F2F1C2BAC8841EA4BFED46FFC60B919B5D39B7DE63E49BE43AE6E2509E714D27",
+            "xml_path_in_package": "lib/net10.0/MWTech.Dotnet.WebApp.Helpers.xml",
+            "xml_sha256": "0F151E8E97E23E0EE7B7A4FB488382C073CAFC5768E57C0FC333C8DFCE845117",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "DA359CAE37AAEB977B46647854EB9CE71FBCC937F2873229F726899F0040A4A8",
+        "input_size": 84890,
+        "readme_path_in_package": "docs/readme.md",
+        "readme_sha256": "09A7C729C9C96371191C24A19C701F118C40D8800524E91C44C2FACE3FF59BA7"
+      }
+    },
+    {
+      "id": "MWTech.Email",
+      "version": "0.1.1",
+      "title": "MWTech.Email",
+      "summary": "Provider-independent .NET 10 email delivery with SMTP, SendGrid and Microsoft Graph, bounded resources and explicit acceptance evidence.",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.Email/0.1.1/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.Email/0.1.1/index.html",
+      "readme_path": "docs/packages/MWTech.Email/0.1.1/README.md",
+      "icon_path": "assets/packages/MWTech.Email/0.1.1/icon.png",
+      "icon_sha256": "7597937A99F90FBD89602C1D5950642867673799B8841F05FCA2F0E45E140507",
+      "artwork_url": "https://waseem852.github.io/MWTech.Documentation/assets/packages/MWTech.Email/0.1.1/icon.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.Email/0.1.1",
+      "install_commands": [
+        "dotnet add package MWTech.Email --version 0.1.1"
+      ],
+      "dependencies": [
+        {
+          "id": "MailKit",
+          "version_range": "[5.0.0, 6.0.0)",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.Extensions.Logging.Abstractions",
+          "version_range": "10.0.15",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
+          "version_range": "10.0.15",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.Identity.Client",
+          "version_range": "[4.93.0, 5.0.0)",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "MimeKit.Core",
+          "version_range": "[5.0.0, 6.0.0)",
+          "target_framework": "net10.0"
+        }
+      ],
+      "framework_references": [],
+      "license": {
+        "type": "expression",
+        "value": "Apache-2.0",
+        "identifier": "Apache-2.0",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Email/0.1.1/LICENSE"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Email/0.1.1/NOTICE",
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.Email/0.1.1/THIRD_PARTY_NOTICES.md"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.Email",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.Email.dll",
+            "sha256": "4E58EFBA4AB1758F6D2F6CD7AE9DB7EB4FE91A45A6FA6EB8B0B7DE0CBE245078",
+            "xml_path_in_package": "lib/net10.0/MWTech.Email.xml",
+            "xml_sha256": "456F6A83AFE9E3358482F0590697DF9EC023B992D338B66F91C6F3CB0D30C1C6",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "412E350DDE9823EF5ED023C68F8F00AA7C8950045E76B8702EB5EFC598B71681",
+        "input_size": 106969,
+        "readme_path_in_package": "README.md",
+        "readme_sha256": "D785ADDE4F8AB25B42400536BC236257C14A6701FAD1CF50A958F1D0D7ED2AB8"
+      }
+    },
+    {
+      "id": "MWTech.SecurityMonitoring",
+      "version": "0.2.0",
+      "title": "MWTech.SecurityMonitoring",
+      "summary": "Vendor-neutral security event forwarding for .NET applications. Supports structured security events, secure Syslog over TLS, HTTPS JSON delivery and rotating JSON files, with bounded queues, configurable retries, runtime secret resolution and delivery diagnostics.",
+      "target_frameworks": [
+        "net10.0"
+      ],
+      "docs_path": "docs/packages/MWTech.SecurityMonitoring/0.2.0/index.md",
+      "documentation_url": "https://waseem852.github.io/MWTech.Documentation/docs/packages/MWTech.SecurityMonitoring/0.2.0/index.html",
+      "readme_path": "docs/packages/MWTech.SecurityMonitoring/0.2.0/README.md",
+      "icon_path": "assets/packages/MWTech.SecurityMonitoring/0.2.0/icon.png",
+      "icon_sha256": "6FA26C9FA2733D490C074FAEFC1AB5DAFCDA6F6E6459EAE5C7E05B908ACEA594",
+      "artwork_url": "https://waseem852.github.io/MWTech.Documentation/assets/packages/MWTech.SecurityMonitoring/0.2.0/icon.png",
+      "nuget_url": "https://www.nuget.org/packages/MWTech.SecurityMonitoring/0.2.0",
+      "install_commands": [
+        "dotnet add package MWTech.SecurityMonitoring --version 0.2.0"
+      ],
+      "dependencies": [
+        {
+          "id": "Microsoft.Extensions.Hosting.Abstractions",
+          "version_range": "10.0.15",
+          "target_framework": "net10.0"
+        },
+        {
+          "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
+          "version_range": "10.0.15",
+          "target_framework": "net10.0"
+        }
+      ],
+      "framework_references": [],
+      "license": {
+        "type": "expression",
+        "value": "Apache-2.0",
+        "identifier": "Apache-2.0",
+        "original_license_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.SecurityMonitoring/0.2.0/LICENSE"
+        ],
+        "original_notice_urls": [
+          "https://waseem852.github.io/MWTech.Documentation/legal/packages/MWTech.SecurityMonitoring/0.2.0/NOTICE"
+        ],
+        "artwork_excluded": true
+      },
+      "api_metadata": {
+        "reference_url": "https://waseem852.github.io/MWTech.Documentation/api/index.html",
+        "assemblies": [
+          {
+            "name": "MWTech.SecurityMonitoring",
+            "target_framework": "net10.0",
+            "path_in_package": "lib/net10.0/MWTech.SecurityMonitoring.dll",
+            "sha256": "10F5A8BA83616E31618BE0ED3CEBE85FA6FF1233DB1985041B128F7D0C162775",
+            "xml_path_in_package": "lib/net10.0/MWTech.SecurityMonitoring.xml",
+            "xml_sha256": "E0593C356BEB693E160C35F494DB4F096FAA8BE550B8A092E05695DA47371B4D",
+            "xml_documentation_available": true
+          }
+        ],
+        "xml_documentation_available": true
+      },
+      "provenance": {
+        "source": "Published signed NuGet package",
+        "input_sha256": "8BC5EE43D09037644C82B99711A3F71D9698F67CF916015DC86A1803C00D2F6C",
+        "input_size": 130148,
+        "readme_path_in_package": "README.md",
+        "readme_sha256": "180FB031C7EA0B0EA40DE1C9AB84209AD4E339083F8093F235F1E9D144A4027F"
+      }
+    }
+  ]
+}

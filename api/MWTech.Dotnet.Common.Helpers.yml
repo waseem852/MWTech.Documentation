@@ -1,0 +1,123 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Common.Helpers
+  commentId: N:MWTech.Dotnet.Common.Helpers
+  id: Common.Helpers
+  parent: MWTech.Dotnet
+  children:
+  - MWTech.Dotnet.Common.Helpers.Configs
+  - MWTech.Dotnet.Common.Helpers.Extensions
+  - MWTech.Dotnet.Common.Helpers.Repositories
+  - MWTech.Dotnet.Common.Helpers.Utilities
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Common.Helpers
+  nameWithType: MWTech.Dotnet.Common.Helpers
+  fullName: MWTech.Dotnet.Common.Helpers
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+references:
+- uid: MWTech.Dotnet.Common.Helpers.Configs
+  commentId: N:MWTech.Dotnet.Common.Helpers.Configs
+  isExternal: true
+  name: MWTech.Dotnet.Common.Helpers.Configs
+  nameWithType: MWTech.Dotnet.Common.Helpers.Configs
+  fullName: MWTech.Dotnet.Common.Helpers.Configs
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Configs
+    name: Configs
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Configs
+    name: Configs
+    isExternal: true
+- uid: MWTech.Dotnet.Common.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.Common.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.Common.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.Common.Helpers.Extensions
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+- uid: MWTech.Dotnet.Common.Helpers.Repositories
+  isExternal: true
+- uid: MWTech.Dotnet.Common.Helpers.Utilities
+  commentId: T:MWTech.Dotnet.Common.Helpers.Utilities
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Utilities.html
+  name: Utilities
+  nameWithType: Utilities
+  fullName: MWTech.Dotnet.Common.Helpers.Utilities
+shouldSkipMarkup: true

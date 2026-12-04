@@ -1,0 +1,925 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  commentId: T:MWTech.SecurityMonitoring.SecurityDestinationOptions
+  id: SecurityDestinationOptions
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.SecurityDestinationOptions.#ctor
+  - MWTech.SecurityMonitoring.SecurityDestinationOptions.Categories
+  - MWTech.SecurityMonitoring.SecurityDestinationOptions.DeliveryTimeoutMilliseconds
+  - MWTech.SecurityMonitoring.SecurityDestinationOptions.Enabled
+  - MWTech.SecurityMonitoring.SecurityDestinationOptions.MaxAttempts
+  - MWTech.SecurityMonitoring.SecurityDestinationOptions.MinimumSeverity
+  - MWTech.SecurityMonitoring.SecurityDestinationOptions.Name
+  - MWTech.SecurityMonitoring.SecurityDestinationOptions.OperationTimeoutMilliseconds
+  - MWTech.SecurityMonitoring.SecurityDestinationOptions.Options
+  - MWTech.SecurityMonitoring.SecurityDestinationOptions.Provider
+  - MWTech.SecurityMonitoring.SecurityDestinationOptions.QueueCapacity
+  - MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryBaseDelayMilliseconds
+  - MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryMaxDelayMilliseconds
+  - MWTech.SecurityMonitoring.SecurityDestinationOptions.SecretReferences
+  langs:
+  - csharp
+  - vb
+  name: SecurityDestinationOptions
+  nameWithType: SecurityDestinationOptions
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  type: Class
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: One independently queued route with bounded attempts and provider-specific configuration.
+  example: []
+  syntax:
+    content: public sealed class SecurityDestinationOptions
+    content.vb: Public NotInheritable Class SecurityDestinationOptions
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.#ctor
+  commentId: M:MWTech.SecurityMonitoring.SecurityDestinationOptions.#ctor
+  id: '#ctor'
+  parent: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  langs:
+  - csharp
+  - vb
+  name: SecurityDestinationOptions()
+  nameWithType: SecurityDestinationOptions.SecurityDestinationOptions()
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.SecurityDestinationOptions()
+  type: Constructor
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  syntax:
+    content: public SecurityDestinationOptions()
+    content.vb: Public Sub New()
+  overload: MWTech.SecurityMonitoring.SecurityDestinationOptions.#ctor*
+  nameWithType.vb: SecurityDestinationOptions.New()
+  fullName.vb: MWTech.SecurityMonitoring.SecurityDestinationOptions.New()
+  name.vb: New()
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.Name
+  commentId: P:MWTech.SecurityMonitoring.SecurityDestinationOptions.Name
+  id: Name
+  parent: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  langs:
+  - csharp
+  - vb
+  name: Name
+  nameWithType: SecurityDestinationOptions.Name
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.Name
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Required unique ordinal route name, used in diagnostics and file ownership.
+  example: []
+  syntax:
+    content: public string Name { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Name As String
+  overload: MWTech.SecurityMonitoring.SecurityDestinationOptions.Name*
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.Provider
+  commentId: P:MWTech.SecurityMonitoring.SecurityDestinationOptions.Provider
+  id: Provider
+  parent: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  langs:
+  - csharp
+  - vb
+  name: Provider
+  nameWithType: SecurityDestinationOptions.Provider
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.Provider
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: 'Required ordinal provider name: JsonFile, HttpsJson, SyslogTls or a registered custom provider.'
+  example: []
+  syntax:
+    content: public string Provider { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Provider As String
+  overload: MWTech.SecurityMonitoring.SecurityDestinationOptions.Provider*
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.Enabled
+  commentId: P:MWTech.SecurityMonitoring.SecurityDestinationOptions.Enabled
+  id: Enabled
+  parent: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  langs:
+  - csharp
+  - vb
+  name: Enabled
+  nameWithType: SecurityDestinationOptions.Enabled
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.Enabled
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Route switch, default true; global forwarding must also be enabled.
+  example: []
+  syntax:
+    content: public bool Enabled { get; set; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Property Enabled As Boolean
+  overload: MWTech.SecurityMonitoring.SecurityDestinationOptions.Enabled*
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.QueueCapacity
+  commentId: P:MWTech.SecurityMonitoring.SecurityDestinationOptions.QueueCapacity
+  id: QueueCapacity
+  parent: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  langs:
+  - csharp
+  - vb
+  name: QueueCapacity
+  nameWithType: SecurityDestinationOptions.QueueCapacity
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.QueueCapacity
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: 'Queued-event capacity: 1-1024, default 128; excludes one active event.'
+  example: []
+  syntax:
+    content: public int QueueCapacity { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property QueueCapacity As Integer
+  overload: MWTech.SecurityMonitoring.SecurityDestinationOptions.QueueCapacity*
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.OperationTimeoutMilliseconds
+  commentId: P:MWTech.SecurityMonitoring.SecurityDestinationOptions.OperationTimeoutMilliseconds
+  id: OperationTimeoutMilliseconds
+  parent: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  langs:
+  - csharp
+  - vb
+  name: OperationTimeoutMilliseconds
+  nameWithType: SecurityDestinationOptions.OperationTimeoutMilliseconds
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.OperationTimeoutMilliseconds
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: 'Cooperative per-attempt cancellation budget: 1-60000 ms, default 10000.'
+  example: []
+  syntax:
+    content: public int OperationTimeoutMilliseconds { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property OperationTimeoutMilliseconds As Integer
+  overload: MWTech.SecurityMonitoring.SecurityDestinationOptions.OperationTimeoutMilliseconds*
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.MaxAttempts
+  commentId: P:MWTech.SecurityMonitoring.SecurityDestinationOptions.MaxAttempts
+  id: MaxAttempts
+  parent: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  langs:
+  - csharp
+  - vb
+  name: MaxAttempts
+  nameWithType: SecurityDestinationOptions.MaxAttempts
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.MaxAttempts
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: 'Total attempt limit, including the first: 1-10, default 3.'
+  example: []
+  syntax:
+    content: public int MaxAttempts { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxAttempts As Integer
+  overload: MWTech.SecurityMonitoring.SecurityDestinationOptions.MaxAttempts*
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.DeliveryTimeoutMilliseconds
+  commentId: P:MWTech.SecurityMonitoring.SecurityDestinationOptions.DeliveryTimeoutMilliseconds
+  id: DeliveryTimeoutMilliseconds
+  parent: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  langs:
+  - csharp
+  - vb
+  name: DeliveryTimeoutMilliseconds
+  nameWithType: SecurityDestinationOptions.DeliveryTimeoutMilliseconds
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.DeliveryTimeoutMilliseconds
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: 'Cooperative delivery budget after dequeue: 1-300000 ms, default 30000; excludes queue residence.'
+  example: []
+  syntax:
+    content: public int DeliveryTimeoutMilliseconds { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property DeliveryTimeoutMilliseconds As Integer
+  overload: MWTech.SecurityMonitoring.SecurityDestinationOptions.DeliveryTimeoutMilliseconds*
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryBaseDelayMilliseconds
+  commentId: P:MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryBaseDelayMilliseconds
+  id: RetryBaseDelayMilliseconds
+  parent: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  langs:
+  - csharp
+  - vb
+  name: RetryBaseDelayMilliseconds
+  nameWithType: SecurityDestinationOptions.RetryBaseDelayMilliseconds
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryBaseDelayMilliseconds
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: 'Jittered exponential retry base: 1-60000 ms, default 100.'
+  example: []
+  syntax:
+    content: public int RetryBaseDelayMilliseconds { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property RetryBaseDelayMilliseconds As Integer
+  overload: MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryBaseDelayMilliseconds*
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryMaxDelayMilliseconds
+  commentId: P:MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryMaxDelayMilliseconds
+  id: RetryMaxDelayMilliseconds
+  parent: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  langs:
+  - csharp
+  - vb
+  name: RetryMaxDelayMilliseconds
+  nameWithType: SecurityDestinationOptions.RetryMaxDelayMilliseconds
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryMaxDelayMilliseconds
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: 'Retry delay ceiling: at least the base and at most 60000 ms, default 2000. Excess Retry-After ends delivery.'
+  example: []
+  syntax:
+    content: public int RetryMaxDelayMilliseconds { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property RetryMaxDelayMilliseconds As Integer
+  overload: MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryMaxDelayMilliseconds*
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.MinimumSeverity
+  commentId: P:MWTech.SecurityMonitoring.SecurityDestinationOptions.MinimumSeverity
+  id: MinimumSeverity
+  parent: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  langs:
+  - csharp
+  - vb
+  name: MinimumSeverity
+  nameWithType: SecurityDestinationOptions.MinimumSeverity
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.MinimumSeverity
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Minimum included severity; defaults to Information.
+  example: []
+  syntax:
+    content: public SecuritySeverity MinimumSeverity { get; set; }
+    parameters: []
+    return:
+      type: MWTech.SecurityMonitoring.SecuritySeverity
+    content.vb: Public Property MinimumSeverity As SecuritySeverity
+  overload: MWTech.SecurityMonitoring.SecurityDestinationOptions.MinimumSeverity*
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.Categories
+  commentId: P:MWTech.SecurityMonitoring.SecurityDestinationOptions.Categories
+  id: Categories
+  parent: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  langs:
+  - csharp
+  - vb
+  name: Categories
+  nameWithType: SecurityDestinationOptions.Categories
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.Categories
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: At most 32 exact ordinal categories; an empty list matches all.
+  example: []
+  syntax:
+    content: public List<string> Categories { get; set; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.List{System.String}
+    content.vb: Public Property Categories As List(Of String)
+  overload: MWTech.SecurityMonitoring.SecurityDestinationOptions.Categories*
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.Options
+  commentId: P:MWTech.SecurityMonitoring.SecurityDestinationOptions.Options
+  id: Options
+  parent: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  langs:
+  - csharp
+  - vb
+  name: Options
+  nameWithType: SecurityDestinationOptions.Options
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.Options
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: At most 16 allowlisted nonsecret provider values; keys up to 64 and values up to 256 UTF-16 code units.
+  example: []
+  syntax:
+    content: public Dictionary<string, string> Options { get; set; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.Dictionary{System.String,System.String}
+    content.vb: Public Property Options As Dictionary(Of String, String)
+  overload: MWTech.SecurityMonitoring.SecurityDestinationOptions.Options*
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.SecretReferences
+  commentId: P:MWTech.SecurityMonitoring.SecurityDestinationOptions.SecretReferences
+  id: SecretReferences
+  parent: MWTech.SecurityMonitoring.SecurityDestinationOptions
+  langs:
+  - csharp
+  - vb
+  name: SecretReferences
+  nameWithType: SecurityDestinationOptions.SecretReferences
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.SecretReferences
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: At most 16 runtime credential identifiers, never secret values; default resolver accepts env:VARIABLE_NAME.
+  example: []
+  syntax:
+    content: public Dictionary<string, string> SecretReferences { get; set; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.Dictionary{System.String,System.String}
+    content.vb: Public Property SecretReferences As Dictionary(Of String, String)
+  overload: MWTech.SecurityMonitoring.SecurityDestinationOptions.SecretReferences*
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.#ctor*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityDestinationOptions.#ctor
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityDestinationOptions.html#MWTech_SecurityMonitoring_SecurityDestinationOptions__ctor
+  name: SecurityDestinationOptions
+  nameWithType: SecurityDestinationOptions.SecurityDestinationOptions
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.SecurityDestinationOptions
+  nameWithType.vb: SecurityDestinationOptions.New
+  fullName.vb: MWTech.SecurityMonitoring.SecurityDestinationOptions.New
+  name.vb: New
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.Name*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityDestinationOptions.Name
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityDestinationOptions.html#MWTech_SecurityMonitoring_SecurityDestinationOptions_Name
+  name: Name
+  nameWithType: SecurityDestinationOptions.Name
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.Name
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.Provider*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityDestinationOptions.Provider
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityDestinationOptions.html#MWTech_SecurityMonitoring_SecurityDestinationOptions_Provider
+  name: Provider
+  nameWithType: SecurityDestinationOptions.Provider
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.Provider
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.Enabled*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityDestinationOptions.Enabled
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityDestinationOptions.html#MWTech_SecurityMonitoring_SecurityDestinationOptions_Enabled
+  name: Enabled
+  nameWithType: SecurityDestinationOptions.Enabled
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.Enabled
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.QueueCapacity*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityDestinationOptions.QueueCapacity
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityDestinationOptions.html#MWTech_SecurityMonitoring_SecurityDestinationOptions_QueueCapacity
+  name: QueueCapacity
+  nameWithType: SecurityDestinationOptions.QueueCapacity
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.QueueCapacity
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.OperationTimeoutMilliseconds*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityDestinationOptions.OperationTimeoutMilliseconds
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityDestinationOptions.html#MWTech_SecurityMonitoring_SecurityDestinationOptions_OperationTimeoutMilliseconds
+  name: OperationTimeoutMilliseconds
+  nameWithType: SecurityDestinationOptions.OperationTimeoutMilliseconds
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.OperationTimeoutMilliseconds
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.MaxAttempts*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityDestinationOptions.MaxAttempts
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityDestinationOptions.html#MWTech_SecurityMonitoring_SecurityDestinationOptions_MaxAttempts
+  name: MaxAttempts
+  nameWithType: SecurityDestinationOptions.MaxAttempts
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.MaxAttempts
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.DeliveryTimeoutMilliseconds*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityDestinationOptions.DeliveryTimeoutMilliseconds
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityDestinationOptions.html#MWTech_SecurityMonitoring_SecurityDestinationOptions_DeliveryTimeoutMilliseconds
+  name: DeliveryTimeoutMilliseconds
+  nameWithType: SecurityDestinationOptions.DeliveryTimeoutMilliseconds
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.DeliveryTimeoutMilliseconds
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryBaseDelayMilliseconds*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryBaseDelayMilliseconds
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityDestinationOptions.html#MWTech_SecurityMonitoring_SecurityDestinationOptions_RetryBaseDelayMilliseconds
+  name: RetryBaseDelayMilliseconds
+  nameWithType: SecurityDestinationOptions.RetryBaseDelayMilliseconds
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryBaseDelayMilliseconds
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryMaxDelayMilliseconds*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryMaxDelayMilliseconds
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityDestinationOptions.html#MWTech_SecurityMonitoring_SecurityDestinationOptions_RetryMaxDelayMilliseconds
+  name: RetryMaxDelayMilliseconds
+  nameWithType: SecurityDestinationOptions.RetryMaxDelayMilliseconds
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.RetryMaxDelayMilliseconds
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.MinimumSeverity*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityDestinationOptions.MinimumSeverity
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityDestinationOptions.html#MWTech_SecurityMonitoring_SecurityDestinationOptions_MinimumSeverity
+  name: MinimumSeverity
+  nameWithType: SecurityDestinationOptions.MinimumSeverity
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.MinimumSeverity
+- uid: MWTech.SecurityMonitoring.SecuritySeverity
+  commentId: T:MWTech.SecurityMonitoring.SecuritySeverity
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecuritySeverity.html
+  name: SecuritySeverity
+  nameWithType: SecuritySeverity
+  fullName: MWTech.SecurityMonitoring.SecuritySeverity
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.Categories*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityDestinationOptions.Categories
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityDestinationOptions.html#MWTech_SecurityMonitoring_SecurityDestinationOptions_Categories
+  name: Categories
+  nameWithType: SecurityDestinationOptions.Categories
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.Categories
+- uid: System.Collections.Generic.List{System.String}
+  commentId: T:System.Collections.Generic.List{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<string>
+  nameWithType: List<string>
+  fullName: System.Collections.Generic.List<string>
+  nameWithType.vb: List(Of String)
+  fullName.vb: System.Collections.Generic.List(Of String)
+  name.vb: List(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.Options*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityDestinationOptions.Options
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityDestinationOptions.html#MWTech_SecurityMonitoring_SecurityDestinationOptions_Options
+  name: Options
+  nameWithType: SecurityDestinationOptions.Options
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.Options
+- uid: System.Collections.Generic.Dictionary{System.String,System.String}
+  commentId: T:System.Collections.Generic.Dictionary{System.String,System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.Dictionary`2
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2
+  name: Dictionary<string, string>
+  nameWithType: Dictionary<string, string>
+  fullName: System.Collections.Generic.Dictionary<string, string>
+  nameWithType.vb: Dictionary(Of String, String)
+  fullName.vb: System.Collections.Generic.Dictionary(Of String, String)
+  name.vb: Dictionary(Of String, String)
+  spec.csharp:
+  - uid: System.Collections.Generic.Dictionary`2
+    name: Dictionary
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.Dictionary`2
+    name: Dictionary
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Collections.Generic.Dictionary`2
+  commentId: T:System.Collections.Generic.Dictionary`2
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2
+  name: Dictionary<TKey, TValue>
+  nameWithType: Dictionary<TKey, TValue>
+  fullName: System.Collections.Generic.Dictionary<TKey, TValue>
+  nameWithType.vb: Dictionary(Of TKey, TValue)
+  fullName.vb: System.Collections.Generic.Dictionary(Of TKey, TValue)
+  name.vb: Dictionary(Of TKey, TValue)
+  spec.csharp:
+  - uid: System.Collections.Generic.Dictionary`2
+    name: Dictionary
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2
+  - name: <
+  - name: TKey
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.Dictionary`2
+    name: Dictionary
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TKey
+  - name: ','
+  - name: " "
+  - name: TValue
+  - name: )
+- uid: MWTech.SecurityMonitoring.SecurityDestinationOptions.SecretReferences*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityDestinationOptions.SecretReferences
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityDestinationOptions.html#MWTech_SecurityMonitoring_SecurityDestinationOptions_SecretReferences
+  name: SecretReferences
+  nameWithType: SecurityDestinationOptions.SecretReferences
+  fullName: MWTech.SecurityMonitoring.SecurityDestinationOptions.SecretReferences
+shouldSkipMarkup: true

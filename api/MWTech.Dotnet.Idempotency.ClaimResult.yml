@@ -1,0 +1,897 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Idempotency.ClaimResult
+  commentId: T:MWTech.Dotnet.Idempotency.ClaimResult
+  id: ClaimResult
+  parent: MWTech.Dotnet.Idempotency
+  children:
+  - MWTech.Dotnet.Idempotency.ClaimResult.#ctor(MWTech.Dotnet.Idempotency.ClaimStatus,System.Nullable{System.Guid},System.Byte[])
+  - MWTech.Dotnet.Idempotency.ClaimResult.Deconstruct(MWTech.Dotnet.Idempotency.ClaimStatus@,System.Nullable{System.Guid}@,System.Byte[]@)
+  - MWTech.Dotnet.Idempotency.ClaimResult.Equals(MWTech.Dotnet.Idempotency.ClaimResult)
+  - MWTech.Dotnet.Idempotency.ClaimResult.Equals(System.Object)
+  - MWTech.Dotnet.Idempotency.ClaimResult.GetHashCode
+  - MWTech.Dotnet.Idempotency.ClaimResult.op_Equality(MWTech.Dotnet.Idempotency.ClaimResult,MWTech.Dotnet.Idempotency.ClaimResult)
+  - MWTech.Dotnet.Idempotency.ClaimResult.op_Inequality(MWTech.Dotnet.Idempotency.ClaimResult,MWTech.Dotnet.Idempotency.ClaimResult)
+  - MWTech.Dotnet.Idempotency.ClaimResult.OwnershipToken
+  - MWTech.Dotnet.Idempotency.ClaimResult.Response
+  - MWTech.Dotnet.Idempotency.ClaimResult.Status
+  - MWTech.Dotnet.Idempotency.ClaimResult.ToString
+  langs:
+  - csharp
+  - vb
+  name: ClaimResult
+  nameWithType: ClaimResult
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  summary: A claim result. Response bytes are a copy; only Started returns an ownership token.
+  example: []
+  syntax:
+    content: 'public sealed record ClaimResult : IEquatable<ClaimResult>'
+    content.vb: Public NotInheritable Class ClaimResult Implements IEquatable(Of ClaimResult)
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{MWTech.Dotnet.Idempotency.ClaimResult}
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.#ctor(MWTech.Dotnet.Idempotency.ClaimStatus,System.Nullable{System.Guid},System.Byte[])
+  commentId: M:MWTech.Dotnet.Idempotency.ClaimResult.#ctor(MWTech.Dotnet.Idempotency.ClaimStatus,System.Nullable{System.Guid},System.Byte[])
+  id: '#ctor(MWTech.Dotnet.Idempotency.ClaimStatus,System.Nullable{System.Guid},System.Byte[])'
+  parent: MWTech.Dotnet.Idempotency.ClaimResult
+  langs:
+  - csharp
+  - vb
+  name: ClaimResult(ClaimStatus, Guid?, byte[]?)
+  nameWithType: ClaimResult.ClaimResult(ClaimStatus, Guid?, byte[]?)
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.ClaimResult(MWTech.Dotnet.Idempotency.ClaimStatus, System.Guid?, byte[]?)
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  summary: A claim result. Response bytes are a copy; only Started returns an ownership token.
+  example: []
+  syntax:
+    content: public ClaimResult(ClaimStatus Status, Guid? OwnershipToken = null, byte[]? Response = null)
+    parameters:
+    - id: Status
+      type: MWTech.Dotnet.Idempotency.ClaimStatus
+    - id: OwnershipToken
+      type: System.Nullable{System.Guid}
+    - id: Response
+      type: System.Byte[]
+    content.vb: Public Sub New(Status As ClaimStatus, OwnershipToken As Guid? = Nothing, Response As Byte() = Nothing)
+  overload: MWTech.Dotnet.Idempotency.ClaimResult.#ctor*
+  nameWithType.vb: ClaimResult.New(ClaimStatus, Guid?, Byte())
+  fullName.vb: MWTech.Dotnet.Idempotency.ClaimResult.New(MWTech.Dotnet.Idempotency.ClaimStatus, System.Guid?, Byte())
+  name.vb: New(ClaimStatus, Guid?, Byte())
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.ToString
+  commentId: M:MWTech.Dotnet.Idempotency.ClaimResult.ToString
+  id: ToString
+  parent: MWTech.Dotnet.Idempotency.ClaimResult
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: ClaimResult.ToString()
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.ToString()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.Dotnet.Idempotency.ClaimResult.ToString*
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.op_Inequality(MWTech.Dotnet.Idempotency.ClaimResult,MWTech.Dotnet.Idempotency.ClaimResult)
+  commentId: M:MWTech.Dotnet.Idempotency.ClaimResult.op_Inequality(MWTech.Dotnet.Idempotency.ClaimResult,MWTech.Dotnet.Idempotency.ClaimResult)
+  id: op_Inequality(MWTech.Dotnet.Idempotency.ClaimResult,MWTech.Dotnet.Idempotency.ClaimResult)
+  parent: MWTech.Dotnet.Idempotency.ClaimResult
+  langs:
+  - csharp
+  - vb
+  name: operator !=(ClaimResult?, ClaimResult?)
+  nameWithType: ClaimResult.operator !=(ClaimResult?, ClaimResult?)
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.operator !=(MWTech.Dotnet.Idempotency.ClaimResult?, MWTech.Dotnet.Idempotency.ClaimResult?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  syntax:
+    content: public static bool operator !=(ClaimResult? left, ClaimResult? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.Idempotency.ClaimResult
+    - id: right
+      type: MWTech.Dotnet.Idempotency.ClaimResult
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <>(left As ClaimResult, right As ClaimResult) As Boolean
+  overload: MWTech.Dotnet.Idempotency.ClaimResult.op_Inequality*
+  nameWithType.vb: ClaimResult.<>(ClaimResult, ClaimResult)
+  fullName.vb: MWTech.Dotnet.Idempotency.ClaimResult.<>(MWTech.Dotnet.Idempotency.ClaimResult, MWTech.Dotnet.Idempotency.ClaimResult)
+  name.vb: <>(ClaimResult, ClaimResult)
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.op_Equality(MWTech.Dotnet.Idempotency.ClaimResult,MWTech.Dotnet.Idempotency.ClaimResult)
+  commentId: M:MWTech.Dotnet.Idempotency.ClaimResult.op_Equality(MWTech.Dotnet.Idempotency.ClaimResult,MWTech.Dotnet.Idempotency.ClaimResult)
+  id: op_Equality(MWTech.Dotnet.Idempotency.ClaimResult,MWTech.Dotnet.Idempotency.ClaimResult)
+  parent: MWTech.Dotnet.Idempotency.ClaimResult
+  langs:
+  - csharp
+  - vb
+  name: operator ==(ClaimResult?, ClaimResult?)
+  nameWithType: ClaimResult.operator ==(ClaimResult?, ClaimResult?)
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.operator ==(MWTech.Dotnet.Idempotency.ClaimResult?, MWTech.Dotnet.Idempotency.ClaimResult?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  syntax:
+    content: public static bool operator ==(ClaimResult? left, ClaimResult? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.Idempotency.ClaimResult
+    - id: right
+      type: MWTech.Dotnet.Idempotency.ClaimResult
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator =(left As ClaimResult, right As ClaimResult) As Boolean
+  overload: MWTech.Dotnet.Idempotency.ClaimResult.op_Equality*
+  nameWithType.vb: ClaimResult.=(ClaimResult, ClaimResult)
+  fullName.vb: MWTech.Dotnet.Idempotency.ClaimResult.=(MWTech.Dotnet.Idempotency.ClaimResult, MWTech.Dotnet.Idempotency.ClaimResult)
+  name.vb: =(ClaimResult, ClaimResult)
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.GetHashCode
+  commentId: M:MWTech.Dotnet.Idempotency.ClaimResult.GetHashCode
+  id: GetHashCode
+  parent: MWTech.Dotnet.Idempotency.ClaimResult
+  langs:
+  - csharp
+  - vb
+  name: GetHashCode()
+  nameWithType: ClaimResult.GetHashCode()
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.GetHashCode()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  example: []
+  syntax:
+    content: public override int GetHashCode()
+    return:
+      type: System.Int32
+    content.vb: Public Overrides Function GetHashCode() As Integer
+  overridden: System.Object.GetHashCode
+  overload: MWTech.Dotnet.Idempotency.ClaimResult.GetHashCode*
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.Equals(System.Object)
+  commentId: M:MWTech.Dotnet.Idempotency.ClaimResult.Equals(System.Object)
+  id: Equals(System.Object)
+  parent: MWTech.Dotnet.Idempotency.ClaimResult
+  langs:
+  - csharp
+  - vb
+  name: Equals(object?)
+  nameWithType: ClaimResult.Equals(object?)
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.Equals(object?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  example: []
+  syntax:
+    content: public override bool Equals(object? obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Equals(obj As Object) As Boolean
+  overridden: System.Object.Equals(System.Object)
+  overload: MWTech.Dotnet.Idempotency.ClaimResult.Equals*
+  nameWithType.vb: ClaimResult.Equals(Object)
+  fullName.vb: MWTech.Dotnet.Idempotency.ClaimResult.Equals(Object)
+  name.vb: Equals(Object)
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.Equals(MWTech.Dotnet.Idempotency.ClaimResult)
+  commentId: M:MWTech.Dotnet.Idempotency.ClaimResult.Equals(MWTech.Dotnet.Idempotency.ClaimResult)
+  id: Equals(MWTech.Dotnet.Idempotency.ClaimResult)
+  parent: MWTech.Dotnet.Idempotency.ClaimResult
+  langs:
+  - csharp
+  - vb
+  name: Equals(ClaimResult?)
+  nameWithType: ClaimResult.Equals(ClaimResult?)
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.Equals(MWTech.Dotnet.Idempotency.ClaimResult?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  example: []
+  syntax:
+    content: public bool Equals(ClaimResult? other)
+    parameters:
+    - id: other
+      type: MWTech.Dotnet.Idempotency.ClaimResult
+    return:
+      type: System.Boolean
+    content.vb: Public Function Equals(other As ClaimResult) As Boolean
+  overload: MWTech.Dotnet.Idempotency.ClaimResult.Equals*
+  implements:
+  - System.IEquatable{MWTech.Dotnet.Idempotency.ClaimResult}.Equals(MWTech.Dotnet.Idempotency.ClaimResult)
+  nameWithType.vb: ClaimResult.Equals(ClaimResult)
+  fullName.vb: MWTech.Dotnet.Idempotency.ClaimResult.Equals(MWTech.Dotnet.Idempotency.ClaimResult)
+  name.vb: Equals(ClaimResult)
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.Deconstruct(MWTech.Dotnet.Idempotency.ClaimStatus@,System.Nullable{System.Guid}@,System.Byte[]@)
+  commentId: M:MWTech.Dotnet.Idempotency.ClaimResult.Deconstruct(MWTech.Dotnet.Idempotency.ClaimStatus@,System.Nullable{System.Guid}@,System.Byte[]@)
+  id: Deconstruct(MWTech.Dotnet.Idempotency.ClaimStatus@,System.Nullable{System.Guid}@,System.Byte[]@)
+  parent: MWTech.Dotnet.Idempotency.ClaimResult
+  langs:
+  - csharp
+  - vb
+  name: Deconstruct(out ClaimStatus, out Guid?, out byte[]?)
+  nameWithType: ClaimResult.Deconstruct(out ClaimStatus, out Guid?, out byte[]?)
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.Deconstruct(out MWTech.Dotnet.Idempotency.ClaimStatus, out System.Guid?, out byte[]?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  syntax:
+    content: public void Deconstruct(out ClaimStatus Status, out Guid? OwnershipToken, out byte[]? Response)
+    parameters:
+    - id: Status
+      type: MWTech.Dotnet.Idempotency.ClaimStatus
+    - id: OwnershipToken
+      type: System.Nullable{System.Guid}
+    - id: Response
+      type: System.Byte[]
+    content.vb: Public Sub Deconstruct(Status As ClaimStatus, OwnershipToken As Guid?, Response As Byte())
+  overload: MWTech.Dotnet.Idempotency.ClaimResult.Deconstruct*
+  nameWithType.vb: ClaimResult.Deconstruct(ClaimStatus, Guid?, Byte())
+  fullName.vb: MWTech.Dotnet.Idempotency.ClaimResult.Deconstruct(MWTech.Dotnet.Idempotency.ClaimStatus, System.Guid?, Byte())
+  name.vb: Deconstruct(ClaimStatus, Guid?, Byte())
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.Status
+  commentId: P:MWTech.Dotnet.Idempotency.ClaimResult.Status
+  id: Status
+  parent: MWTech.Dotnet.Idempotency.ClaimResult
+  langs:
+  - csharp
+  - vb
+  name: Status
+  nameWithType: ClaimResult.Status
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.Status
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  syntax:
+    content: public ClaimStatus Status { get; init; }
+    parameters: []
+    return:
+      type: MWTech.Dotnet.Idempotency.ClaimStatus
+    content.vb: Public Property Status As ClaimStatus
+  overload: MWTech.Dotnet.Idempotency.ClaimResult.Status*
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.OwnershipToken
+  commentId: P:MWTech.Dotnet.Idempotency.ClaimResult.OwnershipToken
+  id: OwnershipToken
+  parent: MWTech.Dotnet.Idempotency.ClaimResult
+  langs:
+  - csharp
+  - vb
+  name: OwnershipToken
+  nameWithType: ClaimResult.OwnershipToken
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.OwnershipToken
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  syntax:
+    content: public Guid? OwnershipToken { get; init; }
+    parameters: []
+    return:
+      type: System.Nullable{System.Guid}
+    content.vb: Public Property OwnershipToken As Guid?
+  overload: MWTech.Dotnet.Idempotency.ClaimResult.OwnershipToken*
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.Response
+  commentId: P:MWTech.Dotnet.Idempotency.ClaimResult.Response
+  id: Response
+  parent: MWTech.Dotnet.Idempotency.ClaimResult
+  langs:
+  - csharp
+  - vb
+  name: Response
+  nameWithType: ClaimResult.Response
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.Response
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.Idempotency
+  namespace: MWTech.Dotnet.Idempotency
+  syntax:
+    content: public byte[]? Response { get; init; }
+    parameters: []
+    return:
+      type: System.Byte[]
+    content.vb: Public Property Response As Byte()
+  overload: MWTech.Dotnet.Idempotency.ClaimResult.Response*
+references:
+- uid: MWTech.Dotnet.Idempotency
+  commentId: N:MWTech.Dotnet.Idempotency
+  isExternal: true
+  name: MWTech.Dotnet.Idempotency
+  nameWithType: MWTech.Dotnet.Idempotency
+  fullName: MWTech.Dotnet.Idempotency
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Idempotency
+    name: Idempotency
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Idempotency
+    name: Idempotency
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{MWTech.Dotnet.Idempotency.ClaimResult}
+  commentId: T:System.IEquatable{MWTech.Dotnet.Idempotency.ClaimResult}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<ClaimResult>
+  nameWithType: IEquatable<ClaimResult>
+  fullName: System.IEquatable<MWTech.Dotnet.Idempotency.ClaimResult>
+  nameWithType.vb: IEquatable(Of ClaimResult)
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.Idempotency.ClaimResult)
+  name.vb: IEquatable(Of ClaimResult)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: MWTech.Dotnet.Idempotency.ClaimResult
+    name: ClaimResult
+    isExternal: true
+    href: MWTech.Dotnet.Idempotency.ClaimResult.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Dotnet.Idempotency.ClaimResult
+    name: ClaimResult
+    isExternal: true
+    href: MWTech.Dotnet.Idempotency.ClaimResult.html
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.#ctor*
+  commentId: Overload:MWTech.Dotnet.Idempotency.ClaimResult.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimResult.html#MWTech_Dotnet_Idempotency_ClaimResult__ctor_MWTech_Dotnet_Idempotency_ClaimStatus_System_Nullable_System_Guid__System_Byte___
+  name: ClaimResult
+  nameWithType: ClaimResult.ClaimResult
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.ClaimResult
+  nameWithType.vb: ClaimResult.New
+  fullName.vb: MWTech.Dotnet.Idempotency.ClaimResult.New
+  name.vb: New
+- uid: MWTech.Dotnet.Idempotency.ClaimStatus
+  commentId: T:MWTech.Dotnet.Idempotency.ClaimStatus
+  parent: MWTech.Dotnet.Idempotency
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimStatus.html
+  name: ClaimStatus
+  nameWithType: ClaimStatus
+  fullName: MWTech.Dotnet.Idempotency.ClaimStatus
+- uid: System.Nullable{System.Guid}
+  commentId: T:System.Nullable{System.Guid}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.guid
+  name: Guid?
+  nameWithType: Guid?
+  fullName: System.Guid?
+  spec.csharp:
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: '?'
+  spec.vb:
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: '?'
+- uid: System.Byte[]
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.byte
+  name: byte[]
+  nameWithType: byte[]
+  fullName: byte[]
+  nameWithType.vb: Byte()
+  fullName.vb: Byte()
+  name.vb: Byte()
+  spec.csharp:
+  - uid: System.Byte
+    name: byte
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.Byte
+    name: Byte
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: (
+  - name: )
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.ToString*
+  commentId: Overload:MWTech.Dotnet.Idempotency.ClaimResult.ToString
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimResult.html#MWTech_Dotnet_Idempotency_ClaimResult_ToString
+  name: ToString
+  nameWithType: ClaimResult.ToString
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.ToString
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.op_Inequality*
+  commentId: Overload:MWTech.Dotnet.Idempotency.ClaimResult.op_Inequality
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimResult.html#MWTech_Dotnet_Idempotency_ClaimResult_op_Inequality_MWTech_Dotnet_Idempotency_ClaimResult_MWTech_Dotnet_Idempotency_ClaimResult_
+  name: operator !=
+  nameWithType: ClaimResult.operator !=
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.operator !=
+  nameWithType.vb: ClaimResult.<>
+  fullName.vb: MWTech.Dotnet.Idempotency.ClaimResult.<>
+  name.vb: <>
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.Idempotency.ClaimResult.op_Inequality*
+    name: '!='
+    isExternal: true
+    href: MWTech.Dotnet.Idempotency.ClaimResult.html#MWTech_Dotnet_Idempotency_ClaimResult_op_Inequality_MWTech_Dotnet_Idempotency_ClaimResult_MWTech_Dotnet_Idempotency_ClaimResult_
+- uid: MWTech.Dotnet.Idempotency.ClaimResult
+  commentId: T:MWTech.Dotnet.Idempotency.ClaimResult
+  parent: MWTech.Dotnet.Idempotency
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimResult.html
+  name: ClaimResult
+  nameWithType: ClaimResult
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.op_Equality*
+  commentId: Overload:MWTech.Dotnet.Idempotency.ClaimResult.op_Equality
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimResult.html#MWTech_Dotnet_Idempotency_ClaimResult_op_Equality_MWTech_Dotnet_Idempotency_ClaimResult_MWTech_Dotnet_Idempotency_ClaimResult_
+  name: operator ==
+  nameWithType: ClaimResult.operator ==
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.operator ==
+  nameWithType.vb: ClaimResult.=
+  fullName.vb: MWTech.Dotnet.Idempotency.ClaimResult.=
+  name.vb: =
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.Idempotency.ClaimResult.op_Equality*
+    name: ==
+    isExternal: true
+    href: MWTech.Dotnet.Idempotency.ClaimResult.html#MWTech_Dotnet_Idempotency_ClaimResult_op_Equality_MWTech_Dotnet_Idempotency_ClaimResult_MWTech_Dotnet_Idempotency_ClaimResult_
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.GetHashCode*
+  commentId: Overload:MWTech.Dotnet.Idempotency.ClaimResult.GetHashCode
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimResult.html#MWTech_Dotnet_Idempotency_ClaimResult_GetHashCode
+  name: GetHashCode
+  nameWithType: ClaimResult.GetHashCode
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.GetHashCode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.Equals*
+  commentId: Overload:MWTech.Dotnet.Idempotency.ClaimResult.Equals
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimResult.html#MWTech_Dotnet_Idempotency_ClaimResult_Equals_System_Object_
+  name: Equals
+  nameWithType: ClaimResult.Equals
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.Equals
+- uid: System.IEquatable{MWTech.Dotnet.Idempotency.ClaimResult}.Equals(MWTech.Dotnet.Idempotency.ClaimResult)
+  commentId: M:System.IEquatable{MWTech.Dotnet.Idempotency.ClaimResult}.Equals(MWTech.Dotnet.Idempotency.ClaimResult)
+  parent: System.IEquatable{MWTech.Dotnet.Idempotency.ClaimResult}
+  definition: System.IEquatable`1.Equals(`0)
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(ClaimResult)
+  nameWithType: IEquatable<ClaimResult>.Equals(ClaimResult)
+  fullName: System.IEquatable<MWTech.Dotnet.Idempotency.ClaimResult>.Equals(MWTech.Dotnet.Idempotency.ClaimResult)
+  nameWithType.vb: IEquatable(Of ClaimResult).Equals(ClaimResult)
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.Idempotency.ClaimResult).Equals(MWTech.Dotnet.Idempotency.ClaimResult)
+  spec.csharp:
+  - uid: System.IEquatable{MWTech.Dotnet.Idempotency.ClaimResult}.Equals(MWTech.Dotnet.Idempotency.ClaimResult)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.Idempotency.ClaimResult
+    name: ClaimResult
+    isExternal: true
+    href: MWTech.Dotnet.Idempotency.ClaimResult.html
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable{MWTech.Dotnet.Idempotency.ClaimResult}.Equals(MWTech.Dotnet.Idempotency.ClaimResult)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.Idempotency.ClaimResult
+    name: ClaimResult
+    isExternal: true
+    href: MWTech.Dotnet.Idempotency.ClaimResult.html
+  - name: )
+- uid: System.IEquatable`1.Equals(`0)
+  commentId: M:System.IEquatable`1.Equals(`0)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(T)
+  nameWithType: IEquatable<T>.Equals(T)
+  fullName: System.IEquatable<T>.Equals(T)
+  nameWithType.vb: IEquatable(Of T).Equals(T)
+  fullName.vb: System.IEquatable(Of T).Equals(T)
+  spec.csharp:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.Deconstruct*
+  commentId: Overload:MWTech.Dotnet.Idempotency.ClaimResult.Deconstruct
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimResult.html#MWTech_Dotnet_Idempotency_ClaimResult_Deconstruct_MWTech_Dotnet_Idempotency_ClaimStatus__System_Nullable_System_Guid___System_Byte____
+  name: Deconstruct
+  nameWithType: ClaimResult.Deconstruct
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.Deconstruct
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.Status*
+  commentId: Overload:MWTech.Dotnet.Idempotency.ClaimResult.Status
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimResult.html#MWTech_Dotnet_Idempotency_ClaimResult_Status
+  name: Status
+  nameWithType: ClaimResult.Status
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.Status
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.OwnershipToken*
+  commentId: Overload:MWTech.Dotnet.Idempotency.ClaimResult.OwnershipToken
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimResult.html#MWTech_Dotnet_Idempotency_ClaimResult_OwnershipToken
+  name: OwnershipToken
+  nameWithType: ClaimResult.OwnershipToken
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.OwnershipToken
+- uid: MWTech.Dotnet.Idempotency.ClaimResult.Response*
+  commentId: Overload:MWTech.Dotnet.Idempotency.ClaimResult.Response
+  isExternal: true
+  href: MWTech.Dotnet.Idempotency.ClaimResult.html#MWTech_Dotnet_Idempotency_ClaimResult_Response
+  name: Response
+  nameWithType: ClaimResult.Response
+  fullName: MWTech.Dotnet.Idempotency.ClaimResult.Response
+shouldSkipMarkup: true

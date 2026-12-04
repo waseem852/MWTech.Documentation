@@ -1,0 +1,109 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.EmailProvider
+  commentId: T:MWTech.Email.EmailProvider
+  id: EmailProvider
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.EmailProvider.MicrosoftGraph
+  - MWTech.Email.EmailProvider.SendGrid
+  - MWTech.Email.EmailProvider.Smtp
+  langs:
+  - csharp
+  - vb
+  name: EmailProvider
+  nameWithType: EmailProvider
+  fullName: MWTech.Email.EmailProvider
+  type: Enum
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public enum EmailProvider
+    content.vb: Public Enum EmailProvider
+- uid: MWTech.Email.EmailProvider.Smtp
+  commentId: F:MWTech.Email.EmailProvider.Smtp
+  id: Smtp
+  parent: MWTech.Email.EmailProvider
+  langs:
+  - csharp
+  - vb
+  name: Smtp
+  nameWithType: EmailProvider.Smtp
+  fullName: MWTech.Email.EmailProvider.Smtp
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Smtp = 0
+    return:
+      type: MWTech.Email.EmailProvider
+- uid: MWTech.Email.EmailProvider.SendGrid
+  commentId: F:MWTech.Email.EmailProvider.SendGrid
+  id: SendGrid
+  parent: MWTech.Email.EmailProvider
+  langs:
+  - csharp
+  - vb
+  name: SendGrid
+  nameWithType: EmailProvider.SendGrid
+  fullName: MWTech.Email.EmailProvider.SendGrid
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: SendGrid = 1
+    return:
+      type: MWTech.Email.EmailProvider
+- uid: MWTech.Email.EmailProvider.MicrosoftGraph
+  commentId: F:MWTech.Email.EmailProvider.MicrosoftGraph
+  id: MicrosoftGraph
+  parent: MWTech.Email.EmailProvider
+  langs:
+  - csharp
+  - vb
+  name: MicrosoftGraph
+  nameWithType: EmailProvider.MicrosoftGraph
+  fullName: MWTech.Email.EmailProvider.MicrosoftGraph
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: MicrosoftGraph = 2
+    return:
+      type: MWTech.Email.EmailProvider
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: MWTech.Email.EmailProvider
+  commentId: T:MWTech.Email.EmailProvider
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailProvider.html
+  name: EmailProvider
+  nameWithType: EmailProvider
+  fullName: MWTech.Email.EmailProvider
+shouldSkipMarkup: true

@@ -1,0 +1,3373 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  id: DataverseService
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core
+  children:
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.#ctor(Microsoft.Xrm.Sdk.IOrganizationService)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Associate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Create(Microsoft.Xrm.Sdk.Entity)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Create``1(``0,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync(Microsoft.Xrm.Sdk.Entity)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync(Microsoft.Xrm.Sdk.Entity,System.Threading.CancellationToken)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync``1(``0,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync``1(``0,System.String,System.Threading.CancellationToken)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Delete(System.String,System.Guid)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync(System.String,System.Guid)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync(System.String,System.Guid,System.Threading.CancellationToken)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Disassociate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Execute(Microsoft.Xrm.Sdk.OrganizationRequest)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.ExecuteAsync(Microsoft.Xrm.Sdk.OrganizationRequest)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.ExecuteAsync(Microsoft.Xrm.Sdk.OrganizationRequest,System.Threading.CancellationToken)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.InnerService
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve``1(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet,System.Threading.CancellationToken)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync``1(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync``1(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet,System.Threading.CancellationToken)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultiple(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultipleAsync(Microsoft.Xrm.Sdk.Query.QueryBase,System.Threading.CancellationToken)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultipleAsync(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingle``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String})
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String})
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.Threading.CancellationToken,System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String})
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Update(Microsoft.Xrm.Sdk.Entity)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Update``1(``0,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync(Microsoft.Xrm.Sdk.Entity)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync(Microsoft.Xrm.Sdk.Entity,System.Threading.CancellationToken)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync``1(``0,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync``1(``0,System.String,System.Threading.CancellationToken)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Upsert(Microsoft.Xrm.Sdk.Entity)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Upsert``1(``0,System.String)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpsertAsync(Microsoft.Xrm.Sdk.Entity)
+  - MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpsertAsync(Microsoft.Xrm.Sdk.Entity,System.Threading.CancellationToken)
+  langs:
+  - csharp
+  - vb
+  name: DataverseService
+  nameWithType: DataverseService
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Convenience mapping over a caller-owned service. The SDK owns throttling; this wrapper never retries.
+  example: []
+  syntax:
+    content: 'public class DataverseService : IOrganizationService'
+    content.vb: Public Class DataverseService Implements IOrganizationService
+  inheritance:
+  - System.Object
+  implements:
+  - Microsoft.Xrm.Sdk.IOrganizationService
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  extensionMethods:
+  - Microsoft.Xrm.Sdk.IOrganizationService.MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.ExecuteBatch(Microsoft.Xrm.Sdk.OrganizationRequest[])
+  - Microsoft.Xrm.Sdk.IOrganizationService.MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.Upsert(Microsoft.Xrm.Sdk.Entity)
+  - Microsoft.Xrm.Sdk.IOrganizationService.MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.WhoAmI
+  - Microsoft.Xrm.Sdk.IOrganizationService.MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  - Microsoft.Xrm.Sdk.IOrganizationService.MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging``1(Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  - Microsoft.Xrm.Sdk.IOrganizationService.MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.GetAttributeDisplayName(System.String,System.String,System.Int32)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.#ctor(Microsoft.Xrm.Sdk.IOrganizationService)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.#ctor(Microsoft.Xrm.Sdk.IOrganizationService)
+  id: '#ctor(Microsoft.Xrm.Sdk.IOrganizationService)'
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: DataverseService(IOrganizationService)
+  nameWithType: DataverseService.DataverseService(IOrganizationService)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DataverseService(Microsoft.Xrm.Sdk.IOrganizationService)
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Uses an existing caller-owned service.
+  example: []
+  syntax:
+    content: public DataverseService(IOrganizationService service)
+    parameters:
+    - id: service
+      type: Microsoft.Xrm.Sdk.IOrganizationService
+    content.vb: Public Sub New(service As IOrganizationService)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.#ctor*
+  nameWithType.vb: DataverseService.New(IOrganizationService)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.New(Microsoft.Xrm.Sdk.IOrganizationService)
+  name.vb: New(IOrganizationService)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Create(Microsoft.Xrm.Sdk.Entity)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Create(Microsoft.Xrm.Sdk.Entity)
+  id: Create(Microsoft.Xrm.Sdk.Entity)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: Create(Entity)
+  nameWithType: DataverseService.Create(Entity)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Create(Microsoft.Xrm.Sdk.Entity)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Creates the supplied entity or explicitly mapped model once using the borrowed SDK service.
+  example: []
+  syntax:
+    content: public Guid Create(Entity entity)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    return:
+      type: System.Guid
+    content.vb: Public Function Create(entity As Entity) As Guid
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Create*
+  implements:
+  - Microsoft.Xrm.Sdk.IOrganizationService.Create(Microsoft.Xrm.Sdk.Entity)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Create``1(``0,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Create``1(``0,System.String)
+  id: Create``1(``0,System.String)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: Create<T>(T, string)
+  nameWithType: DataverseService.Create<T>(T, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Create<T>(T, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Creates the supplied entity or explicitly mapped model once using the borrowed SDK service.
+  example: []
+  syntax:
+    content: 'public EntityReference Create<T>(T poco, string logicalName) where T : class'
+    parameters:
+    - id: poco
+      type: '{T}'
+    - id: logicalName
+      type: System.String
+    typeParameters:
+    - id: T
+    return:
+      type: Microsoft.Xrm.Sdk.EntityReference
+    content.vb: Public Function Create(Of T As Class)(poco As T, logicalName As String) As EntityReference
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Create*
+  nameWithType.vb: DataverseService.Create(Of T)(T, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Create(Of T)(T, String)
+  name.vb: Create(Of T)(T, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync(Microsoft.Xrm.Sdk.Entity)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync(Microsoft.Xrm.Sdk.Entity)
+  id: CreateAsync(Microsoft.Xrm.Sdk.Entity)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: CreateAsync(Entity)
+  nameWithType: DataverseService.CreateAsync(Entity)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync(Microsoft.Xrm.Sdk.Entity)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Creates the supplied entity or explicitly mapped model once using native SDK asynchronous I/O; overloads with a token propagate cancellation.
+  example: []
+  syntax:
+    content: public Task<Guid> CreateAsync(Entity entity)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    return:
+      type: System.Threading.Tasks.Task{System.Guid}
+    content.vb: Public Function CreateAsync(entity As Entity) As Task(Of Guid)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync(Microsoft.Xrm.Sdk.Entity,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync(Microsoft.Xrm.Sdk.Entity,System.Threading.CancellationToken)
+  id: CreateAsync(Microsoft.Xrm.Sdk.Entity,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: CreateAsync(Entity, CancellationToken)
+  nameWithType: DataverseService.CreateAsync(Entity, CancellationToken)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync(Microsoft.Xrm.Sdk.Entity, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Creates the supplied entity or explicitly mapped model once using native SDK asynchronous I/O; overloads with a token propagate cancellation.
+  example: []
+  syntax:
+    content: public Task<Guid> CreateAsync(Entity entity, CancellationToken cancellationToken)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{System.Guid}
+    content.vb: Public Function CreateAsync(entity As Entity, cancellationToken As CancellationToken) As Task(Of Guid)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync``1(``0,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync``1(``0,System.String)
+  id: CreateAsync``1(``0,System.String)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: CreateAsync<T>(T, string)
+  nameWithType: DataverseService.CreateAsync<T>(T, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync<T>(T, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Creates the supplied entity or explicitly mapped model once using native SDK asynchronous I/O; overloads with a token propagate cancellation.
+  example: []
+  syntax:
+    content: 'public Task<EntityReference> CreateAsync<T>(T poco, string logicalName) where T : class'
+    parameters:
+    - id: poco
+      type: '{T}'
+    - id: logicalName
+      type: System.String
+    typeParameters:
+    - id: T
+    return:
+      type: System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.EntityReference}
+    content.vb: Public Function CreateAsync(Of T As Class)(poco As T, logicalName As String) As Task(Of EntityReference)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync*
+  nameWithType.vb: DataverseService.CreateAsync(Of T)(T, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync(Of T)(T, String)
+  name.vb: CreateAsync(Of T)(T, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync``1(``0,System.String,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync``1(``0,System.String,System.Threading.CancellationToken)
+  id: CreateAsync``1(``0,System.String,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: CreateAsync<T>(T, string, CancellationToken)
+  nameWithType: DataverseService.CreateAsync<T>(T, string, CancellationToken)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync<T>(T, string, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Creates the supplied entity or explicitly mapped model once using native SDK asynchronous I/O; overloads with a token propagate cancellation.
+  example: []
+  syntax:
+    content: 'public Task<EntityReference> CreateAsync<T>(T poco, string logicalName, CancellationToken cancellationToken) where T : class'
+    parameters:
+    - id: poco
+      type: '{T}'
+    - id: logicalName
+      type: System.String
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    typeParameters:
+    - id: T
+    return:
+      type: System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.EntityReference}
+    content.vb: Public Function CreateAsync(Of T As Class)(poco As T, logicalName As String, cancellationToken As CancellationToken) As Task(Of EntityReference)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync*
+  nameWithType.vb: DataverseService.CreateAsync(Of T)(T, String, CancellationToken)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync(Of T)(T, String, System.Threading.CancellationToken)
+  name.vb: CreateAsync(Of T)(T, String, CancellationToken)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Update(Microsoft.Xrm.Sdk.Entity)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Update(Microsoft.Xrm.Sdk.Entity)
+  id: Update(Microsoft.Xrm.Sdk.Entity)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: Update(Entity)
+  nameWithType: DataverseService.Update(Entity)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Update(Microsoft.Xrm.Sdk.Entity)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Updates the supplied entity or explicitly mapped model once; explicit Entity null attributes retain SDK clearing semantics.
+  example: []
+  syntax:
+    content: public void Update(Entity entity)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    content.vb: Public Sub Update(entity As Entity)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Update*
+  implements:
+  - Microsoft.Xrm.Sdk.IOrganizationService.Update(Microsoft.Xrm.Sdk.Entity)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Update``1(``0,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Update``1(``0,System.String)
+  id: Update``1(``0,System.String)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: Update<T>(T, string)
+  nameWithType: DataverseService.Update<T>(T, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Update<T>(T, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Updates the supplied entity or explicitly mapped model once; explicit Entity null attributes retain SDK clearing semantics.
+  example: []
+  syntax:
+    content: 'public void Update<T>(T poco, string logicalName) where T : class'
+    parameters:
+    - id: poco
+      type: '{T}'
+    - id: logicalName
+      type: System.String
+    typeParameters:
+    - id: T
+    content.vb: Public Sub Update(Of T As Class)(poco As T, logicalName As String)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Update*
+  nameWithType.vb: DataverseService.Update(Of T)(T, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Update(Of T)(T, String)
+  name.vb: Update(Of T)(T, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync(Microsoft.Xrm.Sdk.Entity)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync(Microsoft.Xrm.Sdk.Entity)
+  id: UpdateAsync(Microsoft.Xrm.Sdk.Entity)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: UpdateAsync(Entity)
+  nameWithType: DataverseService.UpdateAsync(Entity)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync(Microsoft.Xrm.Sdk.Entity)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Updates once using native SDK asynchronous I/O; overloads with a token propagate cancellation and never replay uncertain writes.
+  example: []
+  syntax:
+    content: public Task UpdateAsync(Entity entity)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function UpdateAsync(entity As Entity) As Task
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync(Microsoft.Xrm.Sdk.Entity,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync(Microsoft.Xrm.Sdk.Entity,System.Threading.CancellationToken)
+  id: UpdateAsync(Microsoft.Xrm.Sdk.Entity,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: UpdateAsync(Entity, CancellationToken)
+  nameWithType: DataverseService.UpdateAsync(Entity, CancellationToken)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync(Microsoft.Xrm.Sdk.Entity, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Updates once using native SDK asynchronous I/O; overloads with a token propagate cancellation and never replay uncertain writes.
+  example: []
+  syntax:
+    content: public Task UpdateAsync(Entity entity, CancellationToken cancellationToken)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function UpdateAsync(entity As Entity, cancellationToken As CancellationToken) As Task
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync``1(``0,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync``1(``0,System.String)
+  id: UpdateAsync``1(``0,System.String)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: UpdateAsync<T>(T, string)
+  nameWithType: DataverseService.UpdateAsync<T>(T, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync<T>(T, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Updates once using native SDK asynchronous I/O; overloads with a token propagate cancellation and never replay uncertain writes.
+  example: []
+  syntax:
+    content: 'public Task UpdateAsync<T>(T poco, string logicalName) where T : class'
+    parameters:
+    - id: poco
+      type: '{T}'
+    - id: logicalName
+      type: System.String
+    typeParameters:
+    - id: T
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function UpdateAsync(Of T As Class)(poco As T, logicalName As String) As Task
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync*
+  nameWithType.vb: DataverseService.UpdateAsync(Of T)(T, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync(Of T)(T, String)
+  name.vb: UpdateAsync(Of T)(T, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync``1(``0,System.String,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync``1(``0,System.String,System.Threading.CancellationToken)
+  id: UpdateAsync``1(``0,System.String,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: UpdateAsync<T>(T, string, CancellationToken)
+  nameWithType: DataverseService.UpdateAsync<T>(T, string, CancellationToken)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync<T>(T, string, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Updates once using native SDK asynchronous I/O; overloads with a token propagate cancellation and never replay uncertain writes.
+  example: []
+  syntax:
+    content: 'public Task UpdateAsync<T>(T poco, string logicalName, CancellationToken cancellationToken) where T : class'
+    parameters:
+    - id: poco
+      type: '{T}'
+    - id: logicalName
+      type: System.String
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    typeParameters:
+    - id: T
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function UpdateAsync(Of T As Class)(poco As T, logicalName As String, cancellationToken As CancellationToken) As Task
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync*
+  nameWithType.vb: DataverseService.UpdateAsync(Of T)(T, String, CancellationToken)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync(Of T)(T, String, System.Threading.CancellationToken)
+  name.vb: UpdateAsync(Of T)(T, String, CancellationToken)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Upsert(Microsoft.Xrm.Sdk.Entity)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Upsert(Microsoft.Xrm.Sdk.Entity)
+  id: Upsert(Microsoft.Xrm.Sdk.Entity)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: Upsert(Entity)
+  nameWithType: DataverseService.Upsert(Entity)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Upsert(Microsoft.Xrm.Sdk.Entity)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Executes a native upsert once and returns its SDK target reference; alternate-key and server outcome semantics remain SDK-owned.
+  example: []
+  syntax:
+    content: public EntityReference Upsert(Entity entity)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    return:
+      type: Microsoft.Xrm.Sdk.EntityReference
+    content.vb: Public Function Upsert(entity As Entity) As EntityReference
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Upsert*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Upsert``1(``0,System.String)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Upsert``1(``0,System.String)
+  id: Upsert``1(``0,System.String)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: Upsert<T>(T, string)
+  nameWithType: DataverseService.Upsert<T>(T, string)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Upsert<T>(T, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Executes a native upsert once and returns its SDK target reference; alternate-key and server outcome semantics remain SDK-owned.
+  example: []
+  syntax:
+    content: 'public EntityReference Upsert<T>(T poco, string logicalName) where T : class'
+    parameters:
+    - id: poco
+      type: '{T}'
+    - id: logicalName
+      type: System.String
+    typeParameters:
+    - id: T
+    return:
+      type: Microsoft.Xrm.Sdk.EntityReference
+    content.vb: Public Function Upsert(Of T As Class)(poco As T, logicalName As String) As EntityReference
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Upsert*
+  nameWithType.vb: DataverseService.Upsert(Of T)(T, String)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Upsert(Of T)(T, String)
+  name.vb: Upsert(Of T)(T, String)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpsertAsync(Microsoft.Xrm.Sdk.Entity)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpsertAsync(Microsoft.Xrm.Sdk.Entity)
+  id: UpsertAsync(Microsoft.Xrm.Sdk.Entity)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: UpsertAsync(Entity)
+  nameWithType: DataverseService.UpsertAsync(Entity)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpsertAsync(Microsoft.Xrm.Sdk.Entity)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Executes a native asynchronous upsert once; cancellation does not establish that an uncertain write failed.
+  example: []
+  syntax:
+    content: public Task<EntityReference> UpsertAsync(Entity entity)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    return:
+      type: System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.EntityReference}
+    content.vb: Public Function UpsertAsync(entity As Entity) As Task(Of EntityReference)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpsertAsync*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpsertAsync(Microsoft.Xrm.Sdk.Entity,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpsertAsync(Microsoft.Xrm.Sdk.Entity,System.Threading.CancellationToken)
+  id: UpsertAsync(Microsoft.Xrm.Sdk.Entity,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: UpsertAsync(Entity, CancellationToken)
+  nameWithType: DataverseService.UpsertAsync(Entity, CancellationToken)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpsertAsync(Microsoft.Xrm.Sdk.Entity, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Executes a native asynchronous upsert once; cancellation does not establish that an uncertain write failed.
+  example: []
+  syntax:
+    content: public Task<EntityReference> UpsertAsync(Entity entity, CancellationToken cancellationToken)
+    parameters:
+    - id: entity
+      type: Microsoft.Xrm.Sdk.Entity
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.EntityReference}
+    content.vb: Public Function UpsertAsync(entity As Entity, cancellationToken As CancellationToken) As Task(Of EntityReference)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpsertAsync*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Delete(System.String,System.Guid)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Delete(System.String,System.Guid)
+  id: Delete(System.String,System.Guid)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: Delete(string, Guid)
+  nameWithType: DataverseService.Delete(string, Guid)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Delete(string, System.Guid)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Deletes the identified record once using the borrowed SDK service.
+  example: []
+  syntax:
+    content: public void Delete(string entityName, Guid id)
+    parameters:
+    - id: entityName
+      type: System.String
+    - id: id
+      type: System.Guid
+    content.vb: Public Sub Delete(entityName As String, id As Guid)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Delete*
+  implements:
+  - Microsoft.Xrm.Sdk.IOrganizationService.Delete(System.String,System.Guid)
+  nameWithType.vb: DataverseService.Delete(String, Guid)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Delete(String, System.Guid)
+  name.vb: Delete(String, Guid)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync(System.String,System.Guid)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync(System.String,System.Guid)
+  id: DeleteAsync(System.String,System.Guid)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: DeleteAsync(string, Guid)
+  nameWithType: DataverseService.DeleteAsync(string, Guid)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync(string, System.Guid)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Deletes the identified record once using native SDK asynchronous I/O; overloads with a token propagate cancellation.
+  example: []
+  syntax:
+    content: public Task DeleteAsync(string entityName, Guid id)
+    parameters:
+    - id: entityName
+      type: System.String
+    - id: id
+      type: System.Guid
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function DeleteAsync(entityName As String, id As Guid) As Task
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync*
+  nameWithType.vb: DataverseService.DeleteAsync(String, Guid)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync(String, System.Guid)
+  name.vb: DeleteAsync(String, Guid)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync(System.String,System.Guid,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync(System.String,System.Guid,System.Threading.CancellationToken)
+  id: DeleteAsync(System.String,System.Guid,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: DeleteAsync(string, Guid, CancellationToken)
+  nameWithType: DataverseService.DeleteAsync(string, Guid, CancellationToken)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync(string, System.Guid, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Deletes the identified record once using native SDK asynchronous I/O; overloads with a token propagate cancellation.
+  example: []
+  syntax:
+    content: public Task DeleteAsync(string entityName, Guid id, CancellationToken cancellationToken)
+    parameters:
+    - id: entityName
+      type: System.String
+    - id: id
+      type: System.Guid
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function DeleteAsync(entityName As String, id As Guid, cancellationToken As CancellationToken) As Task
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync*
+  nameWithType.vb: DataverseService.DeleteAsync(String, Guid, CancellationToken)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync(String, System.Guid, System.Threading.CancellationToken)
+  name.vb: DeleteAsync(String, Guid, CancellationToken)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Associate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Associate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  id: Associate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: Associate(string, Guid, Relationship, EntityReferenceCollection)
+  nameWithType: DataverseService.Associate(string, Guid, Relationship, EntityReferenceCollection)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Associate(string, System.Guid, Microsoft.Xrm.Sdk.Relationship, Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Delegates the supplied relationship association once to the borrowed SDK service.
+  example: []
+  syntax:
+    content: public void Associate(string entityName, Guid entityId, Relationship relationship, EntityReferenceCollection relatedEntities)
+    parameters:
+    - id: entityName
+      type: System.String
+    - id: entityId
+      type: System.Guid
+    - id: relationship
+      type: Microsoft.Xrm.Sdk.Relationship
+    - id: relatedEntities
+      type: Microsoft.Xrm.Sdk.EntityReferenceCollection
+    content.vb: Public Sub Associate(entityName As String, entityId As Guid, relationship As Relationship, relatedEntities As EntityReferenceCollection)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Associate*
+  implements:
+  - Microsoft.Xrm.Sdk.IOrganizationService.Associate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  nameWithType.vb: DataverseService.Associate(String, Guid, Relationship, EntityReferenceCollection)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Associate(String, System.Guid, Microsoft.Xrm.Sdk.Relationship, Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  name.vb: Associate(String, Guid, Relationship, EntityReferenceCollection)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Disassociate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Disassociate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  id: Disassociate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: Disassociate(string, Guid, Relationship, EntityReferenceCollection)
+  nameWithType: DataverseService.Disassociate(string, Guid, Relationship, EntityReferenceCollection)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Disassociate(string, System.Guid, Microsoft.Xrm.Sdk.Relationship, Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Delegates the supplied relationship disassociation once to the borrowed SDK service.
+  example: []
+  syntax:
+    content: public void Disassociate(string entityName, Guid entityId, Relationship relationship, EntityReferenceCollection relatedEntities)
+    parameters:
+    - id: entityName
+      type: System.String
+    - id: entityId
+      type: System.Guid
+    - id: relationship
+      type: Microsoft.Xrm.Sdk.Relationship
+    - id: relatedEntities
+      type: Microsoft.Xrm.Sdk.EntityReferenceCollection
+    content.vb: Public Sub Disassociate(entityName As String, entityId As Guid, relationship As Relationship, relatedEntities As EntityReferenceCollection)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Disassociate*
+  implements:
+  - Microsoft.Xrm.Sdk.IOrganizationService.Disassociate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  nameWithType.vb: DataverseService.Disassociate(String, Guid, Relationship, EntityReferenceCollection)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Disassociate(String, System.Guid, Microsoft.Xrm.Sdk.Relationship, Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  name.vb: Disassociate(String, Guid, Relationship, EntityReferenceCollection)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  id: Retrieve(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: Retrieve(string, Guid, ColumnSet)
+  nameWithType: DataverseService.Retrieve(string, Guid, ColumnSet)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve(string, System.Guid, Microsoft.Xrm.Sdk.Query.ColumnSet)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Retrieves the identified record with the caller-selected columns and optionally maps it to the requested model.
+  example: []
+  syntax:
+    content: public Entity Retrieve(string entityName, Guid id, ColumnSet columns)
+    parameters:
+    - id: entityName
+      type: System.String
+    - id: id
+      type: System.Guid
+    - id: columns
+      type: Microsoft.Xrm.Sdk.Query.ColumnSet
+    return:
+      type: Microsoft.Xrm.Sdk.Entity
+    content.vb: Public Function Retrieve(entityName As String, id As Guid, columns As ColumnSet) As Entity
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve*
+  implements:
+  - Microsoft.Xrm.Sdk.IOrganizationService.Retrieve(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  nameWithType.vb: DataverseService.Retrieve(String, Guid, ColumnSet)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve(String, System.Guid, Microsoft.Xrm.Sdk.Query.ColumnSet)
+  name.vb: Retrieve(String, Guid, ColumnSet)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve``1(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve``1(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  id: Retrieve``1(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: Retrieve<T>(string, Guid, ColumnSet)
+  nameWithType: DataverseService.Retrieve<T>(string, Guid, ColumnSet)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve<T>(string, System.Guid, Microsoft.Xrm.Sdk.Query.ColumnSet)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Retrieves the identified record with the caller-selected columns and optionally maps it to the requested model.
+  example: []
+  syntax:
+    content: 'public T Retrieve<T>(string entityName, Guid id, ColumnSet columns) where T : class, new()'
+    parameters:
+    - id: entityName
+      type: System.String
+    - id: id
+      type: System.Guid
+    - id: columns
+      type: Microsoft.Xrm.Sdk.Query.ColumnSet
+    typeParameters:
+    - id: T
+    return:
+      type: '{T}'
+    content.vb: Public Function Retrieve(Of T As {Class, New})(entityName As String, id As Guid, columns As ColumnSet) As T
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve*
+  nameWithType.vb: DataverseService.Retrieve(Of T)(String, Guid, ColumnSet)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve(Of T)(String, System.Guid, Microsoft.Xrm.Sdk.Query.ColumnSet)
+  name.vb: Retrieve(Of T)(String, Guid, ColumnSet)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  id: RetrieveAsync(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: RetrieveAsync(string, Guid, ColumnSet)
+  nameWithType: DataverseService.RetrieveAsync(string, Guid, ColumnSet)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync(string, System.Guid, Microsoft.Xrm.Sdk.Query.ColumnSet)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Retrieves the identified record and selected columns through native SDK asynchronous I/O, optionally mapping the result.
+  example: []
+  syntax:
+    content: public Task<Entity> RetrieveAsync(string entityName, Guid id, ColumnSet columns)
+    parameters:
+    - id: entityName
+      type: System.String
+    - id: id
+      type: System.Guid
+    - id: columns
+      type: Microsoft.Xrm.Sdk.Query.ColumnSet
+    return:
+      type: System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.Entity}
+    content.vb: Public Function RetrieveAsync(entityName As String, id As Guid, columns As ColumnSet) As Task(Of Entity)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync*
+  nameWithType.vb: DataverseService.RetrieveAsync(String, Guid, ColumnSet)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync(String, System.Guid, Microsoft.Xrm.Sdk.Query.ColumnSet)
+  name.vb: RetrieveAsync(String, Guid, ColumnSet)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet,System.Threading.CancellationToken)
+  id: RetrieveAsync(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: RetrieveAsync(string, Guid, ColumnSet, CancellationToken)
+  nameWithType: DataverseService.RetrieveAsync(string, Guid, ColumnSet, CancellationToken)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync(string, System.Guid, Microsoft.Xrm.Sdk.Query.ColumnSet, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Retrieves the identified record and selected columns through native SDK asynchronous I/O, optionally mapping the result.
+  example: []
+  syntax:
+    content: public Task<Entity> RetrieveAsync(string entityName, Guid id, ColumnSet columns, CancellationToken cancellationToken)
+    parameters:
+    - id: entityName
+      type: System.String
+    - id: id
+      type: System.Guid
+    - id: columns
+      type: Microsoft.Xrm.Sdk.Query.ColumnSet
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.Entity}
+    content.vb: Public Function RetrieveAsync(entityName As String, id As Guid, columns As ColumnSet, cancellationToken As CancellationToken) As Task(Of Entity)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync*
+  nameWithType.vb: DataverseService.RetrieveAsync(String, Guid, ColumnSet, CancellationToken)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync(String, System.Guid, Microsoft.Xrm.Sdk.Query.ColumnSet, System.Threading.CancellationToken)
+  name.vb: RetrieveAsync(String, Guid, ColumnSet, CancellationToken)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync``1(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync``1(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  id: RetrieveAsync``1(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: RetrieveAsync<T>(string, Guid, ColumnSet)
+  nameWithType: DataverseService.RetrieveAsync<T>(string, Guid, ColumnSet)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync<T>(string, System.Guid, Microsoft.Xrm.Sdk.Query.ColumnSet)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Retrieves the identified record and selected columns through native SDK asynchronous I/O, optionally mapping the result.
+  example: []
+  syntax:
+    content: 'public Task<T> RetrieveAsync<T>(string entityName, Guid id, ColumnSet columns) where T : class, new()'
+    parameters:
+    - id: entityName
+      type: System.String
+    - id: id
+      type: System.Guid
+    - id: columns
+      type: Microsoft.Xrm.Sdk.Query.ColumnSet
+    typeParameters:
+    - id: T
+    return:
+      type: System.Threading.Tasks.Task{{T}}
+    content.vb: Public Function RetrieveAsync(Of T As {Class, New})(entityName As String, id As Guid, columns As ColumnSet) As Task(Of T)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync*
+  nameWithType.vb: DataverseService.RetrieveAsync(Of T)(String, Guid, ColumnSet)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync(Of T)(String, System.Guid, Microsoft.Xrm.Sdk.Query.ColumnSet)
+  name.vb: RetrieveAsync(Of T)(String, Guid, ColumnSet)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync``1(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync``1(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet,System.Threading.CancellationToken)
+  id: RetrieveAsync``1(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: RetrieveAsync<T>(string, Guid, ColumnSet, CancellationToken)
+  nameWithType: DataverseService.RetrieveAsync<T>(string, Guid, ColumnSet, CancellationToken)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync<T>(string, System.Guid, Microsoft.Xrm.Sdk.Query.ColumnSet, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Retrieves the identified record and selected columns through native SDK asynchronous I/O, optionally mapping the result.
+  example: []
+  syntax:
+    content: 'public Task<T> RetrieveAsync<T>(string entityName, Guid id, ColumnSet columns, CancellationToken cancellationToken) where T : class, new()'
+    parameters:
+    - id: entityName
+      type: System.String
+    - id: id
+      type: System.Guid
+    - id: columns
+      type: Microsoft.Xrm.Sdk.Query.ColumnSet
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    typeParameters:
+    - id: T
+    return:
+      type: System.Threading.Tasks.Task{{T}}
+    content.vb: Public Function RetrieveAsync(Of T As {Class, New})(entityName As String, id As Guid, columns As ColumnSet, cancellationToken As CancellationToken) As Task(Of T)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync*
+  nameWithType.vb: DataverseService.RetrieveAsync(Of T)(String, Guid, ColumnSet, CancellationToken)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync(Of T)(String, System.Guid, Microsoft.Xrm.Sdk.Query.ColumnSet, System.Threading.CancellationToken)
+  name.vb: RetrieveAsync(Of T)(String, Guid, ColumnSet, CancellationToken)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultiple(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultiple(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  id: RetrieveMultiple(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: RetrieveMultiple(QueryExpression)
+  nameWithType: DataverseService.RetrieveMultiple(QueryExpression)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultiple(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Retrieves one native query result page; use PagingHelper for bounded forward enumeration.
+  example: []
+  syntax:
+    content: public EntityCollection RetrieveMultiple(QueryExpression query)
+    parameters:
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    return:
+      type: Microsoft.Xrm.Sdk.EntityCollection
+    content.vb: Public Function RetrieveMultiple(query As QueryExpression) As EntityCollection
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultiple*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultipleAsync(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultipleAsync(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  id: RetrieveMultipleAsync(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: RetrieveMultipleAsync(QueryExpression)
+  nameWithType: DataverseService.RetrieveMultipleAsync(QueryExpression)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultipleAsync(Microsoft.Xrm.Sdk.Query.QueryExpression)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Retrieves one native asynchronous query page; the cancellation overload forwards its token to the SDK.
+  example: []
+  syntax:
+    content: public Task<EntityCollection> RetrieveMultipleAsync(QueryExpression query)
+    parameters:
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    return:
+      type: System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.EntityCollection}
+    content.vb: Public Function RetrieveMultipleAsync(query As QueryExpression) As Task(Of EntityCollection)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultipleAsync*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultipleAsync(Microsoft.Xrm.Sdk.Query.QueryBase,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultipleAsync(Microsoft.Xrm.Sdk.Query.QueryBase,System.Threading.CancellationToken)
+  id: RetrieveMultipleAsync(Microsoft.Xrm.Sdk.Query.QueryBase,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: RetrieveMultipleAsync(QueryBase, CancellationToken)
+  nameWithType: DataverseService.RetrieveMultipleAsync(QueryBase, CancellationToken)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultipleAsync(Microsoft.Xrm.Sdk.Query.QueryBase, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Retrieves one native asynchronous query page; the cancellation overload forwards its token to the SDK.
+  example: []
+  syntax:
+    content: public Task<EntityCollection> RetrieveMultipleAsync(QueryBase query, CancellationToken cancellationToken)
+    parameters:
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryBase
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.EntityCollection}
+    content.vb: Public Function RetrieveMultipleAsync(query As QueryBase, cancellationToken As CancellationToken) As Task(Of EntityCollection)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultipleAsync*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingle``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String})
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingle``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String})
+  id: RetrieveSingle``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String})
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: RetrieveSingle<T>(QueryExpression, Func<Entity, string, string?>?)
+  nameWithType: DataverseService.RetrieveSingle<T>(QueryExpression, Func<Entity, string, string?>?)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingle<T>(Microsoft.Xrm.Sdk.Query.QueryExpression, System.Func<Microsoft.Xrm.Sdk.Entity, string, string?>?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Maps the first record of one query page and throws when that page is empty; this does not enforce server-side uniqueness.
+  example: []
+  syntax:
+    content: 'public T RetrieveSingle<T>(QueryExpression query, Func<Entity, string, string?>? labelResolver = null) where T : class, new()'
+    parameters:
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    - id: labelResolver
+      type: System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String}
+    typeParameters:
+    - id: T
+    return:
+      type: '{T}'
+    content.vb: Public Function RetrieveSingle(Of T As {Class, New})(query As QueryExpression, labelResolver As Func(Of Entity, String, String) = Nothing) As T
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingle*
+  nameWithType.vb: DataverseService.RetrieveSingle(Of T)(QueryExpression, Func(Of Entity, String, String))
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingle(Of T)(Microsoft.Xrm.Sdk.Query.QueryExpression, System.Func(Of Microsoft.Xrm.Sdk.Entity, String, String))
+  name.vb: RetrieveSingle(Of T)(QueryExpression, Func(Of Entity, String, String))
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String})
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String})
+  id: RetrieveSingleAsync``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String})
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: RetrieveSingleAsync<T>(QueryExpression, Func<Entity, string, string?>?)
+  nameWithType: DataverseService.RetrieveSingleAsync<T>(QueryExpression, Func<Entity, string, string?>?)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync<T>(Microsoft.Xrm.Sdk.Query.QueryExpression, System.Func<Microsoft.Xrm.Sdk.Entity, string, string?>?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Asynchronously retrieves one query page and maps its first record, throwing for an empty page; uniqueness is not enforced.
+  example: []
+  syntax:
+    content: 'public Task<T> RetrieveSingleAsync<T>(QueryExpression query, Func<Entity, string, string?>? labelResolver = null) where T : class, new()'
+    parameters:
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    - id: labelResolver
+      type: System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String}
+    typeParameters:
+    - id: T
+    return:
+      type: System.Threading.Tasks.Task{{T}}
+    content.vb: Public Function RetrieveSingleAsync(Of T As {Class, New})(query As QueryExpression, labelResolver As Func(Of Entity, String, String) = Nothing) As Task(Of T)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync*
+  nameWithType.vb: DataverseService.RetrieveSingleAsync(Of T)(QueryExpression, Func(Of Entity, String, String))
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync(Of T)(Microsoft.Xrm.Sdk.Query.QueryExpression, System.Func(Of Microsoft.Xrm.Sdk.Entity, String, String))
+  name.vb: RetrieveSingleAsync(Of T)(QueryExpression, Func(Of Entity, String, String))
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.Threading.CancellationToken,System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String})
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.Threading.CancellationToken,System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String})
+  id: RetrieveSingleAsync``1(Microsoft.Xrm.Sdk.Query.QueryExpression,System.Threading.CancellationToken,System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String})
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: RetrieveSingleAsync<T>(QueryExpression, CancellationToken, Func<Entity, string, string?>?)
+  nameWithType: DataverseService.RetrieveSingleAsync<T>(QueryExpression, CancellationToken, Func<Entity, string, string?>?)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync<T>(Microsoft.Xrm.Sdk.Query.QueryExpression, System.Threading.CancellationToken, System.Func<Microsoft.Xrm.Sdk.Entity, string, string?>?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Asynchronously retrieves one query page and maps its first record, throwing for an empty page; uniqueness is not enforced.
+  example: []
+  syntax:
+    content: 'public Task<T> RetrieveSingleAsync<T>(QueryExpression query, CancellationToken cancellationToken, Func<Entity, string, string?>? labelResolver = null) where T : class, new()'
+    parameters:
+    - id: query
+      type: Microsoft.Xrm.Sdk.Query.QueryExpression
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    - id: labelResolver
+      type: System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String}
+    typeParameters:
+    - id: T
+    return:
+      type: System.Threading.Tasks.Task{{T}}
+    content.vb: Public Function RetrieveSingleAsync(Of T As {Class, New})(query As QueryExpression, cancellationToken As CancellationToken, labelResolver As Func(Of Entity, String, String) = Nothing) As Task(Of T)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync*
+  nameWithType.vb: DataverseService.RetrieveSingleAsync(Of T)(QueryExpression, CancellationToken, Func(Of Entity, String, String))
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync(Of T)(Microsoft.Xrm.Sdk.Query.QueryExpression, System.Threading.CancellationToken, System.Func(Of Microsoft.Xrm.Sdk.Entity, String, String))
+  name.vb: RetrieveSingleAsync(Of T)(QueryExpression, CancellationToken, Func(Of Entity, String, String))
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Execute(Microsoft.Xrm.Sdk.OrganizationRequest)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Execute(Microsoft.Xrm.Sdk.OrganizationRequest)
+  id: Execute(Microsoft.Xrm.Sdk.OrganizationRequest)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: Execute(OrganizationRequest)
+  nameWithType: DataverseService.Execute(OrganizationRequest)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Execute(Microsoft.Xrm.Sdk.OrganizationRequest)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Executes the supplied native request once and returns the SDK response without wrapper retry or transaction changes.
+  example: []
+  syntax:
+    content: public OrganizationResponse Execute(OrganizationRequest request)
+    parameters:
+    - id: request
+      type: Microsoft.Xrm.Sdk.OrganizationRequest
+    return:
+      type: Microsoft.Xrm.Sdk.OrganizationResponse
+    content.vb: Public Function Execute(request As OrganizationRequest) As OrganizationResponse
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Execute*
+  implements:
+  - Microsoft.Xrm.Sdk.IOrganizationService.Execute(Microsoft.Xrm.Sdk.OrganizationRequest)
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.ExecuteAsync(Microsoft.Xrm.Sdk.OrganizationRequest)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.ExecuteAsync(Microsoft.Xrm.Sdk.OrganizationRequest)
+  id: ExecuteAsync(Microsoft.Xrm.Sdk.OrganizationRequest)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: ExecuteAsync(OrganizationRequest)
+  nameWithType: DataverseService.ExecuteAsync(OrganizationRequest)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.ExecuteAsync(Microsoft.Xrm.Sdk.OrganizationRequest)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Executes the supplied native request once asynchronously; overloads with a token require the cancellable SDK interface.
+  example: []
+  syntax:
+    content: public Task<OrganizationResponse> ExecuteAsync(OrganizationRequest request)
+    parameters:
+    - id: request
+      type: Microsoft.Xrm.Sdk.OrganizationRequest
+    return:
+      type: System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.OrganizationResponse}
+    content.vb: Public Function ExecuteAsync(request As OrganizationRequest) As Task(Of OrganizationResponse)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.ExecuteAsync*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.ExecuteAsync(Microsoft.Xrm.Sdk.OrganizationRequest,System.Threading.CancellationToken)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.ExecuteAsync(Microsoft.Xrm.Sdk.OrganizationRequest,System.Threading.CancellationToken)
+  id: ExecuteAsync(Microsoft.Xrm.Sdk.OrganizationRequest,System.Threading.CancellationToken)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: ExecuteAsync(OrganizationRequest, CancellationToken)
+  nameWithType: DataverseService.ExecuteAsync(OrganizationRequest, CancellationToken)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.ExecuteAsync(Microsoft.Xrm.Sdk.OrganizationRequest, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: Executes the supplied native request once asynchronously; overloads with a token require the cancellable SDK interface.
+  example: []
+  syntax:
+    content: public Task<OrganizationResponse> ExecuteAsync(OrganizationRequest request, CancellationToken cancellationToken)
+    parameters:
+    - id: request
+      type: Microsoft.Xrm.Sdk.OrganizationRequest
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.OrganizationResponse}
+    content.vb: Public Function ExecuteAsync(request As OrganizationRequest, cancellationToken As CancellationToken) As Task(Of OrganizationResponse)
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.ExecuteAsync*
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.InnerService
+  commentId: P:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.InnerService
+  id: InnerService
+  parent: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService
+  langs:
+  - csharp
+  - vb
+  name: InnerService
+  nameWithType: DataverseService.InnerService
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.InnerService
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.Dataverse.Helpers
+  namespace: MWTech.Dotnet.Dataverse.Helpers.Core
+  summary: The borrowed SDK service; its creator owns disposal and authentication.
+  example: []
+  syntax:
+    content: public IOrganizationService InnerService { get; }
+    parameters: []
+    return:
+      type: Microsoft.Xrm.Sdk.IOrganizationService
+    content.vb: Public ReadOnly Property InnerService As IOrganizationService
+  overload: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.InnerService*
+references:
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Core
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.Core
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Core
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Core
+    name: Core
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Core
+    name: Core
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: Microsoft.Xrm.Sdk.IOrganizationService
+  commentId: T:Microsoft.Xrm.Sdk.IOrganizationService
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  name: IOrganizationService
+  nameWithType: IOrganizationService
+  fullName: Microsoft.Xrm.Sdk.IOrganizationService
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: Microsoft.Xrm.Sdk.IOrganizationService.MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.ExecuteBatch(Microsoft.Xrm.Sdk.OrganizationRequest[])
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.ExecuteBatch(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest[])
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions
+  definition: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.ExecuteBatch(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest[])
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_ExecuteBatch_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest___
+  name: ExecuteBatch(IOrganizationService, params OrganizationRequest[])
+  nameWithType: IOrganizationServiceExtensions.ExecuteBatch(IOrganizationService, params OrganizationRequest[])
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.ExecuteBatch(Microsoft.Xrm.Sdk.IOrganizationService, params Microsoft.Xrm.Sdk.OrganizationRequest[])
+  nameWithType.vb: IOrganizationServiceExtensions.ExecuteBatch(IOrganizationService, ParamArray OrganizationRequest())
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.ExecuteBatch(Microsoft.Xrm.Sdk.IOrganizationService, ParamArray Microsoft.Xrm.Sdk.OrganizationRequest())
+  name.vb: ExecuteBatch(IOrganizationService, ParamArray OrganizationRequest())
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.ExecuteBatch(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest[])
+    name: ExecuteBatch
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_ExecuteBatch_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest___
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - name: params
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.OrganizationRequest
+    name: OrganizationRequest
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  - name: '['
+  - name: ']'
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.ExecuteBatch(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest[])
+    name: ExecuteBatch
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_ExecuteBatch_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest___
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - name: ParamArray
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.OrganizationRequest
+    name: OrganizationRequest
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  - name: (
+  - name: )
+  - name: )
+- uid: Microsoft.Xrm.Sdk.IOrganizationService.MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.Upsert(Microsoft.Xrm.Sdk.Entity)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.Upsert(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Entity)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions
+  definition: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.Upsert(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Entity)
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_Upsert_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_Entity_
+  name: Upsert(IOrganizationService, Entity)
+  nameWithType: IOrganizationServiceExtensions.Upsert(IOrganizationService, Entity)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.Upsert(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.Entity)
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.Upsert(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Entity)
+    name: Upsert
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_Upsert_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_Entity_
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.Upsert(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Entity)
+    name: Upsert
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_Upsert_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_Entity_
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: )
+- uid: Microsoft.Xrm.Sdk.IOrganizationService.MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.WhoAmI
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.WhoAmI(Microsoft.Xrm.Sdk.IOrganizationService)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions
+  definition: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.WhoAmI(Microsoft.Xrm.Sdk.IOrganizationService)
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_WhoAmI_Microsoft_Xrm_Sdk_IOrganizationService_
+  name: WhoAmI(IOrganizationService)
+  nameWithType: IOrganizationServiceExtensions.WhoAmI(IOrganizationService)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.WhoAmI(Microsoft.Xrm.Sdk.IOrganizationService)
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.WhoAmI(Microsoft.Xrm.Sdk.IOrganizationService)
+    name: WhoAmI
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_WhoAmI_Microsoft_Xrm_Sdk_IOrganizationService_
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.WhoAmI(Microsoft.Xrm.Sdk.IOrganizationService)
+    name: WhoAmI
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_WhoAmI_Microsoft_Xrm_Sdk_IOrganizationService_
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: )
+- uid: Microsoft.Xrm.Sdk.IOrganizationService.MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+  definition: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_LoggingHelper_ExecuteWithLogging_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest_System_Action_System_String__
+  name: ExecuteWithLogging(IOrganizationService, OrganizationRequest, Action<string>)
+  nameWithType: LoggingHelper.ExecuteWithLogging(IOrganizationService, OrganizationRequest, Action<string>)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.OrganizationRequest, System.Action<string>)
+  nameWithType.vb: LoggingHelper.ExecuteWithLogging(IOrganizationService, OrganizationRequest, Action(Of String))
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.OrganizationRequest, System.Action(Of String))
+  name.vb: ExecuteWithLogging(IOrganizationService, OrganizationRequest, Action(Of String))
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+    name: ExecuteWithLogging
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_LoggingHelper_ExecuteWithLogging_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest_System_Action_System_String__
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.OrganizationRequest
+    name: OrganizationRequest
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+    name: ExecuteWithLogging
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_LoggingHelper_ExecuteWithLogging_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest_System_Action_System_String__
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.OrganizationRequest
+    name: OrganizationRequest
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  - name: )
+- uid: Microsoft.Xrm.Sdk.IOrganizationService.MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging``1(Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging``1(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+  definition: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging``1(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_LoggingHelper_ExecuteWithLogging__1_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest_System_Action_System_String__
+  name: ExecuteWithLogging<T>(IOrganizationService, OrganizationRequest, Action<string>)
+  nameWithType: LoggingHelper.ExecuteWithLogging<T>(IOrganizationService, OrganizationRequest, Action<string>)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging<T>(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.OrganizationRequest, System.Action<string>)
+  nameWithType.vb: LoggingHelper.ExecuteWithLogging(Of T)(IOrganizationService, OrganizationRequest, Action(Of String))
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Of T)(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.OrganizationRequest, System.Action(Of String))
+  name.vb: ExecuteWithLogging(Of T)(IOrganizationService, OrganizationRequest, Action(Of String))
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging``1(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+    name: ExecuteWithLogging
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_LoggingHelper_ExecuteWithLogging__1_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest_System_Action_System_String__
+  - name: <
+  - name: T
+  - name: '>'
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.OrganizationRequest
+    name: OrganizationRequest
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging``1(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+    name: ExecuteWithLogging
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_LoggingHelper_ExecuteWithLogging__1_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest_System_Action_System_String__
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.OrganizationRequest
+    name: OrganizationRequest
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  - name: )
+- uid: Microsoft.Xrm.Sdk.IOrganizationService.MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.GetAttributeDisplayName(System.String,System.String,System.Int32)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.GetAttributeDisplayName(Microsoft.Xrm.Sdk.IOrganizationService,System.String,System.String,System.Int32)
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper
+  definition: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.GetAttributeDisplayName(Microsoft.Xrm.Sdk.IOrganizationService,System.String,System.String,System.Int32)
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_MetadataHelper_GetAttributeDisplayName_Microsoft_Xrm_Sdk_IOrganizationService_System_String_System_String_System_Int32_
+  name: GetAttributeDisplayName(IOrganizationService, string, string, int)
+  nameWithType: MetadataHelper.GetAttributeDisplayName(IOrganizationService, string, string, int)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.GetAttributeDisplayName(Microsoft.Xrm.Sdk.IOrganizationService, string, string, int)
+  nameWithType.vb: MetadataHelper.GetAttributeDisplayName(IOrganizationService, String, String, Integer)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.GetAttributeDisplayName(Microsoft.Xrm.Sdk.IOrganizationService, String, String, Integer)
+  name.vb: GetAttributeDisplayName(IOrganizationService, String, String, Integer)
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.GetAttributeDisplayName(Microsoft.Xrm.Sdk.IOrganizationService,System.String,System.String,System.Int32)
+    name: GetAttributeDisplayName
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_MetadataHelper_GetAttributeDisplayName_Microsoft_Xrm_Sdk_IOrganizationService_System_String_System_String_System_Int32_
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.GetAttributeDisplayName(Microsoft.Xrm.Sdk.IOrganizationService,System.String,System.String,System.Int32)
+    name: GetAttributeDisplayName
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_MetadataHelper_GetAttributeDisplayName_Microsoft_Xrm_Sdk_IOrganizationService_System_String_System_String_System_Int32_
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Microsoft.Xrm.Sdk
+  commentId: N:Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Xrm.Sdk
+  nameWithType: Microsoft.Xrm.Sdk
+  fullName: Microsoft.Xrm.Sdk
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.ExecuteBatch(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest[])
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.ExecuteBatch(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest[])
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_ExecuteBatch_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest___
+  name: ExecuteBatch(IOrganizationService, params OrganizationRequest[])
+  nameWithType: IOrganizationServiceExtensions.ExecuteBatch(IOrganizationService, params OrganizationRequest[])
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.ExecuteBatch(Microsoft.Xrm.Sdk.IOrganizationService, params Microsoft.Xrm.Sdk.OrganizationRequest[])
+  nameWithType.vb: IOrganizationServiceExtensions.ExecuteBatch(IOrganizationService, ParamArray OrganizationRequest())
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.ExecuteBatch(Microsoft.Xrm.Sdk.IOrganizationService, ParamArray Microsoft.Xrm.Sdk.OrganizationRequest())
+  name.vb: ExecuteBatch(IOrganizationService, ParamArray OrganizationRequest())
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.ExecuteBatch(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest[])
+    name: ExecuteBatch
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_ExecuteBatch_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest___
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - name: params
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.OrganizationRequest
+    name: OrganizationRequest
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  - name: '['
+  - name: ']'
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.ExecuteBatch(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest[])
+    name: ExecuteBatch
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_ExecuteBatch_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest___
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - name: ParamArray
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.OrganizationRequest
+    name: OrganizationRequest
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  - name: (
+  - name: )
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions
+  parent: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html
+  name: IOrganizationServiceExtensions
+  nameWithType: IOrganizationServiceExtensions
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.Upsert(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Entity)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.Upsert(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Entity)
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_Upsert_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_Entity_
+  name: Upsert(IOrganizationService, Entity)
+  nameWithType: IOrganizationServiceExtensions.Upsert(IOrganizationService, Entity)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.Upsert(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.Entity)
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.Upsert(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Entity)
+    name: Upsert
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_Upsert_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_Entity_
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.Upsert(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.Entity)
+    name: Upsert
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_Upsert_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_Entity_
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.WhoAmI(Microsoft.Xrm.Sdk.IOrganizationService)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.WhoAmI(Microsoft.Xrm.Sdk.IOrganizationService)
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_WhoAmI_Microsoft_Xrm_Sdk_IOrganizationService_
+  name: WhoAmI(IOrganizationService)
+  nameWithType: IOrganizationServiceExtensions.WhoAmI(IOrganizationService)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.WhoAmI(Microsoft.Xrm.Sdk.IOrganizationService)
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.WhoAmI(Microsoft.Xrm.Sdk.IOrganizationService)
+    name: WhoAmI
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_WhoAmI_Microsoft_Xrm_Sdk_IOrganizationService_
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.WhoAmI(Microsoft.Xrm.Sdk.IOrganizationService)
+    name: WhoAmI
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Extensions.IOrganizationServiceExtensions.html#MWTech_Dotnet_Dataverse_Helpers_Extensions_IOrganizationServiceExtensions_WhoAmI_Microsoft_Xrm_Sdk_IOrganizationService_
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_LoggingHelper_ExecuteWithLogging_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest_System_Action_System_String__
+  name: ExecuteWithLogging(IOrganizationService, OrganizationRequest, Action<string>)
+  nameWithType: LoggingHelper.ExecuteWithLogging(IOrganizationService, OrganizationRequest, Action<string>)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.OrganizationRequest, System.Action<string>)
+  nameWithType.vb: LoggingHelper.ExecuteWithLogging(IOrganizationService, OrganizationRequest, Action(Of String))
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.OrganizationRequest, System.Action(Of String))
+  name.vb: ExecuteWithLogging(IOrganizationService, OrganizationRequest, Action(Of String))
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+    name: ExecuteWithLogging
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_LoggingHelper_ExecuteWithLogging_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest_System_Action_System_String__
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.OrganizationRequest
+    name: OrganizationRequest
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+    name: ExecuteWithLogging
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_LoggingHelper_ExecuteWithLogging_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest_System_Action_System_String__
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.OrganizationRequest
+    name: OrganizationRequest
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html
+  name: LoggingHelper
+  nameWithType: LoggingHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging``1(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging``1(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_LoggingHelper_ExecuteWithLogging__1_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest_System_Action_System_String__
+  name: ExecuteWithLogging<T>(IOrganizationService, OrganizationRequest, Action<string>)
+  nameWithType: LoggingHelper.ExecuteWithLogging<T>(IOrganizationService, OrganizationRequest, Action<string>)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging<T>(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.OrganizationRequest, System.Action<string>)
+  nameWithType.vb: LoggingHelper.ExecuteWithLogging(Of T)(IOrganizationService, OrganizationRequest, Action(Of String))
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging(Of T)(Microsoft.Xrm.Sdk.IOrganizationService, Microsoft.Xrm.Sdk.OrganizationRequest, System.Action(Of String))
+  name.vb: ExecuteWithLogging(Of T)(IOrganizationService, OrganizationRequest, Action(Of String))
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging``1(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+    name: ExecuteWithLogging
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_LoggingHelper_ExecuteWithLogging__1_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest_System_Action_System_String__
+  - name: <
+  - name: T
+  - name: '>'
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.OrganizationRequest
+    name: OrganizationRequest
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.ExecuteWithLogging``1(Microsoft.Xrm.Sdk.IOrganizationService,Microsoft.Xrm.Sdk.OrganizationRequest,System.Action{System.String})
+    name: ExecuteWithLogging
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.LoggingHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_LoggingHelper_ExecuteWithLogging__1_Microsoft_Xrm_Sdk_IOrganizationService_Microsoft_Xrm_Sdk_OrganizationRequest_System_Action_System_String__
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.OrganizationRequest
+    name: OrganizationRequest
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  - name: ','
+  - name: " "
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.GetAttributeDisplayName(Microsoft.Xrm.Sdk.IOrganizationService,System.String,System.String,System.Int32)
+  commentId: M:MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.GetAttributeDisplayName(Microsoft.Xrm.Sdk.IOrganizationService,System.String,System.String,System.Int32)
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_MetadataHelper_GetAttributeDisplayName_Microsoft_Xrm_Sdk_IOrganizationService_System_String_System_String_System_Int32_
+  name: GetAttributeDisplayName(IOrganizationService, string, string, int)
+  nameWithType: MetadataHelper.GetAttributeDisplayName(IOrganizationService, string, string, int)
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.GetAttributeDisplayName(Microsoft.Xrm.Sdk.IOrganizationService, string, string, int)
+  nameWithType.vb: MetadataHelper.GetAttributeDisplayName(IOrganizationService, String, String, Integer)
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.GetAttributeDisplayName(Microsoft.Xrm.Sdk.IOrganizationService, String, String, Integer)
+  name.vb: GetAttributeDisplayName(IOrganizationService, String, String, Integer)
+  spec.csharp:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.GetAttributeDisplayName(Microsoft.Xrm.Sdk.IOrganizationService,System.String,System.String,System.Int32)
+    name: GetAttributeDisplayName
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_MetadataHelper_GetAttributeDisplayName_Microsoft_Xrm_Sdk_IOrganizationService_System_String_System_String_System_Int32_
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+  spec.vb:
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.GetAttributeDisplayName(Microsoft.Xrm.Sdk.IOrganizationService,System.String,System.String,System.Int32)
+    name: GetAttributeDisplayName
+    isExternal: true
+    href: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.html#MWTech_Dotnet_Dataverse_Helpers_Helpers_MetadataHelper_GetAttributeDisplayName_Microsoft_Xrm_Sdk_IOrganizationService_System_String_System_String_System_Int32_
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService
+    name: IOrganizationService
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper
+  commentId: T:MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper
+  parent: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper.html
+  name: MetadataHelper
+  nameWithType: MetadataHelper
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers.MetadataHelper
+- uid: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+- uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  commentId: N:MWTech.Dotnet.Dataverse.Helpers.Helpers
+  isExternal: true
+  name: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  nameWithType: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Helpers
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse
+    name: Dataverse
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Dataverse.Helpers.Helpers
+    name: Helpers
+    isExternal: true
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.#ctor*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService__ctor_Microsoft_Xrm_Sdk_IOrganizationService_
+  name: DataverseService
+  nameWithType: DataverseService.DataverseService
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DataverseService
+  nameWithType.vb: DataverseService.New
+  fullName.vb: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.New
+  name.vb: New
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Create*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Create
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_Create_Microsoft_Xrm_Sdk_Entity_
+  name: Create
+  nameWithType: DataverseService.Create
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Create
+- uid: Microsoft.Xrm.Sdk.IOrganizationService.Create(Microsoft.Xrm.Sdk.Entity)
+  commentId: M:Microsoft.Xrm.Sdk.IOrganizationService.Create(Microsoft.Xrm.Sdk.Entity)
+  parent: Microsoft.Xrm.Sdk.IOrganizationService
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.create
+  name: Create(Entity)
+  nameWithType: IOrganizationService.Create(Entity)
+  fullName: Microsoft.Xrm.Sdk.IOrganizationService.Create(Microsoft.Xrm.Sdk.Entity)
+  spec.csharp:
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService.Create(Microsoft.Xrm.Sdk.Entity)
+    name: Create
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.create
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: )
+  spec.vb:
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService.Create(Microsoft.Xrm.Sdk.Entity)
+    name: Create
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.create
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: )
+- uid: Microsoft.Xrm.Sdk.Entity
+  commentId: T:Microsoft.Xrm.Sdk.Entity
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  name: Entity
+  nameWithType: Entity
+  fullName: Microsoft.Xrm.Sdk.Entity
+- uid: System.Guid
+  commentId: T:System.Guid
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.guid
+  name: Guid
+  nameWithType: Guid
+  fullName: System.Guid
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Microsoft.Xrm.Sdk.EntityReference
+  commentId: T:Microsoft.Xrm.Sdk.EntityReference
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entityreference
+  name: EntityReference
+  nameWithType: EntityReference
+  fullName: Microsoft.Xrm.Sdk.EntityReference
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_CreateAsync_Microsoft_Xrm_Sdk_Entity_
+  name: CreateAsync
+  nameWithType: DataverseService.CreateAsync
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.CreateAsync
+- uid: System.Threading.Tasks.Task{System.Guid}
+  commentId: T:System.Threading.Tasks.Task{System.Guid}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<Guid>
+  nameWithType: Task<Guid>
+  fullName: System.Threading.Tasks.Task<System.Guid>
+  nameWithType.vb: Task(Of Guid)
+  fullName.vb: System.Threading.Tasks.Task(Of System.Guid)
+  name.vb: Task(Of Guid)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: )
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.EntityReference}
+  commentId: T:System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.EntityReference}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<EntityReference>
+  nameWithType: Task<EntityReference>
+  fullName: System.Threading.Tasks.Task<Microsoft.Xrm.Sdk.EntityReference>
+  nameWithType.vb: Task(Of EntityReference)
+  fullName.vb: System.Threading.Tasks.Task(Of Microsoft.Xrm.Sdk.EntityReference)
+  name.vb: Task(Of EntityReference)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: Microsoft.Xrm.Sdk.EntityReference
+    name: EntityReference
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entityreference
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.EntityReference
+    name: EntityReference
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entityreference
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Update*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Update
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_Update_Microsoft_Xrm_Sdk_Entity_
+  name: Update
+  nameWithType: DataverseService.Update
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Update
+- uid: Microsoft.Xrm.Sdk.IOrganizationService.Update(Microsoft.Xrm.Sdk.Entity)
+  commentId: M:Microsoft.Xrm.Sdk.IOrganizationService.Update(Microsoft.Xrm.Sdk.Entity)
+  parent: Microsoft.Xrm.Sdk.IOrganizationService
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.update
+  name: Update(Entity)
+  nameWithType: IOrganizationService.Update(Entity)
+  fullName: Microsoft.Xrm.Sdk.IOrganizationService.Update(Microsoft.Xrm.Sdk.Entity)
+  spec.csharp:
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService.Update(Microsoft.Xrm.Sdk.Entity)
+    name: Update
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.update
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: )
+  spec.vb:
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService.Update(Microsoft.Xrm.Sdk.Entity)
+    name: Update
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.update
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_UpdateAsync_Microsoft_Xrm_Sdk_Entity_
+  name: UpdateAsync
+  nameWithType: DataverseService.UpdateAsync
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpdateAsync
+- uid: System.Threading.Tasks.Task
+  commentId: T:System.Threading.Tasks.Task
+  parent: System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task
+  name: Task
+  nameWithType: Task
+  fullName: System.Threading.Tasks.Task
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Upsert*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Upsert
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_Upsert_Microsoft_Xrm_Sdk_Entity_
+  name: Upsert
+  nameWithType: DataverseService.Upsert
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Upsert
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpsertAsync*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpsertAsync
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_UpsertAsync_Microsoft_Xrm_Sdk_Entity_
+  name: UpsertAsync
+  nameWithType: DataverseService.UpsertAsync
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.UpsertAsync
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Delete*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Delete
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_Delete_System_String_System_Guid_
+  name: Delete
+  nameWithType: DataverseService.Delete
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Delete
+- uid: Microsoft.Xrm.Sdk.IOrganizationService.Delete(System.String,System.Guid)
+  commentId: M:Microsoft.Xrm.Sdk.IOrganizationService.Delete(System.String,System.Guid)
+  parent: Microsoft.Xrm.Sdk.IOrganizationService
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.delete
+  name: Delete(string, Guid)
+  nameWithType: IOrganizationService.Delete(string, Guid)
+  fullName: Microsoft.Xrm.Sdk.IOrganizationService.Delete(string, System.Guid)
+  nameWithType.vb: IOrganizationService.Delete(String, Guid)
+  fullName.vb: Microsoft.Xrm.Sdk.IOrganizationService.Delete(String, System.Guid)
+  name.vb: Delete(String, Guid)
+  spec.csharp:
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService.Delete(System.String,System.Guid)
+    name: Delete
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.delete
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: )
+  spec.vb:
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService.Delete(System.String,System.Guid)
+    name: Delete
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.delete
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_DeleteAsync_System_String_System_Guid_
+  name: DeleteAsync
+  nameWithType: DataverseService.DeleteAsync
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.DeleteAsync
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Associate*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Associate
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_Associate_System_String_System_Guid_Microsoft_Xrm_Sdk_Relationship_Microsoft_Xrm_Sdk_EntityReferenceCollection_
+  name: Associate
+  nameWithType: DataverseService.Associate
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Associate
+- uid: Microsoft.Xrm.Sdk.IOrganizationService.Associate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  commentId: M:Microsoft.Xrm.Sdk.IOrganizationService.Associate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  parent: Microsoft.Xrm.Sdk.IOrganizationService
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.associate
+  name: Associate(string, Guid, Relationship, EntityReferenceCollection)
+  nameWithType: IOrganizationService.Associate(string, Guid, Relationship, EntityReferenceCollection)
+  fullName: Microsoft.Xrm.Sdk.IOrganizationService.Associate(string, System.Guid, Microsoft.Xrm.Sdk.Relationship, Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  nameWithType.vb: IOrganizationService.Associate(String, Guid, Relationship, EntityReferenceCollection)
+  fullName.vb: Microsoft.Xrm.Sdk.IOrganizationService.Associate(String, System.Guid, Microsoft.Xrm.Sdk.Relationship, Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  name.vb: Associate(String, Guid, Relationship, EntityReferenceCollection)
+  spec.csharp:
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService.Associate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+    name: Associate
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.associate
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.Relationship
+    name: Relationship
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.relationship
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.EntityReferenceCollection
+    name: EntityReferenceCollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entityreferencecollection
+  - name: )
+  spec.vb:
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService.Associate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+    name: Associate
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.associate
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.Relationship
+    name: Relationship
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.relationship
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.EntityReferenceCollection
+    name: EntityReferenceCollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entityreferencecollection
+  - name: )
+- uid: Microsoft.Xrm.Sdk.Relationship
+  commentId: T:Microsoft.Xrm.Sdk.Relationship
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.relationship
+  name: Relationship
+  nameWithType: Relationship
+  fullName: Microsoft.Xrm.Sdk.Relationship
+- uid: Microsoft.Xrm.Sdk.EntityReferenceCollection
+  commentId: T:Microsoft.Xrm.Sdk.EntityReferenceCollection
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entityreferencecollection
+  name: EntityReferenceCollection
+  nameWithType: EntityReferenceCollection
+  fullName: Microsoft.Xrm.Sdk.EntityReferenceCollection
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Disassociate*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Disassociate
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_Disassociate_System_String_System_Guid_Microsoft_Xrm_Sdk_Relationship_Microsoft_Xrm_Sdk_EntityReferenceCollection_
+  name: Disassociate
+  nameWithType: DataverseService.Disassociate
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Disassociate
+- uid: Microsoft.Xrm.Sdk.IOrganizationService.Disassociate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  commentId: M:Microsoft.Xrm.Sdk.IOrganizationService.Disassociate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  parent: Microsoft.Xrm.Sdk.IOrganizationService
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.disassociate
+  name: Disassociate(string, Guid, Relationship, EntityReferenceCollection)
+  nameWithType: IOrganizationService.Disassociate(string, Guid, Relationship, EntityReferenceCollection)
+  fullName: Microsoft.Xrm.Sdk.IOrganizationService.Disassociate(string, System.Guid, Microsoft.Xrm.Sdk.Relationship, Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  nameWithType.vb: IOrganizationService.Disassociate(String, Guid, Relationship, EntityReferenceCollection)
+  fullName.vb: Microsoft.Xrm.Sdk.IOrganizationService.Disassociate(String, System.Guid, Microsoft.Xrm.Sdk.Relationship, Microsoft.Xrm.Sdk.EntityReferenceCollection)
+  name.vb: Disassociate(String, Guid, Relationship, EntityReferenceCollection)
+  spec.csharp:
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService.Disassociate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+    name: Disassociate
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.disassociate
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.Relationship
+    name: Relationship
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.relationship
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.EntityReferenceCollection
+    name: EntityReferenceCollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entityreferencecollection
+  - name: )
+  spec.vb:
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService.Disassociate(System.String,System.Guid,Microsoft.Xrm.Sdk.Relationship,Microsoft.Xrm.Sdk.EntityReferenceCollection)
+    name: Disassociate
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.disassociate
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.Relationship
+    name: Relationship
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.relationship
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.EntityReferenceCollection
+    name: EntityReferenceCollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entityreferencecollection
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_Retrieve_System_String_System_Guid_Microsoft_Xrm_Sdk_Query_ColumnSet_
+  name: Retrieve
+  nameWithType: DataverseService.Retrieve
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Retrieve
+- uid: Microsoft.Xrm.Sdk.IOrganizationService.Retrieve(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  commentId: M:Microsoft.Xrm.Sdk.IOrganizationService.Retrieve(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+  parent: Microsoft.Xrm.Sdk.IOrganizationService
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.retrieve
+  name: Retrieve(string, Guid, ColumnSet)
+  nameWithType: IOrganizationService.Retrieve(string, Guid, ColumnSet)
+  fullName: Microsoft.Xrm.Sdk.IOrganizationService.Retrieve(string, System.Guid, Microsoft.Xrm.Sdk.Query.ColumnSet)
+  nameWithType.vb: IOrganizationService.Retrieve(String, Guid, ColumnSet)
+  fullName.vb: Microsoft.Xrm.Sdk.IOrganizationService.Retrieve(String, System.Guid, Microsoft.Xrm.Sdk.Query.ColumnSet)
+  name.vb: Retrieve(String, Guid, ColumnSet)
+  spec.csharp:
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService.Retrieve(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+    name: Retrieve
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.retrieve
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.Query.ColumnSet
+    name: ColumnSet
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.columnset
+  - name: )
+  spec.vb:
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService.Retrieve(System.String,System.Guid,Microsoft.Xrm.Sdk.Query.ColumnSet)
+    name: Retrieve
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.retrieve
+  - name: (
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: ','
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.Query.ColumnSet
+    name: ColumnSet
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.columnset
+  - name: )
+- uid: Microsoft.Xrm.Sdk.Query.ColumnSet
+  commentId: T:Microsoft.Xrm.Sdk.Query.ColumnSet
+  parent: Microsoft.Xrm.Sdk.Query
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.columnset
+  name: ColumnSet
+  nameWithType: ColumnSet
+  fullName: Microsoft.Xrm.Sdk.Query.ColumnSet
+- uid: Microsoft.Xrm.Sdk.Query
+  commentId: N:Microsoft.Xrm.Sdk.Query
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Xrm.Sdk.Query
+  nameWithType: Microsoft.Xrm.Sdk.Query
+  fullName: Microsoft.Xrm.Sdk.Query
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+  - name: .
+  - uid: Microsoft.Xrm.Sdk.Query
+    name: Query
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Xrm
+    name: Xrm
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm
+  - name: .
+  - uid: Microsoft.Xrm.Sdk
+    name: Sdk
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk
+  - name: .
+  - uid: Microsoft.Xrm.Sdk.Query
+    name: Query
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_RetrieveAsync_System_String_System_Guid_Microsoft_Xrm_Sdk_Query_ColumnSet_
+  name: RetrieveAsync
+  nameWithType: DataverseService.RetrieveAsync
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveAsync
+- uid: System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.Entity}
+  commentId: T:System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.Entity}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<Entity>
+  nameWithType: Task<Entity>
+  fullName: System.Threading.Tasks.Task<Microsoft.Xrm.Sdk.Entity>
+  nameWithType.vb: Task(Of Entity)
+  fullName.vb: System.Threading.Tasks.Task(Of Microsoft.Xrm.Sdk.Entity)
+  name.vb: Task(Of Entity)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: )
+- uid: System.Threading.Tasks.Task{{T}}
+  commentId: T:System.Threading.Tasks.Task{``0}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<T>
+  nameWithType: Task<T>
+  fullName: System.Threading.Tasks.Task<T>
+  nameWithType.vb: Task(Of T)
+  fullName.vb: System.Threading.Tasks.Task(Of T)
+  name.vb: Task(Of T)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultiple*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultiple
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_RetrieveMultiple_Microsoft_Xrm_Sdk_Query_QueryExpression_
+  name: RetrieveMultiple
+  nameWithType: DataverseService.RetrieveMultiple
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultiple
+- uid: Microsoft.Xrm.Sdk.Query.QueryExpression
+  commentId: T:Microsoft.Xrm.Sdk.Query.QueryExpression
+  parent: Microsoft.Xrm.Sdk.Query
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.queryexpression
+  name: QueryExpression
+  nameWithType: QueryExpression
+  fullName: Microsoft.Xrm.Sdk.Query.QueryExpression
+- uid: Microsoft.Xrm.Sdk.EntityCollection
+  commentId: T:Microsoft.Xrm.Sdk.EntityCollection
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entitycollection
+  name: EntityCollection
+  nameWithType: EntityCollection
+  fullName: Microsoft.Xrm.Sdk.EntityCollection
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultipleAsync*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultipleAsync
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_RetrieveMultipleAsync_Microsoft_Xrm_Sdk_Query_QueryExpression_
+  name: RetrieveMultipleAsync
+  nameWithType: DataverseService.RetrieveMultipleAsync
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveMultipleAsync
+- uid: System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.EntityCollection}
+  commentId: T:System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.EntityCollection}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<EntityCollection>
+  nameWithType: Task<EntityCollection>
+  fullName: System.Threading.Tasks.Task<Microsoft.Xrm.Sdk.EntityCollection>
+  nameWithType.vb: Task(Of EntityCollection)
+  fullName.vb: System.Threading.Tasks.Task(Of Microsoft.Xrm.Sdk.EntityCollection)
+  name.vb: Task(Of EntityCollection)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: Microsoft.Xrm.Sdk.EntityCollection
+    name: EntityCollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entitycollection
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.EntityCollection
+    name: EntityCollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entitycollection
+  - name: )
+- uid: Microsoft.Xrm.Sdk.Query.QueryBase
+  commentId: T:Microsoft.Xrm.Sdk.Query.QueryBase
+  parent: Microsoft.Xrm.Sdk.Query
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.query.querybase
+  name: QueryBase
+  nameWithType: QueryBase
+  fullName: Microsoft.Xrm.Sdk.Query.QueryBase
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingle*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingle
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_RetrieveSingle__1_Microsoft_Xrm_Sdk_Query_QueryExpression_System_Func_Microsoft_Xrm_Sdk_Entity_System_String_System_String__
+  name: RetrieveSingle
+  nameWithType: DataverseService.RetrieveSingle
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingle
+- uid: System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String}
+  commentId: T:System.Func{Microsoft.Xrm.Sdk.Entity,System.String,System.String}
+  parent: System
+  definition: System.Func`3
+  href: https://learn.microsoft.com/dotnet/api/system.func-3
+  name: Func<Entity, string, string>
+  nameWithType: Func<Entity, string, string>
+  fullName: System.Func<Microsoft.Xrm.Sdk.Entity, string, string>
+  nameWithType.vb: Func(Of Entity, String, String)
+  fullName.vb: System.Func(Of Microsoft.Xrm.Sdk.Entity, String, String)
+  name.vb: Func(Of Entity, String, String)
+  spec.csharp:
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: <
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.Entity
+    name: Entity
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.entity
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Func`3
+  commentId: T:System.Func`3
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.func-3
+  name: Func<T1, T2, TResult>
+  nameWithType: Func<T1, T2, TResult>
+  fullName: System.Func<T1, T2, TResult>
+  nameWithType.vb: Func(Of T1, T2, TResult)
+  fullName.vb: System.Func(Of T1, T2, TResult)
+  name.vb: Func(Of T1, T2, TResult)
+  spec.csharp:
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: <
+  - name: T1
+  - name: ','
+  - name: " "
+  - name: T2
+  - name: ','
+  - name: " "
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Func`3
+    name: Func
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.func-3
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T1
+  - name: ','
+  - name: " "
+  - name: T2
+  - name: ','
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_RetrieveSingleAsync__1_Microsoft_Xrm_Sdk_Query_QueryExpression_System_Func_Microsoft_Xrm_Sdk_Entity_System_String_System_String__
+  name: RetrieveSingleAsync
+  nameWithType: DataverseService.RetrieveSingleAsync
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.RetrieveSingleAsync
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Execute*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Execute
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_Execute_Microsoft_Xrm_Sdk_OrganizationRequest_
+  name: Execute
+  nameWithType: DataverseService.Execute
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.Execute
+- uid: Microsoft.Xrm.Sdk.IOrganizationService.Execute(Microsoft.Xrm.Sdk.OrganizationRequest)
+  commentId: M:Microsoft.Xrm.Sdk.IOrganizationService.Execute(Microsoft.Xrm.Sdk.OrganizationRequest)
+  parent: Microsoft.Xrm.Sdk.IOrganizationService
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.execute
+  name: Execute(OrganizationRequest)
+  nameWithType: IOrganizationService.Execute(OrganizationRequest)
+  fullName: Microsoft.Xrm.Sdk.IOrganizationService.Execute(Microsoft.Xrm.Sdk.OrganizationRequest)
+  spec.csharp:
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService.Execute(Microsoft.Xrm.Sdk.OrganizationRequest)
+    name: Execute
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.execute
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.OrganizationRequest
+    name: OrganizationRequest
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  - name: )
+  spec.vb:
+  - uid: Microsoft.Xrm.Sdk.IOrganizationService.Execute(Microsoft.Xrm.Sdk.OrganizationRequest)
+    name: Execute
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.iorganizationservice.execute
+  - name: (
+  - uid: Microsoft.Xrm.Sdk.OrganizationRequest
+    name: OrganizationRequest
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  - name: )
+- uid: Microsoft.Xrm.Sdk.OrganizationRequest
+  commentId: T:Microsoft.Xrm.Sdk.OrganizationRequest
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationrequest
+  name: OrganizationRequest
+  nameWithType: OrganizationRequest
+  fullName: Microsoft.Xrm.Sdk.OrganizationRequest
+- uid: Microsoft.Xrm.Sdk.OrganizationResponse
+  commentId: T:Microsoft.Xrm.Sdk.OrganizationResponse
+  parent: Microsoft.Xrm.Sdk
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationresponse
+  name: OrganizationResponse
+  nameWithType: OrganizationResponse
+  fullName: Microsoft.Xrm.Sdk.OrganizationResponse
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.ExecuteAsync*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.ExecuteAsync
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_ExecuteAsync_Microsoft_Xrm_Sdk_OrganizationRequest_
+  name: ExecuteAsync
+  nameWithType: DataverseService.ExecuteAsync
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.ExecuteAsync
+- uid: System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.OrganizationResponse}
+  commentId: T:System.Threading.Tasks.Task{Microsoft.Xrm.Sdk.OrganizationResponse}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<OrganizationResponse>
+  nameWithType: Task<OrganizationResponse>
+  fullName: System.Threading.Tasks.Task<Microsoft.Xrm.Sdk.OrganizationResponse>
+  nameWithType.vb: Task(Of OrganizationResponse)
+  fullName.vb: System.Threading.Tasks.Task(Of Microsoft.Xrm.Sdk.OrganizationResponse)
+  name.vb: Task(Of OrganizationResponse)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: Microsoft.Xrm.Sdk.OrganizationResponse
+    name: OrganizationResponse
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationresponse
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Microsoft.Xrm.Sdk.OrganizationResponse
+    name: OrganizationResponse
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.xrm.sdk.organizationresponse
+  - name: )
+- uid: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.InnerService*
+  commentId: Overload:MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.InnerService
+  isExternal: true
+  href: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.html#MWTech_Dotnet_Dataverse_Helpers_Core_DataverseService_InnerService
+  name: InnerService
+  nameWithType: DataverseService.InnerService
+  fullName: MWTech.Dotnet.Dataverse.Helpers.Core.DataverseService.InnerService
+shouldSkipMarkup: true

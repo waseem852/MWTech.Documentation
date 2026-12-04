@@ -1,0 +1,171 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.SecuritySeverity
+  commentId: T:MWTech.SecurityMonitoring.SecuritySeverity
+  id: SecuritySeverity
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.SecuritySeverity.Critical
+  - MWTech.SecurityMonitoring.SecuritySeverity.Error
+  - MWTech.SecurityMonitoring.SecuritySeverity.Information
+  - MWTech.SecurityMonitoring.SecuritySeverity.Trace
+  - MWTech.SecurityMonitoring.SecuritySeverity.Warning
+  langs:
+  - csharp
+  - vb
+  name: SecuritySeverity
+  nameWithType: SecuritySeverity
+  fullName: MWTech.SecurityMonitoring.SecuritySeverity
+  type: Enum
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Event severity used for route filtering and Syslog priority mapping.
+  example: []
+  syntax:
+    content: >-
+      [JsonConverter(typeof(JsonStringEnumConverter<SecuritySeverity>))]
+
+      public enum SecuritySeverity
+    content.vb: >-
+      <JsonConverter(GetType(JsonStringEnumConverter(Of SecuritySeverity)))>
+
+      Public Enum SecuritySeverity
+  attributes:
+  - type: System.Text.Json.Serialization.JsonConverterAttribute
+    ctor: System.Text.Json.Serialization.JsonConverterAttribute.#ctor(System.Type)
+    arguments:
+    - type: System.Type
+      value: System.Text.Json.Serialization.JsonStringEnumConverter{MWTech.SecurityMonitoring.SecuritySeverity}
+- uid: MWTech.SecurityMonitoring.SecuritySeverity.Trace
+  commentId: F:MWTech.SecurityMonitoring.SecuritySeverity.Trace
+  id: Trace
+  parent: MWTech.SecurityMonitoring.SecuritySeverity
+  langs:
+  - csharp
+  - vb
+  name: Trace
+  nameWithType: SecuritySeverity.Trace
+  fullName: MWTech.SecurityMonitoring.SecuritySeverity.Trace
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Syslog debug priority 7.
+  example: []
+  syntax:
+    content: Trace = 0
+    return:
+      type: MWTech.SecurityMonitoring.SecuritySeverity
+- uid: MWTech.SecurityMonitoring.SecuritySeverity.Information
+  commentId: F:MWTech.SecurityMonitoring.SecuritySeverity.Information
+  id: Information
+  parent: MWTech.SecurityMonitoring.SecuritySeverity
+  langs:
+  - csharp
+  - vb
+  name: Information
+  nameWithType: SecuritySeverity.Information
+  fullName: MWTech.SecurityMonitoring.SecuritySeverity.Information
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Default severity; Syslog informational priority 6.
+  example: []
+  syntax:
+    content: Information = 1
+    return:
+      type: MWTech.SecurityMonitoring.SecuritySeverity
+- uid: MWTech.SecurityMonitoring.SecuritySeverity.Warning
+  commentId: F:MWTech.SecurityMonitoring.SecuritySeverity.Warning
+  id: Warning
+  parent: MWTech.SecurityMonitoring.SecuritySeverity
+  langs:
+  - csharp
+  - vb
+  name: Warning
+  nameWithType: SecuritySeverity.Warning
+  fullName: MWTech.SecurityMonitoring.SecuritySeverity.Warning
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Syslog warning priority 4.
+  example: []
+  syntax:
+    content: Warning = 2
+    return:
+      type: MWTech.SecurityMonitoring.SecuritySeverity
+- uid: MWTech.SecurityMonitoring.SecuritySeverity.Error
+  commentId: F:MWTech.SecurityMonitoring.SecuritySeverity.Error
+  id: Error
+  parent: MWTech.SecurityMonitoring.SecuritySeverity
+  langs:
+  - csharp
+  - vb
+  name: Error
+  nameWithType: SecuritySeverity.Error
+  fullName: MWTech.SecurityMonitoring.SecuritySeverity.Error
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Syslog error priority 3.
+  example: []
+  syntax:
+    content: Error = 3
+    return:
+      type: MWTech.SecurityMonitoring.SecuritySeverity
+- uid: MWTech.SecurityMonitoring.SecuritySeverity.Critical
+  commentId: F:MWTech.SecurityMonitoring.SecuritySeverity.Critical
+  id: Critical
+  parent: MWTech.SecurityMonitoring.SecuritySeverity
+  langs:
+  - csharp
+  - vb
+  name: Critical
+  nameWithType: SecuritySeverity.Critical
+  fullName: MWTech.SecurityMonitoring.SecuritySeverity.Critical
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Syslog critical priority 2.
+  example: []
+  syntax:
+    content: Critical = 4
+    return:
+      type: MWTech.SecurityMonitoring.SecuritySeverity
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: MWTech.SecurityMonitoring.SecuritySeverity
+  commentId: T:MWTech.SecurityMonitoring.SecuritySeverity
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecuritySeverity.html
+  name: SecuritySeverity
+  nameWithType: SecuritySeverity
+  fullName: MWTech.SecurityMonitoring.SecuritySeverity
+shouldSkipMarkup: true

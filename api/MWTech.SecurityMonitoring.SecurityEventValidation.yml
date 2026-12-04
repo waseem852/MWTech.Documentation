@@ -1,0 +1,543 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.SecurityEventValidation
+  commentId: T:MWTech.SecurityMonitoring.SecurityEventValidation
+  id: SecurityEventValidation
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.SecurityEventValidation.MaxAttributeKeyLength
+  - MWTech.SecurityMonitoring.SecurityEventValidation.MaxAttributes
+  - MWTech.SecurityMonitoring.SecurityEventValidation.MaxAttributeValueLength
+  - MWTech.SecurityMonitoring.SecurityEventValidation.MaxEventBytes
+  - MWTech.SecurityMonitoring.SecurityEventValidation.MaxFieldLength
+  - MWTech.SecurityMonitoring.SecurityEventValidation.Sanitize(MWTech.SecurityMonitoring.SecurityEvent)
+  - MWTech.SecurityMonitoring.SecurityEventValidation.Serialize(MWTech.SecurityMonitoring.SecurityEvent)
+  langs:
+  - csharp
+  - vb
+  name: SecurityEventValidation
+  nameWithType: SecurityEventValidation
+  fullName: MWTech.SecurityMonitoring.SecurityEventValidation
+  type: Class
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Validates, sanitizes and serializes schema-versioned events independently of publication.
+  example: []
+  syntax:
+    content: public static class SecurityEventValidation
+    content.vb: Public Module SecurityEventValidation
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.SecurityMonitoring.SecurityEventValidation.MaxFieldLength
+  commentId: F:MWTech.SecurityMonitoring.SecurityEventValidation.MaxFieldLength
+  id: MaxFieldLength
+  parent: MWTech.SecurityMonitoring.SecurityEventValidation
+  langs:
+  - csharp
+  - vb
+  name: MaxFieldLength
+  nameWithType: SecurityEventValidation.MaxFieldLength
+  fullName: MWTech.SecurityMonitoring.SecurityEventValidation.MaxFieldLength
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Maximum identifier length in UTF-16 code units.
+  example: []
+  syntax:
+    content: public const int MaxFieldLength = 256
+    return:
+      type: System.Int32
+    content.vb: Public Const MaxFieldLength As Integer = 256
+- uid: MWTech.SecurityMonitoring.SecurityEventValidation.MaxAttributes
+  commentId: F:MWTech.SecurityMonitoring.SecurityEventValidation.MaxAttributes
+  id: MaxAttributes
+  parent: MWTech.SecurityMonitoring.SecurityEventValidation
+  langs:
+  - csharp
+  - vb
+  name: MaxAttributes
+  nameWithType: SecurityEventValidation.MaxAttributes
+  fullName: MWTech.SecurityMonitoring.SecurityEventValidation.MaxAttributes
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Maximum string attribute count.
+  example: []
+  syntax:
+    content: public const int MaxAttributes = 32
+    return:
+      type: System.Int32
+    content.vb: Public Const MaxAttributes As Integer = 32
+- uid: MWTech.SecurityMonitoring.SecurityEventValidation.MaxAttributeKeyLength
+  commentId: F:MWTech.SecurityMonitoring.SecurityEventValidation.MaxAttributeKeyLength
+  id: MaxAttributeKeyLength
+  parent: MWTech.SecurityMonitoring.SecurityEventValidation
+  langs:
+  - csharp
+  - vb
+  name: MaxAttributeKeyLength
+  nameWithType: SecurityEventValidation.MaxAttributeKeyLength
+  fullName: MWTech.SecurityMonitoring.SecurityEventValidation.MaxAttributeKeyLength
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Maximum attribute key length in UTF-16 code units.
+  example: []
+  syntax:
+    content: public const int MaxAttributeKeyLength = 64
+    return:
+      type: System.Int32
+    content.vb: Public Const MaxAttributeKeyLength As Integer = 64
+- uid: MWTech.SecurityMonitoring.SecurityEventValidation.MaxAttributeValueLength
+  commentId: F:MWTech.SecurityMonitoring.SecurityEventValidation.MaxAttributeValueLength
+  id: MaxAttributeValueLength
+  parent: MWTech.SecurityMonitoring.SecurityEventValidation
+  langs:
+  - csharp
+  - vb
+  name: MaxAttributeValueLength
+  nameWithType: SecurityEventValidation.MaxAttributeValueLength
+  fullName: MWTech.SecurityMonitoring.SecurityEventValidation.MaxAttributeValueLength
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Maximum attribute value length in UTF-16 code units.
+  example: []
+  syntax:
+    content: public const int MaxAttributeValueLength = 1024
+    return:
+      type: System.Int32
+    content.vb: Public Const MaxAttributeValueLength As Integer = 1024
+- uid: MWTech.SecurityMonitoring.SecurityEventValidation.MaxEventBytes
+  commentId: F:MWTech.SecurityMonitoring.SecurityEventValidation.MaxEventBytes
+  id: MaxEventBytes
+  parent: MWTech.SecurityMonitoring.SecurityEventValidation
+  langs:
+  - csharp
+  - vb
+  name: MaxEventBytes
+  nameWithType: SecurityEventValidation.MaxEventBytes
+  fullName: MWTech.SecurityMonitoring.SecurityEventValidation.MaxEventBytes
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Maximum sanitized JSON UTF-8 byte count.
+  example: []
+  syntax:
+    content: public const int MaxEventBytes = 16384
+    return:
+      type: System.Int32
+    content.vb: Public Const MaxEventBytes As Integer = 16384
+- uid: MWTech.SecurityMonitoring.SecurityEventValidation.Sanitize(MWTech.SecurityMonitoring.SecurityEvent)
+  commentId: M:MWTech.SecurityMonitoring.SecurityEventValidation.Sanitize(MWTech.SecurityMonitoring.SecurityEvent)
+  id: Sanitize(MWTech.SecurityMonitoring.SecurityEvent)
+  parent: MWTech.SecurityMonitoring.SecurityEventValidation
+  langs:
+  - csharp
+  - vb
+  name: Sanitize(SecurityEvent)
+  nameWithType: SecurityEventValidation.Sanitize(SecurityEvent)
+  fullName: MWTech.SecurityMonitoring.SecurityEventValidation.Sanitize(MWTech.SecurityMonitoring.SecurityEvent)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Validates fields and returns a snapshot with frozen attributes and sensitive-name redaction.
+  example: []
+  syntax:
+    content: public static SecurityEvent Sanitize(SecurityEvent value)
+    parameters:
+    - id: value
+      type: MWTech.SecurityMonitoring.SecurityEvent
+      description: Event with nonempty identity, zero-offset UTC time and required application identity.
+    return:
+      type: MWTech.SecurityMonitoring.SecurityEvent
+      description: A validated copy; identifiers reject control/format/surrogate characters, including supplementary pairs.
+    content.vb: Public Shared Function Sanitize(value As SecurityEvent) As SecurityEvent
+  overload: MWTech.SecurityMonitoring.SecurityEventValidation.Sanitize*
+  exceptions:
+  - type: System.ArgumentNullException
+    commentId: T:System.ArgumentNullException
+    description: The event is null.
+  - type: MWTech.SecurityMonitoring.SecurityEventValidationException
+    commentId: T:MWTech.SecurityMonitoring.SecurityEventValidationException
+    description: Schema, fields, attributes or serialized size violate constraints.
+- uid: MWTech.SecurityMonitoring.SecurityEventValidation.Serialize(MWTech.SecurityMonitoring.SecurityEvent)
+  commentId: M:MWTech.SecurityMonitoring.SecurityEventValidation.Serialize(MWTech.SecurityMonitoring.SecurityEvent)
+  id: Serialize(MWTech.SecurityMonitoring.SecurityEvent)
+  parent: MWTech.SecurityMonitoring.SecurityEventValidation
+  langs:
+  - csharp
+  - vb
+  name: Serialize(SecurityEvent)
+  nameWithType: SecurityEventValidation.Serialize(SecurityEvent)
+  fullName: MWTech.SecurityMonitoring.SecurityEventValidation.Serialize(MWTech.SecurityMonitoring.SecurityEvent)
+  type: Method
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Validates and sanitizes before producing camelCase UTF-8 JSON with string enums.
+  example: []
+  syntax:
+    content: public static byte[] Serialize(SecurityEvent value)
+    parameters:
+    - id: value
+      type: MWTech.SecurityMonitoring.SecurityEvent
+      description: Event with complete required identity; direct raw serialization bypasses these controls.
+    return:
+      type: System.Byte[]
+      description: Sanitized JSON, at most 16 KiB, without a file newline or Syslog envelope.
+    content.vb: Public Shared Function Serialize(value As SecurityEvent) As Byte()
+  overload: MWTech.SecurityMonitoring.SecurityEventValidation.Serialize*
+  exceptions:
+  - type: System.ArgumentNullException
+    commentId: T:System.ArgumentNullException
+    description: The event is null.
+  - type: MWTech.SecurityMonitoring.SecurityEventValidationException
+    commentId: T:MWTech.SecurityMonitoring.SecurityEventValidationException
+    description: The event violates validation constraints.
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.ArgumentNullException
+  commentId: T:System.ArgumentNullException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.argumentnullexception
+  name: ArgumentNullException
+  nameWithType: ArgumentNullException
+  fullName: System.ArgumentNullException
+- uid: MWTech.SecurityMonitoring.SecurityEventValidationException
+  commentId: T:MWTech.SecurityMonitoring.SecurityEventValidationException
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityEventValidationException.html
+  name: SecurityEventValidationException
+  nameWithType: SecurityEventValidationException
+  fullName: MWTech.SecurityMonitoring.SecurityEventValidationException
+- uid: MWTech.SecurityMonitoring.SecurityEventValidation.Sanitize*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityEventValidation.Sanitize
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityEventValidation.html#MWTech_SecurityMonitoring_SecurityEventValidation_Sanitize_MWTech_SecurityMonitoring_SecurityEvent_
+  name: Sanitize
+  nameWithType: SecurityEventValidation.Sanitize
+  fullName: MWTech.SecurityMonitoring.SecurityEventValidation.Sanitize
+- uid: MWTech.SecurityMonitoring.SecurityEvent
+  commentId: T:MWTech.SecurityMonitoring.SecurityEvent
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityEvent.html
+  name: SecurityEvent
+  nameWithType: SecurityEvent
+  fullName: MWTech.SecurityMonitoring.SecurityEvent
+- uid: MWTech.SecurityMonitoring.SecurityEventValidation.Serialize*
+  commentId: Overload:MWTech.SecurityMonitoring.SecurityEventValidation.Serialize
+  isExternal: true
+  href: MWTech.SecurityMonitoring.SecurityEventValidation.html#MWTech_SecurityMonitoring_SecurityEventValidation_Serialize_MWTech_SecurityMonitoring_SecurityEvent_
+  name: Serialize
+  nameWithType: SecurityEventValidation.Serialize
+  fullName: MWTech.SecurityMonitoring.SecurityEventValidation.Serialize
+- uid: System.Byte[]
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.byte
+  name: byte[]
+  nameWithType: byte[]
+  fullName: byte[]
+  nameWithType.vb: Byte()
+  fullName.vb: Byte()
+  name.vb: Byte()
+  spec.csharp:
+  - uid: System.Byte
+    name: byte
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.Byte
+    name: Byte
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: (
+  - name: )
+shouldSkipMarkup: true

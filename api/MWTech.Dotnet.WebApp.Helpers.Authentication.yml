@@ -1,0 +1,34 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.WebApp.Helpers.Authentication
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Authentication
+  id: Authentication
+  parent: MWTech.Dotnet.WebApp.Helpers
+  children:
+  - MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationHandler
+  - MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.WebApp.Helpers.Authentication
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Authentication
+  fullName: MWTech.Dotnet.WebApp.Helpers.Authentication
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+references:
+- uid: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationHandler
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationHandler
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationHandler.html
+  name: ApiKeyAuthenticationHandler
+  nameWithType: ApiKeyAuthenticationHandler
+  fullName: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationHandler
+- uid: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions.html
+  name: ApiKeyAuthenticationOptions
+  nameWithType: ApiKeyAuthenticationOptions
+  fullName: MWTech.Dotnet.WebApp.Helpers.Authentication.ApiKeyAuthenticationOptions
+shouldSkipMarkup: true

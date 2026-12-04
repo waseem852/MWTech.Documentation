@@ -1,0 +1,170 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService
+  commentId: T:MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService
+  id: ICryptoService
+  parent: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  children:
+  - MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash(System.String)
+  - MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt(System.String)
+  langs:
+  - csharp
+  - vb
+  name: ICryptoService
+  nameWithType: ICryptoService
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService
+  type: Interface
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  summary: Historical unauthenticated ciphertext reading and SHA-256 digest operations; no writer.
+  example: []
+  syntax:
+    content: public interface ICryptoService
+    content.vb: Public Interface ICryptoService
+  derivedClasses:
+  - MWTech.Dotnet.Common.Helpers.Repositories.Services.CryptoService
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt(System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt(System.String)
+  id: Decrypt(System.String)
+  parent: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService
+  langs:
+  - csharp
+  - vb
+  name: Decrypt(string)
+  nameWithType: ICryptoService.Decrypt(string)
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt(string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  summary: Reads legacy ciphertext. Successful decryption does not establish authenticity.
+  example: []
+  syntax:
+    content: string Decrypt(string encryptedText)
+    parameters:
+    - id: encryptedText
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Function Decrypt(encryptedText As String) As String
+  overload: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt*
+  nameWithType.vb: ICryptoService.Decrypt(String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt(String)
+  name.vb: Decrypt(String)
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash(System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash(System.String)
+  id: ComputeSha256Hash(System.String)
+  parent: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService
+  langs:
+  - csharp
+  - vb
+  name: ComputeSha256Hash(string)
+  nameWithType: ICryptoService.ComputeSha256Hash(string)
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash(string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  summary: Returns the UTF-8 SHA-256 digest as Base64; null/empty input passes through.
+  example: []
+  syntax:
+    content: string ComputeSha256Hash(string rawData)
+    parameters:
+    - id: rawData
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Function ComputeSha256Hash(rawData As String) As String
+  overload: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash*
+  nameWithType.vb: ICryptoService.ComputeSha256Hash(String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash(String)
+  name.vb: ComputeSha256Hash(String)
+references:
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  commentId: N:MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  isExternal: true
+  name: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  nameWithType: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+    name: IServices
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories
+    name: Repositories
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices
+    name: IServices
+    isExternal: true
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.html#MWTech_Dotnet_Common_Helpers_Repositories_IServices_ICryptoService_Decrypt_System_String_
+  name: Decrypt
+  nameWithType: ICryptoService.Decrypt
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.Decrypt
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.html#MWTech_Dotnet_Common_Helpers_Repositories_IServices_ICryptoService_ComputeSha256Hash_System_String_
+  name: ComputeSha256Hash
+  nameWithType: ICryptoService.ComputeSha256Hash
+  fullName: MWTech.Dotnet.Common.Helpers.Repositories.IServices.ICryptoService.ComputeSha256Hash
+shouldSkipMarkup: true

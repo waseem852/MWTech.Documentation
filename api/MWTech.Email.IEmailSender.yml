@@ -1,0 +1,321 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.IEmailSender
+  commentId: T:MWTech.Email.IEmailSender
+  id: IEmailSender
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.IEmailSender.SendAsync(MWTech.Email.EmailMessage,MWTech.Email.EmailConfigurationSnapshot,System.Threading.CancellationToken)
+  - MWTech.Email.IEmailSender.SendAsync(MWTech.Email.EmailMessage,System.Threading.CancellationToken)
+  - MWTech.Email.IEmailSender.SendNamedAsync(MWTech.Email.EmailMessage,System.String,System.Threading.CancellationToken)
+  langs:
+  - csharp
+  - vb
+  name: IEmailSender
+  nameWithType: IEmailSender
+  fullName: MWTech.Email.IEmailSender
+  type: Interface
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  summary: Sends using one captured configuration, without an internal queue, fallback or automatic resubmission.
+  remarks: Acceptance is provider acknowledgement, not inbox delivery. Borrowed payloads must remain stable until completion.
+  example: []
+  syntax:
+    content: public interface IEmailSender
+    content.vb: Public Interface IEmailSender
+- uid: MWTech.Email.IEmailSender.SendAsync(MWTech.Email.EmailMessage,System.Threading.CancellationToken)
+  commentId: M:MWTech.Email.IEmailSender.SendAsync(MWTech.Email.EmailMessage,System.Threading.CancellationToken)
+  id: SendAsync(MWTech.Email.EmailMessage,System.Threading.CancellationToken)
+  parent: MWTech.Email.IEmailSender
+  langs:
+  - csharp
+  - vb
+  name: SendAsync(EmailMessage, CancellationToken)
+  nameWithType: IEmailSender.SendAsync(EmailMessage, CancellationToken)
+  fullName: MWTech.Email.IEmailSender.SendAsync(MWTech.Email.EmailMessage, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  summary: Captures the default configuration and returns structured delivery evidence.
+  example: []
+  syntax:
+    content: Task<EmailDeliveryResult> SendAsync(EmailMessage message, CancellationToken cancellationToken = default)
+    parameters:
+    - id: message
+      type: MWTech.Email.EmailMessage
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{MWTech.Email.EmailDeliveryResult}
+    content.vb: Function SendAsync(message As EmailMessage, cancellationToken As CancellationToken = Nothing) As Task(Of EmailDeliveryResult)
+  overload: MWTech.Email.IEmailSender.SendAsync*
+- uid: MWTech.Email.IEmailSender.SendAsync(MWTech.Email.EmailMessage,MWTech.Email.EmailConfigurationSnapshot,System.Threading.CancellationToken)
+  commentId: M:MWTech.Email.IEmailSender.SendAsync(MWTech.Email.EmailMessage,MWTech.Email.EmailConfigurationSnapshot,System.Threading.CancellationToken)
+  id: SendAsync(MWTech.Email.EmailMessage,MWTech.Email.EmailConfigurationSnapshot,System.Threading.CancellationToken)
+  parent: MWTech.Email.IEmailSender
+  langs:
+  - csharp
+  - vb
+  name: SendAsync(EmailMessage, EmailConfigurationSnapshot, CancellationToken)
+  nameWithType: IEmailSender.SendAsync(EmailMessage, EmailConfigurationSnapshot, CancellationToken)
+  fullName: MWTech.Email.IEmailSender.SendAsync(MWTech.Email.EmailMessage, MWTech.Email.EmailConfigurationSnapshot, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  summary: Sends with the supplied authorized immutable snapshot. Expected operational failures return results.
+  example: []
+  syntax:
+    content: Task<EmailDeliveryResult> SendAsync(EmailMessage message, EmailConfigurationSnapshot configuration, CancellationToken cancellationToken = default)
+    parameters:
+    - id: message
+      type: MWTech.Email.EmailMessage
+    - id: configuration
+      type: MWTech.Email.EmailConfigurationSnapshot
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{MWTech.Email.EmailDeliveryResult}
+    content.vb: Function SendAsync(message As EmailMessage, configuration As EmailConfigurationSnapshot, cancellationToken As CancellationToken = Nothing) As Task(Of EmailDeliveryResult)
+  overload: MWTech.Email.IEmailSender.SendAsync*
+- uid: MWTech.Email.IEmailSender.SendNamedAsync(MWTech.Email.EmailMessage,System.String,System.Threading.CancellationToken)
+  commentId: M:MWTech.Email.IEmailSender.SendNamedAsync(MWTech.Email.EmailMessage,System.String,System.Threading.CancellationToken)
+  id: SendNamedAsync(MWTech.Email.EmailMessage,System.String,System.Threading.CancellationToken)
+  parent: MWTech.Email.IEmailSender
+  langs:
+  - csharp
+  - vb
+  name: SendNamedAsync(EmailMessage, string, CancellationToken)
+  nameWithType: IEmailSender.SendNamedAsync(EmailMessage, string, CancellationToken)
+  fullName: MWTech.Email.IEmailSender.SendNamedAsync(MWTech.Email.EmailMessage, string, System.Threading.CancellationToken)
+  type: Method
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  summary: Resolves one exact name; an unknown name never falls back to the default.
+  example: []
+  syntax:
+    content: Task<EmailDeliveryResult> SendNamedAsync(EmailMessage message, string configurationName, CancellationToken cancellationToken = default)
+    parameters:
+    - id: message
+      type: MWTech.Email.EmailMessage
+    - id: configurationName
+      type: System.String
+    - id: cancellationToken
+      type: System.Threading.CancellationToken
+    return:
+      type: System.Threading.Tasks.Task{MWTech.Email.EmailDeliveryResult}
+    content.vb: Function SendNamedAsync(message As EmailMessage, configurationName As String, cancellationToken As CancellationToken = Nothing) As Task(Of EmailDeliveryResult)
+  overload: MWTech.Email.IEmailSender.SendNamedAsync*
+  nameWithType.vb: IEmailSender.SendNamedAsync(EmailMessage, String, CancellationToken)
+  fullName.vb: MWTech.Email.IEmailSender.SendNamedAsync(MWTech.Email.EmailMessage, String, System.Threading.CancellationToken)
+  name.vb: SendNamedAsync(EmailMessage, String, CancellationToken)
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: MWTech.Email.IEmailSender.SendAsync*
+  commentId: Overload:MWTech.Email.IEmailSender.SendAsync
+  isExternal: true
+  href: MWTech.Email.IEmailSender.html#MWTech_Email_IEmailSender_SendAsync_MWTech_Email_EmailMessage_System_Threading_CancellationToken_
+  name: SendAsync
+  nameWithType: IEmailSender.SendAsync
+  fullName: MWTech.Email.IEmailSender.SendAsync
+- uid: MWTech.Email.EmailMessage
+  commentId: T:MWTech.Email.EmailMessage
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailMessage.html
+  name: EmailMessage
+  nameWithType: EmailMessage
+  fullName: MWTech.Email.EmailMessage
+- uid: System.Threading.CancellationToken
+  commentId: T:System.Threading.CancellationToken
+  parent: System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken
+  name: CancellationToken
+  nameWithType: CancellationToken
+  fullName: System.Threading.CancellationToken
+- uid: System.Threading.Tasks.Task{MWTech.Email.EmailDeliveryResult}
+  commentId: T:System.Threading.Tasks.Task{MWTech.Email.EmailDeliveryResult}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<EmailDeliveryResult>
+  nameWithType: Task<EmailDeliveryResult>
+  fullName: System.Threading.Tasks.Task<MWTech.Email.EmailDeliveryResult>
+  nameWithType.vb: Task(Of EmailDeliveryResult)
+  fullName.vb: System.Threading.Tasks.Task(Of MWTech.Email.EmailDeliveryResult)
+  name.vb: Task(Of EmailDeliveryResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: MWTech.Email.EmailDeliveryResult
+    name: EmailDeliveryResult
+    isExternal: true
+    href: MWTech.Email.EmailDeliveryResult.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Email.EmailDeliveryResult
+    name: EmailDeliveryResult
+    isExternal: true
+    href: MWTech.Email.EmailDeliveryResult.html
+  - name: )
+- uid: System.Threading
+  commentId: N:System.Threading
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading
+  nameWithType: System.Threading
+  fullName: System.Threading
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: MWTech.Email.EmailConfigurationSnapshot
+  commentId: T:MWTech.Email.EmailConfigurationSnapshot
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailConfigurationSnapshot.html
+  name: EmailConfigurationSnapshot
+  nameWithType: EmailConfigurationSnapshot
+  fullName: MWTech.Email.EmailConfigurationSnapshot
+- uid: MWTech.Email.IEmailSender.SendNamedAsync*
+  commentId: Overload:MWTech.Email.IEmailSender.SendNamedAsync
+  isExternal: true
+  href: MWTech.Email.IEmailSender.html#MWTech_Email_IEmailSender_SendNamedAsync_MWTech_Email_EmailMessage_System_String_System_Threading_CancellationToken_
+  name: SendNamedAsync
+  nameWithType: IEmailSender.SendNamedAsync
+  fullName: MWTech.Email.IEmailSender.SendNamedAsync
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+shouldSkipMarkup: true

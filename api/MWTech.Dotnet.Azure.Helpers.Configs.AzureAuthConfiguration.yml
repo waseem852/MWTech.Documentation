@@ -1,0 +1,608 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration
+  commentId: T:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration
+  id: AzureAuthConfiguration
+  parent: MWTech.Dotnet.Azure.Helpers.Configs
+  children:
+  - MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.#ctor
+  - MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ApiUrl
+  - MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.BaseUrl
+  - MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientId
+  - MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientSecret
+  - MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.GrantType
+  - MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Host
+  - MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Scope
+  - MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.TenantId
+  langs:
+  - csharp
+  - vb
+  name: AzureAuthConfiguration
+  nameWithType: AzureAuthConfiguration
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.Azure.Helpers
+  namespace: MWTech.Dotnet.Azure.Helpers.Configs
+  summary: Legacy service-principal configuration. Prefer an explicit native credential in new consumers.
+  example: []
+  syntax:
+    content: public class AzureAuthConfiguration
+    content.vb: Public Class AzureAuthConfiguration
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.#ctor
+  commentId: M:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.#ctor
+  id: '#ctor'
+  parent: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration
+  langs:
+  - csharp
+  - vb
+  name: AzureAuthConfiguration()
+  nameWithType: AzureAuthConfiguration.AzureAuthConfiguration()
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.AzureAuthConfiguration()
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.Azure.Helpers
+  namespace: MWTech.Dotnet.Azure.Helpers.Configs
+  syntax:
+    content: public AzureAuthConfiguration()
+    content.vb: Public Sub New()
+  overload: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.#ctor*
+  nameWithType.vb: AzureAuthConfiguration.New()
+  fullName.vb: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.New()
+  name.vb: New()
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.BaseUrl
+  commentId: P:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.BaseUrl
+  id: BaseUrl
+  parent: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration
+  langs:
+  - csharp
+  - vb
+  name: BaseUrl
+  nameWithType: AzureAuthConfiguration.BaseUrl
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.BaseUrl
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.Azure.Helpers
+  namespace: MWTech.Dotnet.Azure.Helpers.Configs
+  summary: Legacy resource value; retained for source compatibility, not used for token acquisition.
+  example: []
+  syntax:
+    content: public string? BaseUrl { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property BaseUrl As String
+  overload: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.BaseUrl*
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ApiUrl
+  commentId: P:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ApiUrl
+  id: ApiUrl
+  parent: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration
+  langs:
+  - csharp
+  - vb
+  name: ApiUrl
+  nameWithType: AzureAuthConfiguration.ApiUrl
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ApiUrl
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.Azure.Helpers
+  namespace: MWTech.Dotnet.Azure.Helpers.Configs
+  summary: Legacy application endpoint; not used for token acquisition.
+  example: []
+  syntax:
+    content: public string? ApiUrl { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property ApiUrl As String
+  overload: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ApiUrl*
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Host
+  commentId: P:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Host
+  id: Host
+  parent: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration
+  langs:
+  - csharp
+  - vb
+  name: Host
+  nameWithType: AzureAuthConfiguration.Host
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Host
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.Azure.Helpers
+  namespace: MWTech.Dotnet.Azure.Helpers.Configs
+  summary: Supported Azure authority host name; defaults to login.microsoftonline.com.
+  example: []
+  syntax:
+    content: public string? Host { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Host As String
+  overload: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Host*
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.TenantId
+  commentId: P:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.TenantId
+  id: TenantId
+  parent: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration
+  langs:
+  - csharp
+  - vb
+  name: TenantId
+  nameWithType: AzureAuthConfiguration.TenantId
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.TenantId
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.Azure.Helpers
+  namespace: MWTech.Dotnet.Azure.Helpers.Configs
+  summary: Explicit tenant GUID; multi-tenant aliases are rejected.
+  example: []
+  syntax:
+    content: public string? TenantId { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property TenantId As String
+  overload: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.TenantId*
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientId
+  commentId: P:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientId
+  id: ClientId
+  parent: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration
+  langs:
+  - csharp
+  - vb
+  name: ClientId
+  nameWithType: AzureAuthConfiguration.ClientId
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientId
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.Azure.Helpers
+  namespace: MWTech.Dotnet.Azure.Helpers.Configs
+  summary: Explicit service-principal client GUID.
+  example: []
+  syntax:
+    content: public string? ClientId { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property ClientId As String
+  overload: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientId*
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientSecret
+  commentId: P:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientSecret
+  id: ClientSecret
+  parent: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration
+  langs:
+  - csharp
+  - vb
+  name: ClientSecret
+  nameWithType: AzureAuthConfiguration.ClientSecret
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientSecret
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.Azure.Helpers
+  namespace: MWTech.Dotnet.Azure.Helpers.Configs
+  summary: Sensitive secret loaded from the application's secret store.
+  example: []
+  syntax:
+    content: public string? ClientSecret { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property ClientSecret As String
+  overload: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientSecret*
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.GrantType
+  commentId: P:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.GrantType
+  id: GrantType
+  parent: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration
+  langs:
+  - csharp
+  - vb
+  name: GrantType
+  nameWithType: AzureAuthConfiguration.GrantType
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.GrantType
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.Azure.Helpers
+  namespace: MWTech.Dotnet.Azure.Helpers.Configs
+  summary: Only null or client_credentials is accepted.
+  example: []
+  syntax:
+    content: public string? GrantType { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property GrantType As String
+  overload: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.GrantType*
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Scope
+  commentId: P:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Scope
+  id: Scope
+  parent: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration
+  langs:
+  - csharp
+  - vb
+  name: Scope
+  nameWithType: AzureAuthConfiguration.Scope
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Scope
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.Azure.Helpers
+  namespace: MWTech.Dotnet.Azure.Helpers.Configs
+  summary: One absolute resource scope ending in /.default.
+  example: []
+  syntax:
+    content: public string? Scope { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Scope As String
+  overload: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Scope*
+references:
+- uid: MWTech.Dotnet.Azure.Helpers.Configs
+  commentId: N:MWTech.Dotnet.Azure.Helpers.Configs
+  isExternal: true
+  name: MWTech.Dotnet.Azure.Helpers.Configs
+  nameWithType: MWTech.Dotnet.Azure.Helpers.Configs
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure
+    name: Azure
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers.Configs
+    name: Configs
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure
+    name: Azure
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Azure.Helpers.Configs
+    name: Configs
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.#ctor*
+  commentId: Overload:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.html#MWTech_Dotnet_Azure_Helpers_Configs_AzureAuthConfiguration__ctor
+  name: AzureAuthConfiguration
+  nameWithType: AzureAuthConfiguration.AzureAuthConfiguration
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.AzureAuthConfiguration
+  nameWithType.vb: AzureAuthConfiguration.New
+  fullName.vb: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.New
+  name.vb: New
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.BaseUrl*
+  commentId: Overload:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.BaseUrl
+  isExternal: true
+  href: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.html#MWTech_Dotnet_Azure_Helpers_Configs_AzureAuthConfiguration_BaseUrl
+  name: BaseUrl
+  nameWithType: AzureAuthConfiguration.BaseUrl
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.BaseUrl
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ApiUrl*
+  commentId: Overload:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ApiUrl
+  isExternal: true
+  href: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.html#MWTech_Dotnet_Azure_Helpers_Configs_AzureAuthConfiguration_ApiUrl
+  name: ApiUrl
+  nameWithType: AzureAuthConfiguration.ApiUrl
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ApiUrl
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Host*
+  commentId: Overload:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Host
+  isExternal: true
+  href: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.html#MWTech_Dotnet_Azure_Helpers_Configs_AzureAuthConfiguration_Host
+  name: Host
+  nameWithType: AzureAuthConfiguration.Host
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Host
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.TenantId*
+  commentId: Overload:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.TenantId
+  isExternal: true
+  href: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.html#MWTech_Dotnet_Azure_Helpers_Configs_AzureAuthConfiguration_TenantId
+  name: TenantId
+  nameWithType: AzureAuthConfiguration.TenantId
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.TenantId
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientId*
+  commentId: Overload:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientId
+  isExternal: true
+  href: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.html#MWTech_Dotnet_Azure_Helpers_Configs_AzureAuthConfiguration_ClientId
+  name: ClientId
+  nameWithType: AzureAuthConfiguration.ClientId
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientId
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientSecret*
+  commentId: Overload:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientSecret
+  isExternal: true
+  href: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.html#MWTech_Dotnet_Azure_Helpers_Configs_AzureAuthConfiguration_ClientSecret
+  name: ClientSecret
+  nameWithType: AzureAuthConfiguration.ClientSecret
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.ClientSecret
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.GrantType*
+  commentId: Overload:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.GrantType
+  isExternal: true
+  href: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.html#MWTech_Dotnet_Azure_Helpers_Configs_AzureAuthConfiguration_GrantType
+  name: GrantType
+  nameWithType: AzureAuthConfiguration.GrantType
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.GrantType
+- uid: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Scope*
+  commentId: Overload:MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Scope
+  isExternal: true
+  href: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.html#MWTech_Dotnet_Azure_Helpers_Configs_AzureAuthConfiguration_Scope
+  name: Scope
+  nameWithType: AzureAuthConfiguration.Scope
+  fullName: MWTech.Dotnet.Azure.Helpers.Configs.AzureAuthConfiguration.Scope
+shouldSkipMarkup: true

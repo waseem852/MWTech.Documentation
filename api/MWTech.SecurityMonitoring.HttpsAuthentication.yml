@@ -1,0 +1,117 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.HttpsAuthentication
+  commentId: T:MWTech.SecurityMonitoring.HttpsAuthentication
+  id: HttpsAuthentication
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.HttpsAuthentication.ApiKey
+  - MWTech.SecurityMonitoring.HttpsAuthentication.Bearer
+  - MWTech.SecurityMonitoring.HttpsAuthentication.None
+  langs:
+  - csharp
+  - vb
+  name: HttpsAuthentication
+  nameWithType: HttpsAuthentication
+  fullName: MWTech.SecurityMonitoring.HttpsAuthentication
+  type: Enum
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Supported HTTPS credential placement; credentials are resolved at send time.
+  example: []
+  syntax:
+    content: public enum HttpsAuthentication
+    content.vb: Public Enum HttpsAuthentication
+- uid: MWTech.SecurityMonitoring.HttpsAuthentication.None
+  commentId: F:MWTech.SecurityMonitoring.HttpsAuthentication.None
+  id: None
+  parent: MWTech.SecurityMonitoring.HttpsAuthentication
+  langs:
+  - csharp
+  - vb
+  name: None
+  nameWithType: HttpsAuthentication.None
+  fullName: MWTech.SecurityMonitoring.HttpsAuthentication.None
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: No credential header is added.
+  example: []
+  syntax:
+    content: None = 0
+    return:
+      type: MWTech.SecurityMonitoring.HttpsAuthentication
+- uid: MWTech.SecurityMonitoring.HttpsAuthentication.Bearer
+  commentId: F:MWTech.SecurityMonitoring.HttpsAuthentication.Bearer
+  id: Bearer
+  parent: MWTech.SecurityMonitoring.HttpsAuthentication
+  langs:
+  - csharp
+  - vb
+  name: Bearer
+  nameWithType: HttpsAuthentication.Bearer
+  fullName: MWTech.SecurityMonitoring.HttpsAuthentication.Bearer
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Runtime credential is sent as an Authorization bearer value.
+  example: []
+  syntax:
+    content: Bearer = 1
+    return:
+      type: MWTech.SecurityMonitoring.HttpsAuthentication
+- uid: MWTech.SecurityMonitoring.HttpsAuthentication.ApiKey
+  commentId: F:MWTech.SecurityMonitoring.HttpsAuthentication.ApiKey
+  id: ApiKey
+  parent: MWTech.SecurityMonitoring.HttpsAuthentication
+  langs:
+  - csharp
+  - vb
+  name: ApiKey
+  nameWithType: HttpsAuthentication.ApiKey
+  fullName: MWTech.SecurityMonitoring.HttpsAuthentication.ApiKey
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Runtime credential is sent in the configured allowlisted header.
+  example: []
+  syntax:
+    content: ApiKey = 2
+    return:
+      type: MWTech.SecurityMonitoring.HttpsAuthentication
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: MWTech.SecurityMonitoring.HttpsAuthentication
+  commentId: T:MWTech.SecurityMonitoring.HttpsAuthentication
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.HttpsAuthentication.html
+  name: HttpsAuthentication
+  nameWithType: HttpsAuthentication
+  fullName: MWTech.SecurityMonitoring.HttpsAuthentication
+shouldSkipMarkup: true

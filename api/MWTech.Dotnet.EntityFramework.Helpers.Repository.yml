@@ -1,0 +1,123 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository
+  id: Repository
+  parent: MWTech.Dotnet.EntityFramework.Helpers
+  children:
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  - MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.EntityFramework.Helpers.Repository
+  type: Namespace
+references:
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  commentId: N:MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  isExternal: true
+  name: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  nameWithType: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository
+    name: Repository
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+    name: IServices
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository
+    name: Repository
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.IServices
+    name: IServices
+    isExternal: true
+- uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  commentId: N:MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  isExternal: true
+  name: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  nameWithType: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  fullName: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository
+    name: Repository
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+    name: Services
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework
+    name: EntityFramework
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository
+    name: Repository
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.EntityFramework.Helpers.Repository.Services
+    name: Services
+    isExternal: true
+shouldSkipMarkup: true

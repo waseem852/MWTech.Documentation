@@ -1,0 +1,626 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions
+  commentId: T:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions
+  id: DoubleExtensions
+  parent: MWTech.Dotnet.Common.Helpers.Extensions
+  children:
+  - MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsNegative(System.Double)
+  - MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsPositive(System.Double)
+  - MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsWholeNumber(System.Double)
+  - MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.RoundTo(System.Double,System.Int32)
+  - MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFileSize(System.Double)
+  - MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFormattedNumber(System.Double,System.Int32)
+  - MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToPercentage(System.Double,System.Double)
+  langs:
+  - csharp
+  - vb
+  name: DoubleExtensions
+  nameWithType: DoubleExtensions
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Current-culture display formatting and numeric predicates.
+  example: []
+  syntax:
+    content: public static class DoubleExtensions
+    content.vb: Public Module DoubleExtensions
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFileSize(System.Double)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFileSize(System.Double)
+  id: ToFileSize(System.Double)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions
+  langs:
+  - csharp
+  - vb
+  name: ToFileSize(double)
+  nameWithType: DoubleExtensions.ToFileSize(double)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFileSize(double)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Converts a double byte value to a human-readable file size string
+  example: []
+  syntax:
+    content: public static string ToFileSize(this double bytes)
+    parameters:
+    - id: bytes
+      type: System.Double
+    return:
+      type: System.String
+    content.vb: Public Shared Function ToFileSize(bytes As Double) As String
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFileSize*
+  nameWithType.vb: DoubleExtensions.ToFileSize(Double)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFileSize(Double)
+  name.vb: ToFileSize(Double)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.RoundTo(System.Double,System.Int32)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.RoundTo(System.Double,System.Int32)
+  id: RoundTo(System.Double,System.Int32)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions
+  langs:
+  - csharp
+  - vb
+  name: RoundTo(double, int)
+  nameWithType: DoubleExtensions.RoundTo(double, int)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.RoundTo(double, int)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Rounds the double to specified decimal places
+  example: []
+  syntax:
+    content: public static double RoundTo(this double bytes, int decimals = 2)
+    parameters:
+    - id: bytes
+      type: System.Double
+    - id: decimals
+      type: System.Int32
+    return:
+      type: System.Double
+    content.vb: Public Shared Function RoundTo(bytes As Double, decimals As Integer = 2) As Double
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.RoundTo*
+  nameWithType.vb: DoubleExtensions.RoundTo(Double, Integer)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.RoundTo(Double, Integer)
+  name.vb: RoundTo(Double, Integer)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToPercentage(System.Double,System.Double)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToPercentage(System.Double,System.Double)
+  id: ToPercentage(System.Double,System.Double)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions
+  langs:
+  - csharp
+  - vb
+  name: ToPercentage(double, double)
+  nameWithType: DoubleExtensions.ToPercentage(double, double)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToPercentage(double, double)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Converts a double to a percentage string based on total
+  example: []
+  syntax:
+    content: public static string ToPercentage(this double bytes, double total)
+    parameters:
+    - id: bytes
+      type: System.Double
+    - id: total
+      type: System.Double
+    return:
+      type: System.String
+    content.vb: Public Shared Function ToPercentage(bytes As Double, total As Double) As String
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToPercentage*
+  nameWithType.vb: DoubleExtensions.ToPercentage(Double, Double)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToPercentage(Double, Double)
+  name.vb: ToPercentage(Double, Double)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFormattedNumber(System.Double,System.Int32)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFormattedNumber(System.Double,System.Int32)
+  id: ToFormattedNumber(System.Double,System.Int32)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions
+  langs:
+  - csharp
+  - vb
+  name: ToFormattedNumber(double, int)
+  nameWithType: DoubleExtensions.ToFormattedNumber(double, int)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFormattedNumber(double, int)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Formats the double with commas for thousands
+  example: []
+  syntax:
+    content: public static string ToFormattedNumber(this double bytes, int decimals = 2)
+    parameters:
+    - id: bytes
+      type: System.Double
+    - id: decimals
+      type: System.Int32
+    return:
+      type: System.String
+    content.vb: Public Shared Function ToFormattedNumber(bytes As Double, decimals As Integer = 2) As String
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFormattedNumber*
+  nameWithType.vb: DoubleExtensions.ToFormattedNumber(Double, Integer)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFormattedNumber(Double, Integer)
+  name.vb: ToFormattedNumber(Double, Integer)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsWholeNumber(System.Double)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsWholeNumber(System.Double)
+  id: IsWholeNumber(System.Double)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions
+  langs:
+  - csharp
+  - vb
+  name: IsWholeNumber(double)
+  nameWithType: DoubleExtensions.IsWholeNumber(double)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsWholeNumber(double)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Returns true if the value is an integer
+  example: []
+  syntax:
+    content: public static bool IsWholeNumber(this double bytes)
+    parameters:
+    - id: bytes
+      type: System.Double
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function IsWholeNumber(bytes As Double) As Boolean
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsWholeNumber*
+  nameWithType.vb: DoubleExtensions.IsWholeNumber(Double)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsWholeNumber(Double)
+  name.vb: IsWholeNumber(Double)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsPositive(System.Double)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsPositive(System.Double)
+  id: IsPositive(System.Double)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions
+  langs:
+  - csharp
+  - vb
+  name: IsPositive(double)
+  nameWithType: DoubleExtensions.IsPositive(double)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsPositive(double)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Returns true if the value is positive
+  example: []
+  syntax:
+    content: public static bool IsPositive(this double bytes)
+    parameters:
+    - id: bytes
+      type: System.Double
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function IsPositive(bytes As Double) As Boolean
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsPositive*
+  nameWithType.vb: DoubleExtensions.IsPositive(Double)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsPositive(Double)
+  name.vb: IsPositive(Double)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsNegative(System.Double)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsNegative(System.Double)
+  id: IsNegative(System.Double)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions
+  langs:
+  - csharp
+  - vb
+  name: IsNegative(double)
+  nameWithType: DoubleExtensions.IsNegative(double)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsNegative(double)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Returns true if the value is negative
+  example: []
+  syntax:
+    content: public static bool IsNegative(this double bytes)
+    parameters:
+    - id: bytes
+      type: System.Double
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function IsNegative(bytes As Double) As Boolean
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsNegative*
+  nameWithType.vb: DoubleExtensions.IsNegative(Double)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsNegative(Double)
+  name.vb: IsNegative(Double)
+references:
+- uid: MWTech.Dotnet.Common.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.Common.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.Common.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.Common.Helpers.Extensions
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFileSize*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFileSize
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_DoubleExtensions_ToFileSize_System_Double_
+  name: ToFileSize
+  nameWithType: DoubleExtensions.ToFileSize
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFileSize
+- uid: System.Double
+  commentId: T:System.Double
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.double
+  name: double
+  nameWithType: double
+  fullName: double
+  nameWithType.vb: Double
+  fullName.vb: Double
+  name.vb: Double
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.RoundTo*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.RoundTo
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_DoubleExtensions_RoundTo_System_Double_System_Int32_
+  name: RoundTo
+  nameWithType: DoubleExtensions.RoundTo
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.RoundTo
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToPercentage*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToPercentage
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_DoubleExtensions_ToPercentage_System_Double_System_Double_
+  name: ToPercentage
+  nameWithType: DoubleExtensions.ToPercentage
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToPercentage
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFormattedNumber*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFormattedNumber
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_DoubleExtensions_ToFormattedNumber_System_Double_System_Int32_
+  name: ToFormattedNumber
+  nameWithType: DoubleExtensions.ToFormattedNumber
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.ToFormattedNumber
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsWholeNumber*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsWholeNumber
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_DoubleExtensions_IsWholeNumber_System_Double_
+  name: IsWholeNumber
+  nameWithType: DoubleExtensions.IsWholeNumber
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsWholeNumber
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsPositive*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsPositive
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_DoubleExtensions_IsPositive_System_Double_
+  name: IsPositive
+  nameWithType: DoubleExtensions.IsPositive
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsPositive
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsNegative*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsNegative
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_DoubleExtensions_IsNegative_System_Double_
+  name: IsNegative
+  nameWithType: DoubleExtensions.IsNegative
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.DoubleExtensions.IsNegative
+shouldSkipMarkup: true

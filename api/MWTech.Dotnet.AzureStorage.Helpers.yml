@@ -1,0 +1,120 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.AzureStorage.Helpers
+  commentId: N:MWTech.Dotnet.AzureStorage.Helpers
+  id: AzureStorage.Helpers
+  parent: MWTech.Dotnet
+  children:
+  - MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  - MWTech.Dotnet.AzureStorage.Helpers.Configs
+  - MWTech.Dotnet.AzureStorage.Helpers.Extensions
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.AzureStorage.Helpers
+  nameWithType: MWTech.Dotnet.AzureStorage.Helpers
+  fullName: MWTech.Dotnet.AzureStorage.Helpers
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+references:
+- uid: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  commentId: N:MWTech.Dotnet.AzureStorage.Helpers.Configs
+  isExternal: true
+  name: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  nameWithType: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.Configs
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage
+    name: AzureStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers.Configs
+    name: Configs
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage
+    name: AzureStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers.Configs
+    name: Configs
+    isExternal: true
+- uid: MWTech.Dotnet.AzureStorage.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.AzureStorage.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.AzureStorage.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.AzureStorage.Helpers.Extensions
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage
+    name: AzureStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage
+    name: AzureStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.AzureStorage.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+- uid: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  commentId: T:MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils.html
+  name: BlobStorageUtils
+  nameWithType: BlobStorageUtils
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.BlobStorageUtils
+shouldSkipMarkup: true

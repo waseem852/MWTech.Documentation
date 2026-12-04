@@ -1,0 +1,26 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Azure.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.Azure.Helpers.Extensions
+  id: Extensions
+  parent: MWTech.Dotnet.Azure.Helpers
+  children:
+  - MWTech.Dotnet.Azure.Helpers.Extensions.AzureAuthServiceCollectionExtensions
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.Azure.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.Azure.Helpers.Extensions
+  fullName: MWTech.Dotnet.Azure.Helpers.Extensions
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.Azure.Helpers
+references:
+- uid: MWTech.Dotnet.Azure.Helpers.Extensions.AzureAuthServiceCollectionExtensions
+  commentId: T:MWTech.Dotnet.Azure.Helpers.Extensions.AzureAuthServiceCollectionExtensions
+  isExternal: true
+  href: MWTech.Dotnet.Azure.Helpers.Extensions.AzureAuthServiceCollectionExtensions.html
+  name: AzureAuthServiceCollectionExtensions
+  nameWithType: AzureAuthServiceCollectionExtensions
+  fullName: MWTech.Dotnet.Azure.Helpers.Extensions.AzureAuthServiceCollectionExtensions
+shouldSkipMarkup: true

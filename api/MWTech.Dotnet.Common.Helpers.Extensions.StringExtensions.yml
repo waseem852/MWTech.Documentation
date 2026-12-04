@@ -1,0 +1,1031 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  commentId: T:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  id: StringExtensions
+  parent: MWTech.Dotnet.Common.Helpers.Extensions
+  children:
+  - MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsExactCase(System.String,System.String)
+  - MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsIgnoreCase(System.String,System.String)
+  - MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsExactCase(System.String,System.String)
+  - MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsIgnoreCase(System.String,System.String)
+  - MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.FirstN(System.String,System.Int32)
+  - MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsDecimal(System.String)
+  - MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsInteger(System.String)
+  - MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsNullOrWhitespace(System.String)
+  - MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.LoadFromTextFileAsync(System.String)
+  - MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SafeSubstring(System.String,System.Int32,System.Int32)
+  - MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SaveToTextFileAsync(System.String,System.String)
+  - MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToGuid(System.String)
+  - MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToMd5Hash(System.String)
+  - MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.Truncate(System.String,System.Int32,System.String)
+  langs:
+  - csharp
+  - vb
+  name: StringExtensions
+  nameWithType: StringExtensions
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: String comparisons, legacy hashing, file conveniences and UTF-16 slicing.
+  example: []
+  syntax:
+    content: public static class StringExtensions
+    content.vb: Public Module StringExtensions
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsNullOrWhitespace(System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsNullOrWhitespace(System.String)
+  id: IsNullOrWhitespace(System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  langs:
+  - csharp
+  - vb
+  name: IsNullOrWhitespace(string)
+  nameWithType: StringExtensions.IsNullOrWhitespace(string)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsNullOrWhitespace(string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Check if string is null, empty, or whitespace
+  example: []
+  syntax:
+    content: public static bool IsNullOrWhitespace(this string theString)
+    parameters:
+    - id: theString
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function IsNullOrWhitespace(theString As String) As Boolean
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsNullOrWhitespace*
+  nameWithType.vb: StringExtensions.IsNullOrWhitespace(String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsNullOrWhitespace(String)
+  name.vb: IsNullOrWhitespace(String)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsIgnoreCase(System.String,System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsIgnoreCase(System.String,System.String)
+  id: EqualsIgnoreCase(System.String,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  langs:
+  - csharp
+  - vb
+  name: EqualsIgnoreCase(string, string)
+  nameWithType: StringExtensions.EqualsIgnoreCase(string, string)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsIgnoreCase(string, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Equals ignoring case. Do not use with EntityFramework queries.
+  example: []
+  syntax:
+    content: public static bool EqualsIgnoreCase(this string theString, string compareString)
+    parameters:
+    - id: theString
+      type: System.String
+    - id: compareString
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function EqualsIgnoreCase(theString As String, compareString As String) As Boolean
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsIgnoreCase*
+  nameWithType.vb: StringExtensions.EqualsIgnoreCase(String, String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsIgnoreCase(String, String)
+  name.vb: EqualsIgnoreCase(String, String)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsExactCase(System.String,System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsExactCase(System.String,System.String)
+  id: EqualsExactCase(System.String,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  langs:
+  - csharp
+  - vb
+  name: EqualsExactCase(string, string)
+  nameWithType: StringExtensions.EqualsExactCase(string, string)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsExactCase(string, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Equals with exact case. Do not use with EntityFramework queries.
+  example: []
+  syntax:
+    content: public static bool EqualsExactCase(this string theString, string compareString)
+    parameters:
+    - id: theString
+      type: System.String
+    - id: compareString
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function EqualsExactCase(theString As String, compareString As String) As Boolean
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsExactCase*
+  nameWithType.vb: StringExtensions.EqualsExactCase(String, String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsExactCase(String, String)
+  name.vb: EqualsExactCase(String, String)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsIgnoreCase(System.String,System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsIgnoreCase(System.String,System.String)
+  id: ContainsIgnoreCase(System.String,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  langs:
+  - csharp
+  - vb
+  name: ContainsIgnoreCase(string, string)
+  nameWithType: StringExtensions.ContainsIgnoreCase(string, string)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsIgnoreCase(string, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Contains with ignore case. Do not use with EntityFramework queries.
+  example: []
+  syntax:
+    content: public static bool ContainsIgnoreCase(this string theString, string compareString)
+    parameters:
+    - id: theString
+      type: System.String
+    - id: compareString
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function ContainsIgnoreCase(theString As String, compareString As String) As Boolean
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsIgnoreCase*
+  nameWithType.vb: StringExtensions.ContainsIgnoreCase(String, String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsIgnoreCase(String, String)
+  name.vb: ContainsIgnoreCase(String, String)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsExactCase(System.String,System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsExactCase(System.String,System.String)
+  id: ContainsExactCase(System.String,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  langs:
+  - csharp
+  - vb
+  name: ContainsExactCase(string, string)
+  nameWithType: StringExtensions.ContainsExactCase(string, string)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsExactCase(string, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Contains with exact case. Do not use with EntityFramework queries.
+  example: []
+  syntax:
+    content: public static bool ContainsExactCase(this string theString, string compareString)
+    parameters:
+    - id: theString
+      type: System.String
+    - id: compareString
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function ContainsExactCase(theString As String, compareString As String) As Boolean
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsExactCase*
+  nameWithType.vb: StringExtensions.ContainsExactCase(String, String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsExactCase(String, String)
+  name.vb: ContainsExactCase(String, String)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToMd5Hash(System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToMd5Hash(System.String)
+  id: ToMd5Hash(System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  langs:
+  - csharp
+  - vb
+  name: ToMd5Hash(string)
+  nameWithType: StringExtensions.ToMd5Hash(string)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToMd5Hash(string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Legacy uppercase MD5 of ASCII bytes (null means empty). Not suitable for security use.
+  example: []
+  syntax:
+    content: public static string ToMd5Hash(this string theString)
+    parameters:
+    - id: theString
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function ToMd5Hash(theString As String) As String
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToMd5Hash*
+  nameWithType.vb: StringExtensions.ToMd5Hash(String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToMd5Hash(String)
+  name.vb: ToMd5Hash(String)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SaveToTextFileAsync(System.String,System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SaveToTextFileAsync(System.String,System.String)
+  id: SaveToTextFileAsync(System.String,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  langs:
+  - csharp
+  - vb
+  name: SaveToTextFileAsync(string, string)
+  nameWithType: StringExtensions.SaveToTextFileAsync(string, string)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SaveToTextFileAsync(string, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Save string content to a text file asynchronously
+  example: []
+  syntax:
+    content: public static Task<bool> SaveToTextFileAsync(this string theString, string filePath)
+    parameters:
+    - id: theString
+      type: System.String
+    - id: filePath
+      type: System.String
+    return:
+      type: System.Threading.Tasks.Task{System.Boolean}
+    content.vb: Public Shared Function SaveToTextFileAsync(theString As String, filePath As String) As Task(Of Boolean)
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SaveToTextFileAsync*
+  nameWithType.vb: StringExtensions.SaveToTextFileAsync(String, String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SaveToTextFileAsync(String, String)
+  name.vb: SaveToTextFileAsync(String, String)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.LoadFromTextFileAsync(System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.LoadFromTextFileAsync(System.String)
+  id: LoadFromTextFileAsync(System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  langs:
+  - csharp
+  - vb
+  name: LoadFromTextFileAsync(string)
+  nameWithType: StringExtensions.LoadFromTextFileAsync(string)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.LoadFromTextFileAsync(string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Load file content as string asynchronously
+  example: []
+  syntax:
+    content: public static Task<string> LoadFromTextFileAsync(this string theString)
+    parameters:
+    - id: theString
+      type: System.String
+    return:
+      type: System.Threading.Tasks.Task{System.String}
+    content.vb: Public Shared Function LoadFromTextFileAsync(theString As String) As Task(Of String)
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.LoadFromTextFileAsync*
+  nameWithType.vb: StringExtensions.LoadFromTextFileAsync(String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.LoadFromTextFileAsync(String)
+  name.vb: LoadFromTextFileAsync(String)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SafeSubstring(System.String,System.Int32,System.Int32)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SafeSubstring(System.String,System.Int32,System.Int32)
+  id: SafeSubstring(System.String,System.Int32,System.Int32)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  langs:
+  - csharp
+  - vb
+  name: SafeSubstring(string, int, int)
+  nameWithType: StringExtensions.SafeSubstring(string, int, int)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SafeSubstring(string, int, int)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Returns a UTF-16 substring, clipping excessive length. Negative indices/lengths are rejected.
+  example: []
+  syntax:
+    content: public static string SafeSubstring(this string theString, int startIndex, int length)
+    parameters:
+    - id: theString
+      type: System.String
+    - id: startIndex
+      type: System.Int32
+    - id: length
+      type: System.Int32
+    return:
+      type: System.String
+    content.vb: Public Shared Function SafeSubstring(theString As String, startIndex As Integer, length As Integer) As String
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SafeSubstring*
+  nameWithType.vb: StringExtensions.SafeSubstring(String, Integer, Integer)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SafeSubstring(String, Integer, Integer)
+  name.vb: SafeSubstring(String, Integer, Integer)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.Truncate(System.String,System.Int32,System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.Truncate(System.String,System.Int32,System.String)
+  id: Truncate(System.String,System.Int32,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  langs:
+  - csharp
+  - vb
+  name: Truncate(string, int, string)
+  nameWithType: StringExtensions.Truncate(string, int, string)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.Truncate(string, int, string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Truncates UTF-16 code units and appends suffix outside the limit. Use StringInfo for grapheme boundaries.
+  example: []
+  syntax:
+    content: public static string Truncate(this string theString, int maxLength, string suffix = "…")
+    parameters:
+    - id: theString
+      type: System.String
+    - id: maxLength
+      type: System.Int32
+    - id: suffix
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function Truncate(theString As String, maxLength As Integer, suffix As String = "…") As String
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.Truncate*
+  nameWithType.vb: StringExtensions.Truncate(String, Integer, String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.Truncate(String, Integer, String)
+  name.vb: Truncate(String, Integer, String)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsInteger(System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsInteger(System.String)
+  id: IsInteger(System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  langs:
+  - csharp
+  - vb
+  name: IsInteger(string)
+  nameWithType: StringExtensions.IsInteger(string)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsInteger(string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Returns true if string represents a valid integer
+  example: []
+  syntax:
+    content: public static bool IsInteger(this string theString)
+    parameters:
+    - id: theString
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function IsInteger(theString As String) As Boolean
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsInteger*
+  nameWithType.vb: StringExtensions.IsInteger(String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsInteger(String)
+  name.vb: IsInteger(String)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsDecimal(System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsDecimal(System.String)
+  id: IsDecimal(System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  langs:
+  - csharp
+  - vb
+  name: IsDecimal(string)
+  nameWithType: StringExtensions.IsDecimal(string)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsDecimal(string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Returns true if string represents a valid decimal number
+  example: []
+  syntax:
+    content: public static bool IsDecimal(this string theString)
+    parameters:
+    - id: theString
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function IsDecimal(theString As String) As Boolean
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsDecimal*
+  nameWithType.vb: StringExtensions.IsDecimal(String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsDecimal(String)
+  name.vb: IsDecimal(String)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.FirstN(System.String,System.Int32)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.FirstN(System.String,System.Int32)
+  id: FirstN(System.String,System.Int32)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  langs:
+  - csharp
+  - vb
+  name: FirstN(string, int)
+  nameWithType: StringExtensions.FirstN(string, int)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.FirstN(string, int)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Returns the first N characters or empty string if null
+  example: []
+  syntax:
+    content: public static string FirstN(this string theString, int n)
+    parameters:
+    - id: theString
+      type: System.String
+    - id: n
+      type: System.Int32
+    return:
+      type: System.String
+    content.vb: Public Shared Function FirstN(theString As String, n As Integer) As String
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.FirstN*
+  nameWithType.vb: StringExtensions.FirstN(String, Integer)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.FirstN(String, Integer)
+  name.vb: FirstN(String, Integer)
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToGuid(System.String)
+  commentId: M:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToGuid(System.String)
+  id: ToGuid(System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions
+  langs:
+  - csharp
+  - vb
+  name: ToGuid(string)
+  nameWithType: StringExtensions.ToGuid(string)
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToGuid(string)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.Common.Helpers
+  namespace: MWTech.Dotnet.Common.Helpers.Extensions
+  summary: Converts a string to a GUID if valid, otherwise returns Guid.Empty
+  example: []
+  syntax:
+    content: public static Guid ToGuid(this string theString)
+    parameters:
+    - id: theString
+      type: System.String
+    return:
+      type: System.Guid
+    content.vb: Public Shared Function ToGuid(theString As String) As Guid
+  overload: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToGuid*
+  nameWithType.vb: StringExtensions.ToGuid(String)
+  fullName.vb: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToGuid(String)
+  name.vb: ToGuid(String)
+references:
+- uid: MWTech.Dotnet.Common.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.Common.Helpers.Extensions
+  isExternal: true
+  name: MWTech.Dotnet.Common.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.Common.Helpers.Extensions
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common
+    name: Common
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers
+    name: Helpers
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.Common.Helpers.Extensions
+    name: Extensions
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsNullOrWhitespace*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsNullOrWhitespace
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_StringExtensions_IsNullOrWhitespace_System_String_
+  name: IsNullOrWhitespace
+  nameWithType: StringExtensions.IsNullOrWhitespace
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsNullOrWhitespace
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsIgnoreCase*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsIgnoreCase
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_StringExtensions_EqualsIgnoreCase_System_String_System_String_
+  name: EqualsIgnoreCase
+  nameWithType: StringExtensions.EqualsIgnoreCase
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsIgnoreCase
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsExactCase*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsExactCase
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_StringExtensions_EqualsExactCase_System_String_System_String_
+  name: EqualsExactCase
+  nameWithType: StringExtensions.EqualsExactCase
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.EqualsExactCase
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsIgnoreCase*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsIgnoreCase
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_StringExtensions_ContainsIgnoreCase_System_String_System_String_
+  name: ContainsIgnoreCase
+  nameWithType: StringExtensions.ContainsIgnoreCase
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsIgnoreCase
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsExactCase*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsExactCase
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_StringExtensions_ContainsExactCase_System_String_System_String_
+  name: ContainsExactCase
+  nameWithType: StringExtensions.ContainsExactCase
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ContainsExactCase
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToMd5Hash*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToMd5Hash
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_StringExtensions_ToMd5Hash_System_String_
+  name: ToMd5Hash
+  nameWithType: StringExtensions.ToMd5Hash
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToMd5Hash
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SaveToTextFileAsync*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SaveToTextFileAsync
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_StringExtensions_SaveToTextFileAsync_System_String_System_String_
+  name: SaveToTextFileAsync
+  nameWithType: StringExtensions.SaveToTextFileAsync
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SaveToTextFileAsync
+- uid: System.Threading.Tasks.Task{System.Boolean}
+  commentId: T:System.Threading.Tasks.Task{System.Boolean}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<bool>
+  nameWithType: Task<bool>
+  fullName: System.Threading.Tasks.Task<bool>
+  nameWithType.vb: Task(Of Boolean)
+  fullName.vb: System.Threading.Tasks.Task(Of Boolean)
+  name.vb: Task(Of Boolean)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.LoadFromTextFileAsync*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.LoadFromTextFileAsync
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_StringExtensions_LoadFromTextFileAsync_System_String_
+  name: LoadFromTextFileAsync
+  nameWithType: StringExtensions.LoadFromTextFileAsync
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.LoadFromTextFileAsync
+- uid: System.Threading.Tasks.Task{System.String}
+  commentId: T:System.Threading.Tasks.Task{System.String}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<string>
+  nameWithType: Task<string>
+  fullName: System.Threading.Tasks.Task<string>
+  nameWithType.vb: Task(Of String)
+  fullName.vb: System.Threading.Tasks.Task(Of String)
+  name.vb: Task(Of String)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SafeSubstring*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SafeSubstring
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_StringExtensions_SafeSubstring_System_String_System_Int32_System_Int32_
+  name: SafeSubstring
+  nameWithType: StringExtensions.SafeSubstring
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.SafeSubstring
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.Truncate*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.Truncate
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_StringExtensions_Truncate_System_String_System_Int32_System_String_
+  name: Truncate
+  nameWithType: StringExtensions.Truncate
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.Truncate
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsInteger*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsInteger
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_StringExtensions_IsInteger_System_String_
+  name: IsInteger
+  nameWithType: StringExtensions.IsInteger
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsInteger
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsDecimal*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsDecimal
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_StringExtensions_IsDecimal_System_String_
+  name: IsDecimal
+  nameWithType: StringExtensions.IsDecimal
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.IsDecimal
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.FirstN*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.FirstN
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_StringExtensions_FirstN_System_String_System_Int32_
+  name: FirstN
+  nameWithType: StringExtensions.FirstN
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.FirstN
+- uid: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToGuid*
+  commentId: Overload:MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToGuid
+  isExternal: true
+  href: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.html#MWTech_Dotnet_Common_Helpers_Extensions_StringExtensions_ToGuid_System_String_
+  name: ToGuid
+  nameWithType: StringExtensions.ToGuid
+  fullName: MWTech.Dotnet.Common.Helpers.Extensions.StringExtensions.ToGuid
+- uid: System.Guid
+  commentId: T:System.Guid
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.guid
+  name: Guid
+  nameWithType: Guid
+  fullName: System.Guid
+shouldSkipMarkup: true

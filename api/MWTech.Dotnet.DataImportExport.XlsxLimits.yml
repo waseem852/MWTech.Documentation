@@ -1,0 +1,1131 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxLimits
+  id: XlsxLimits
+  parent: MWTech.Dotnet.DataImportExport
+  children:
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.#ctor
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.Equals(MWTech.Dotnet.DataImportExport.XlsxLimits)
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.Equals(System.Object)
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.GetHashCode
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCellCharacters
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCells
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.MaxColumns
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressedBytes
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressionRatio
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.MaxEntries
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.MaxPartBytes
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.MaxRows
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.MaxSharedStrings
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.MaxStyles
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.MaxUncompressedBytes
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.MaxWorksheets
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlDepth
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlElements
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.op_Equality(MWTech.Dotnet.DataImportExport.XlsxLimits,MWTech.Dotnet.DataImportExport.XlsxLimits)
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.op_Inequality(MWTech.Dotnet.DataImportExport.XlsxLimits,MWTech.Dotnet.DataImportExport.XlsxLimits)
+  - MWTech.Dotnet.DataImportExport.XlsxLimits.ToString
+  langs:
+  - csharp
+  - vb
+  name: XlsxLimits
+  nameWithType: XlsxLimits
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Bounds apply to every worksheet and archive part, including unselected worksheets.
+  example: []
+  syntax:
+    content: 'public sealed record XlsxLimits : IEquatable<XlsxLimits>'
+    content.vb: Public NotInheritable Class XlsxLimits Implements IEquatable(Of XlsxLimits)
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxLimits}
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.ToString
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxLimits.ToString
+  id: ToString
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: XlsxLimits.ToString()
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.ToString()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.ToString*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.op_Inequality(MWTech.Dotnet.DataImportExport.XlsxLimits,MWTech.Dotnet.DataImportExport.XlsxLimits)
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxLimits.op_Inequality(MWTech.Dotnet.DataImportExport.XlsxLimits,MWTech.Dotnet.DataImportExport.XlsxLimits)
+  id: op_Inequality(MWTech.Dotnet.DataImportExport.XlsxLimits,MWTech.Dotnet.DataImportExport.XlsxLimits)
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: operator !=(XlsxLimits?, XlsxLimits?)
+  nameWithType: XlsxLimits.operator !=(XlsxLimits?, XlsxLimits?)
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.operator !=(MWTech.Dotnet.DataImportExport.XlsxLimits?, MWTech.Dotnet.DataImportExport.XlsxLimits?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public static bool operator !=(XlsxLimits? left, XlsxLimits? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.DataImportExport.XlsxLimits
+    - id: right
+      type: MWTech.Dotnet.DataImportExport.XlsxLimits
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <>(left As XlsxLimits, right As XlsxLimits) As Boolean
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.op_Inequality*
+  nameWithType.vb: XlsxLimits.<>(XlsxLimits, XlsxLimits)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxLimits.<>(MWTech.Dotnet.DataImportExport.XlsxLimits, MWTech.Dotnet.DataImportExport.XlsxLimits)
+  name.vb: <>(XlsxLimits, XlsxLimits)
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.op_Equality(MWTech.Dotnet.DataImportExport.XlsxLimits,MWTech.Dotnet.DataImportExport.XlsxLimits)
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxLimits.op_Equality(MWTech.Dotnet.DataImportExport.XlsxLimits,MWTech.Dotnet.DataImportExport.XlsxLimits)
+  id: op_Equality(MWTech.Dotnet.DataImportExport.XlsxLimits,MWTech.Dotnet.DataImportExport.XlsxLimits)
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: operator ==(XlsxLimits?, XlsxLimits?)
+  nameWithType: XlsxLimits.operator ==(XlsxLimits?, XlsxLimits?)
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.operator ==(MWTech.Dotnet.DataImportExport.XlsxLimits?, MWTech.Dotnet.DataImportExport.XlsxLimits?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public static bool operator ==(XlsxLimits? left, XlsxLimits? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.DataImportExport.XlsxLimits
+    - id: right
+      type: MWTech.Dotnet.DataImportExport.XlsxLimits
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator =(left As XlsxLimits, right As XlsxLimits) As Boolean
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.op_Equality*
+  nameWithType.vb: XlsxLimits.=(XlsxLimits, XlsxLimits)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxLimits.=(MWTech.Dotnet.DataImportExport.XlsxLimits, MWTech.Dotnet.DataImportExport.XlsxLimits)
+  name.vb: =(XlsxLimits, XlsxLimits)
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.GetHashCode
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxLimits.GetHashCode
+  id: GetHashCode
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: GetHashCode()
+  nameWithType: XlsxLimits.GetHashCode()
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.GetHashCode()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public override int GetHashCode()
+    return:
+      type: System.Int32
+    content.vb: Public Overrides Function GetHashCode() As Integer
+  overridden: System.Object.GetHashCode
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.GetHashCode*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.Equals(System.Object)
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxLimits.Equals(System.Object)
+  id: Equals(System.Object)
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: Equals(object?)
+  nameWithType: XlsxLimits.Equals(object?)
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.Equals(object?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public override bool Equals(object? obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Equals(obj As Object) As Boolean
+  overridden: System.Object.Equals(System.Object)
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.Equals*
+  nameWithType.vb: XlsxLimits.Equals(Object)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxLimits.Equals(Object)
+  name.vb: Equals(Object)
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.Equals(MWTech.Dotnet.DataImportExport.XlsxLimits)
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxLimits.Equals(MWTech.Dotnet.DataImportExport.XlsxLimits)
+  id: Equals(MWTech.Dotnet.DataImportExport.XlsxLimits)
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: Equals(XlsxLimits?)
+  nameWithType: XlsxLimits.Equals(XlsxLimits?)
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.Equals(MWTech.Dotnet.DataImportExport.XlsxLimits?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public bool Equals(XlsxLimits? other)
+    parameters:
+    - id: other
+      type: MWTech.Dotnet.DataImportExport.XlsxLimits
+    return:
+      type: System.Boolean
+    content.vb: Public Function Equals(other As XlsxLimits) As Boolean
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.Equals*
+  implements:
+  - System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxLimits}.Equals(MWTech.Dotnet.DataImportExport.XlsxLimits)
+  nameWithType.vb: XlsxLimits.Equals(XlsxLimits)
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxLimits.Equals(MWTech.Dotnet.DataImportExport.XlsxLimits)
+  name.vb: Equals(XlsxLimits)
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.#ctor
+  commentId: M:MWTech.Dotnet.DataImportExport.XlsxLimits.#ctor
+  id: '#ctor'
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: XlsxLimits()
+  nameWithType: XlsxLimits.XlsxLimits()
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.XlsxLimits()
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public XlsxLimits()
+    content.vb: Public Sub New()
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.#ctor*
+  nameWithType.vb: XlsxLimits.New()
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxLimits.New()
+  name.vb: New()
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressedBytes
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressedBytes
+  id: MaxCompressedBytes
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxCompressedBytes
+  nameWithType: XlsxLimits.MaxCompressedBytes
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressedBytes
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Maximum compressed input and generated output bytes.
+  example: []
+  syntax:
+    content: public int MaxCompressedBytes { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxCompressedBytes As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressedBytes*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxUncompressedBytes
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxUncompressedBytes
+  id: MaxUncompressedBytes
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxUncompressedBytes
+  nameWithType: XlsxLimits.MaxUncompressedBytes
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxUncompressedBytes
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Maximum actual decompressed bytes across all archive entries.
+  example: []
+  syntax:
+    content: public long MaxUncompressedBytes { get; init; }
+    parameters: []
+    return:
+      type: System.Int64
+    content.vb: Public Property MaxUncompressedBytes As Long
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxUncompressedBytes*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxPartBytes
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxPartBytes
+  id: MaxPartBytes
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxPartBytes
+  nameWithType: XlsxLimits.MaxPartBytes
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxPartBytes
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Maximum actual decompressed bytes in any archive entry.
+  example: []
+  syntax:
+    content: public int MaxPartBytes { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxPartBytes As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxPartBytes*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxEntries
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxEntries
+  id: MaxEntries
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxEntries
+  nameWithType: XlsxLimits.MaxEntries
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxEntries
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Maximum ZIP entries, including relationships and properties.
+  example: []
+  syntax:
+    content: public int MaxEntries { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxEntries As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxEntries*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxWorksheets
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxWorksheets
+  id: MaxWorksheets
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxWorksheets
+  nameWithType: XlsxLimits.MaxWorksheets
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxWorksheets
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Maximum worksheets.
+  example: []
+  syntax:
+    content: public int MaxWorksheets { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxWorksheets As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxWorksheets*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxRows
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxRows
+  id: MaxRows
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxRows
+  nameWithType: XlsxLimits.MaxRows
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxRows
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Maximum physical rows and row index in each worksheet, including headers.
+  example: []
+  syntax:
+    content: public int MaxRows { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxRows As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxRows*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxColumns
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxColumns
+  id: MaxColumns
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxColumns
+  nameWithType: XlsxLimits.MaxColumns
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxColumns
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Maximum physical columns and column index in each worksheet.
+  example: []
+  syntax:
+    content: public int MaxColumns { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxColumns As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxColumns*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCells
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCells
+  id: MaxCells
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxCells
+  nameWithType: XlsxLimits.MaxCells
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCells
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Maximum actual cells across the workbook, including unselected worksheets.
+  example: []
+  syntax:
+    content: public int MaxCells { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxCells As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCells*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCellCharacters
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCellCharacters
+  id: MaxCellCharacters
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxCellCharacters
+  nameWithType: XlsxLimits.MaxCellCharacters
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCellCharacters
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Maximum text characters in one cell or shared string item.
+  example: []
+  syntax:
+    content: public int MaxCellCharacters { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxCellCharacters As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCellCharacters*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxSharedStrings
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxSharedStrings
+  id: MaxSharedStrings
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxSharedStrings
+  nameWithType: XlsxLimits.MaxSharedStrings
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxSharedStrings
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Maximum shared string items, independently of cell usage.
+  example: []
+  syntax:
+    content: public int MaxSharedStrings { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxSharedStrings As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxSharedStrings*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlElements
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlElements
+  id: MaxXmlElements
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxXmlElements
+  nameWithType: XlsxLimits.MaxXmlElements
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlElements
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Maximum XML elements across all archive entries.
+  example: []
+  syntax:
+    content: public int MaxXmlElements { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxXmlElements As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlElements*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlDepth
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlDepth
+  id: MaxXmlDepth
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxXmlDepth
+  nameWithType: XlsxLimits.MaxXmlDepth
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlDepth
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Maximum XML nesting depth.
+  example: []
+  syntax:
+    content: public int MaxXmlDepth { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxXmlDepth As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlDepth*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxStyles
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxStyles
+  id: MaxStyles
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxStyles
+  nameWithType: XlsxLimits.MaxStyles
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxStyles
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Maximum cell-format definitions in the styles part.
+  example: []
+  syntax:
+    content: public int MaxStyles { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxStyles As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxStyles*
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressionRatio
+  commentId: P:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressionRatio
+  id: MaxCompressionRatio
+  parent: MWTech.Dotnet.DataImportExport.XlsxLimits
+  langs:
+  - csharp
+  - vb
+  name: MaxCompressionRatio
+  nameWithType: XlsxLimits.MaxCompressionRatio
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressionRatio
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: Maximum decompressed-to-compressed ratio for a nonempty archive entry.
+  example: []
+  syntax:
+    content: public int MaxCompressionRatio { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MaxCompressionRatio As Integer
+  overload: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressionRatio*
+references:
+- uid: MWTech.Dotnet.DataImportExport
+  commentId: N:MWTech.Dotnet.DataImportExport
+  isExternal: true
+  name: MWTech.Dotnet.DataImportExport
+  nameWithType: MWTech.Dotnet.DataImportExport
+  fullName: MWTech.Dotnet.DataImportExport
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxLimits}
+  commentId: T:System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxLimits}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<XlsxLimits>
+  nameWithType: IEquatable<XlsxLimits>
+  fullName: System.IEquatable<MWTech.Dotnet.DataImportExport.XlsxLimits>
+  nameWithType.vb: IEquatable(Of XlsxLimits)
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.DataImportExport.XlsxLimits)
+  name.vb: IEquatable(Of XlsxLimits)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: MWTech.Dotnet.DataImportExport.XlsxLimits
+    name: XlsxLimits
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxLimits.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Dotnet.DataImportExport.XlsxLimits
+    name: XlsxLimits
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxLimits.html
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.ToString*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.ToString
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_ToString
+  name: ToString
+  nameWithType: XlsxLimits.ToString
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.ToString
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.op_Inequality*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.op_Inequality
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_op_Inequality_MWTech_Dotnet_DataImportExport_XlsxLimits_MWTech_Dotnet_DataImportExport_XlsxLimits_
+  name: operator !=
+  nameWithType: XlsxLimits.operator !=
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.operator !=
+  nameWithType.vb: XlsxLimits.<>
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxLimits.<>
+  name.vb: <>
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.DataImportExport.XlsxLimits.op_Inequality*
+    name: '!='
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_op_Inequality_MWTech_Dotnet_DataImportExport_XlsxLimits_MWTech_Dotnet_DataImportExport_XlsxLimits_
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits
+  commentId: T:MWTech.Dotnet.DataImportExport.XlsxLimits
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html
+  name: XlsxLimits
+  nameWithType: XlsxLimits
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.op_Equality*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.op_Equality
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_op_Equality_MWTech_Dotnet_DataImportExport_XlsxLimits_MWTech_Dotnet_DataImportExport_XlsxLimits_
+  name: operator ==
+  nameWithType: XlsxLimits.operator ==
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.operator ==
+  nameWithType.vb: XlsxLimits.=
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxLimits.=
+  name.vb: =
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.DataImportExport.XlsxLimits.op_Equality*
+    name: ==
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_op_Equality_MWTech_Dotnet_DataImportExport_XlsxLimits_MWTech_Dotnet_DataImportExport_XlsxLimits_
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.GetHashCode*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.GetHashCode
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_GetHashCode
+  name: GetHashCode
+  nameWithType: XlsxLimits.GetHashCode
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.GetHashCode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.Equals*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.Equals
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_Equals_System_Object_
+  name: Equals
+  nameWithType: XlsxLimits.Equals
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.Equals
+- uid: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxLimits}.Equals(MWTech.Dotnet.DataImportExport.XlsxLimits)
+  commentId: M:System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxLimits}.Equals(MWTech.Dotnet.DataImportExport.XlsxLimits)
+  parent: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxLimits}
+  definition: System.IEquatable`1.Equals(`0)
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(XlsxLimits)
+  nameWithType: IEquatable<XlsxLimits>.Equals(XlsxLimits)
+  fullName: System.IEquatable<MWTech.Dotnet.DataImportExport.XlsxLimits>.Equals(MWTech.Dotnet.DataImportExport.XlsxLimits)
+  nameWithType.vb: IEquatable(Of XlsxLimits).Equals(XlsxLimits)
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.DataImportExport.XlsxLimits).Equals(MWTech.Dotnet.DataImportExport.XlsxLimits)
+  spec.csharp:
+  - uid: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxLimits}.Equals(MWTech.Dotnet.DataImportExport.XlsxLimits)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.DataImportExport.XlsxLimits
+    name: XlsxLimits
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxLimits.html
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable{MWTech.Dotnet.DataImportExport.XlsxLimits}.Equals(MWTech.Dotnet.DataImportExport.XlsxLimits)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.DataImportExport.XlsxLimits
+    name: XlsxLimits
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.XlsxLimits.html
+  - name: )
+- uid: System.IEquatable`1.Equals(`0)
+  commentId: M:System.IEquatable`1.Equals(`0)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(T)
+  nameWithType: IEquatable<T>.Equals(T)
+  fullName: System.IEquatable<T>.Equals(T)
+  nameWithType.vb: IEquatable(Of T).Equals(T)
+  fullName.vb: System.IEquatable(Of T).Equals(T)
+  spec.csharp:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.#ctor*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits__ctor
+  name: XlsxLimits
+  nameWithType: XlsxLimits.XlsxLimits
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.XlsxLimits
+  nameWithType.vb: XlsxLimits.New
+  fullName.vb: MWTech.Dotnet.DataImportExport.XlsxLimits.New
+  name.vb: New
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressedBytes*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressedBytes
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_MaxCompressedBytes
+  name: MaxCompressedBytes
+  nameWithType: XlsxLimits.MaxCompressedBytes
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressedBytes
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxUncompressedBytes*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxUncompressedBytes
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_MaxUncompressedBytes
+  name: MaxUncompressedBytes
+  nameWithType: XlsxLimits.MaxUncompressedBytes
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxUncompressedBytes
+- uid: System.Int64
+  commentId: T:System.Int64
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int64
+  name: long
+  nameWithType: long
+  fullName: long
+  nameWithType.vb: Long
+  fullName.vb: Long
+  name.vb: Long
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxPartBytes*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxPartBytes
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_MaxPartBytes
+  name: MaxPartBytes
+  nameWithType: XlsxLimits.MaxPartBytes
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxPartBytes
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxEntries*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxEntries
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_MaxEntries
+  name: MaxEntries
+  nameWithType: XlsxLimits.MaxEntries
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxEntries
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxWorksheets*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxWorksheets
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_MaxWorksheets
+  name: MaxWorksheets
+  nameWithType: XlsxLimits.MaxWorksheets
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxWorksheets
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxRows*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxRows
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_MaxRows
+  name: MaxRows
+  nameWithType: XlsxLimits.MaxRows
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxRows
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxColumns*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxColumns
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_MaxColumns
+  name: MaxColumns
+  nameWithType: XlsxLimits.MaxColumns
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxColumns
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCells*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCells
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_MaxCells
+  name: MaxCells
+  nameWithType: XlsxLimits.MaxCells
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCells
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCellCharacters*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCellCharacters
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_MaxCellCharacters
+  name: MaxCellCharacters
+  nameWithType: XlsxLimits.MaxCellCharacters
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCellCharacters
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxSharedStrings*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxSharedStrings
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_MaxSharedStrings
+  name: MaxSharedStrings
+  nameWithType: XlsxLimits.MaxSharedStrings
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxSharedStrings
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlElements*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlElements
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_MaxXmlElements
+  name: MaxXmlElements
+  nameWithType: XlsxLimits.MaxXmlElements
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlElements
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlDepth*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlDepth
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_MaxXmlDepth
+  name: MaxXmlDepth
+  nameWithType: XlsxLimits.MaxXmlDepth
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxXmlDepth
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxStyles*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxStyles
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_MaxStyles
+  name: MaxStyles
+  nameWithType: XlsxLimits.MaxStyles
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxStyles
+- uid: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressionRatio*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressionRatio
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.XlsxLimits.html#MWTech_Dotnet_DataImportExport_XlsxLimits_MaxCompressionRatio
+  name: MaxCompressionRatio
+  nameWithType: XlsxLimits.MaxCompressionRatio
+  fullName: MWTech.Dotnet.DataImportExport.XlsxLimits.MaxCompressionRatio
+shouldSkipMarkup: true

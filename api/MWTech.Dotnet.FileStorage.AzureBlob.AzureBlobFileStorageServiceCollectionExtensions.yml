@@ -1,0 +1,452 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions
+  commentId: T:MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions
+  id: AzureBlobFileStorageServiceCollectionExtensions
+  parent: MWTech.Dotnet.FileStorage.AzureBlob
+  children:
+  - MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions.AddAzureBlobFileStorage(Microsoft.Extensions.DependencyInjection.IServiceCollection,Azure.Storage.Blobs.BlobContainerClient,System.String)
+  langs:
+  - csharp
+  - vb
+  name: AzureBlobFileStorageServiceCollectionExtensions
+  nameWithType: AzureBlobFileStorageServiceCollectionExtensions
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  summary: Registers the optional provider without owning credentials or provisioning containers.
+  example: []
+  syntax:
+    content: public static class AzureBlobFileStorageServiceCollectionExtensions
+    content.vb: Public Module AzureBlobFileStorageServiceCollectionExtensions
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions.AddAzureBlobFileStorage(Microsoft.Extensions.DependencyInjection.IServiceCollection,Azure.Storage.Blobs.BlobContainerClient,System.String)
+  commentId: M:MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions.AddAzureBlobFileStorage(Microsoft.Extensions.DependencyInjection.IServiceCollection,Azure.Storage.Blobs.BlobContainerClient,System.String)
+  id: AddAzureBlobFileStorage(Microsoft.Extensions.DependencyInjection.IServiceCollection,Azure.Storage.Blobs.BlobContainerClient,System.String)
+  isExtensionMethod: true
+  parent: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions
+  langs:
+  - csharp
+  - vb
+  name: AddAzureBlobFileStorage(IServiceCollection, BlobContainerClient, string?)
+  nameWithType: AzureBlobFileStorageServiceCollectionExtensions.AddAzureBlobFileStorage(IServiceCollection, BlobContainerClient, string?)
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions.AddAzureBlobFileStorage(Microsoft.Extensions.DependencyInjection.IServiceCollection, Azure.Storage.Blobs.BlobContainerClient, string?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+  namespace: MWTech.Dotnet.FileStorage.AzureBlob
+  summary: Registers one singleton provider and IFileStorage alias using the borrowed native client.
+  remarks: Existing IFileStorage registrations are rejected. Use native named/keyed DI for multiple stores.
+  example: []
+  syntax:
+    content: public static IServiceCollection AddAzureBlobFileStorage(this IServiceCollection services, BlobContainerClient containerClient, string? keyPrefix = null)
+    parameters:
+    - id: services
+      type: Microsoft.Extensions.DependencyInjection.IServiceCollection
+    - id: containerClient
+      type: Azure.Storage.Blobs.BlobContainerClient
+    - id: keyPrefix
+      type: System.String
+    return:
+      type: Microsoft.Extensions.DependencyInjection.IServiceCollection
+    content.vb: Public Shared Function AddAzureBlobFileStorage(services As IServiceCollection, containerClient As BlobContainerClient, keyPrefix As String = Nothing) As IServiceCollection
+  overload: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions.AddAzureBlobFileStorage*
+  nameWithType.vb: AzureBlobFileStorageServiceCollectionExtensions.AddAzureBlobFileStorage(IServiceCollection, BlobContainerClient, String)
+  fullName.vb: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions.AddAzureBlobFileStorage(Microsoft.Extensions.DependencyInjection.IServiceCollection, Azure.Storage.Blobs.BlobContainerClient, String)
+  name.vb: AddAzureBlobFileStorage(IServiceCollection, BlobContainerClient, String)
+references:
+- uid: MWTech.Dotnet.FileStorage.AzureBlob
+  commentId: N:MWTech.Dotnet.FileStorage.AzureBlob
+  isExternal: true
+  name: MWTech.Dotnet.FileStorage.AzureBlob
+  nameWithType: MWTech.Dotnet.FileStorage.AzureBlob
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage.AzureBlob
+    name: AzureBlob
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage.AzureBlob
+    name: AzureBlob
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions.AddAzureBlobFileStorage*
+  commentId: Overload:MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions.AddAzureBlobFileStorage
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions.html#MWTech_Dotnet_FileStorage_AzureBlob_AzureBlobFileStorageServiceCollectionExtensions_AddAzureBlobFileStorage_Microsoft_Extensions_DependencyInjection_IServiceCollection_Azure_Storage_Blobs_BlobContainerClient_System_String_
+  name: AddAzureBlobFileStorage
+  nameWithType: AzureBlobFileStorageServiceCollectionExtensions.AddAzureBlobFileStorage
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions.AddAzureBlobFileStorage
+- uid: Microsoft.Extensions.DependencyInjection.IServiceCollection
+  commentId: T:Microsoft.Extensions.DependencyInjection.IServiceCollection
+  parent: Microsoft.Extensions.DependencyInjection
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.dependencyinjection.iservicecollection
+  name: IServiceCollection
+  nameWithType: IServiceCollection
+  fullName: Microsoft.Extensions.DependencyInjection.IServiceCollection
+- uid: Azure.Storage.Blobs.BlobContainerClient
+  commentId: T:Azure.Storage.Blobs.BlobContainerClient
+  parent: Azure.Storage.Blobs
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs.blobcontainerclient
+  name: BlobContainerClient
+  nameWithType: BlobContainerClient
+  fullName: Azure.Storage.Blobs.BlobContainerClient
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Microsoft.Extensions.DependencyInjection
+  commentId: N:Microsoft.Extensions.DependencyInjection
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Extensions.DependencyInjection
+  nameWithType: Microsoft.Extensions.DependencyInjection
+  fullName: Microsoft.Extensions.DependencyInjection
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.DependencyInjection
+    name: DependencyInjection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.dependencyinjection
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.DependencyInjection
+    name: DependencyInjection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.dependencyinjection
+- uid: Azure.Storage.Blobs
+  commentId: N:Azure.Storage.Blobs
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/azure
+  name: Azure.Storage.Blobs
+  nameWithType: Azure.Storage.Blobs
+  fullName: Azure.Storage.Blobs
+  spec.csharp:
+  - uid: Azure
+    name: Azure
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure
+  - name: .
+  - uid: Azure.Storage
+    name: Storage
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage
+  - name: .
+  - uid: Azure.Storage.Blobs
+    name: Blobs
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs
+  spec.vb:
+  - uid: Azure
+    name: Azure
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure
+  - name: .
+  - uid: Azure.Storage
+    name: Storage
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage
+  - name: .
+  - uid: Azure.Storage.Blobs
+    name: Blobs
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/azure.storage.blobs
+shouldSkipMarkup: true

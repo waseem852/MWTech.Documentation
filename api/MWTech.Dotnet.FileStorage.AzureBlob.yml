@@ -1,0 +1,98 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.FileStorage.AzureBlob
+  commentId: N:MWTech.Dotnet.FileStorage.AzureBlob
+  id: AzureBlob
+  parent: MWTech.Dotnet.FileStorage
+  children:
+  - MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorage
+  - MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions
+  - MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobStorageException
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  - MWTech.Dotnet.FileStorage.AzureBlob.BlobWriteResult
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.FileStorage.AzureBlob
+  nameWithType: MWTech.Dotnet.FileStorage.AzureBlob
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.FileStorage.AzureBlob
+references:
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorage
+  commentId: T:MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorage
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorage.html
+  name: AzureBlobFileStorage
+  nameWithType: AzureBlobFileStorage
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorage
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions
+  commentId: T:MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions.html
+  name: AzureBlobFileStorageServiceCollectionExtensions
+  nameWithType: AzureBlobFileStorageServiceCollectionExtensions
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobFileStorageServiceCollectionExtensions
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobStorageException
+  commentId: T:MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobStorageException
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobStorageException.html
+  name: AzureBlobStorageException
+  nameWithType: AzureBlobStorageException
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.AzureBlobStorageException
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  commentId: T:MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+  parent: MWTech.Dotnet.FileStorage.AzureBlob
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo.html
+  name: BlobFileInfo
+  nameWithType: BlobFileInfo
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobFileInfo
+- uid: MWTech.Dotnet.FileStorage.AzureBlob.BlobWriteResult
+  commentId: T:MWTech.Dotnet.FileStorage.AzureBlob.BlobWriteResult
+  parent: MWTech.Dotnet.FileStorage.AzureBlob
+  isExternal: true
+  href: MWTech.Dotnet.FileStorage.AzureBlob.BlobWriteResult.html
+  name: BlobWriteResult
+  nameWithType: BlobWriteResult
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob.BlobWriteResult
+- uid: MWTech.Dotnet.FileStorage.AzureBlob
+  commentId: N:MWTech.Dotnet.FileStorage.AzureBlob
+  isExternal: true
+  name: MWTech.Dotnet.FileStorage.AzureBlob
+  nameWithType: MWTech.Dotnet.FileStorage.AzureBlob
+  fullName: MWTech.Dotnet.FileStorage.AzureBlob
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage.AzureBlob
+    name: AzureBlob
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage
+    name: FileStorage
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.FileStorage.AzureBlob
+    name: AzureBlob
+    isExternal: true
+shouldSkipMarkup: true

@@ -1,0 +1,109 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Email.EmailRecipientOutcome
+  commentId: T:MWTech.Email.EmailRecipientOutcome
+  id: EmailRecipientOutcome
+  parent: MWTech.Email
+  children:
+  - MWTech.Email.EmailRecipientOutcome.EnvelopeAccepted
+  - MWTech.Email.EmailRecipientOutcome.NotProcessed
+  - MWTech.Email.EmailRecipientOutcome.Rejected
+  langs:
+  - csharp
+  - vb
+  name: EmailRecipientOutcome
+  nameWithType: EmailRecipientOutcome
+  fullName: MWTech.Email.EmailRecipientOutcome
+  type: Enum
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: public enum EmailRecipientOutcome
+    content.vb: Public Enum EmailRecipientOutcome
+- uid: MWTech.Email.EmailRecipientOutcome.NotProcessed
+  commentId: F:MWTech.Email.EmailRecipientOutcome.NotProcessed
+  id: NotProcessed
+  parent: MWTech.Email.EmailRecipientOutcome
+  langs:
+  - csharp
+  - vb
+  name: NotProcessed
+  nameWithType: EmailRecipientOutcome.NotProcessed
+  fullName: MWTech.Email.EmailRecipientOutcome.NotProcessed
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: NotProcessed = 0
+    return:
+      type: MWTech.Email.EmailRecipientOutcome
+- uid: MWTech.Email.EmailRecipientOutcome.EnvelopeAccepted
+  commentId: F:MWTech.Email.EmailRecipientOutcome.EnvelopeAccepted
+  id: EnvelopeAccepted
+  parent: MWTech.Email.EmailRecipientOutcome
+  langs:
+  - csharp
+  - vb
+  name: EnvelopeAccepted
+  nameWithType: EmailRecipientOutcome.EnvelopeAccepted
+  fullName: MWTech.Email.EmailRecipientOutcome.EnvelopeAccepted
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: EnvelopeAccepted = 1
+    return:
+      type: MWTech.Email.EmailRecipientOutcome
+- uid: MWTech.Email.EmailRecipientOutcome.Rejected
+  commentId: F:MWTech.Email.EmailRecipientOutcome.Rejected
+  id: Rejected
+  parent: MWTech.Email.EmailRecipientOutcome
+  langs:
+  - csharp
+  - vb
+  name: Rejected
+  nameWithType: EmailRecipientOutcome.Rejected
+  fullName: MWTech.Email.EmailRecipientOutcome.Rejected
+  type: Field
+  assemblies:
+  - MWTech.Email
+  namespace: MWTech.Email
+  syntax:
+    content: Rejected = 2
+    return:
+      type: MWTech.Email.EmailRecipientOutcome
+references:
+- uid: MWTech.Email
+  commentId: N:MWTech.Email
+  isExternal: true
+  name: MWTech.Email
+  nameWithType: MWTech.Email
+  fullName: MWTech.Email
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Email
+    name: Email
+    isExternal: true
+- uid: MWTech.Email.EmailRecipientOutcome
+  commentId: T:MWTech.Email.EmailRecipientOutcome
+  parent: MWTech.Email
+  isExternal: true
+  href: MWTech.Email.EmailRecipientOutcome.html
+  name: EmailRecipientOutcome
+  nameWithType: EmailRecipientOutcome
+  fullName: MWTech.Email.EmailRecipientOutcome
+shouldSkipMarkup: true

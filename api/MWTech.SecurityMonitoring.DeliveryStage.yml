@@ -1,0 +1,201 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.DeliveryStage
+  commentId: T:MWTech.SecurityMonitoring.DeliveryStage
+  id: DeliveryStage
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.DeliveryStage.Buffered
+  - MWTech.SecurityMonitoring.DeliveryStage.Failed
+  - MWTech.SecurityMonitoring.DeliveryStage.LocallyAccepted
+  - MWTech.SecurityMonitoring.DeliveryStage.LocallyFlushed
+  - MWTech.SecurityMonitoring.DeliveryStage.RemotelyAcknowledged
+  - MWTech.SecurityMonitoring.DeliveryStage.Skipped
+  - MWTech.SecurityMonitoring.DeliveryStage.Transmitted
+  langs:
+  - csharp
+  - vb
+  name: DeliveryStage
+  nameWithType: DeliveryStage
+  fullName: MWTech.SecurityMonitoring.DeliveryStage
+  type: Enum
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Evidence established by a publication or destination operation; none establishes SIEM ingestion.
+  example: []
+  syntax:
+    content: public enum DeliveryStage
+    content.vb: Public Enum DeliveryStage
+- uid: MWTech.SecurityMonitoring.DeliveryStage.Failed
+  commentId: F:MWTech.SecurityMonitoring.DeliveryStage.Failed
+  id: Failed
+  parent: MWTech.SecurityMonitoring.DeliveryStage
+  langs:
+  - csharp
+  - vb
+  name: Failed
+  nameWithType: DeliveryStage.Failed
+  fullName: MWTech.SecurityMonitoring.DeliveryStage.Failed
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The route rejected publication or the destination operation failed.
+  example: []
+  syntax:
+    content: Failed = 0
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryStage
+- uid: MWTech.SecurityMonitoring.DeliveryStage.Skipped
+  commentId: F:MWTech.SecurityMonitoring.DeliveryStage.Skipped
+  id: Skipped
+  parent: MWTech.SecurityMonitoring.DeliveryStage
+  langs:
+  - csharp
+  - vb
+  name: Skipped
+  nameWithType: DeliveryStage.Skipped
+  fullName: MWTech.SecurityMonitoring.DeliveryStage.Skipped
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: The route was disabled or did not match the event filter.
+  example: []
+  syntax:
+    content: Skipped = 1
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryStage
+- uid: MWTech.SecurityMonitoring.DeliveryStage.LocallyAccepted
+  commentId: F:MWTech.SecurityMonitoring.DeliveryStage.LocallyAccepted
+  id: LocallyAccepted
+  parent: MWTech.SecurityMonitoring.DeliveryStage
+  langs:
+  - csharp
+  - vb
+  name: LocallyAccepted
+  nameWithType: DeliveryStage.LocallyAccepted
+  fullName: MWTech.SecurityMonitoring.DeliveryStage.LocallyAccepted
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: A custom destination accepted locally under its own documented contract.
+  example: []
+  syntax:
+    content: LocallyAccepted = 2
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryStage
+- uid: MWTech.SecurityMonitoring.DeliveryStage.Buffered
+  commentId: F:MWTech.SecurityMonitoring.DeliveryStage.Buffered
+  id: Buffered
+  parent: MWTech.SecurityMonitoring.DeliveryStage
+  langs:
+  - csharp
+  - vb
+  name: Buffered
+  nameWithType: DeliveryStage.Buffered
+  fullName: MWTech.SecurityMonitoring.DeliveryStage.Buffered
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Accepted into an in-memory queue; delivery and crash survival are not guaranteed.
+  example: []
+  syntax:
+    content: Buffered = 3
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryStage
+- uid: MWTech.SecurityMonitoring.DeliveryStage.Transmitted
+  commentId: F:MWTech.SecurityMonitoring.DeliveryStage.Transmitted
+  id: Transmitted
+  parent: MWTech.SecurityMonitoring.DeliveryStage
+  langs:
+  - csharp
+  - vb
+  name: Transmitted
+  nameWithType: DeliveryStage.Transmitted
+  fullName: MWTech.SecurityMonitoring.DeliveryStage.Transmitted
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: A socket write completed, potentially into buffers, without collector acknowledgment.
+  example: []
+  syntax:
+    content: Transmitted = 4
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryStage
+- uid: MWTech.SecurityMonitoring.DeliveryStage.RemotelyAcknowledged
+  commentId: F:MWTech.SecurityMonitoring.DeliveryStage.RemotelyAcknowledged
+  id: RemotelyAcknowledged
+  parent: MWTech.SecurityMonitoring.DeliveryStage
+  langs:
+  - csharp
+  - vb
+  name: RemotelyAcknowledged
+  nameWithType: DeliveryStage.RemotelyAcknowledged
+  fullName: MWTech.SecurityMonitoring.DeliveryStage.RemotelyAcknowledged
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: An HTTP endpoint returned a successful status; indexing or SIEM ingestion is unconfirmed.
+  example: []
+  syntax:
+    content: RemotelyAcknowledged = 5
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryStage
+- uid: MWTech.SecurityMonitoring.DeliveryStage.LocallyFlushed
+  commentId: F:MWTech.SecurityMonitoring.DeliveryStage.LocallyFlushed
+  id: LocallyFlushed
+  parent: MWTech.SecurityMonitoring.DeliveryStage
+  langs:
+  - csharp
+  - vb
+  name: LocallyFlushed
+  nameWithType: DeliveryStage.LocallyFlushed
+  fullName: MWTech.SecurityMonitoring.DeliveryStage.LocallyFlushed
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: File writes and operating-system flush completed; stable-media durability is unconfirmed.
+  example: []
+  syntax:
+    content: LocallyFlushed = 6
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryStage
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: MWTech.SecurityMonitoring.DeliveryStage
+  commentId: T:MWTech.SecurityMonitoring.DeliveryStage
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.DeliveryStage.html
+  name: DeliveryStage
+  nameWithType: DeliveryStage
+  fullName: MWTech.SecurityMonitoring.DeliveryStage
+shouldSkipMarkup: true

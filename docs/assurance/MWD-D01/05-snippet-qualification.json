@@ -1,0 +1,179 @@
+{
+  "qualification": "MWD-D01",
+  "sdk": "10.0.404",
+  "packageSource": "https://api.nuget.org/v3/index.json",
+  "dependencyResolution": "Exact PackageReference versions and locked public NuGet restore in a fresh qualification cache",
+  "projects": [
+    {
+      "project": "samples/Offline/Offline.csproj",
+      "restoreCommand": "dotnet restore samples/Offline/Offline.csproj --source https://api.nuget.org/v3/index.json --locked-mode",
+      "restoreExitCode": 0,
+      "buildCommand": "dotnet build samples/Offline/Offline.csproj --no-restore",
+      "buildExitCode": 0,
+      "execution": "safe-local"
+    },
+    {
+      "project": "samples/Integrations/Integrations.csproj",
+      "restoreCommand": "dotnet restore samples/Integrations/Integrations.csproj --source https://api.nuget.org/v3/index.json --locked-mode",
+      "restoreExitCode": 0,
+      "buildCommand": "dotnet build samples/Integrations/Integrations.csproj --no-restore",
+      "buildExitCode": 0,
+      "execution": "compile-only"
+    },
+    {
+      "project": "samples/BlazorDownload/BlazorDownload.csproj",
+      "restoreCommand": "dotnet restore samples/BlazorDownload/BlazorDownload.csproj --source https://api.nuget.org/v3/index.json --locked-mode",
+      "restoreExitCode": 0,
+      "buildCommand": "dotnet build samples/BlazorDownload/BlazorDownload.csproj --no-restore",
+      "buildExitCode": 0,
+      "execution": "compile-only"
+    }
+  ],
+  "offlineRun": {
+    "command": "dotnet run --project samples/Offline/Offline.csproj --no-build --no-restore",
+    "exitCode": 0,
+    "checks": 15,
+    "result": "All offline checks passed."
+  },
+  "snippetHashes": [
+    {
+      "path": "samples/README.md",
+      "sha256": "81b2203c49a17a57b34573eb0c81908ecc607c34e47678eeaee8f0fa9505e754"
+    },
+    {
+      "path": "samples/BlazorDownload/BlazorDownload.csproj",
+      "sha256": "02057c5631d2460075add1c713a482acfd6421950494ae044f2b6f486c237efb"
+    },
+    {
+      "path": "samples/BlazorDownload/Download.razor",
+      "sha256": "25ff90fd87a3c71d3eda2a8cad22682f8a1116325896a6da920417da4030fb23"
+    },
+    {
+      "path": "samples/BlazorDownload/PackagedDownload.cs",
+      "sha256": "cb0904e1407277127abc2e591cc08532ecfa01115216afacd9512015cdf02312"
+    },
+    {
+      "path": "samples/BlazorDownload/packages.lock.json",
+      "sha256": "bf65f90b34e6ffc62ec3586a08cfa013decb07d475122e9e6649ed513b355988"
+    },
+    {
+      "path": "samples/BlazorDownload/wwwroot/download.js",
+      "sha256": "89196c8c933ddc2d67867c72462f09968d50e067936dc806f254c699e902f5b6"
+    },
+    {
+      "path": "samples/Integrations/BlobUtilities.cs",
+      "sha256": "a9f2d751a8fad5b369d29106b506f001c61d9e701dd325867953003bdb3cca3b"
+    },
+    {
+      "path": "samples/Integrations/Delivery.cs",
+      "sha256": "75b1c6f3a4577e77486a5b85d9d487fda986e8f0ee46d406441116abe795fdbd"
+    },
+    {
+      "path": "samples/Integrations/HostSetup.cs",
+      "sha256": "b132f55655568d754551456df2fc75acdca2b2d7765d48877e0063dd6b86f7f0"
+    },
+    {
+      "path": "samples/Integrations/Integrations.csproj",
+      "sha256": "2044eda3e08e1e4eb5f11478d0edf4d83f963f12fc8f237bd87c94b7e5b63bce"
+    },
+    {
+      "path": "samples/Integrations/packages.lock.json",
+      "sha256": "5d3125a53677070399a2511554c5b769487096cbfe0ae6e30c9d6bf50daabdb4"
+    },
+    {
+      "path": "samples/Integrations/ProtectionAndMonitoring.cs",
+      "sha256": "20e17f44edfc62eb17116a177667b640c7ffe34013398c0854046afde39b3e6e"
+    },
+    {
+      "path": "samples/Offline/Offline.csproj",
+      "sha256": "ba733c3616a2161ae0d7445195e25da5274d479af0c90f8d8192683f23ba6d51"
+    },
+    {
+      "path": "samples/Offline/packages.lock.json",
+      "sha256": "075d7f04b9a9a6466c44ebeed71ebfedf82fc35d2cdf1e4d3357706c5ec300ea"
+    },
+    {
+      "path": "samples/Offline/Program.cs",
+      "sha256": "7ff972655cb3b7da10319c35833efa2389ab582208a7f7da71d2477731fc4cc2"
+    }
+  ],
+  "notExecuted": [
+    "Live Azure or CRM calls",
+    "SMTP, Graph, SendGrid or push delivery",
+    "Production database or SQL Server migrations/concurrency",
+    "Persisted key recovery or hosted monitoring",
+    "Browser download transfer"
+  ],
+  "claim": "Compilation and synthetic local qualification only; no production or provider acceptance certification",
+  "publicPackageIdentityCount": 17,
+  "publicPackages": [
+    {
+      "id": "MWTech.DataProtection",
+      "version": "0.2.0"
+    },
+    {
+      "id": "MWTech.Dotnet.Azure.Helpers",
+      "version": "2.0.0"
+    },
+    {
+      "id": "MWTech.Dotnet.AzureStorage.Helpers",
+      "version": "2.0.0"
+    },
+    {
+      "id": "MWTech.Dotnet.Blazor.Helpers",
+      "version": "2.0.0"
+    },
+    {
+      "id": "MWTech.Dotnet.Common.Helpers",
+      "version": "2.0.0"
+    },
+    {
+      "id": "MWTech.Dotnet.DataImportExport",
+      "version": "0.1.0"
+    },
+    {
+      "id": "MWTech.Dotnet.Dataverse.Helpers",
+      "version": "2.0.0"
+    },
+    {
+      "id": "MWTech.Dotnet.EmailSender.General",
+      "version": "2.0.0"
+    },
+    {
+      "id": "MWTech.Dotnet.EntityFramework.Helpers",
+      "version": "2.0.0"
+    },
+    {
+      "id": "MWTech.Dotnet.FileStorage",
+      "version": "0.1.0"
+    },
+    {
+      "id": "MWTech.Dotnet.FileStorage.AzureBlob",
+      "version": "0.1.0"
+    },
+    {
+      "id": "MWTech.Dotnet.Idempotency",
+      "version": "0.1.0"
+    },
+    {
+      "id": "MWTech.Dotnet.Idempotency.EntityFrameworkCore",
+      "version": "0.1.0"
+    },
+    {
+      "id": "MWTech.Dotnet.PushNotification.OneSignal",
+      "version": "2.0.0"
+    },
+    {
+      "id": "MWTech.Dotnet.WebApp.Helpers",
+      "version": "1.1.0"
+    },
+    {
+      "id": "MWTech.Email",
+      "version": "0.1.1"
+    },
+    {
+      "id": "MWTech.SecurityMonitoring",
+      "version": "0.2.0"
+    }
+  ]
+}

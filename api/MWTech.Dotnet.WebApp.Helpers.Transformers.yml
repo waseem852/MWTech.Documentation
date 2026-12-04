@@ -1,0 +1,26 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.WebApp.Helpers.Transformers
+  commentId: N:MWTech.Dotnet.WebApp.Helpers.Transformers
+  id: Transformers
+  parent: MWTech.Dotnet.WebApp.Helpers
+  children:
+  - MWTech.Dotnet.WebApp.Helpers.Transformers.BearerSecuritySchemeTransformer
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.WebApp.Helpers.Transformers
+  nameWithType: MWTech.Dotnet.WebApp.Helpers.Transformers
+  fullName: MWTech.Dotnet.WebApp.Helpers.Transformers
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.WebApp.Helpers
+references:
+- uid: MWTech.Dotnet.WebApp.Helpers.Transformers.BearerSecuritySchemeTransformer
+  commentId: T:MWTech.Dotnet.WebApp.Helpers.Transformers.BearerSecuritySchemeTransformer
+  isExternal: true
+  href: MWTech.Dotnet.WebApp.Helpers.Transformers.BearerSecuritySchemeTransformer.html
+  name: BearerSecuritySchemeTransformer
+  nameWithType: BearerSecuritySchemeTransformer
+  fullName: MWTech.Dotnet.WebApp.Helpers.Transformers.BearerSecuritySchemeTransformer
+shouldSkipMarkup: true

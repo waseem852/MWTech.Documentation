@@ -1,0 +1,431 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.DataProtection.ProtectionContext
+  commentId: T:MWTech.DataProtection.ProtectionContext
+  id: ProtectionContext
+  parent: MWTech.DataProtection
+  children:
+  - MWTech.DataProtection.ProtectionContext.#ctor(System.String)
+  - MWTech.DataProtection.ProtectionContext.#ctor(System.String,System.ReadOnlySpan{System.Byte})
+  - MWTech.DataProtection.ProtectionContext.Purpose
+  langs:
+  - csharp
+  - vb
+  name: ProtectionContext
+  nameWithType: ProtectionContext
+  fullName: MWTech.DataProtection.ProtectionContext
+  type: Class
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: public sealed class ProtectionContext
+    content.vb: Public NotInheritable Class ProtectionContext
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.DataProtection.ProtectionContext.#ctor(System.String)
+  commentId: M:MWTech.DataProtection.ProtectionContext.#ctor(System.String)
+  id: '#ctor(System.String)'
+  parent: MWTech.DataProtection.ProtectionContext
+  langs:
+  - csharp
+  - vb
+  name: ProtectionContext(string)
+  nameWithType: ProtectionContext.ProtectionContext(string)
+  fullName: MWTech.DataProtection.ProtectionContext.ProtectionContext(string)
+  type: Constructor
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: public ProtectionContext(string purpose)
+    parameters:
+    - id: purpose
+      type: System.String
+    content.vb: Public Sub New(purpose As String)
+  overload: MWTech.DataProtection.ProtectionContext.#ctor*
+  nameWithType.vb: ProtectionContext.New(String)
+  fullName.vb: MWTech.DataProtection.ProtectionContext.New(String)
+  name.vb: New(String)
+- uid: MWTech.DataProtection.ProtectionContext.#ctor(System.String,System.ReadOnlySpan{System.Byte})
+  commentId: M:MWTech.DataProtection.ProtectionContext.#ctor(System.String,System.ReadOnlySpan{System.Byte})
+  id: '#ctor(System.String,System.ReadOnlySpan{System.Byte})'
+  parent: MWTech.DataProtection.ProtectionContext
+  langs:
+  - csharp
+  - vb
+  name: ProtectionContext(string, ReadOnlySpan<byte>)
+  nameWithType: ProtectionContext.ProtectionContext(string, ReadOnlySpan<byte>)
+  fullName: MWTech.DataProtection.ProtectionContext.ProtectionContext(string, System.ReadOnlySpan<byte>)
+  type: Constructor
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: public ProtectionContext(string purpose, ReadOnlySpan<byte> authenticatedContext)
+    parameters:
+    - id: purpose
+      type: System.String
+    - id: authenticatedContext
+      type: System.ReadOnlySpan{System.Byte}
+    content.vb: Public Sub New(purpose As String, authenticatedContext As ReadOnlySpan(Of Byte))
+  overload: MWTech.DataProtection.ProtectionContext.#ctor*
+  nameWithType.vb: ProtectionContext.New(String, ReadOnlySpan(Of Byte))
+  fullName.vb: MWTech.DataProtection.ProtectionContext.New(String, System.ReadOnlySpan(Of Byte))
+  name.vb: New(String, ReadOnlySpan(Of Byte))
+- uid: MWTech.DataProtection.ProtectionContext.Purpose
+  commentId: P:MWTech.DataProtection.ProtectionContext.Purpose
+  id: Purpose
+  parent: MWTech.DataProtection.ProtectionContext
+  langs:
+  - csharp
+  - vb
+  name: Purpose
+  nameWithType: ProtectionContext.Purpose
+  fullName: MWTech.DataProtection.ProtectionContext.Purpose
+  type: Property
+  assemblies:
+  - MWTech.DataProtection
+  namespace: MWTech.DataProtection
+  syntax:
+    content: public string Purpose { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property Purpose As String
+  overload: MWTech.DataProtection.ProtectionContext.Purpose*
+references:
+- uid: MWTech.DataProtection
+  commentId: N:MWTech.DataProtection
+  isExternal: true
+  name: MWTech.DataProtection
+  nameWithType: MWTech.DataProtection
+  fullName: MWTech.DataProtection
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.DataProtection
+    name: DataProtection
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.DataProtection
+    name: DataProtection
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: MWTech.DataProtection.ProtectionContext.#ctor*
+  commentId: Overload:MWTech.DataProtection.ProtectionContext.#ctor
+  isExternal: true
+  href: MWTech.DataProtection.ProtectionContext.html#MWTech_DataProtection_ProtectionContext__ctor_System_String_
+  name: ProtectionContext
+  nameWithType: ProtectionContext.ProtectionContext
+  fullName: MWTech.DataProtection.ProtectionContext.ProtectionContext
+  nameWithType.vb: ProtectionContext.New
+  fullName.vb: MWTech.DataProtection.ProtectionContext.New
+  name.vb: New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.ReadOnlySpan{System.Byte}
+  commentId: T:System.ReadOnlySpan{System.Byte}
+  parent: System
+  definition: System.ReadOnlySpan`1
+  href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  name: ReadOnlySpan<byte>
+  nameWithType: ReadOnlySpan<byte>
+  fullName: System.ReadOnlySpan<byte>
+  nameWithType.vb: ReadOnlySpan(Of Byte)
+  fullName.vb: System.ReadOnlySpan(Of Byte)
+  name.vb: ReadOnlySpan(Of Byte)
+  spec.csharp:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: <
+  - uid: System.Byte
+    name: byte
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: '>'
+  spec.vb:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Byte
+    name: Byte
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: )
+- uid: System.ReadOnlySpan`1
+  commentId: T:System.ReadOnlySpan`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  name: ReadOnlySpan<T>
+  nameWithType: ReadOnlySpan<T>
+  fullName: System.ReadOnlySpan<T>
+  nameWithType.vb: ReadOnlySpan(Of T)
+  fullName.vb: System.ReadOnlySpan(Of T)
+  name.vb: ReadOnlySpan(Of T)
+  spec.csharp:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.DataProtection.ProtectionContext.Purpose*
+  commentId: Overload:MWTech.DataProtection.ProtectionContext.Purpose
+  isExternal: true
+  href: MWTech.DataProtection.ProtectionContext.html#MWTech_DataProtection_ProtectionContext_Purpose
+  name: Purpose
+  nameWithType: ProtectionContext.Purpose
+  fullName: MWTech.DataProtection.ProtectionContext.Purpose
+shouldSkipMarkup: true

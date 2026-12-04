@@ -1,0 +1,138 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.DestinationHealth
+  commentId: T:MWTech.SecurityMonitoring.DestinationHealth
+  id: DestinationHealth
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.DestinationHealth.Degraded
+  - MWTech.SecurityMonitoring.DestinationHealth.Healthy
+  - MWTech.SecurityMonitoring.DestinationHealth.Unhealthy
+  - MWTech.SecurityMonitoring.DestinationHealth.Unknown
+  langs:
+  - csharp
+  - vb
+  name: DestinationHealth
+  nameWithType: DestinationHealth
+  fullName: MWTech.SecurityMonitoring.DestinationHealth
+  type: Enum
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Advisory or retrospective local health, not a live collector probe.
+  example: []
+  syntax:
+    content: public enum DestinationHealth
+    content.vb: Public Enum DestinationHealth
+- uid: MWTech.SecurityMonitoring.DestinationHealth.Unknown
+  commentId: F:MWTech.SecurityMonitoring.DestinationHealth.Unknown
+  id: Unknown
+  parent: MWTech.SecurityMonitoring.DestinationHealth
+  langs:
+  - csharp
+  - vb
+  name: Unknown
+  nameWithType: DestinationHealth.Unknown
+  fullName: MWTech.SecurityMonitoring.DestinationHealth.Unknown
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: No local operation evidence establishes health.
+  example: []
+  syntax:
+    content: Unknown = 0
+    return:
+      type: MWTech.SecurityMonitoring.DestinationHealth
+- uid: MWTech.SecurityMonitoring.DestinationHealth.Healthy
+  commentId: F:MWTech.SecurityMonitoring.DestinationHealth.Healthy
+  id: Healthy
+  parent: MWTech.SecurityMonitoring.DestinationHealth
+  langs:
+  - csharp
+  - vb
+  name: Healthy
+  nameWithType: DestinationHealth.Healthy
+  fullName: MWTech.SecurityMonitoring.DestinationHealth.Healthy
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Historical local operations indicate success, not current connectivity.
+  example: []
+  syntax:
+    content: Healthy = 1
+    return:
+      type: MWTech.SecurityMonitoring.DestinationHealth
+- uid: MWTech.SecurityMonitoring.DestinationHealth.Degraded
+  commentId: F:MWTech.SecurityMonitoring.DestinationHealth.Degraded
+  id: Degraded
+  parent: MWTech.SecurityMonitoring.DestinationHealth
+  langs:
+  - csharp
+  - vb
+  name: Degraded
+  nameWithType: DestinationHealth.Degraded
+  fullName: MWTech.SecurityMonitoring.DestinationHealth.Degraded
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: A recent operation or maintenance failure is recorded.
+  example: []
+  syntax:
+    content: Degraded = 2
+    return:
+      type: MWTech.SecurityMonitoring.DestinationHealth
+- uid: MWTech.SecurityMonitoring.DestinationHealth.Unhealthy
+  commentId: F:MWTech.SecurityMonitoring.DestinationHealth.Unhealthy
+  id: Unhealthy
+  parent: MWTech.SecurityMonitoring.DestinationHealth
+  langs:
+  - csharp
+  - vb
+  name: Unhealthy
+  nameWithType: DestinationHealth.Unhealthy
+  fullName: MWTech.SecurityMonitoring.DestinationHealth.Unhealthy
+  type: Field
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: A custom health implementation reports an unhealthy destination.
+  example: []
+  syntax:
+    content: Unhealthy = 3
+    return:
+      type: MWTech.SecurityMonitoring.DestinationHealth
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: MWTech.SecurityMonitoring.DestinationHealth
+  commentId: T:MWTech.SecurityMonitoring.DestinationHealth
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.DestinationHealth.html
+  name: DestinationHealth
+  nameWithType: DestinationHealth
+  fullName: MWTech.SecurityMonitoring.DestinationHealth
+shouldSkipMarkup: true

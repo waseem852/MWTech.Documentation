@@ -1,0 +1,619 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.SecurityMonitoring.DestinationOperationException
+  commentId: T:MWTech.SecurityMonitoring.DestinationOperationException
+  id: DestinationOperationException
+  parent: MWTech.SecurityMonitoring
+  children:
+  - MWTech.SecurityMonitoring.DestinationOperationException.#ctor(MWTech.SecurityMonitoring.DeliveryFailure,System.Boolean,System.Nullable{System.TimeSpan})
+  - MWTech.SecurityMonitoring.DestinationOperationException.Failure
+  - MWTech.SecurityMonitoring.DestinationOperationException.RetryAfter
+  - MWTech.SecurityMonitoring.DestinationOperationException.Transient
+  langs:
+  - csharp
+  - vb
+  name: DestinationOperationException
+  nameWithType: DestinationOperationException
+  fullName: MWTech.SecurityMonitoring.DestinationOperationException
+  type: Class
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Fixed destination failure without a raw transport exception, response body, path or credential.
+  example: []
+  syntax:
+    content: 'public sealed class DestinationOperationException : Exception, ISerializable'
+    content.vb: Public NotInheritable Class DestinationOperationException Inherits Exception Implements ISerializable
+  inheritance:
+  - System.Object
+  - System.Exception
+  implements:
+  - System.Runtime.Serialization.ISerializable
+  inheritedMembers:
+  - System.Exception.GetBaseException
+  - System.Exception.ToString
+  - System.Exception.GetType
+  - System.Exception.TargetSite
+  - System.Exception.Message
+  - System.Exception.Data
+  - System.Exception.InnerException
+  - System.Exception.HelpLink
+  - System.Exception.Source
+  - System.Exception.HResult
+  - System.Exception.StackTrace
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: MWTech.SecurityMonitoring.DestinationOperationException.#ctor(MWTech.SecurityMonitoring.DeliveryFailure,System.Boolean,System.Nullable{System.TimeSpan})
+  commentId: M:MWTech.SecurityMonitoring.DestinationOperationException.#ctor(MWTech.SecurityMonitoring.DeliveryFailure,System.Boolean,System.Nullable{System.TimeSpan})
+  id: '#ctor(MWTech.SecurityMonitoring.DeliveryFailure,System.Boolean,System.Nullable{System.TimeSpan})'
+  parent: MWTech.SecurityMonitoring.DestinationOperationException
+  langs:
+  - csharp
+  - vb
+  name: DestinationOperationException(DeliveryFailure, bool, TimeSpan?)
+  nameWithType: DestinationOperationException.DestinationOperationException(DeliveryFailure, bool, TimeSpan?)
+  fullName: MWTech.SecurityMonitoring.DestinationOperationException.DestinationOperationException(MWTech.SecurityMonitoring.DeliveryFailure, bool, System.TimeSpan?)
+  type: Constructor
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Fixed destination failure without a raw transport exception, response body, path or credential.
+  example: []
+  syntax:
+    content: public DestinationOperationException(DeliveryFailure failure, bool transient = false, TimeSpan? retryAfter = null)
+    parameters:
+    - id: failure
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+      description: Safe failure classification.
+    - id: transient
+      type: System.Boolean
+      description: Whether the existing worker may retry within its configured bounds.
+    - id: retryAfter
+      type: System.Nullable{System.TimeSpan}
+      description: Optional minimum retry delay; a delay beyond the budget ends delivery.
+    content.vb: Public Sub New(failure As DeliveryFailure, transient As Boolean = False, retryAfter As TimeSpan? = Nothing)
+  overload: MWTech.SecurityMonitoring.DestinationOperationException.#ctor*
+  nameWithType.vb: DestinationOperationException.New(DeliveryFailure, Boolean, TimeSpan?)
+  fullName.vb: MWTech.SecurityMonitoring.DestinationOperationException.New(MWTech.SecurityMonitoring.DeliveryFailure, Boolean, System.TimeSpan?)
+  name.vb: New(DeliveryFailure, Boolean, TimeSpan?)
+- uid: MWTech.SecurityMonitoring.DestinationOperationException.Failure
+  commentId: P:MWTech.SecurityMonitoring.DestinationOperationException.Failure
+  id: Failure
+  parent: MWTech.SecurityMonitoring.DestinationOperationException
+  langs:
+  - csharp
+  - vb
+  name: Failure
+  nameWithType: DestinationOperationException.Failure
+  fullName: MWTech.SecurityMonitoring.DestinationOperationException.Failure
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Safe fixed failure classification.
+  example: []
+  syntax:
+    content: public DeliveryFailure Failure { get; }
+    parameters: []
+    return:
+      type: MWTech.SecurityMonitoring.DeliveryFailure
+    content.vb: Public ReadOnly Property Failure As DeliveryFailure
+  overload: MWTech.SecurityMonitoring.DestinationOperationException.Failure*
+- uid: MWTech.SecurityMonitoring.DestinationOperationException.Transient
+  commentId: P:MWTech.SecurityMonitoring.DestinationOperationException.Transient
+  id: Transient
+  parent: MWTech.SecurityMonitoring.DestinationOperationException
+  langs:
+  - csharp
+  - vb
+  name: Transient
+  nameWithType: DestinationOperationException.Transient
+  fullName: MWTech.SecurityMonitoring.DestinationOperationException.Transient
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Whether bounded retry is appropriate; this does not create an independent retry engine.
+  example: []
+  syntax:
+    content: public bool Transient { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property Transient As Boolean
+  overload: MWTech.SecurityMonitoring.DestinationOperationException.Transient*
+- uid: MWTech.SecurityMonitoring.DestinationOperationException.RetryAfter
+  commentId: P:MWTech.SecurityMonitoring.DestinationOperationException.RetryAfter
+  id: RetryAfter
+  parent: MWTech.SecurityMonitoring.DestinationOperationException
+  langs:
+  - csharp
+  - vb
+  name: RetryAfter
+  nameWithType: DestinationOperationException.RetryAfter
+  fullName: MWTech.SecurityMonitoring.DestinationOperationException.RetryAfter
+  type: Property
+  assemblies:
+  - MWTech.SecurityMonitoring
+  namespace: MWTech.SecurityMonitoring
+  summary: Minimum requested retry delay; workers never shorten it to fit a budget.
+  example: []
+  syntax:
+    content: public TimeSpan? RetryAfter { get; }
+    parameters: []
+    return:
+      type: System.Nullable{System.TimeSpan}
+    content.vb: Public ReadOnly Property RetryAfter As TimeSpan?
+  overload: MWTech.SecurityMonitoring.DestinationOperationException.RetryAfter*
+references:
+- uid: MWTech.SecurityMonitoring
+  commentId: N:MWTech.SecurityMonitoring
+  isExternal: true
+  name: MWTech.SecurityMonitoring
+  nameWithType: MWTech.SecurityMonitoring
+  fullName: MWTech.SecurityMonitoring
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.SecurityMonitoring
+    name: SecurityMonitoring
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Exception
+  commentId: T:System.Exception
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception
+  name: Exception
+  nameWithType: Exception
+  fullName: System.Exception
+- uid: System.Runtime.Serialization.ISerializable
+  commentId: T:System.Runtime.Serialization.ISerializable
+  parent: System.Runtime.Serialization
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable
+  name: ISerializable
+  nameWithType: ISerializable
+  fullName: System.Runtime.Serialization.ISerializable
+- uid: System.Exception.GetBaseException
+  commentId: M:System.Exception.GetBaseException
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception
+  name: GetBaseException()
+  nameWithType: Exception.GetBaseException()
+  fullName: System.Exception.GetBaseException()
+  spec.csharp:
+  - uid: System.Exception.GetBaseException
+    name: GetBaseException
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Exception.GetBaseException
+    name: GetBaseException
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception
+  - name: (
+  - name: )
+- uid: System.Exception.ToString
+  commentId: M:System.Exception.ToString
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.tostring
+  name: ToString()
+  nameWithType: Exception.ToString()
+  fullName: System.Exception.ToString()
+  spec.csharp:
+  - uid: System.Exception.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.exception.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Exception.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.exception.tostring
+  - name: (
+  - name: )
+- uid: System.Exception.GetType
+  commentId: M:System.Exception.GetType
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.gettype
+  name: GetType()
+  nameWithType: Exception.GetType()
+  fullName: System.Exception.GetType()
+  spec.csharp:
+  - uid: System.Exception.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.exception.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Exception.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.exception.gettype
+  - name: (
+  - name: )
+- uid: System.Exception.TargetSite
+  commentId: P:System.Exception.TargetSite
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.targetsite
+  name: TargetSite
+  nameWithType: Exception.TargetSite
+  fullName: System.Exception.TargetSite
+- uid: System.Exception.Message
+  commentId: P:System.Exception.Message
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.message
+  name: Message
+  nameWithType: Exception.Message
+  fullName: System.Exception.Message
+- uid: System.Exception.Data
+  commentId: P:System.Exception.Data
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.data
+  name: Data
+  nameWithType: Exception.Data
+  fullName: System.Exception.Data
+- uid: System.Exception.InnerException
+  commentId: P:System.Exception.InnerException
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.innerexception
+  name: InnerException
+  nameWithType: Exception.InnerException
+  fullName: System.Exception.InnerException
+- uid: System.Exception.HelpLink
+  commentId: P:System.Exception.HelpLink
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.helplink
+  name: HelpLink
+  nameWithType: Exception.HelpLink
+  fullName: System.Exception.HelpLink
+- uid: System.Exception.Source
+  commentId: P:System.Exception.Source
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.source
+  name: Source
+  nameWithType: Exception.Source
+  fullName: System.Exception.Source
+- uid: System.Exception.HResult
+  commentId: P:System.Exception.HResult
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.hresult
+  name: HResult
+  nameWithType: Exception.HResult
+  fullName: System.Exception.HResult
+- uid: System.Exception.StackTrace
+  commentId: P:System.Exception.StackTrace
+  parent: System.Exception
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.exception.stacktrace
+  name: StackTrace
+  nameWithType: Exception.StackTrace
+  fullName: System.Exception.StackTrace
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Runtime.Serialization
+  commentId: N:System.Runtime.Serialization
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Runtime.Serialization
+  nameWithType: System.Runtime.Serialization
+  fullName: System.Runtime.Serialization
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Runtime
+    name: Runtime
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.runtime
+  - name: .
+  - uid: System.Runtime.Serialization
+    name: Serialization
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.runtime.serialization
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Runtime
+    name: Runtime
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.runtime
+  - name: .
+  - uid: System.Runtime.Serialization
+    name: Serialization
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.runtime.serialization
+- uid: MWTech.SecurityMonitoring.DestinationOperationException.#ctor*
+  commentId: Overload:MWTech.SecurityMonitoring.DestinationOperationException.#ctor
+  isExternal: true
+  href: MWTech.SecurityMonitoring.DestinationOperationException.html#MWTech_SecurityMonitoring_DestinationOperationException__ctor_MWTech_SecurityMonitoring_DeliveryFailure_System_Boolean_System_Nullable_System_TimeSpan__
+  name: DestinationOperationException
+  nameWithType: DestinationOperationException.DestinationOperationException
+  fullName: MWTech.SecurityMonitoring.DestinationOperationException.DestinationOperationException
+  nameWithType.vb: DestinationOperationException.New
+  fullName.vb: MWTech.SecurityMonitoring.DestinationOperationException.New
+  name.vb: New
+- uid: MWTech.SecurityMonitoring.DeliveryFailure
+  commentId: T:MWTech.SecurityMonitoring.DeliveryFailure
+  parent: MWTech.SecurityMonitoring
+  isExternal: true
+  href: MWTech.SecurityMonitoring.DeliveryFailure.html
+  name: DeliveryFailure
+  nameWithType: DeliveryFailure
+  fullName: MWTech.SecurityMonitoring.DeliveryFailure
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System.Nullable{System.TimeSpan}
+  commentId: T:System.Nullable{System.TimeSpan}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.timespan
+  name: TimeSpan?
+  nameWithType: TimeSpan?
+  fullName: System.TimeSpan?
+  spec.csharp:
+  - uid: System.TimeSpan
+    name: TimeSpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.timespan
+  - name: '?'
+  spec.vb:
+  - uid: System.TimeSpan
+    name: TimeSpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.timespan
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.SecurityMonitoring.DestinationOperationException.Failure*
+  commentId: Overload:MWTech.SecurityMonitoring.DestinationOperationException.Failure
+  isExternal: true
+  href: MWTech.SecurityMonitoring.DestinationOperationException.html#MWTech_SecurityMonitoring_DestinationOperationException_Failure
+  name: Failure
+  nameWithType: DestinationOperationException.Failure
+  fullName: MWTech.SecurityMonitoring.DestinationOperationException.Failure
+- uid: MWTech.SecurityMonitoring.DestinationOperationException.Transient*
+  commentId: Overload:MWTech.SecurityMonitoring.DestinationOperationException.Transient
+  isExternal: true
+  href: MWTech.SecurityMonitoring.DestinationOperationException.html#MWTech_SecurityMonitoring_DestinationOperationException_Transient
+  name: Transient
+  nameWithType: DestinationOperationException.Transient
+  fullName: MWTech.SecurityMonitoring.DestinationOperationException.Transient
+- uid: MWTech.SecurityMonitoring.DestinationOperationException.RetryAfter*
+  commentId: Overload:MWTech.SecurityMonitoring.DestinationOperationException.RetryAfter
+  isExternal: true
+  href: MWTech.SecurityMonitoring.DestinationOperationException.html#MWTech_SecurityMonitoring_DestinationOperationException_RetryAfter
+  name: RetryAfter
+  nameWithType: DestinationOperationException.RetryAfter
+  fullName: MWTech.SecurityMonitoring.DestinationOperationException.RetryAfter
+shouldSkipMarkup: true

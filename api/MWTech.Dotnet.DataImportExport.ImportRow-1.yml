@@ -1,0 +1,941 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1
+  commentId: T:MWTech.Dotnet.DataImportExport.ImportRow`1
+  id: ImportRow`1
+  parent: MWTech.Dotnet.DataImportExport
+  children:
+  - MWTech.Dotnet.DataImportExport.ImportRow`1.#ctor(System.Int64,`0,System.String)
+  - MWTech.Dotnet.DataImportExport.ImportRow`1.Deconstruct(System.Int64@,`0@,System.String@)
+  - MWTech.Dotnet.DataImportExport.ImportRow`1.Equals(MWTech.Dotnet.DataImportExport.ImportRow{`0})
+  - MWTech.Dotnet.DataImportExport.ImportRow`1.Equals(System.Object)
+  - MWTech.Dotnet.DataImportExport.ImportRow`1.Error
+  - MWTech.Dotnet.DataImportExport.ImportRow`1.GetHashCode
+  - MWTech.Dotnet.DataImportExport.ImportRow`1.IsValid
+  - MWTech.Dotnet.DataImportExport.ImportRow`1.op_Equality(MWTech.Dotnet.DataImportExport.ImportRow{`0},MWTech.Dotnet.DataImportExport.ImportRow{`0})
+  - MWTech.Dotnet.DataImportExport.ImportRow`1.op_Inequality(MWTech.Dotnet.DataImportExport.ImportRow{`0},MWTech.Dotnet.DataImportExport.ImportRow{`0})
+  - MWTech.Dotnet.DataImportExport.ImportRow`1.RowNumber
+  - MWTech.Dotnet.DataImportExport.ImportRow`1.ToString
+  - MWTech.Dotnet.DataImportExport.ImportRow`1.Value
+  langs:
+  - csharp
+  - vb
+  name: ImportRow<T>
+  nameWithType: ImportRow<T>
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>
+  type: Class
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: A mapped CSV row, or a redacted conversion/validation error. No business data is persisted.
+  example: []
+  syntax:
+    content: 'public sealed record ImportRow<T> : IEquatable<ImportRow<T>>'
+    typeParameters:
+    - id: T
+    content.vb: Public NotInheritable Class ImportRow(Of T) Implements IEquatable(Of ImportRow(Of T))
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{MWTech.Dotnet.DataImportExport.ImportRow`1}
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  nameWithType.vb: ImportRow(Of T)
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T)
+  name.vb: ImportRow(Of T)
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.#ctor(System.Int64,`0,System.String)
+  commentId: M:MWTech.Dotnet.DataImportExport.ImportRow`1.#ctor(System.Int64,`0,System.String)
+  id: '#ctor(System.Int64,`0,System.String)'
+  parent: MWTech.Dotnet.DataImportExport.ImportRow`1
+  langs:
+  - csharp
+  - vb
+  name: ImportRow(long, T?, string?)
+  nameWithType: ImportRow<T>.ImportRow(long, T?, string?)
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.ImportRow(long, T?, string?)
+  type: Constructor
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: A mapped CSV row, or a redacted conversion/validation error. No business data is persisted.
+  example: []
+  syntax:
+    content: public ImportRow(long RowNumber, T? Value, string? Error)
+    parameters:
+    - id: RowNumber
+      type: System.Int64
+    - id: Value
+      type: '{T}'
+    - id: Error
+      type: System.String
+    content.vb: Public Sub New(RowNumber As Long, Value As T, [Error] As String)
+  overload: MWTech.Dotnet.DataImportExport.ImportRow`1.#ctor*
+  nameWithType.vb: ImportRow(Of T).New(Long, T, String)
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).New(Long, T, String)
+  name.vb: New(Long, T, String)
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.ToString
+  commentId: M:MWTech.Dotnet.DataImportExport.ImportRow`1.ToString
+  id: ToString
+  parent: MWTech.Dotnet.DataImportExport.ImportRow`1
+  langs:
+  - csharp
+  - vb
+  name: ToString()
+  nameWithType: ImportRow<T>.ToString()
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.ToString()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public override string ToString()
+    return:
+      type: System.String
+    content.vb: Public Overrides Function ToString() As String
+  overridden: System.Object.ToString
+  overload: MWTech.Dotnet.DataImportExport.ImportRow`1.ToString*
+  nameWithType.vb: ImportRow(Of T).ToString()
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).ToString()
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.op_Inequality(MWTech.Dotnet.DataImportExport.ImportRow{`0},MWTech.Dotnet.DataImportExport.ImportRow{`0})
+  commentId: M:MWTech.Dotnet.DataImportExport.ImportRow`1.op_Inequality(MWTech.Dotnet.DataImportExport.ImportRow{`0},MWTech.Dotnet.DataImportExport.ImportRow{`0})
+  id: op_Inequality(MWTech.Dotnet.DataImportExport.ImportRow{`0},MWTech.Dotnet.DataImportExport.ImportRow{`0})
+  parent: MWTech.Dotnet.DataImportExport.ImportRow`1
+  langs:
+  - csharp
+  - vb
+  name: operator !=(ImportRow<T>?, ImportRow<T>?)
+  nameWithType: ImportRow<T>.operator !=(ImportRow<T>?, ImportRow<T>?)
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.operator !=(MWTech.Dotnet.DataImportExport.ImportRow<T>?, MWTech.Dotnet.DataImportExport.ImportRow<T>?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public static bool operator !=(ImportRow<T>? left, ImportRow<T>? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.DataImportExport.ImportRow`1
+    - id: right
+      type: MWTech.Dotnet.DataImportExport.ImportRow`1
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator <>(left As ImportRow(Of T), right As ImportRow(Of T)) As Boolean
+  overload: MWTech.Dotnet.DataImportExport.ImportRow`1.op_Inequality*
+  nameWithType.vb: ImportRow(Of T).<>(ImportRow(Of T), ImportRow(Of T))
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).<>(MWTech.Dotnet.DataImportExport.ImportRow(Of T), MWTech.Dotnet.DataImportExport.ImportRow(Of T))
+  name.vb: <>(ImportRow(Of T), ImportRow(Of T))
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.op_Equality(MWTech.Dotnet.DataImportExport.ImportRow{`0},MWTech.Dotnet.DataImportExport.ImportRow{`0})
+  commentId: M:MWTech.Dotnet.DataImportExport.ImportRow`1.op_Equality(MWTech.Dotnet.DataImportExport.ImportRow{`0},MWTech.Dotnet.DataImportExport.ImportRow{`0})
+  id: op_Equality(MWTech.Dotnet.DataImportExport.ImportRow{`0},MWTech.Dotnet.DataImportExport.ImportRow{`0})
+  parent: MWTech.Dotnet.DataImportExport.ImportRow`1
+  langs:
+  - csharp
+  - vb
+  name: operator ==(ImportRow<T>?, ImportRow<T>?)
+  nameWithType: ImportRow<T>.operator ==(ImportRow<T>?, ImportRow<T>?)
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.operator ==(MWTech.Dotnet.DataImportExport.ImportRow<T>?, MWTech.Dotnet.DataImportExport.ImportRow<T>?)
+  type: Operator
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public static bool operator ==(ImportRow<T>? left, ImportRow<T>? right)
+    parameters:
+    - id: left
+      type: MWTech.Dotnet.DataImportExport.ImportRow`1
+    - id: right
+      type: MWTech.Dotnet.DataImportExport.ImportRow`1
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Operator =(left As ImportRow(Of T), right As ImportRow(Of T)) As Boolean
+  overload: MWTech.Dotnet.DataImportExport.ImportRow`1.op_Equality*
+  nameWithType.vb: ImportRow(Of T).=(ImportRow(Of T), ImportRow(Of T))
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).=(MWTech.Dotnet.DataImportExport.ImportRow(Of T), MWTech.Dotnet.DataImportExport.ImportRow(Of T))
+  name.vb: =(ImportRow(Of T), ImportRow(Of T))
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.GetHashCode
+  commentId: M:MWTech.Dotnet.DataImportExport.ImportRow`1.GetHashCode
+  id: GetHashCode
+  parent: MWTech.Dotnet.DataImportExport.ImportRow`1
+  langs:
+  - csharp
+  - vb
+  name: GetHashCode()
+  nameWithType: ImportRow<T>.GetHashCode()
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.GetHashCode()
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public override int GetHashCode()
+    return:
+      type: System.Int32
+    content.vb: Public Overrides Function GetHashCode() As Integer
+  overridden: System.Object.GetHashCode
+  overload: MWTech.Dotnet.DataImportExport.ImportRow`1.GetHashCode*
+  nameWithType.vb: ImportRow(Of T).GetHashCode()
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).GetHashCode()
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.Equals(System.Object)
+  commentId: M:MWTech.Dotnet.DataImportExport.ImportRow`1.Equals(System.Object)
+  id: Equals(System.Object)
+  parent: MWTech.Dotnet.DataImportExport.ImportRow`1
+  langs:
+  - csharp
+  - vb
+  name: Equals(object?)
+  nameWithType: ImportRow<T>.Equals(object?)
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.Equals(object?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public override bool Equals(object? obj)
+    parameters:
+    - id: obj
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Overrides Function Equals(obj As Object) As Boolean
+  overridden: System.Object.Equals(System.Object)
+  overload: MWTech.Dotnet.DataImportExport.ImportRow`1.Equals*
+  nameWithType.vb: ImportRow(Of T).Equals(Object)
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).Equals(Object)
+  name.vb: Equals(Object)
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.Equals(MWTech.Dotnet.DataImportExport.ImportRow{`0})
+  commentId: M:MWTech.Dotnet.DataImportExport.ImportRow`1.Equals(MWTech.Dotnet.DataImportExport.ImportRow{`0})
+  id: Equals(MWTech.Dotnet.DataImportExport.ImportRow{`0})
+  parent: MWTech.Dotnet.DataImportExport.ImportRow`1
+  langs:
+  - csharp
+  - vb
+  name: Equals(ImportRow<T>?)
+  nameWithType: ImportRow<T>.Equals(ImportRow<T>?)
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.Equals(MWTech.Dotnet.DataImportExport.ImportRow<T>?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  example: []
+  syntax:
+    content: public bool Equals(ImportRow<T>? other)
+    parameters:
+    - id: other
+      type: MWTech.Dotnet.DataImportExport.ImportRow`1
+    return:
+      type: System.Boolean
+    content.vb: Public Function Equals(other As ImportRow(Of T)) As Boolean
+  overload: MWTech.Dotnet.DataImportExport.ImportRow`1.Equals*
+  implements:
+  - System.IEquatable{MWTech.Dotnet.DataImportExport.ImportRow`1}.Equals(MWTech.Dotnet.DataImportExport.ImportRow{{T}})
+  nameWithType.vb: ImportRow(Of T).Equals(ImportRow(Of T))
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).Equals(MWTech.Dotnet.DataImportExport.ImportRow(Of T))
+  name.vb: Equals(ImportRow(Of T))
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.Deconstruct(System.Int64@,`0@,System.String@)
+  commentId: M:MWTech.Dotnet.DataImportExport.ImportRow`1.Deconstruct(System.Int64@,`0@,System.String@)
+  id: Deconstruct(System.Int64@,`0@,System.String@)
+  parent: MWTech.Dotnet.DataImportExport.ImportRow`1
+  langs:
+  - csharp
+  - vb
+  name: Deconstruct(out long, out T?, out string?)
+  nameWithType: ImportRow<T>.Deconstruct(out long, out T?, out string?)
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.Deconstruct(out long, out T?, out string?)
+  type: Method
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public void Deconstruct(out long RowNumber, out T? Value, out string? Error)
+    parameters:
+    - id: RowNumber
+      type: System.Int64
+    - id: Value
+      type: '{T}'
+    - id: Error
+      type: System.String
+    content.vb: Public Sub Deconstruct(RowNumber As Long, Value As T, [Error] As String)
+  overload: MWTech.Dotnet.DataImportExport.ImportRow`1.Deconstruct*
+  nameWithType.vb: ImportRow(Of T).Deconstruct(Long, T, String)
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).Deconstruct(Long, T, String)
+  name.vb: Deconstruct(Long, T, String)
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.RowNumber
+  commentId: P:MWTech.Dotnet.DataImportExport.ImportRow`1.RowNumber
+  id: RowNumber
+  parent: MWTech.Dotnet.DataImportExport.ImportRow`1
+  langs:
+  - csharp
+  - vb
+  name: RowNumber
+  nameWithType: ImportRow<T>.RowNumber
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.RowNumber
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public long RowNumber { get; init; }
+    parameters: []
+    return:
+      type: System.Int64
+    content.vb: Public Property RowNumber As Long
+  overload: MWTech.Dotnet.DataImportExport.ImportRow`1.RowNumber*
+  nameWithType.vb: ImportRow(Of T).RowNumber
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).RowNumber
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.Value
+  commentId: P:MWTech.Dotnet.DataImportExport.ImportRow`1.Value
+  id: Value
+  parent: MWTech.Dotnet.DataImportExport.ImportRow`1
+  langs:
+  - csharp
+  - vb
+  name: Value
+  nameWithType: ImportRow<T>.Value
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.Value
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public T? Value { get; init; }
+    parameters: []
+    return:
+      type: '{T}'
+    content.vb: Public Property Value As T
+  overload: MWTech.Dotnet.DataImportExport.ImportRow`1.Value*
+  nameWithType.vb: ImportRow(Of T).Value
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).Value
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.Error
+  commentId: P:MWTech.Dotnet.DataImportExport.ImportRow`1.Error
+  id: Error
+  parent: MWTech.Dotnet.DataImportExport.ImportRow`1
+  langs:
+  - csharp
+  - vb
+  name: Error
+  nameWithType: ImportRow<T>.Error
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.Error
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  syntax:
+    content: public string? Error { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property [Error] As String
+  overload: MWTech.Dotnet.DataImportExport.ImportRow`1.Error*
+  nameWithType.vb: ImportRow(Of T).Error
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).Error
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.IsValid
+  commentId: P:MWTech.Dotnet.DataImportExport.ImportRow`1.IsValid
+  id: IsValid
+  parent: MWTech.Dotnet.DataImportExport.ImportRow`1
+  langs:
+  - csharp
+  - vb
+  name: IsValid
+  nameWithType: ImportRow<T>.IsValid
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.IsValid
+  type: Property
+  assemblies:
+  - MWTech.Dotnet.DataImportExport
+  namespace: MWTech.Dotnet.DataImportExport
+  summary: True when mapping and validation succeeded.
+  example: []
+  syntax:
+    content: public bool IsValid { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property IsValid As Boolean
+  overload: MWTech.Dotnet.DataImportExport.ImportRow`1.IsValid*
+  nameWithType.vb: ImportRow(Of T).IsValid
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).IsValid
+references:
+- uid: MWTech.Dotnet.DataImportExport
+  commentId: N:MWTech.Dotnet.DataImportExport
+  isExternal: true
+  name: MWTech.Dotnet.DataImportExport
+  nameWithType: MWTech.Dotnet.DataImportExport
+  fullName: MWTech.Dotnet.DataImportExport
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.DataImportExport
+    name: DataImportExport
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{MWTech.Dotnet.DataImportExport.ImportRow`1}
+  commentId: T:System.IEquatable{MWTech.Dotnet.DataImportExport.ImportRow`1}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<ImportRow<T>>
+  nameWithType: IEquatable<ImportRow<T>>
+  fullName: System.IEquatable<MWTech.Dotnet.DataImportExport.ImportRow<T>>
+  nameWithType.vb: IEquatable(Of ImportRow(Of T))
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.DataImportExport.ImportRow(Of T))
+  name.vb: IEquatable(Of ImportRow(Of T))
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: MWTech.Dotnet.DataImportExport.ImportRow`1
+    name: ImportRow
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.ImportRow-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: MWTech.Dotnet.DataImportExport.ImportRow`1
+    name: ImportRow
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.ImportRow-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.#ctor*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.ImportRow`1.#ctor
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.ImportRow-1.html#MWTech_Dotnet_DataImportExport_ImportRow_1__ctor_System_Int64__0_System_String_
+  name: ImportRow
+  nameWithType: ImportRow<T>.ImportRow
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.ImportRow
+  nameWithType.vb: ImportRow(Of T).New
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).New
+  name.vb: New
+- uid: System.Int64
+  commentId: T:System.Int64
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int64
+  name: long
+  nameWithType: long
+  fullName: long
+  nameWithType.vb: Long
+  fullName.vb: Long
+  name.vb: Long
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.ToString*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.ImportRow`1.ToString
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.ImportRow-1.html#MWTech_Dotnet_DataImportExport_ImportRow_1_ToString
+  name: ToString
+  nameWithType: ImportRow<T>.ToString
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.ToString
+  nameWithType.vb: ImportRow(Of T).ToString
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).ToString
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.op_Inequality*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.ImportRow`1.op_Inequality
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.ImportRow-1.html#MWTech_Dotnet_DataImportExport_ImportRow_1_op_Inequality_MWTech_Dotnet_DataImportExport_ImportRow__0__MWTech_Dotnet_DataImportExport_ImportRow__0__
+  name: operator !=
+  nameWithType: ImportRow<T>.operator !=
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.operator !=
+  nameWithType.vb: ImportRow(Of T).<>
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).<>
+  name.vb: <>
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.DataImportExport.ImportRow`1.op_Inequality*
+    name: '!='
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.ImportRow-1.html#MWTech_Dotnet_DataImportExport_ImportRow_1_op_Inequality_MWTech_Dotnet_DataImportExport_ImportRow__0__MWTech_Dotnet_DataImportExport_ImportRow__0__
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1
+  commentId: T:MWTech.Dotnet.DataImportExport.ImportRow`1
+  parent: MWTech.Dotnet.DataImportExport
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.ImportRow-1.html
+  name: ImportRow<T>
+  nameWithType: ImportRow<T>
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>
+  nameWithType.vb: ImportRow(Of T)
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T)
+  name.vb: ImportRow(Of T)
+  spec.csharp:
+  - uid: MWTech.Dotnet.DataImportExport.ImportRow`1
+    name: ImportRow
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.ImportRow-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: MWTech.Dotnet.DataImportExport.ImportRow`1
+    name: ImportRow
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.ImportRow-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.op_Equality*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.ImportRow`1.op_Equality
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.ImportRow-1.html#MWTech_Dotnet_DataImportExport_ImportRow_1_op_Equality_MWTech_Dotnet_DataImportExport_ImportRow__0__MWTech_Dotnet_DataImportExport_ImportRow__0__
+  name: operator ==
+  nameWithType: ImportRow<T>.operator ==
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.operator ==
+  nameWithType.vb: ImportRow(Of T).=
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).=
+  name.vb: =
+  spec.csharp:
+  - name: operator
+  - name: " "
+  - uid: MWTech.Dotnet.DataImportExport.ImportRow`1.op_Equality*
+    name: ==
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.ImportRow-1.html#MWTech_Dotnet_DataImportExport_ImportRow_1_op_Equality_MWTech_Dotnet_DataImportExport_ImportRow__0__MWTech_Dotnet_DataImportExport_ImportRow__0__
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.GetHashCode*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.ImportRow`1.GetHashCode
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.ImportRow-1.html#MWTech_Dotnet_DataImportExport_ImportRow_1_GetHashCode
+  name: GetHashCode
+  nameWithType: ImportRow<T>.GetHashCode
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.GetHashCode
+  nameWithType.vb: ImportRow(Of T).GetHashCode
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).GetHashCode
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.Equals*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.ImportRow`1.Equals
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.ImportRow-1.html#MWTech_Dotnet_DataImportExport_ImportRow_1_Equals_System_Object_
+  name: Equals
+  nameWithType: ImportRow<T>.Equals
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.Equals
+  nameWithType.vb: ImportRow(Of T).Equals
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).Equals
+- uid: System.IEquatable{MWTech.Dotnet.DataImportExport.ImportRow`1}.Equals(MWTech.Dotnet.DataImportExport.ImportRow{{T}})
+  commentId: M:System.IEquatable{MWTech.Dotnet.DataImportExport.ImportRow`1}.Equals(MWTech.Dotnet.DataImportExport.ImportRow{`0})
+  parent: System.IEquatable{MWTech.Dotnet.DataImportExport.ImportRow`1}
+  definition: System.IEquatable`1.Equals(`0)
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(ImportRow<T>)
+  nameWithType: IEquatable<ImportRow<T>>.Equals(ImportRow<T>)
+  fullName: System.IEquatable<MWTech.Dotnet.DataImportExport.ImportRow<T>>.Equals(MWTech.Dotnet.DataImportExport.ImportRow<T>)
+  nameWithType.vb: IEquatable(Of ImportRow(Of T)).Equals(ImportRow(Of T))
+  fullName.vb: System.IEquatable(Of MWTech.Dotnet.DataImportExport.ImportRow(Of T)).Equals(MWTech.Dotnet.DataImportExport.ImportRow(Of T))
+  name.vb: Equals(ImportRow(Of T))
+  spec.csharp:
+  - uid: System.IEquatable{MWTech.Dotnet.DataImportExport.ImportRow`1}.Equals(MWTech.Dotnet.DataImportExport.ImportRow{`0})
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.DataImportExport.ImportRow`1
+    name: ImportRow
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.ImportRow-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable{MWTech.Dotnet.DataImportExport.ImportRow`1}.Equals(MWTech.Dotnet.DataImportExport.ImportRow{`0})
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - uid: MWTech.Dotnet.DataImportExport.ImportRow`1
+    name: ImportRow
+    isExternal: true
+    href: MWTech.Dotnet.DataImportExport.ImportRow-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: )
+- uid: System.IEquatable`1.Equals(`0)
+  commentId: M:System.IEquatable`1.Equals(`0)
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  name: Equals(T)
+  nameWithType: IEquatable<T>.Equals(T)
+  fullName: System.IEquatable<T>.Equals(T)
+  nameWithType.vb: IEquatable(Of T).Equals(T)
+  fullName.vb: System.IEquatable(Of T).Equals(T)
+  spec.csharp:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: System.IEquatable`1.Equals(`0)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1.equals
+  - name: (
+  - name: T
+  - name: )
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.Deconstruct*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.ImportRow`1.Deconstruct
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.ImportRow-1.html#MWTech_Dotnet_DataImportExport_ImportRow_1_Deconstruct_System_Int64___0__System_String__
+  name: Deconstruct
+  nameWithType: ImportRow<T>.Deconstruct
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.Deconstruct
+  nameWithType.vb: ImportRow(Of T).Deconstruct
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).Deconstruct
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.RowNumber*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.ImportRow`1.RowNumber
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.ImportRow-1.html#MWTech_Dotnet_DataImportExport_ImportRow_1_RowNumber
+  name: RowNumber
+  nameWithType: ImportRow<T>.RowNumber
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.RowNumber
+  nameWithType.vb: ImportRow(Of T).RowNumber
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).RowNumber
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.Value*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.ImportRow`1.Value
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.ImportRow-1.html#MWTech_Dotnet_DataImportExport_ImportRow_1_Value
+  name: Value
+  nameWithType: ImportRow<T>.Value
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.Value
+  nameWithType.vb: ImportRow(Of T).Value
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).Value
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.Error*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.ImportRow`1.Error
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.ImportRow-1.html#MWTech_Dotnet_DataImportExport_ImportRow_1_Error
+  name: Error
+  nameWithType: ImportRow<T>.Error
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.Error
+  nameWithType.vb: ImportRow(Of T).Error
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).Error
+- uid: MWTech.Dotnet.DataImportExport.ImportRow`1.IsValid*
+  commentId: Overload:MWTech.Dotnet.DataImportExport.ImportRow`1.IsValid
+  isExternal: true
+  href: MWTech.Dotnet.DataImportExport.ImportRow-1.html#MWTech_Dotnet_DataImportExport_ImportRow_1_IsValid
+  name: IsValid
+  nameWithType: ImportRow<T>.IsValid
+  fullName: MWTech.Dotnet.DataImportExport.ImportRow<T>.IsValid
+  nameWithType.vb: ImportRow(Of T).IsValid
+  fullName.vb: MWTech.Dotnet.DataImportExport.ImportRow(Of T).IsValid
+shouldSkipMarkup: true

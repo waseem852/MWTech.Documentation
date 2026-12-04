@@ -1,0 +1,73 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.PushNotification.OneSignal.Requests
+  commentId: N:MWTech.Dotnet.PushNotification.OneSignal.Requests
+  id: Requests
+  parent: MWTech.Dotnet.PushNotification.OneSignal
+  children:
+  - MWTech.Dotnet.PushNotification.OneSignal.Requests.OneSignalRequest
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.PushNotification.OneSignal.Requests
+  nameWithType: MWTech.Dotnet.PushNotification.OneSignal.Requests
+  fullName: MWTech.Dotnet.PushNotification.OneSignal.Requests
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.PushNotification.OneSignal
+references:
+- uid: MWTech.Dotnet.PushNotification.OneSignal.Requests.OneSignalRequest
+  commentId: T:MWTech.Dotnet.PushNotification.OneSignal.Requests.OneSignalRequest
+  parent: MWTech.Dotnet.PushNotification.OneSignal.Requests
+  isExternal: true
+  href: MWTech.Dotnet.PushNotification.OneSignal.Requests.OneSignalRequest.html
+  name: OneSignalRequest
+  nameWithType: OneSignalRequest
+  fullName: MWTech.Dotnet.PushNotification.OneSignal.Requests.OneSignalRequest
+- uid: MWTech.Dotnet.PushNotification.OneSignal.Requests
+  commentId: N:MWTech.Dotnet.PushNotification.OneSignal.Requests
+  isExternal: true
+  name: MWTech.Dotnet.PushNotification.OneSignal.Requests
+  nameWithType: MWTech.Dotnet.PushNotification.OneSignal.Requests
+  fullName: MWTech.Dotnet.PushNotification.OneSignal.Requests
+  spec.csharp:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification
+    name: PushNotification
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification.OneSignal
+    name: OneSignal
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification.OneSignal.Requests
+    name: Requests
+    isExternal: true
+  spec.vb:
+  - uid: MWTech
+    name: MWTech
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet
+    name: Dotnet
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification
+    name: PushNotification
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification.OneSignal
+    name: OneSignal
+    isExternal: true
+  - name: .
+  - uid: MWTech.Dotnet.PushNotification.OneSignal.Requests
+    name: Requests
+    isExternal: true
+shouldSkipMarkup: true

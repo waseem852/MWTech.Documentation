@@ -1,0 +1,26 @@
+### YamlMime:ManagedReference
+items:
+- uid: MWTech.Dotnet.AzureStorage.Helpers.Extensions
+  commentId: N:MWTech.Dotnet.AzureStorage.Helpers.Extensions
+  id: Extensions
+  parent: MWTech.Dotnet.AzureStorage.Helpers
+  children:
+  - MWTech.Dotnet.AzureStorage.Helpers.Extensions.BlobStorageUtilsServiceCollectionExtensions
+  langs:
+  - csharp
+  - vb
+  name: MWTech.Dotnet.AzureStorage.Helpers.Extensions
+  nameWithType: MWTech.Dotnet.AzureStorage.Helpers.Extensions
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.Extensions
+  type: Namespace
+  assemblies:
+  - MWTech.Dotnet.AzureStorage.Helpers
+references:
+- uid: MWTech.Dotnet.AzureStorage.Helpers.Extensions.BlobStorageUtilsServiceCollectionExtensions
+  commentId: T:MWTech.Dotnet.AzureStorage.Helpers.Extensions.BlobStorageUtilsServiceCollectionExtensions
+  isExternal: true
+  href: MWTech.Dotnet.AzureStorage.Helpers.Extensions.BlobStorageUtilsServiceCollectionExtensions.html
+  name: BlobStorageUtilsServiceCollectionExtensions
+  nameWithType: BlobStorageUtilsServiceCollectionExtensions
+  fullName: MWTech.Dotnet.AzureStorage.Helpers.Extensions.BlobStorageUtilsServiceCollectionExtensions
+shouldSkipMarkup: true
